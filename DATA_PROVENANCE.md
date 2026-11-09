@@ -106,7 +106,8 @@ Two gaps were filled.
 
 **`charles_pseudepigrapha.txt` and `adam_and_eve.txt`.** R. H. Charles, *The
 Apocrypha and Pseudepigrapha of the Old Testament in English*, vol. 2 (Oxford,
-1913), from the Internet Archive scan `apocryphapseudep02charuoft`. Published
+1913), from the Internet Archive scan at
+`https://archive.org/details/apocryphapseudep02charuoft`. Published
 1913 and out of copyright. The *Vita Adae et Evae* in it is the source of the
 codex's opening -- Michael, the making of Adam, Seth at the gates of Paradise
 for the oil of mercy -- and nothing in the corpus had covered
