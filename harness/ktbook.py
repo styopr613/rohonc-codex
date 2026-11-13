@@ -467,7 +467,7 @@ mark the scribe sets at the end of a line. A word that begins with a hyphen
 <p>lines complete once brackets are counted — """ + g["lall"][2] + """%</p>
 </div>
 
-About """ + _pct(g["read"]) + """% of the text is read directly from the dictionary, leaving about """ + _pct(g["soft"], g["rest"]) + """%
+About """ + _pct(g["read"]) + """% of the text is read directly from the dictionary as extended here, leaving about """ + _pct(g["soft"], g["rest"]) + """%
 that is an educated guess, reconstructed from the context and from the source
 passage the page is retelling, and every guessed word is marked on the page. A
 few dozen words, """ + _per_thousand(g["dark"], g["words"]) + """ in a thousand, cannot be guessed reliably at all, based on
