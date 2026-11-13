@@ -86,9 +86,10 @@ PARTS = [
      "The Protevangelium and the Golden Legend: the offering refused, the "
      "angel in the wilderness, the golden gate, the Annunciation, the manger."),
     ("022v", "IV. The Twelve Signs of His Coming",
-     "A numbered list of the signs that attended the Nativity, told twice."),
+     "A numbered list of the signs Jesus worked, his healings and the "
+     "devils he cast out, told twice."),
     ("029r", "V. The Passion",
-     "The longest section of the book, and the one whose sources it names: "
+     "The section whose sources the codex names: "
      "Matthew and John, with the supper, the garden, Pilate, Herod, the "
      "crown of thorns, the cross, and Longinus."),
     ("053r", "VI. The Burial, the Resurrection, and the Forty Days",
@@ -439,7 +440,8 @@ Tokai read some runs of signs together, as one meaning: *be_healed =* is two
 signs that they read as "be healed".
 
 A hyphen inside a word (*cup-to*) is one sign of the manuscript
-read as the smaller signs it is built from. This script writes phrases without
+read as the smaller signs it is built from. A piece of such a word can carry
+a mark of its own: *+* read, *?* read from one passage, *°* a guess. This script writes phrases without
 spaces, which is the central fact Király and Tokai established about it. A `~`
 marks a spelling their own apparatus files as a variant. A vertical bar is a
 gap or an unreadable glyph in the transcription.

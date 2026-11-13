@@ -507,8 +507,9 @@ source: K&T entries for the signs glossed "branch or seedling or seed", "light" 
 The answer stands on the next leaf, 222r:2-4: "in turn, [?], out, [after]
 two thousand, this is ... one day, and ... judgment year, because the new Son
 of God judges." "Two thousand" is a numeral by Király and Tokai's composition
-rule, two strokes and their thousand sign with the year ending, and the same
-word is read at 215r:4, "two thousand years since Abraham died". "Out" is the
+rule, two strokes and their thousand sign with the year ending. The same
+stem with another ending, which this edition reads from one passage (tier C),
+stands at 215r:4, "two thousand years since Abraham died", and at 075r:1. "Out" is the
 word 223v:1-2 uses for the 1,560 years run since the Ascension. "After" is
 this edition's, tier G, and the sign before "out" is unread; what the two
 thousand are counted from is not on the leaf. From the Nativity that is the
@@ -530,3 +531,24 @@ first sense in their entry is year. The Vorau copy of the Ezzolied, an
 eleventh-century German poem, has Christ live among us thirty-three years and
 half of the thirty-fourth.
 source: 188r:6, 189v:9, 195v:8, 011r:1; K&T entry for half, "33 and a half" 189v09, 195v08; K&T entry for year/day (1. year, 2. day); Ezzolied, Vorau manuscript
+
+## anchor: «Judas he_who the_father die and mother» (035r)
+
+The gloss of 035r:8 names Judas and goes on "he who, the father, die, and
+mother, [while], sleep". Caxton's Golden Legend, in its chapter on Saint
+Matthias, tells of a Judas who killed his father and married his mother before
+he followed Christ, and calls that history "not authentic". No gospel has it.
+The signs do not settle whether 035r:8 tells that story or says only that his
+father had died; Book One prints the second, in brackets.
+source: 035r:8; Caxton's Golden Legend, Saint Matthias
+
+## anchor: «one woman and Lady» (147r)
+
+The woman of 144r to 147v prays for three years before an image of the Virgin
+(144r:5-8) and grows angry (146r:4); then "son" stands three times beside the
+image (147r:1-6), with a king and a woman [led away] (147r:7, 147v:1-2).
+Caxton's Golden Legend, in The Nativity of Our Lady, tells of a widow whose son
+is taken by enemies: her prayers to an image of Mary go unheard, she takes the
+Child from the image as a hostage, and Mary frees the son and asks for her own
+back. No prison and no hostage can be read in the codex.
+source: 147r:1-7, 144r:5-8, 146r:4, 147v:1-2; Caxton's Golden Legend, The Nativity of Our Lady

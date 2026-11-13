@@ -95,8 +95,9 @@ in brackets: a guess, counted as read nowhere.
 A hyphen inside a word (`cup-to`) is one sign of the manuscript
 read as the smaller signs it is built from -- this script writes phrases
 without spaces, which is the central fact Király and Tokai established about
-it. A `~` marks a spelling their own apparatus files as a variant. A `|` is a
-gap or an unreadable glyph in the transcription.
+it. A piece of such a word can carry a mark of its own: `+` read, `?` read
+from one passage, `°` a guess. A `~` marks a spelling their own apparatus
+files as a variant. A `|` is a gap or an unreadable glyph in the transcription.
 
 **What a bracket is worth.** The brackets are guesses, and they are printed
 because a reader asked for the book completed rather than left in holes. Each

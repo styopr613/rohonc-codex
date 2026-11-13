@@ -67,7 +67,7 @@ The months passed until the blessed Virgin Mary was offered at the temple, [at t
 
 The Lord suffered under the Jews and was crucified. Everyone who truly believes that the Lord is the Son of the living God is saved. No one who does not believe is saved. Whoever does not believe is damned. Here ends this holy gospel. At that time an angel of God appeared to the aged Joseph and said, “Go to Mary in the temple.” Joseph was already very old. The angel spoke of the son pleasing to God who would be born from Mary. The son would be Jesus. He would go out among the people, preach the gospel, work many miracles, and suffer death. (019r)
 
-Everyone who truly believes that the Lord is the Son of the living God is saved. No one who does not believe is saved. Whoever does not believe is damned. Here ends this holy gospel. The blessed Virgin Mary was sixteen years old. Twenty-two years before the coming of the Lord Jesus Christ (the signs could also be read twenty-four), Emperor Augustus issued a decree that all people should be counted. His law sent everyone back to their own town. Mary and the aged Joseph set out together, taking an ox and a donkey. (019v)
+Everyone who truly believes that the Lord is the Son of the living God is saved. No one who does not believe is saved. Whoever does not believe is damned. Here ends this holy gospel. The blessed Virgin Mary was sixteen years old. Twenty-four years before the coming of the Lord Jesus Christ (the signs could also be read twenty-two), Emperor Augustus issued a decree that all people should be counted. His law sent everyone back to their own town. Mary and the aged Joseph set out together, taking an ox and a donkey. (019v)
 
 The aged Joseph led the ox, and Mary rode his donkey. Joseph carried her because she was about to bear the son. When Mary and Joseph reached Bethlehem, they found no lodging. They stayed in a barn where there was a manger. Joseph bought hay and laid it before the ox and the donkey. (020r)
 
@@ -110,7 +110,7 @@ He showed the thirteenth sign on a mountain, where four men were freed from [six
 
 ### folios 029r–052v
 
-Here begins the account of the Passion, written from the accounts of Saint Matthew and Saint John. Jesus went toward Bethany and Jerusalem for the supper. Before he arrived, the apostles went into Jerusalem to prepare the Passover lamb for them to eat. Jesus joined them there and sat at the table. The apostles brought the lamb to the table, and Jesus said, “I have longed to eat this lamb with you before I suffer. Do not lose faith in me because I am going to my death.” Jesus rose from the table and laid aside his garments. One of the apostles, named Titus, brought a bucket and a washing basin. Jesus poured water into the basin and came to Saint Peter. (029r–029v)
+Here begins the account of the Passion, written from the accounts of Saint Matthew and Saint John. Jesus went toward Bethany and Jerusalem for the supper. Before he arrived, the apostles went into Jerusalem to prepare the Passover lamb for them to eat. Jesus joined them there and sat at the table. The apostles brought the lamb to the table, and Jesus said, “I have longed to eat this lamb with you before I suffer. Do not lose faith in me because I am going to my death.” Jesus rose from the table and laid aside his garments. One of the seventy apostles, named Titus, brought a bucket and a washing basin. Jesus poured water into the basin and came to Saint Peter. (029r–029v)
 
 Peter said, “Master, you must not wash my feet.” Jesus answered, “If I do not wash your feet, you will have no part in heaven.” Peter said, “Master, then wash not only my feet, but also my hands and my head.” Jesus took the basin and washed the apostles’ feet, wiping each of them with the towel. Then he put his garments on again. (030r)
 
@@ -138,7 +138,7 @@ The sign was needed because John looked like Jesus. Jesus called out to the crow
 
 All the Jews again fell backward; Jesus told them to rise, and they rose and took up their clubs again. Jesus asked a third time, “Whom are you looking for?” They answered, “Jesus of Nazareth.” Jesus said, “I am he. If you are looking for me, take me, for I am going to God my Father.” Then the Jews seized Jesus. (036r)
 
-Peter struck one of the Jews with his sword and cut off his ear. The man’s name was Malchus. Jesus said, “Peter, Peter, you struck to kill this man.” He picked up the ear, put it back in place, and healed it. Jesus performed this miracle before the pagans, and some who saw it believed in him. One of the Jews fled after coming to believe. Jesus could also have escaped, but he did not. He kept his good [will] toward the apostles, and the Jews seized him. (036v)
+Peter struck one of the Jews with his sword and cut off his ear. The man’s name was Malchus. Jesus said, “Peter, Peter, whoever cuts with the sword will die by the sword.” He picked up the ear, put it back in place, and healed it. Jesus performed this miracle before the pagans, and some who saw it believed in him. One of the Jews took off [his] clothes and fled. Jesus could also have escaped, but he did not. He kept his good [will] toward the apostles, and the Jews seized him. (036v)
 
 They bound Jesus’ hands and led him down from the mountain. Many Jews crowded around him, and one of them struck him. [They led him first through the town, then to the Lord’s house, and a third time onward.] They crossed the Kidron by a bridge. Jesus fell on the bridge, but no one showed him mercy. (037r)
 
@@ -174,13 +174,13 @@ Jesus sat on the judgment seat in their midst. Pilate knelt before him and said,
 
 Jesus was brought out a third time, and Pilate cried, “Look at Jesus of Nazareth, the King of the Jews!” [Caesar and an angel went to Bethlehem.] The Jews again demanded the cross. They told Pilate that whoever wanted Jesus was called an enemy of the emperor, and that it was right to crucify him. Some people called Jesus King of the Jews, while others accused him of blasphemy. Pilate cried out that Jesus was truly a man. (047r)
 
-Pilate had water brought in a basin and washed his hands. He said, “I am innocent of the Lord’s blood.” Then he asked the Jews, “Whom do you want me to release, Barabbas or Jesus?” They shouted, “Release Barabbas, and send Jesus to the cross!” Pilate told the soldiers to take him up into the house. (047v)
+Pilate had water brought in a basin and washed his hands. He said, “I am innocent of the Lord’s blood.” The Jews said, “Let this be on the Jews and on their sons.” Then Pilate asked the Jews, “Whom do you want me to release, Barabbas or Jesus?” They shouted, “Release Barabbas, and send Jesus to the cross!” Pilate told the soldiers to take him up into the house. (047v)
 
 Pilate did not want Jesus crucified, and he went out of the house, down among the Jews. Jesus cried, “My people, the Lord’s people, the Jews, I loved you, yet through sin you have done this. My people, I did good among you and worked miracles. First, when you left Egypt as servants, I divided the sea before you.” (048r)
 
 “I led this people between the two parts of the sea and guided them by day. I kept them alive forty [years] in the wilderness and gave them angels’ bread. Yet you have prepared a cross for your Lord.” On Palm Sunday the Jews had lifted Jesus up and wanted to crown him king. Now they said that his body should be lifted on the cross. Pilate cried out, and the Jews took Jesus. (048v)
 
-They brought two thieves to Jesus and placed them beside him. One of the thieves was good. Saint John went up to Bethany to Mary Magdalene. [They sought] the Master, the living Lord. Mary Magdalene then went with John. (049r)
+They brought two thieves to Jesus and laid the cross on him. One of the thieves was good. Saint John went up to Bethany to Mary Magdalene. [They sought] the Master, the living Lord. Mary Magdalene then went with John. (049r)
 
 Jesus was led to the Kidron and taken across it. As he went down, he fell. The Jews knelt before him in mockery and said, “Hail, Jesus!” The Virgin Mary came to him, and Simon carried the cross for him. When the Jews reached the place, they set the cross on the ground. Some believed in Jesus, and they divided his garments. (049v)
 
@@ -284,7 +284,7 @@ Jesus told his apostles, “Go to the mountain today, for I am about to leave th
 
 Jesus was received into glory with his Father forever. Amen. At the judgment he will confess his people before the Father, who will judge the living and the dead. Mary, his mother, blessed all the apostles. Jesus rose into the sky, blessed the whole world, and was taken into eternal glory. Saint Peter then asked, “Master, how should your apostles pray?” (074r)
 
-Jesus answered, “Our Father, may your holy name be honored forever. May your kingdom come and your will be done throughout the world, on earth as in heaven. Give us our daily bread. Forgive our trespasses as we forgive those who trespass against us. Lead us [not] into temptation, and deliver us from evil. Amen.” Saint Matthew wrote this in his gospel. Peter asked a second question: “Master, when will the year of judgment come?” Jesus answered, “In two thousand years.” (074v)
+Jesus answered, “Our Father, may your holy name be honored forever. May your kingdom come and your will be done throughout the world, on earth as in heaven. Give us our daily bread. Forgive our trespasses as we forgive those who trespass against us. Lead us [not] into temptation, and deliver us from evil. Amen.” Saint Matthew wrote this in his gospel. Peter asked a second question: “Master, when will the year of judgment come?” Jesus answered, “Not until two thousand years are fulfilled.” (074v–075r)
 
 Peter asked a third question: “Master, how should the apostles write the Lord’s good news?” Jesus answered, “Write it first literally and then figuratively.” The eternal gate opened for Jesus, and he entered the glory of heaven. His light withdrew from the world and shone upon God’s apostles. Then two angels in white appeared and said, “Men of Galilee, why do you stand looking toward the Lord’s glory?” [Jairus.] (075r)
 
@@ -486,7 +486,7 @@ Jesus continued, “Those who believe in me will perform many miracles in my nam
 
 “Go out and heal everyone in the Lord's name.” Here ends this holy gospel. Then an angel of God appeared to the holy prophet Elijah. (132v)
 
-[From Adam ... until this time were] five hundred and thirty-six years. An angel of God appeared to Elijah and said, “Elijah, thus says Lord God: fast forty [days], and go to the distant mountain called Horeb.” Elijah set out for Horeb but lay down beneath a tree. The angel came a second time and told him to take food. Elijah found it, ate, regained his strength, and traveled forty days to Horeb, the mountain loved by Lord God. (133r)
+[From Adam ... until this time were a thousand] five hundred and thirty-six years. An angel of God appeared to Elijah and said, “Elijah, thus says Lord God: fast forty [days], and go to the distant mountain called Horeb.” Elijah set out for Horeb but lay down beneath a tree. The angel came a second time and told him to take food. Elijah found it, ate, regained his strength, and traveled forty days to Horeb, the mountain loved by Lord God. (133r)
 
 Horeb is the mountain loved by the Most High Lord God above every creature. Before Elijah climbed it, the holy prophet lay under a juniper tree and found a cake and a cup of water. He ate and drank, and the food strengthened him for the climb. After the fast of forty [days], Elijah and Noah were taken alive into the heights of heaven. The manuscript calls Elijah's companion Noah, though the source story names Enoch. They will return to earth and bear the sword against the evil one. (133v)
 
@@ -584,7 +584,7 @@ The believing daughter escaped and was led before God the Father. From this poin
 
 At last the righteous son took the believing daughter of Lord Jesus Christ as his wife, and they lived [happily]. Here ends the story. Amen. Here begins a gospel attributed to the fourth chapter of Saint Luke. Jesus was thirty-two years old when he went to the shore of the sea. (158v)
 
-Near a mountain by the shore, Jesus met two men possessed by spirits. The devils within them numbered [six thousand six hundred and sixty-six]. The two men came toward the Lord. (159r)
+On the shore of the sea, where there were a hundred pigs, Jesus met two men possessed by spirits near a mountain. The devils within them numbered [six thousand six hundred and sixty-six]. The two men came toward the Lord. (159r)
 
 The two possessed men cried out to Lord Jesus. He took pity on their torment. The devils begged to enter the animals feeding on leftover food—the swine—and Jesus drove them into the herd. Lord God thus redeemed the spirits of the two men. (159v)
 
