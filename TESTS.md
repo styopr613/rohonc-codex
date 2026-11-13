@@ -661,6 +661,59 @@ rule declared first nothing is concluded about them. Reported as it stands:
 reading blind from a few folios, the reader lands on the project's word
 about as often as on K&T's, 12.7% against 14.1%. Cost $0.04.
 
+## Test 19 — the readings Király and Tokai turned out to have read themselves
+
+`harness/ktsuperseded.py` · `work/rohonc/ktsuperseded.txt`
+
+Added 2026-11-13. On 28 September every sign this project read was put back
+to Király and Tokai's dictionary by hand, and for 51 of them the exact
+spelling turned out to stand in one of their entries, a variant or a worked
+example that the parse of the dictionary had missed. Each of the 51 had been
+read the way every other reading here was read, checked at every occurrence,
+and given a tier. Then the key was found. This is the one place where an
+outside answer arrived after the reading was committed, and until now nobody
+had scored it. It is a census: all 51 are scored, agreeing or not. Strict
+rule: this project's gloss and theirs share a content stem. Control: their
+51 glosses shuffled among the 51 signs, 2,000 times.
+
+    51 signs, 928 words of the manuscript
+
+    group                     signs with the same stem
+    all                          15 / 51    29.4%
+    tier A                        4 / 13    30.8%
+    tier B                        2 / 13    15.4%
+    tier C                        5 / 13    38.5%
+    tier D                        4 / 12    33.3%
+    A+B, printed as read          6 / 26    23.1%
+    C+D, printed word*            9 / 25    36.0%
+    theirs a function word        0 / 13     0.0%
+    theirs a content word        15 / 38    39.5%
+
+    shuffled   mean 0.52 of 51 (sd 0.71)    20.4 sigma
+
+Four of the fifteen share a stem with the sense reversed: this project read
+*take*, *know* and *be damned* where they read *not take*, *not know* and
+*not damned*. With those taken out, 11 of 51 agree. Their reading begins
+with *not* on nine of the signs, and this project's carried the negative on
+one. The largest single miss is *and then* for their *and said*, 337 places.
+
+There is no bar, and there could not honestly be one: the pairs were looked
+at before the program was written, so nothing set here would be a
+prediction. It is reported as a measurement.
+
+What it says. Where the answer later turned up, this project's own reading
+agreed with it about one time in four, far above a shuffle and far below
+what "survives every occurrence" suggests, and tier A did no better than
+tier D. What it does not say. None of the 51 is printed: every one was
+replaced by their reading the day it was found, so the book is not wrong at
+these places. And the 51 are not a fair sample of what remains. They are
+signs Király and Tokai could read, a quarter of them function words, where
+this project scored nothing; the readings that remain are mostly nouns and
+names that stand once or twice, and on content words the rate here is two
+in five. It is the only measured rate there is for a reading of this
+project's against a key it had not seen, and it is the number to hold
+against the readings that remain.
+
 ## Every run regenerated — 2026-09-22
 
 Before publication every deterministic test was rerun from scratch and
@@ -814,6 +867,7 @@ selection-conditioned diagnostics.
     Test 15 | passage identification, outside reader | chapter level 9 of 20 against 0 of 20 shuffled; p 0.002 | PASS
     Test 17 | memory check on Test 15's reader | asked by folio number with no page shown, it names 0 of 20 cited chapters and declines 19; Test 15's nine were not recalled by label | NO MEMORY SHOWN
     Test 18 | two blind models, reader and judge | K&T's known words transfer to another chapter 46.5% against 33.3% chance, p 0.015, short of the declared 0.01; the reader lands on the project's word 12.7% of the time and on K&T's 14.1% | NO VERDICT
+    Test 19 | readings Király and Tokai turned out to have read themselves | 51 signs scored against their entries, found after the readings were made: 15 share a stem, 29.4%, against 0.52 of 51 shuffled, 20.4 sigma; 11 agree once four reversed senses are taken out; tiers A and B 23.1%, C and D 36.0%; no bar, the pairs were seen first | reported, not a verdict
 
     PASS and FAIL are verdicts on the readings against a bar declared before the run.
     NO VERDICT means the instrument failed its own check on Király and Tokai's words,
@@ -829,7 +883,9 @@ independent confirmation. Test 5 likewise measures agreement with K&T's
 translations, which were available while the readings were made. The loop
 run blind on rotated pages (Test 14) produced nothing when handed the wrong
 passage. The guesses are measured by Test 3: one in six strict, one in
-three lenient.
+three lenient. The one outside key that arrived after the readings were
+made (Test 19) agreed with them about one time in four on the 51 signs it
+covers.
 
 Also on record, from earlier the same day: K&T's own citations land on the
 folio they name 89.2% of the time and the exact line 97.5% of those, against

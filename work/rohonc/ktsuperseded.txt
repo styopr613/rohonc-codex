@@ -1,0 +1,76 @@
+THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
+  51 signs, 928 words of the manuscript
+
+  tier  words  ours                          theirs                 strict
+  A       38  law                           commandment            -
+  A        6  city                          town                   -
+  A        6  exist                         not                    -
+  A        3  grab                          not take               -
+  A        2  robe                          believe                -
+  A        2  exist                         not                    -
+  A        2  take                          not take               same
+  A        1  wide                          all the world          -
+  A        1  be_damned                     not damned             same
+  A        1  know                          not know               same
+  A        1  speak                         excused                -
+  A        1  a_female_person               Lady                   -
+  A        1  take                          not take               same
+  B      337  and then                      and said               -
+  B       82  say                           Jews                   -
+  B       50  the_Baptist/woman             baptize                -
+  B       32  it                            Eve                    -
+  B       32  heart                         create                 -
+  B       22  answered                      Master                 -
+  B       10  sheep/a_female_person         sheep                  same
+  B       10  saying                        hour                   -
+  B        9  but rather                    than                   -
+  B        7  and then                      and said               -
+  B        4  the lost sheep                sheep                  same
+  B        3  exist                         not                    -
+  B        1  evil                          misunderstand          -
+  C       24  heaven                        heaven                 same
+  C       15  condemned                     crucify                -
+  C       11  with                          Peter                  -
+  C       11  whosoever                     somebody               -
+  C       10  from town to town             until                  -
+  C        9  the scripture                 Moses                  -
+  C        9  the_poor_man/woman            woman                  same
+  C        6  the Sadducees                 pagan                  -
+  C        6  was named                     name                   same
+  C        3  was named                     name                   same
+  C        3  Noah                          Noah                   same
+  C        1  that                          Herod                  -
+  C        1  whosoever_liveth              the living             -
+  D       36  world                         world                  same
+  D       21  he is                         as                     -
+  D       19  people                        world                  -
+  D       18  he who                        who                    -
+  D       15  brethren                      who                    -
+  D       11  sorrow                        weep                   -
+  D       10  again                         up                     -
+  D        9  ways                          way                    same
+  D        7  hundred                       hundred                same
+  D        3  commend                       soul                   -
+  D        3  cannot                        not                    -
+  D        3  the Pharisees                 Pharisee               same
+
+  group              signs same        words same
+  all                    15 / 51   29.4%    119 /  928   12.8%
+  tier A                  4 / 13   30.8%      5 /   65    7.7%
+  tier B                  2 / 13   15.4%     14 /  599    2.3%
+  tier C                  5 / 13   38.5%     45 /  109   41.3%
+  tier D                  4 / 12   33.3%     55 /  155   35.5%
+  A+B, printed as read    6 / 26   23.1%     19 /  664    2.9%
+  C+D, printed word*      9 / 25   36.0%    100 /  264   37.9%
+  theirs a function word  0 / 13    0.0%      0 /  452    0.0%
+  theirs a content word  15 / 38   39.5%    119 /  476   25.0%
+
+  CONTROL  their glosses shuffled among the signs, 2,000 times
+    observed 15 of 51   shuffled mean 0.52 (sd 0.71)   20.4 sigma
+
+  their reading begins with 'not': 9 signs, 22 words; ours carried the negative in 1
+  (added after the first run, 2026-11-13: the strict rule counts 'take' and
+   'not take' as the same stem. 4 of the 15 strict hits are such a pair, with
+   the sense reversed; with those taken out, 11 of 51 signs agree.)
+
+  NO BAR: a measurement, not a gate. The pairs were seen before this was written.

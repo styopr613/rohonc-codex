@@ -55,6 +55,7 @@ CASES = [
     ("Test 16", ["harness/ktopen.py"], "work/rohonc/ktopen.txt"),
     ("Test 17", ["harness/ktmemory.py"], "work/rohonc/ktmemory.txt"),
     ("Test 18", ["harness/kttwomodel.py"], "work/rohonc/kttwomodel.txt"),
+    ("Test 19", ["harness/ktsuperseded.py"], "work/rohonc/ktsuperseded.txt"),
 ]
 
 INPUTS = {
