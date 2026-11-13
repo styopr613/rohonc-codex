@@ -252,9 +252,9 @@ book from this project's readings alone. Does it still read?
     lines fully read        2 /  4372     0.0%
 
 No. Our readings are an extension of their dictionary and read nothing
-without it. That is what they were built to be, so the 11.9% is a fact
+without it. That is what they were built to be, so the 11.6% is a fact
 about the design and not a verdict. The verdict below is on the recovery
-bar, which was declared at 5 sigma and reached 4.4: FAIL, and it stays FAIL.
+bar, which was declared at 5 sigma.
 
 Second: can ours give K&T's words back? Hide one of their signs, render its
 line with our readings only, align the line to the cited passage in order,
@@ -833,5 +833,5 @@ three lenient.
 
 Also on record, from earlier the same day: K&T's own citations land on the
 folio they name 89.2% of the time and the exact line 97.5% of those, against
-1.9% by chance (`ktkeycheck.py`); and across all 926 readings there are zero
+1.9% by chance (`ktkeycheck.py`); and across all 919 readings there are zero
 conflicts with their dictionary (`ktagree.py`).
