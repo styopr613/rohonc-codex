@@ -142,8 +142,7 @@ supplied:
   dictation is read in R. H. Charles's 1913 translation, already on the shelf
   (section 5; the angel is Pravuil there), and the manuscript count from
   Hagen; the Wikipedia summary, `https://en.wikipedia.org/wiki/2_Enoch`, was
-  the first stop. An earlier version of this entry said the book survives
-  only in Slavonic; that was wrong.
+  the first stop.
 - **The Apocalypse of Elijah.** Opens "The word of the Lord came to me" and
   has Enoch and Elijah killed by the Antichrist and raised after three days
   and a half (4:7-19); the work itself ends with their second coming.
@@ -176,8 +175,7 @@ supplied:
   at `https://www.otizvora.com/2013/02/5331/nikolaj-rajnov-satanailovo-tsarst/`;
   the Romanian version is the subject of a 2017 Humboldt thesis (academia.edu
   43677889, abstract only). The full editions (Miltenova 1981, 1983) were not
-  reachable from here. An earlier version of this entry said Michael was sent
-  twice; that was wrong.
+  reachable from here.
 - **The Wartburgkrieg and the Grail.** Recorded as a trap: the 13th-century
   poem has a stone falling from Lucifer's crown; the cup was added by Albert
   Schulz ("San Marte") in 1832. The finding is William Ashton Ellis's, in
@@ -188,12 +186,9 @@ supplied:
 - **John the Baptist and the Sons of the Prophets.** *Catholic Encyclopedia* (1908),
   "The Carmelite Order", `https://www.newadvent.org/cathen/03354a.htm`, public
   domain, which says only that "some authors think" John revived the
-  institute of the Sons of the Prophets; the note on 024r had called this a
-  Carmelite tradition, corrected 2026-10-03; and the Order's own page on Saint Joseph, which records the medieval
+  institute of the Sons of the Prophets; and the Order's own page on Saint Joseph, which records the medieval
   legend that the Holy Family visited the hermits at Elijah's well,
-  `https://www.ocarm.org/en/item/6050-st-joseph-and-the-carmelite-order`. An
-  earlier version of this entry pointed at the Order's page on Mary, which
-  does not carry the legend; that was wrong.
+  `https://www.ocarm.org/en/item/6050-st-joseph-and-the-carmelite-order`.
 - **Suarez, *De Angelis* VII.13 (Lyon 1620, posthumous), and Mary of Agreda,
   *Mystical City of God* (1670).** Cited at second hand for the angels' test
   in its theological and its narrated forms; neither was read in the original.
@@ -207,8 +202,7 @@ supplied:
   Hungarian study on the ELTE server.** Quotes the Seth episode from the Erdy
   codex (1526-27), the Teleki codex (1525-31) and the Debreceni codex (1519),
   which were not reachable themselves, and says the Teleki codex is the one
-  telling in which Adam is alive when Seth returns. An earlier version of this
-  entry gave the study a wrong title. Read at
+  telling in which Adam is alive when Seth returns. Read at
   `https://magyar-irodalom.elte.hu/arianna/plaustrum/01LBoriD.html`.
 - **The Old Hungarian Corpus (Ómagyar Korpusz), Hungarian Research Centre for
   Linguistics.** The plain text of all 47 Old Hungarian codices it holds,
@@ -231,9 +225,7 @@ supplied:
   Elia. Sechs tausent jar ist die welt, vnd darnach wird sie zubrechen. Zwey
   tausent oed. Zwey tausent das gesetz. Zwey tausent die zeit Christi." The
   Wikipedia articles `https://en.wikipedia.org/wiki/Three_Eras` and
-  `https://en.wikipedia.org/wiki/Johann_Carion` were the first stop. An
-  earlier version of this entry said the chronicle was not read; it now has
-  been, at that page.
+  `https://en.wikipedia.org/wiki/Johann_Carion` were the first stop.
 
 The earlier endnotes cite scripture in the Douay-Rheims and the texts of the
 corpus by chapter; those were checked against the files in `data/ref/rohonc/`.
@@ -243,12 +235,9 @@ check:
 - **Augustine, *Quaestiones Evangeliorum* 2.19.** The two pence of the
   Samaritan are the two commandments of love, or the promise of this life and
   the next. Latin at `https://www.augustinus.it/latino/questioni_vangeli/questioni_vangeli_2_libro.htm`.
-  The note on 105v had put the two Testaments on his authority; corrected.
 - **Tertullian, *Adversus Praxean* 8.** Root, tree and fruit; fountain, river
   and stream; sun, ray and the tip of the ray, for the three Persons. English
-  at `https://www.newadvent.org/fathers/0317.htm`. The note on 083v had given
-  the figure to Augustine's *De Trinitate* 6.10, which does not use it;
-  corrected.
+  at `https://www.newadvent.org/fathers/0317.htm`.
 - **Caxton's *Golden Legend* (1483), "Saint Augustine".** The child by the
   sea is Caxton's own addition, from an altar-piece at the Black Friars in
   Antwerp, and he says so: "I have seen painted on an altar of S. Austin at
@@ -257,17 +246,13 @@ check:
   not have it. Read in the Temple Classics edition, vol. 5, p. 66,
   `https://archive.org/details/goldenlegendorli05jaco`, public domain; that
   is the volume that could not be fetched for the corpus (section 4).
-  The note on 084r had put the story in the *Golden Legend* without
-  qualification; corrected.
 - **Adso of Montier-en-Der, *De ortu et tempore Antichristi*.** Antichrist
   born of a Jewish father and mother of the tribe of Dan, the devil filling
   the womb; no harlot. English translation at
   `https://www.tha.de/~harsch/Chronologia/Lspost10/Adso/Letter%20of%20Adso%20to%20Queen%20Gerberga%20Concerning.htm`.
-  The note on 101r had tied the harlot to Adso; corrected.
 - **Council of Trent, session 22 (1562).** The water mixed with the wine is
   chapter 7 of the doctrine and canon 9. English at
   `https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXII/Sacrifice_of_the_Mass`.
-  The note on 030v had cited canon 7; corrected.
 - **The Christmas proclamation of the Roman Martyrology.** "Anno a creatione
   mundi ... quinquies millesimo centesimo nonagesimo nono": 5,199 years from
   the creation to the Nativity, as the note on 223v says. Read in the
@@ -275,18 +260,16 @@ check:
   Benedict XIV, 1846 printing, 25 December,
   `https://archive.org/details/bub_gb_oEV64t4pzlcC`, public domain. The
   proclamation in use since 2004 reads "ages beyond number" instead, as at
-  `https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/christmas/christmas-proclamation`;  an earlier version of this entry pointed only there.
+  `https://www.usccb.org/prayer-and-worship/liturgical-year-and-calendar/christmas/christmas-proclamation`.
 - **Council of Florence, *Laetentur caeli* (1439).** Souls are cleansed after
   death "penis purgatoriis", by purgatorial punishments; the bull does not
   name fire. Latin at
   `https://www.vatican.va/content/eugenius-iv/la/documents/bulla-laetentur-caeli-6-iulii-1439.html`.
-  The note on 088r had the council define a fire; corrected.
 - **The *Protevangelium of James* and the *Gospel of Pseudo-Matthew*.** In the
   Protevangelium Anna "stood by the gate", unnamed; Pseudo-Matthew, chapter
   3, has "the gate which is called Golden". Both at
   `https://www.newadvent.org/fathers/0847.htm` and
-  `https://www.newadvent.org/fathers/0848.htm`. The note on 016v had put the
-  Golden Gate in the Protevangelium; corrected.
+  `https://www.newadvent.org/fathers/0848.htm`.
 - **Mary's age at the Annunciation (018r:5), read 2026-10-04.** Protevangelium
   of James 8, "reached the age of twelve years in the temple", and 12, "she
   was sixteen years old when these mysteries happened"; Pseudo-Matthew 8,
@@ -307,11 +290,9 @@ check:
 - **Council of Trent, session 22, chapter 7 (1562).** "It has been enjoined
   by the Church on priests, to mix water with the wine", read at
   `https://www.papalencyclicals.net/councils/trent/twenty-second-session.htm`.
-  The note on 030v had Trent make the rule; corrected 2026-10-03.
 - **Origen, *Against Celsus* 2.62 and 2.68.** Names the Emmaus pair "Simon and
   Cleopas", read at `https://www.newadvent.org/fathers/04162.htm`, public
-  domain. The note on 061r had called the codex's Luke "a western
-  tradition", with no source; withdrawn 2026-10-03.
+  domain.
 - **The *Golden Legend*, Caxton's English (1483), as edited by F. S. Ellis
   (1900).** "Saint James the Less" (vol. 3): the mother who roasts her child,
   Vespasian made emperor and leaving Titus at the siege, thirty Jews sold for
@@ -319,20 +300,16 @@ check:
   six hundred and fifteen", Cosdroe carries off the Cross and Heraclius brings
   it back. Read at
   `https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp`
-  and `...Volume5.asp`. Replaces, 2026-10-03, an uncited Hegesippus (111v),
-  "Vespasian and his son Titus took Jerusalem" (110v, corrected), and
-  uncited dates 614 and 630 (183r).
+  and `...Volume5.asp`.
 - **Douay-Rheims Mark 14:1, 14:10**, read at
-  `http://www.drbo.org/chapter/48014.htm`. Replaces, 2026-10-03, the 032r
-  note's "Spy Wednesday in the Latin calendar", which had no source.
+  `http://www.drbo.org/chapter/48014.htm`.
 - **Stephan Borgehammar, "Heraclius Learns Humility: Two Early Latin
   Accounts Composed for the Celebration of Exaltatio Crucis", *Millennium* 6
   (2009) 145-201.** Edits the *Reversio sanctae crucis* and a sermon telling
   the same story, dates them between the end of the seventh century and the
   middle of the eighth, from an Eastern original of 630 to 636. Abstract at
   `https://www.lunduniversity.lu.se/publication/9ad2b6ac-fd3c-4655-9b21-f84b6e0ac5a5`;
-  the article itself was not read. The note on 185v had said no chronicle of
-  the period reports the scene; it now names the source.
+  the article itself was not read.
 ## Citations owed in any write-up
 
 - Levente Zoltán Király and Gábor Tokai, "Cracking the code of the Rohonc

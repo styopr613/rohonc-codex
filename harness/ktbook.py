@@ -99,7 +99,7 @@ PARTS = [
      "the year, with the parables told at length: the good Samaritan, the "
      "prodigal son, the rich man and Lazarus, the unjust steward, the "
      "talents, the lost sheep and the lost coin."),
-    ("183r", "VIII. The Finding and the Exaltation of the Cross",
+    ("183r", "VIII. The Exaltation of the Cross",
      "The legend as the Golden Legend tells it: Chosroes on his tower of "
      "gold, and Heraclius turned back at the gate of Jerusalem until he "
      "puts off his purple and his shoes and carries the Cross barefoot."),
@@ -359,7 +359,7 @@ language is not Hungarian but something the scribe built for the purpose. The
 book is a Christian devotional compilation: the apocryphal Life of Adam and
 Eve running straight into the legend of the Rood, the story of Joachim and
 Anne, a Passion the codex itself says it takes from Matthew and John, sermons
-and parables for the gospels of the year, the Finding of the Cross, the Acts
+and parables for the gospels of the year, the Exaltation of the Cross, the Acts
 of the Apostles, and at the very end a few pages of one man's diary. The
 opening leaves are framed as a revelation: an angel of God speaks, and the
 prophet Elijah is the one addressed.
@@ -404,7 +404,8 @@ folio and line by line, each sign rendered by Király and Tokai's dictionary
 or by a reading of this project, every word marked for how well it is known.
 That is the evidence. Book One is the translation: a reading of the gloss
 into continuous English, made against the books the codex is compiled from --
-the Douay Bible its compiler had, the Life of Adam and Eve, the Golden Legend,
+the Vulgate its compiler had (quoted here in the Douay-Rheims English), the
+Life of Adam and Eve, the Golden Legend,
 the apocryphal gospels, Barlaam and Ioasaph, the Roman Missal and the Office
 of Holy Week, Josephus. Every paragraph of it names the folios it renders and
 links to them in Book Two. Where the two disagree, Book Two is right.
@@ -608,8 +609,8 @@ saved; and one man is damned*. It comes out of the gloss with its polarity
 reversed from folio to folio -- sometimes every man is saved, sometimes every
 man is damned. It is almost certainly a fixed creedal tag whose word order
 this rendering is not capturing, and not a book that repeatedly damns
-everybody. It has been left exactly as the gloss produces it, in both halves
-of this edition, rather than quietly straightened. Anyone who solves the word
+everybody. Book Two leaves it exactly as the gloss produces it rather than
+quietly straightening it; Book One gives it in one form throughout. Anyone who solves the word
 order of that formula will improve several hundred lines at once.
 
 ## A note on the English
@@ -621,7 +622,8 @@ many of its leaves are damaged. Set down word for word it does not read, and
 that rendering exists already -- it is Book Two.
 
 So each folio was read against the books it is compiled from: the chapter and
-verse it cites, in the Douay Bible its compiler had, and the medieval texts
+verse it cites, in the Vulgate its compiler had (quoted here in the
+Douay-Rheims English), and the medieval texts
 behind it, the Life of Adam and Eve, the Golden Legend, the apocryphal
 gospels, Barlaam and Ioasaph, the Roman Missal, the Office of Holy Week, the
 four English mystery cycles, Josephus. The rule throughout is that the
@@ -634,13 +636,11 @@ Every content word of the reading was then counted back against its own
 folio's gloss. """ + f"{v['ms_pct']:.1f}" + """% of them are the gloss's own, """ + f"{v['src_pct']:.1f}" + """% come from a
 passage the folio was read against, and """ + f"{v['no_pct']:.1f}" + """% are English the editor
 supplied: a plain synonym for the gloss's own word, or a word a sentence
-needs. Every paragraph names the folios it renders. Where Book One and Book
-Two disagree, Book Two is right.
+needs. Every paragraph names the folios it renders.
 
 Nothing in Book Two is smoothed. Where the manuscript writes a phrase as one
 sign, the English prints it as one hyphenated word. The result reads like a
-gloss because it is one. Where Book One and Book Two disagree, Book Two is
-right.
+gloss because it is one.
 
 """
 
@@ -688,7 +688,7 @@ def note_references():
            "later witnesses to the same stories, or the tradition a page draws on. None was "
            "added to the corpus. Each was read once, at the address given, and nothing from "
            "any of them is reproduced here. Every source behind every endnote was checked "
-           "again on 23 September 2026, and the notes that had to be corrected say so on the page. "
+           "again on 23 September 2026. "
            "What each supplied to the note, and its copyright position, is stated with it.", ""]
     for e in ktcorpus.note_sources():
         out.append(f"**{e['name']}.** " + re.sub(r"`(https?://[^`]+)`", r"\1", e["text"]))
@@ -801,7 +801,7 @@ a worse witness to what a Catholic in Hungary in 1593 was actually reading."""},
         {"type": "appendix", "pos": 4, "title": "The corpus",
          "text": corpus_appendix()},
         {"type": "appendix", "pos": 5, "title": "What the sources turned up",
-         "text": """Checking the endnotes against their sources turned up five things worth
+         "text": """Checking the endnotes against their sources turned up six things worth
 saying on their own. Each is a reading of the facts, not a fact about the
 manuscript, and each says what is not known. The sources are in the endnotes.
 
@@ -1026,7 +1026,7 @@ def build():
                 "from, because an elliptical text does not become English on "
                 "its own. Every paragraph names the folios it renders, and the "
                 "gloss of every one of them is printed in Book Two, line for "
-                "line. The books it was read against -- the Douay Bible, the Life "
+                "line. The books it was read against -- the Vulgate, in the Douay-Rheims English, the Life "
                 "of Adam and Eve, the Golden Legend, the apocryphal gospels, "
                 "Barlaam and Ioasaph, the Roman Missal and the Office of Holy "
                 "Week, Josephus, the English play cycles -- are described at the "
@@ -1099,7 +1099,9 @@ def build():
                 ch["part"] = (["Book Two — The Manuscript, Folio by Folio", pname]
                               if bi == 0 else pname)
                 ch["part_sub"] = (
-                    ["All 441 written pages in the order the manuscript has them, six "
+                    ["All 441 written pages in Király and Tokai's reading order, which is not "
+                     "always the order of the library's folio numbers (004v comes before "
+                     "004r, and 053r–062r before 009v), six "
                      "to a chapter: the manuscript itself, line for line, with "
                      "every mark intact. This is the evidence the translation "
                      "in Book One was made from.", pblurb]

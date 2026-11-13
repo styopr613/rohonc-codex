@@ -668,7 +668,7 @@ Lord God be loved. After Christ's execution, the apostles sat at table in the Je
 
 “Let each person be baptized in the name of the Father, the Son, and the Holy Spirit, believe, and belong to the Lord. Everyone who believes is saved. No one who does not believe is saved. Whoever does not believe is damned and shall perish.” Here ends this holy gospel. Another reading is attributed to the second chapter of Saint Luke. (182v)
 
-## VIII. The Finding and the Exaltation of the Cross
+## VIII. The Exaltation of the Cross
 
 ### folios 183r–215r
 
