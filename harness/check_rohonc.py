@@ -791,9 +791,20 @@ def main():
           "ktrederive.py" in conf and "12 of 25, 48%" in conf
           and "the test was INVALID" in conf
           and "downgraded" in conf and "it was 80.1% before" in conf)
+    # This check used to require "27,997" and "There are no ellipses left",
+    # typed-in strings that held a stale block in place: on 2026-12-06 the
+    # edition's own header said 28,532 read and 37 dark. It now compares the
+    # block with that header, which ktbump.py carries into CONCLUSION.md.
+    _ed = open(os.path.join(WORK, "translation", "rohonc_readers_edition.md"),
+               encoding="utf-8").read()
+    _rd = re.search(r"\n    read\s+([\d,]+) \(([\d.]+)%\)", _ed)
+    _dk = re.search(r"dark, printed as an ellipsis\s+([\d,]+) \(([\d.]+)%\)", _ed)
+    _rdn = f"{int(_rd.group(1).replace(',', '')):,}" if _rd else "?"
+    _dkn = f"{int(_dk.group(1).replace(',', '')):,}" if _dk else "?"
     check("CONCLUSION: the reader's edition and its apparatus",
           "rohonc_readers_edition.md" in conf and "ktreader.py" in conf
-          and "27,997" in conf and "There are no ellipses left" in conf
+          and f"read {_rdn} {_rd.group(2)}% read from one passage" in conf
+          and f"**{_dkn} words are still dark.**" in conf
           and "tagged WEAK in the deposit" in conf
           and "one time in four" in conf)
     check("METHOD: the stale saved run, and the rule it produced",

@@ -173,6 +173,24 @@ def main(argv):
     s = sub(s, r"THE [\d,]+ READINGS THAT ARE NOT GUESSES", f"THE {notg:,} READINGS THAT ARE NOT GUESSES", "CONCLUSION not guesses", changes)
     s = sub(s, r"The [\d,]+ tier G entries are not readings", f"The {L['tiers']['G']:,} tier G entries are not readings", "CONCLUSION tier G prose", changes)
     s = sub(s, r"The [\d,]+ read from a passage are the", f"The {P['s_pas']:,} read from a passage are the", "CONCLUSION passage prose", changes)
+    # The reader's-edition block. It was typed by hand and nothing carried it:
+    # on 2026-12-06 it still said 93.3% read, 3.4% starred and 0 dark, under
+    # "There are no ellipses left", while the edition's own header said 95.1%,
+    # 1.5% and 37 dark. Read from that header now, the same one ktbook reads.
+    ed = open(os.path.join(WORK, "translation", "rohonc_readers_edition.md"), encoding="utf-8").read()
+    for label, pat in (("read", r"\n    read\s+([\d,]+) \(([\d.]+)%\)"),
+                       ("read from one passage, marked *", r"read from one passage, marked \*\s+([\d,]+) \(([\d.]+)%\)"),
+                       ("restored, in brackets", r"restored, in brackets\s+([\d,]+) \(([\d.]+)%\)"),
+                       ("dark, printed as an ellipsis", r"dark, printed as an ellipsis\s+([\d,]+) \(([\d.]+)%\)")):
+        n, pc = re.search(pat, ed).groups()
+        n = int(n.replace(",", ""))
+        s = sub(s, r"(?m)^    " + re.escape(label) + r" +[\d,]+ +[\d.]+%[ \t]*$", None, f"CONCLUSION edition {label}", changes,
+                fn=lambda m, label=label, n=n, pc=pc: "    " + label + f"{n:,}".rjust(39 - len(label)) + f"{pc}%".rjust(9))
+        if label.startswith("restored"):
+            s = sub(s, r"every word being read:\n[\d.]+% are brackets", f"every word being read:\n{pc}% are brackets".replace("\\n", "\n"),
+                    "CONCLUSION brackets %", changes)
+        if label.startswith("dark"):
+            s = sub(s, r"\*\*[\d,]+ words are still dark\.\*\*", f"**{n:,} words are still dark.**", "CONCLUSION dark words", changes)
     if not dry:
         open(p, "w", encoding="utf-8").write(s)
 

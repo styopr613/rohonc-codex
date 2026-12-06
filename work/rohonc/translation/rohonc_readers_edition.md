@@ -61,7 +61,7 @@ in the verse the folio cites, which is the only part of this that can be
 checked from inside the book. Read a bracket as a suggestion by an editor who
 knows the source and does not know the word.
 
-**There are now no ellipses left.** Every word of the manuscript has an
+**37 words are still dark.** Every other word of the manuscript has an
 English word against it. That is not the same as every word being read: 3.3%
 of them are in brackets, and the brackets are the weakest thing in this
 edition. The weakest of the weak are the last two leaves, 224r and 224v, which
