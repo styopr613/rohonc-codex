@@ -1,8 +1,8 @@
 TEST 7: WITHOUT K&T'S WORDS
   part 1, coverage from this project's readings alone (tiers A-D)
-    words read          3487 / 29997    11.6%
-    lines touched       2425 / 4372   55.5%
-    lines fully read       2 / 4372    0.0%
+    words read          3526 / 29997    11.8%
+    lines touched       2446 / 4372   55.9%
+    lines fully read       3 / 4372    0.1%
 
   part 2, recovering K&T's words from the slot our readings bracket
     K&T signs tested 617   occurrences 1395
@@ -11,8 +11,8 @@ TEST 7: WITHOUT K&T'S WORDS
     ours A+B          2.6%    0.4%      89.2%    30.4
     ours A-D          3.8%    0.5%      84.5%    28.8
     K&T + ours       10.8%    1.8%      39.7%    20.0
-    shuffled          0.7%    0.1%   (sd 0.29, 100 shuffles)
+    shuffled          0.7%    0.1%   (sd 0.38, 100 shuffles)
 
-    ours A-D presence 3.8% vs shuffled 0.7%   10.8 sigma
+    ours A-D presence 3.8% vs shuffled 0.7%   8.2 sigma
     ours A-D reaches 35% of what the whole dictionary reaches (10.8%)
     BAR: >= 5 sigma  ->  PASS
