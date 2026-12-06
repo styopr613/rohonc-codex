@@ -572,8 +572,8 @@ def main():
           "gloss is a name" in kv2 and "28.6%" in kv2 and "28.6%" in flat)
 
     g = nums(kt, "proposed here", 2)
-    check("proposals: 3487 tokens = 11.6% rendered",
-          len(g) == 2 and g[0] == 3487 and close(g[1], 11.6, .02), str(g))
+    check("proposals: 3526 tokens = 11.8% rendered",
+          len(g) == 2 and g[0] == 3526 and close(g[1], 11.8, .02), str(g))
     g = nums(kt, "lines with every word read", 2)
     check("proposals: 3564 lines fully read with them",
           len(g) == 2 and g[0] == 3564 and close(g[1], 81.5, .02), str(g))
@@ -584,7 +584,7 @@ def main():
     check("ROHONC: the Reproaches and Longinus are named",
           "Improperia" in flat and "Longinus" in flat and "Golden Legend" in flat)
     check("ROHONC: METHOD.md and the readings are stated",
-          "METHOD.md" in flat and "1766 signs are read" in flat
+          "METHOD.md" in flat and "1770 signs are read" in flat
           and "23.8% to **81.7%**" in flat)
 
     check("ROHONC: E034 is punctuation, measured",

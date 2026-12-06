@@ -345,10 +345,10 @@ have been checked against the passage that follows them; ten name the right
 chapter of the right evangelist, and this is one of the six that do not.
 source: 090v:8–9; Douay-Rheims John 3:1–21; ROHONC.md, the citation check (sixteen folios)
 
-## anchor: The sign Király and Tokai gloss as *the name of the author* stands ten
+## anchor: The sign Király and Tokai gloss as *the name of the author* stands five
 
 Király and Tokai gloss one sign as the name of the author. It stands on three
-folios: ten times at 137v, eight at 138r, and fourteen at 222v. On the first
+folios: five times at 137v, four at 138r, and seven at 222v. On the first
 two it stands inside a prayer to the Virgin.
 source: 137v, 138r, 222v; K&T entry glossed "the name of the author"
 

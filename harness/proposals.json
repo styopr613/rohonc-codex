@@ -234,6 +234,12 @@
   "n": 7,
   "tier": "A"
  },
+ "060060060131060060371": {
+  "evidence": "Király and Tokai's own signs written as one word: their baptize (060060060131, a spelling their apparatus files as a variant) and their son (060060371). The renderer already cut the bare word this way at 154v:7, 9, 10 and 155r:1, 2, 3, 9 ('the robber captured a baptized son'); it could not cut it again once a prefix stood in front, so 'of-' and 'to-' this word printed as unread on 154v-158v. Entered whole so the prefixed forms read. The same person throughout: the captive of the robber, 154v:7; the one who cannot be redeemed, 155v:3; the one the believing daughter speaks to, 155v:8. All occurrences are in the one story, 154v-158v.",
+  "gloss": "baptize-son",
+  "n": 11,
+  "tier": "A"
+ },
  "060060060131520060131": {
   "evidence": "K&T gloss the near-identical 060060131520060060131 'Christian, baptize', and all six occurrences are on the baptism pages, 024r:7 and 024r:8, beside John and Mount Carmel",
   "gloss": "baptize",
@@ -552,6 +558,12 @@
   "evidence": "K&T's 'who' plus the subject marker already read, exactly as 569910 is 'this' plus it: '[he who] rested, and the Lord took' 024v:2",
   "gloss": "he who",
   "n": 11,
+  "tier": "A"
+ },
+ "083a10795": {
+  "evidence": "Király and Tokai's own signs written as one word: their world (083) and their king (a10795, a spelling their apparatus files as a variant). The renderer already cut the bare word this way at 156r:4. The same phrase stands on the same folios with the other spelling of world, 'the_father-world-king' at 154v:10, 155v:2, 156v:8 and 157r:1, and with this one in the same frame, 'of-[the son] the_father-world-king', at 157r:3 and 158r:7. Entered whole so the forms with a prefix in front read.",
+  "gloss": "world-king",
+  "n": 1,
   "tier": "A"
  },
  "084": {
@@ -2175,6 +2187,12 @@
   "n": 33,
   "tier": "A",
   "n_was": 28
+ },
+ "520060060060131060060371": {
+  "evidence": "The baptized son of 154v-155v (see 060060060131060060371) with Király and Tokai's prefix 520 in front. From 155v:6 to 158v:1 the son is written this way and never bare; it stands where he stands in the first half of the story: the believing daughter speaks to him 155v:8, takes him 156r:5, flees with him by night 156v:3, and the father's words are addressed to him 157r:4. On some lines the word is the subject (156r:6, 157r:6) and what the prefix does there is unclear; the first sense of their prefix is printed. One story only.",
+  "gloss": "to-baptize-son",
+  "n": 18,
+  "tier": "B"
  },
  "520060060270003003": {
   "evidence": "053v:10; Joseph of Arimathea asks to take the body down.",
@@ -7539,7 +7557,7 @@
  },
  "703": {
   "evidence": "their entry for what they take to be the author's name lists 703 across folio 222v, seven times, which is where this sign stands",
-  "gloss": "the_name_of_the_author",
+  "gloss": "NAME.author",
   "n": 1,
   "tier": "A"
  },
@@ -9583,6 +9601,12 @@
   "gloss": "see",
   "n": 1,
   "tier": "C"
+ },
+ "a10083a10795": {
+  "evidence": "The king of the world (see 083a10795) with Király and Tokai's a10 in front, the same word as 'from-world-king' written with the other spelling of world at 154v:8, 155r:1, 155v:9 and 156r:9. It stands as a speaker at 157r:3, 157r:9, 157v:4 and 158r:3 ('said this from-world-king'), where their entry for a10 also allows 'the'; the first sense is printed. One story only.",
+  "gloss": "from-world-king",
+  "n": 9,
+  "tier": "B"
  },
  "a100b2540b07670": {
   "evidence": "186r:8 'TREE and [x] CROSS TREE'.",

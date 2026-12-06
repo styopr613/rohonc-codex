@@ -1,37 +1,37 @@
 READINGS PROPOSED BY THIS PROJECT, BY TIER
   A  survives every occurrence, or proved by an identical formula,
-     a numeral, or K&T's own citation                 490
-  B  survives most occurrences                        180
+     a numeral, or K&T's own citation                 492
+  B  survives most occurrences                        182
   C  one passage, or source-checked                   197
   D  a single occurrence, read from one line           52
   G  a GUESS, never counted as read                   847
-     total                                           1766
+     total                                           1770
 
 THE SAME READINGS BY WHERE THE WORD CAME FROM
-  KT-anchored      508 signs  28.8%     1828 word tokens  40.9%
-  KT-chained        98 signs   5.5%      316 word tokens   7.1%
-  passage          313 signs  17.7%     1343 word tokens  30.1%
-  guess            847 signs  48.0%      978 word tokens  21.9%
-    of the KT-anchored: holds 261, one-glyph 172, inside 75
+  KT-anchored      512 signs  28.9%     1867 word tokens  41.5%
+  KT-chained        98 signs   5.5%      316 word tokens   7.0%
+  passage          313 signs  17.7%     1343 word tokens  29.8%
+  guess            847 signs  47.9%      978 word tokens  21.7%
+    of the KT-anchored: holds 263, one-glyph 174, inside 75
   judgments flagged in the evidence: 4
 
 TESTABILITY -- can the codex itself ever refuse the reading?
-  verified      327 signs  18.5%     2464 word tokens  55.2%   every occurrence takes it, or a shared frame confirms it
-  testable      206 signs  11.7%      777 word tokens  17.4%   occurs more than once; a second occurrence could refuse it
-  untestable   1233 signs  69.8%     1224 word tokens  27.4%   occurs once, no frame; nothing inside the book can check it
+  verified      330 signs  18.6%     2502 word tokens  55.6%   every occurrence takes it, or a shared frame confirms it
+  testable      206 signs  11.6%      777 word tokens  17.3%   occurs more than once; a second occurrence could refuse it
+  untestable   1234 signs  69.7%     1225 word tokens  27.2%   occurs once, no frame; nothing inside the book can check it
 
 CROSS-TABLE, signs: tier down, provenance across
            KT-anchored    KT-chained       passage         guess
-  A              271            45           174             0
-  B              105            22            53             0
+  A              273            45           174             0
+  B              107            22            53             0
   C              132            30            35             0
   D                0             1            51             0
   G                0             0             0           847
 
 THE WHOLE RENDERING, WORD BY WORD
   KT-direct                         17673   58.9%
-  by composition of read signs       7808   26.0%
-  KT-anchored                        1828    6.1%
+  by composition of read signs       7769   25.9%
+  KT-anchored                        1867    6.2%
   KT-chained                          316    1.1%
   passage                            1343    4.5%
   guess                               978    3.3%

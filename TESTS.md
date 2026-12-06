@@ -7,7 +7,7 @@ repository root with `python3 harness/reproduce_tests.py`. The checker first
 verifies the exact source inputs and never contacts an outside model API.
 
 The question: Király and Tokai published a dictionary of 841 signs. This
-project added 919 readings on top (tiers A–D) and 847 bracketed
+project added 923 readings on top (tiers A–D) and 847 bracketed
 restorations (tier G), which are counted as readings nowhere. Are the
 additions true?
 
@@ -889,5 +889,5 @@ covers.
 
 Also on record, from earlier the same day: K&T's own citations land on the
 folio they name 89.2% of the time and the exact line 97.5% of those, against
-1.9% by chance (`ktkeycheck.py`); and across all 919 readings there are zero
+1.9% by chance (`ktkeycheck.py`); and across all 923 readings there are zero
 conflicts with their dictionary (`ktagree.py`).

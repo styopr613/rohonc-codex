@@ -4563,7 +4563,7 @@ words. There are 981 of them now.
 
 ## 154v — the captive and the king
 
-> this man, repentance, leave; because the man, the righteous man the suffering of the Lord Christ; and the man | is saved. somebody, for ever and ever, amen. The Lord God, be loved. wrote holy Elijah the prophet and holy Luke. And then he was taken prisoner, the robber, the baptized son one, from the world's king, and and then it is written, this baptized son, of […] the father, the world's king; then the baptized son redeemed
+> this man, repentance, leave; because the man, the righteous man the suffering of the Lord Christ; and the man | is saved. somebody, for ever and ever, amen. The Lord God, be loved. wrote holy Elijah the prophet and holy Luke. And then he was taken prisoner, the robber, the baptized son one, from the world's king, and and then this baptized son writes, of the baptized son the father, the world's king; then the baptized son redeemed
 
   1  this somebody repentance leave because somebody SUBJ righteous-somebody
   2  suffering Lord-Christ and somebody | be_saved.
@@ -4571,113 +4571,113 @@ words. There are 981 of them now.
   4  write holy-Elijah prophet
   5  and holy-Luke.
   6  then capture
-  7  robber ~baptize-son
+  7  robber baptize-son
   8  one from-world-~king and
-  9  then write this ~baptize-son of-[?]
- 10  the_father-world-~king then ~baptize-son redeem
+  9  then write this baptize-son of-+baptize-son
+ 10  the_father-world-~king then baptize-son redeem
 
 ## 155r — held in bondage
 
-> from the world's king, on bondage; and the baptized son cannot out [of] [bondage]; this humble, this baptized son; and sadly the baptized son left; and then [was afraid] this robber, the daughter, at the building, the daughter inside one house; and then for many years he led her out. this robber on this house; and then | the daughter believed; the believing daughter went out, home and then the believing daughter went home, this from […] the baptized son; and the believing daughter began to […]
+> from the world's king, on bondage; and the baptized son cannot out [of] [bondage]; this humble, this baptized son; and sadly the baptized son left; and then [was afraid] this robber, the daughter, at the building, the daughter inside one house; and then for many years he led her out. this robber on this house; and then | the daughter believed; the believing daughter went out, home and then the believing daughter went home, this [one] from the world's king, the baptized son; and the believing daughter began, to the baptized son,
 
-  1  from-world-~king on-bondage and ~baptize-son cannot
-  2  out [bondage] this humble this ~baptize-son and
-  3  sad ~baptize-son leave and then [was_afraid]
+  1  from-world-~king on-bondage and baptize-son cannot
+  2  out [bondage] this humble this baptize-son and
+  3  sad baptize-son leave and then [was_afraid]
   4  this robber daughter on-to-+building daughter inside
   5  one house and then many year out lead.
   6  this robber on-this house and then | daughter
   7  believe out go-daughter-believe to-home
-  8  and then go daughter-believe to-home this from-[?]
-  9  ~baptize-son and begin-daughter-believe to-[?]
+  8  and then go daughter-believe to-home this from-world-king
+  9  baptize-son and begin-daughter-believe to-+baptize-son
 
 ## 155v — he could not buy him back
 
-> speak; and the daughter could not speak, because there was sad, the baptized son on this, of […], the father, the world's king who, the baptized son, cannot redeem; and | went away the believing daughter from the baptized son; and then the believing daughter, and the two, the believing daughter went; then the baptized son, good, all the world; and then to […] | the daughter believed, and began to talk; and the believing daughter, spoke to […], said to […] this. From the world's king: if, how shall we [do]? The daughter believes; | redeem the daughter.
+> speak; and the daughter could not speak, because there was sad, the baptized son on this, of the baptized son, the father, the world's king who, the baptized son, cannot redeem; and | went away the believing daughter from the baptized son; and then the believing daughter, and the two, the believing daughter went; then the baptized son, good, all the world; and then to the baptized son | the daughter believed, and began to talk; and the believing daughter, spoke to the baptized son, said to the baptized son this. From the world's king: if, how shall we [do]? The daughter believes; | redeem the daughter.
 
   1  speak and cannot daughter speak because exist
-  2  sad ~baptize-son on-this of-[?] the_father-world-~king
-  3  who ~baptize-son cannot redeem and | go_away
-  4  daughter-believe from* ~baptize-son and then
+  2  sad baptize-son on-this of-+baptize-son the_father-world-~king
+  3  who baptize-son cannot redeem and | go_away
+  4  daughter-believe from* baptize-son and then
   5  daughter-believe and two go-daughter-believe then
-  6  ~baptize-son good all_the_world and then to-[?] | daughter
+  6  baptize-son good all_the_world and then to-baptize-son | daughter
   7  believe begin_to_talk and daughter-believe.
-  8  speak to-[?] say to-[?] this.
+  8  speak to-baptize-son say to-baptize-son this.
   9  from-world-~king if how_shall_we* daughter-believe | redeem-daughter.
 
-## 156r — how shall she be ransomed
+## 156r — how shall she ransom him
 
-> believe, to […] this bondage, said this | daughter believing; how is this believing daughter to be ransomed? this bondage before the daughter's belief | the father the world's king, evil. And then this daughter, believing, this robber if the believing daughter wants […] to take | this to […] the […] son, the wife | this daughter believing, this […] the believing daughter wants redeem this bondage; said this to the son's son, this from the world's king, this […] wants […]
+> believe, to the baptized son this bondage, said this | daughter believing; how is this believing daughter to be ransomed? this bondage before the daughter's belief | the father the world's king, evil. And then this daughter, believing, this robber if the believing daughter wants to take the baptized son | this baptized son, the […] son, the wife | this daughter believing, this baptized son the believing daughter wants redeem this bondage; said this to the son's son, this from the world's king, this baptized son wants the baptized son
 
-  1  believe to-[?] this bondage say this | daughter
+  1  believe to-baptize-son this bondage say this | daughter
   2  believe how?-exist this-daughter-believe redeem-daughter-believe
   3  this bondage before of-daughter-believe | the_father
-  4  world-~king evil and_said this daughter-believe this robber
-  5  if daughter-believe want-[?] grab | this
-  6  to-[?] [?]-son wife | this-daughter
-  7  believe this-[?] want-daughter-believe
+  4  world-king evil and_said this daughter-believe this robber
+  5  if daughter-believe want-+to-baptize-son grab | this
+  6  to-baptize-son [?]-son wife | this-daughter
+  7  believe this-+to-baptize-son want-daughter-believe
   8  redeem this bondage say this to-son-son this
-  9  from-world-~king this-[?] want-[?]
+  9  from-world-~king this-+to-baptize-son want-+to-baptize-son
 
 ## 156v — the escape by night
 
-> this believing daughter has the […] son as husband and then this time; and then the believing daughter to […] in the night | fled, the daughter believing […]; and the rich | carried away the daughter believe […] who | the daughter believes to […] the rich could carry; and then […] to […] | to the woman son, the father, the world's king; and | […] daughter believing, saw; and went, this of the […]
+> this believing daughter has the […] son as husband and then this time; and then the believing daughter to the baptized son in the night | fled, the daughter believing, to the baptized son; and the rich | carried away the daughter believing, to the baptized son, who | the daughter believes to the baptized son the rich could carry; and then […] to the baptized son | to the woman son, the father, the world's king; and | to the baptized son, the daughter believing, saw; and went, this of the baptized son
 
   1  this-daughter-believe have [?]-son wife
   2  then this time and then daughter-believe
-  3  to-[?] inside night | escape-daughter
-  4  believe-[?] and ~rich | from-carry-daughter
-  5  believe-[?] who | daughter-believe
-  6  to-[?] ~rich can carry and then
-  7  [?]-to-[?] | to-of-+woman
-  8  son the_father-world-~king and | [?]-daughter
-  9  believe see and go this of-[?]
+  3  to-baptize-son inside night | escape-daughter
+  4  believe-+to-baptize-son and ~rich | from-carry-daughter
+  5  believe-+to-baptize-son who | daughter-believe
+  6  to-baptize-son ~rich can carry and then
+  7  [?]-+to-baptize-son | to-of-+woman
+  8  son the_father-world-~king and | to-baptize-son-daughter
+  9  believe see and go this of-+to-baptize-son
 
 ## 157r — the virgin daughter
 
-> the father, the world's king; and sad left the father […]; and then to […] the believing daughter went to […] | to of […], the father […]. And then this from […] oh, of […], to […], wish, from […] love went to […] | judged from […] | this to […], as this virgin, the daughter, believes, said this to […]: this is the believing daughter, from the robber he who is to […], the robber taken prisoner said this from […]: as this daughter believes, this woman
+> the father, the world's king; and sad left the father, the world's king; and then to the baptized son the believing daughter went, to the baptized son | to of the baptized son, the father, the world's king. And said this [one] from the world's king: oh, of the world's king, to the baptized son, wish, from the world's king love went to the baptized son | judged from the world's king | this to the baptized son, as this virgin, the daughter, believes, said this to the baptized son: this is the believing daughter, from the robber he who is to the baptized son, the robber taken prisoner said this [one] from the world's king: as this daughter believes, this woman
 
-  1  the_father-world-~king and sad leave-father-[?] and then
-  2  to-[?] daughter-believe go-to-[?] | to
-  3  of-[?] the_father-[?] and_said this from-[?]
-  4  oh of-[?] to-[?] wish from-[?]
-  5  SUBJ love go-to-[?] | judge from-[?] | this
-  6  to-[?] as this virgin-daughter-believe say
-  7  this to-[?] this_is daughter-believe from robber
-  8  he_who exist to-[?] capture-+robber
-  9  say this from-[?] as this-daughter-believe this woman
+  1  the_father-world-~king and sad leave-father-+world-king and then
+  2  to-baptize-son daughter-believe go-+to-baptize-son | to
+  3  of-+to-baptize-son the_father-+world-king and_said this from-world-king
+  4  oh of-+from-world-king to-baptize-son wish from-world-king
+  5  SUBJ love go-+to-baptize-son | judge from-world-king | this
+  6  to-baptize-son as this virgin-daughter-believe say
+  7  this to-baptize-son this_is daughter-believe from robber
+  8  he_who exist to-baptize-son capture-+robber
+  9  say this from-world-king as this-daughter-believe this woman
 
 ## 157v — she is led before the Father
 
-> The believing daughter eloped; led before the Father | of the daughter the Lord Christ. This is the daughter who believes in the Lord Christ, in unbelief [the mother] of the daughter of the Lord Jesus Christ, the Father; and said this | the daughter of the Lord Jesus Christ, this from […], [named] this daughter of the Lord Jesus Christ, believing within unbelief [the mother] of the daughter of the Lord Jesus Christ, believing | from God the Father, because the Father, of the daughter of the Lord Jesus Christ, the wealth she has; remit, the man, [talent] [asked]; in turn | then was this, from the world's king; was every […] rich | sold from […] not is, to […]: how shall we | from
+> The believing daughter eloped; led before the Father | of the daughter the Lord Christ. This is the daughter who believes in the Lord Christ, in unbelief [the mother] of the daughter of the Lord Jesus Christ, the Father; and said this | the daughter of the Lord Jesus Christ, this [one] from the world's king, [named] this daughter of the Lord Jesus Christ, believing within unbelief [the mother] of the daughter of the Lord Jesus Christ, believing | from God the Father, because the Father, of the daughter of the Lord Jesus Christ, the wealth she has; remit, the man, [talent] [asked]; in turn | then was this, from the world's king; was every [thing] of the world's king, rich | sold from the world's king not is, to the baptized son: how shall we | from
 
   1  elope-daughter-believe lead before the_Father | of-daughter
   2  Lord-Christ this_is daughter-Lord-Christ-believe inside not_believe
   3  [the_mother] of-daughter-Lord-Jesus-Christ the_Father and say this | daughter-Lord
-  4  Jesus-Christ this from-[?] [named] this-daughter-Lord-Jesus-Christ-believe
+  4  Jesus-Christ this from-world-king [named] this-daughter-Lord-Jesus-Christ-believe
   5  inside not_believe [the_mother] of-daughter-Lord-Jesus-Christ-believe | from
   6  God_the_Father because the_Father of-daughter-Lord-Jesus-Christ wealth
   7  have remit man* [talent] [asked] in_turn | then
-  8  exist this-from-world-~king exist every of-[?] ~rich | sell
-  9  from-[?] not exist to-[?] how_shall_we* | from
+  8  exist this-from-world-~king exist every of-+from-world-king ~rich | sell
+  9  from-world-king not exist to-baptize-son how_shall_we* | from
 
 ## 158r — the buying and the selling
 
-> buy this, in turn; and then to […] he wanted from […] redeem this; is, is, from God, seal, from […] for ever and ever; said this from […] of […] to […] this […] this | the daughter of the Lord Jesus Christ who believes, […] took | to scatter every one of […] the rich; and said this to […] of […] the father […] | this to […] this daughter of the Lord Jesus Christ, believing | wanted
+> buy this, in turn; and then to the baptized son he wanted, from the world's king, redeem this; is, is, from God, seal, from the world's king for ever and ever; said this [one] from the world's king, of the world's king, to the baptized son, this baptized son, this | the daughter of the Lord Jesus Christ who believes, […] took | to scatter every one of the baptized son's riches; and said this to the baptized son, of the baptized son, the father, the world's king | this to the baptized son, this daughter of the Lord Jesus Christ, believing | wanted
 
-  1  buy-this in_turn then to-[?] want-from-[?]
-  2  redeem-this exist exist from God-?seal from-[?]
-  3  for_ever_and_ever = say this from-[?] of-[?]
-  4  to-[?] this-[?] this | daughter-Lord-Jesus
+  1  buy-this in_turn then to-baptize-son want-+from-world-king
+  2  redeem-this exist exist from God-?seal from-world-king
+  3  for_ever_and_ever = say this from-world-king of-+from-world-king
+  4  to-baptize-son this-+to-baptize-son this | daughter-Lord-Jesus
   5  Christ-believe son* grab | to
-  6  scatter every of-[?] ~rich and say this
-  7  to-[?] of-[?] the_father-[?] | this
-  8  to-[?] this daughter-Lord-Jesus-Christ-believe | want
+  6  scatter every of-+to-baptize-son ~rich and say this
+  7  to-baptize-son of-+to-baptize-son the_father-+world-king | this
+  8  to-baptize-son this daughter-Lord-Jesus-Christ-believe | want
 
 ## 158v — a wife, and the end of it
 
-> to […] took; and then this time | to the woman the son, righteous, a wife; and the […] son, righteous. until the Lord's daughter, Jesus, believing, Christ, and | the woman wanted the son of the daughter of the Lord Jesus Christ, believing, living [happily] was. God, all the world, for ever and ever, amen. The Lord God, be loved. Before the Word, written by holy Luke, in the fourth chapter | of the writing; the time | then the Lord Jesus was, in the thirtieth
+> to the baptized son, took; and then this time | to the woman the son, righteous, a wife; and the […] son, righteous. until the Lord's daughter, Jesus, believing, Christ, and | the woman wanted the son of the daughter of the Lord Jesus Christ, believing, living [happily] was. God, all the world, for ever and ever, amen. The Lord God, be loved. Before the Word, written by holy Luke, in the fourth chapter | of the writing; the time | then the Lord Jesus was, in the thirtieth
 
-  1  to-[?] grab then this time | to-of-+woman
+  1  to-baptize-son grab then this time | to-of-+woman
   2  son righteous wife and [?]-son righteous.
   3  ~until Lord-daughter-Jesus-believe-Christ and | want-+woman
   4  son-daughter-Lord-Jesus-Christ-believe living [happily] exist.
@@ -5642,7 +5642,7 @@ words. There are 981 of them now.
   8  on-this world Lord-Jesus-Christ and from Lord on_the_cross-[?] and on-Lord exist
   9  bless every ~all_the_world world and bless exist leave^ ever
 
-## 193r — Simeon carries the news to the fathers in hell
+## 193r — Simeon carries the news to the fathers in hell; the scribe marks the end of each line (EOL)
 
 > ever, amen. Here ends this holy gospel. The Lord God love this. out [of] Moses, truly, within one chapter, who is written, written: holy Simeon, three on this world, Simeon went away, said: Christ, the apostles of the Lord announce; Simeon within the netherworld, the holy fathers, | on the coming of the Lord: and see, you are saved, and many judge are within the netherworld, from the forefathers and the holy prophets. Written; and from the holy gospel, that is, […] down, the Lord; I, the holy gospel: I [the] grape on the water created; I [gave] the blind light through; I cast the evil out of the people; I [raised] the dead, rise, resurrect; various lepers the Lord healed; I, the cross, the holy gospel.
 
@@ -6632,15 +6632,15 @@ words. There are 981 of them now.
 
 > [on the holy day] Monday, within Thursday, went somebody [of] the name of the author [I went] to the house, the brother, trespassing, he carried, the writer of this book [to the Lord's house] on the Friday, [and then] the writer of this book [to the Lord's house] on the Sunday he went, the writer of this book, to the seal [I went] remitted, half year [to the Lord's house] this, out, one holy Philip's year [on the feast of] Monday, within [a date] he took, the writer of this book, until half year; in turn from half year one, in turn [reckoned] [I pray] [my sins] the Lord, have mercy; in turn [my soul] one [reckoned] in turn, in the middle, the man [to the Lord's house] more than these; this said, gave […], the writer of this book [wrote] Friday [I fasted] [lunatic] the writer of this book; this, out, two; Sunday, by name, Sunday three, fourth Sunday three, the Lord | Father, Son and Spirit; on the Monday there was [the Holy Spirit] conceived, to
 
-  1  [on_the_holy_day] Monday inside Thursday go-+the_name_of_the_author-somebody [I_went] to-house
-  2  brother-trespass carry-+the_name_of_the_author-somebody [to_the_Lord's_house] inside Friday
-  3  [and_then] the_name_of_the_author-somebody [to_the_Lord's_house] inside Sunday go-+the_name_of_the_author-somebody seal-to
+  1  [on_the_holy_day] Monday inside Thursday go-+NAME.author-somebody [I_went] to-house
+  2  brother-trespass carry-+NAME.author-somebody [to_the_Lord's_house] inside Friday
+  3  [and_then] NAME.author-somebody [to_the_Lord's_house] inside Sunday go-+NAME.author-somebody seal-to
   4  [I_went] remit half-year [to_the_Lord's_house] this out one
-  5  holy-Philip-year [on_the_feast_of] Monday inside DATE grab-+the_name_of_the_author-somebody
+  5  holy-Philip-year [on_the_feast_of] Monday inside DATE grab-+NAME.author-somebody
   6  until half-year in_turn from* half-year one in_turn [reckoned]
   7  [I_pray] [my_sins] Lord have_mercy in_turn [my_soul] one [reckoned] in_turn amid
-  8  somebody [to_the_Lord's_house] more_than_these* this say °gave-[?] the_name_of_the_author [wrote]
-  9  Friday [I_fasted] [lunatic] the_name_of_the_author-somebody this out two Sunday name
+  8  somebody [to_the_Lord's_house] more_than_these* this say °gave-[?] NAME.author [wrote]
+  9  Friday [I_fasted] [lunatic] NAME.author-somebody this out two Sunday name
  10  Sunday three second-two SUBJ Sunday three Lord | father
  11  son-spirit inside Monday exist [the_Holy_Ghost] conceive to
 

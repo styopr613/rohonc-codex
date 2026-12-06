@@ -111,7 +111,7 @@ PARTS = [
      "A table of portents by weekday; two dates, one of them the age of the "
      "world at the Nativity as the Roman Martyrology gives it; and on 222v "
      "a calendar in which the sign Király and Tokai gloss as 'the name of "
-     "the author' stands six times. It is the only page in the book about "
+     "the author' stands seven times. It is the only page in the book about "
      "the man who made it."),
 ]
 PER_CHAPTER = 6
@@ -287,9 +287,16 @@ def annotate(body, part="p"):
             hits.append((m.end(), anchor, note))
             continue
         _, src = N.split_note(note)
-        cited = ktrefs.evidence_folios(src)
-        if not cited:
+        # ONE HOME FOLIO, so a note prints once. This used every folio the
+        # source line cites, and annotate() runs once per part, so a note
+        # whose sources reach into other parts printed again in each of them:
+        # eleven notes stood twice or three times on 2026-12-06 (the Carmel
+        # note in Parts IV, VII and VIII). The home is the folio the anchor
+        # names, else the first one the source line cites.
+        home = ktrefs.FOLIO_REF.search(anchor) or ktrefs.FOLIO_REF.search(src)
+        if not home:
             continue
+        cited = {home.group(0) if not home.groups() else home.group(1)}
         for end, covered in paras:
             if cited & covered:
                 hits.append((end, anchor, note))

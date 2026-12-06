@@ -189,30 +189,30 @@ itself against Király and Tokai's dictionary, so a reviewer can rerun it.
     THE WHOLE RENDERING, WORD BY WORD          29,997 words
 
       K&T's dictionary, unchanged              17,673   58.9%
-      by composition of signs they read         7,808   26.0%
-      this project, anchored on a K&T entry     1,828    6.1%
+      by composition of signs they read         7,769   25.9%
+      this project, anchored on a K&T entry     1,867    6.2%
       this project, anchored on a reading
         of its own                                316    1.1%
       this project, read from a passage         1,343    4.5%
       a tagged guess, bracketed, never counted    978    3.3%
       no reading at all                            51    0.2%
 
-    THIS PROJECT'S 1,766 ENTRIES, BY TIER
+    THIS PROJECT'S 1,770 ENTRIES, BY TIER
 
       A  survives every occurrence, or proved by an identical
-         formula, a numeral, or K&T's own citation          490
-      B  survives most occurrences                          180
+         formula, a numeral, or K&T's own citation          492
+      B  survives most occurrences                          182
       C  one passage, or source-checked                     197
       D  a single occurrence, read from one line             52
       G  a guess, never counted as read                     847
 
-    THE 919 READINGS THAT ARE NOT GUESSES, BY WHERE THEY CAME FROM
+    THE 923 READINGS THAT ARE NOT GUESSES, BY WHERE THEY CAME FROM
 
-      anchored on a K&T entry        508 signs  55.3%
-        of which: holds one of theirs whole 261,
-        one glyph from one 172, sits inside one 75
-      anchored on a reading of ours  98 signs  10.7%
-      read from a passage            313 signs  34.1%
+      anchored on a K&T entry        512 signs  55.5%
+        of which: holds one of theirs whole 263,
+        one glyph from one 174, sits inside one 75
+      anchored on a reading of ours  98 signs  10.6%
+      read from a passage            313 signs  33.9%
       judgments flagged as such in the evidence: 4
 
 **Two thirds of this project's non-guess readings are co-signed by the

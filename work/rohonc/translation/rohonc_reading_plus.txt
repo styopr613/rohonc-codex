@@ -3916,97 +3916,97 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  4  write holy-Elijah prophet
  5  and holy-Luke.
  6  then capture
- 7  +robber ~baptize-son
+ 7  +robber +baptize-son
  8  one from-world-~king and
- 9  then write this ~baptize-son of-[?]
-10  the_father-world-~king then ~baptize-son redeem
+ 9  then write this +baptize-son of-+baptize-son
+10  the_father-world-~king then +baptize-son redeem
 
 
 === 155r ===
- 1  from-world-~king on-bondage and ~baptize-son cannot
- 2  out °bondage this +humble this ~baptize-son and
- 3  sad ~baptize-son leave and then °was_afraid
+ 1  from-world-~king on-bondage and +baptize-son cannot
+ 2  out °bondage this +humble this +baptize-son and
+ 3  sad +baptize-son leave and then °was_afraid
  4  this +robber daughter on-to-+building daughter inside
  5  one house and then many year out lead.
  6  this +robber on-this ~until and then | daughter
  7  believe out go-daughter-believe to-home
- 8  and then go daughter-believe to-home this from-[?]
- 9  ~baptize-son and begin-daughter-believe to-[?]
+ 8  and then go daughter-believe to-home this +from-world-king
+ 9  +baptize-son and begin-daughter-believe to-+baptize-son
 
 
 === 155v ===
  1  speak and cannot daughter speak because exist
- 2  sad ~baptize-son on-this of-[?] the_father-world-~king
- 3  who ~baptize-son cannot redeem and | go_away
- 4  daughter-believe ?from ~baptize-son and then
+ 2  sad +baptize-son on-this of-+baptize-son the_father-world-~king
+ 3  who +baptize-son cannot redeem and | go_away
+ 4  daughter-believe ?from +baptize-son and then
  5  daughter-believe and two go-daughter-believe then
- 6  ~baptize-son good all_the_world and then to-[?] | daughter
+ 6  +baptize-son good all_the_world and then +to-baptize-son | daughter
  7  believe +begin_to_talk and daughter-believe.
- 8  speak to-[?] say to-[?] this.
+ 8  speak +to-baptize-son say +to-baptize-son this.
  9  from-world-~king if ?how_shall_we daughter-believe | redeem-daughter.
 
 
 === 156r ===
- 1  believe to-[?] this hide-~year-which say this | daughter
+ 1  believe +to-baptize-son this hide-~year-which say this | daughter
  2  believe how?-exist this-daughter-believe redeem-daughter-believe
  3  this hide-~year-which before of-daughter-believe | the_father
- 4  world-~king evil and_said this daughter-believe this +robber
- 5  if daughter-believe want-[?] grab | this
- 6  to-[?] [?]-son +wife | this-daughter
- 7  believe this-[?] want-daughter-believe
+ 4  +world-king evil and_said this daughter-believe this +robber
+ 5  if daughter-believe want-+to-baptize-son grab | this
+ 6  +to-baptize-son [?]-son +wife | this-daughter
+ 7  believe this-+to-baptize-son want-daughter-believe
  8  redeem this hide-~year-which say this to-son-son this
- 9  from-world-~king this-[?] want-[?]
+ 9  from-world-~king this-+to-baptize-son want-+to-baptize-son
 
 
 === 156v ===
  1  this-daughter-believe have [?]-son wife
  2  then this time and then daughter-believe
- 3  to-[?] inside night | escape-daughter
- 4  believe-[?] and ~rich | from-carry-daughter
- 5  believe-[?] who | daughter-believe
- 6  to-[?] ~rich can carry and then
- 7  [?]-to-[?] | to-of-+woman
- 8  son the_father-world-~king and | [?]-daughter
- 9  believe see and go this of-[?]
+ 3  +to-baptize-son inside night | escape-daughter
+ 4  believe-+to-baptize-son and ~rich | from-carry-daughter
+ 5  believe-+to-baptize-son who | daughter-believe
+ 6  +to-baptize-son ~rich can carry and then
+ 7  [?]-+to-baptize-son | to-of-+woman
+ 8  son the_father-world-~king and | +to-baptize-son-daughter
+ 9  believe see and go this of-+to-baptize-son
 
 
 === 157r ===
- 1  the_father-world-~king and sad leave-father-[?] and then
- 2  to-[?] daughter-believe go-to-[?] | to
- 3  of-[?] the_father-[?] and_said this from-[?]
- 4  +oh of-[?] to-[?] +oh from-[?]
- 5  +SUBJ love go-to-[?] | judge from-[?] | this
- 6  to-[?] as this virgin-daughter-believe say
- 7  this to-[?] +this_is daughter-believe from +robber
- 8  +he_who exist to-[?] capture-+robber
- 9  say this from-[?] as this-daughter-believe this +woman
+ 1  the_father-world-~king and sad leave-father-+world-king and then
+ 2  +to-baptize-son daughter-believe go-+to-baptize-son | to
+ 3  of-+to-baptize-son the_father-+world-king and_said this +from-world-king
+ 4  +oh of-+from-world-king +to-baptize-son +oh +from-world-king
+ 5  +SUBJ love go-+to-baptize-son | judge +from-world-king | this
+ 6  +to-baptize-son as this virgin-daughter-believe say
+ 7  this +to-baptize-son +this_is daughter-believe from +robber
+ 8  +he_who exist +to-baptize-son capture-+robber
+ 9  say this +from-world-king as this-daughter-believe this +woman
 
 
 === 157v ===
  1  elope-daughter-believe lead before the_Father | of-daughter
  2  Lord-Christ +this_is daughter-Lord-Christ-believe inside +not_believe
  3  °the_mother of-daughter-Lord-Jesus-Christ the_Father and say this | daughter-Lord
- 4  Jesus-Christ this from-[?] °named this-daughter-Lord-Jesus-Christ-believe
+ 4  Jesus-Christ this +from-world-king °named this-daughter-Lord-Jesus-Christ-believe
  5  inside +not_believe °the_mother of-daughter-Lord-Jesus-Christ-believe | from
  6  God_the_Father because the_Father of-daughter-Lord-Jesus-Christ wealth
  7  have remit ?man °talent °asked in_turn | then
- 8  exist this-from-world-~king exist every of-[?] ~rich | +sold
- 9  from-[?] not exist to-[?] ?how_shall_we | from
+ 8  exist this-from-world-~king exist every of-+from-world-king ~rich | +sold
+ 9  +from-world-king not exist +to-baptize-son ?how_shall_we | from
 
 
 === 158r ===
- 1  buy-this in_turn then to-[?] want-from-[?]
- 2  redeem-this exist exist from God-?seal from-[?]
- 3  for_ever_and_ever = say this from-[?] of-[?]
- 4  to-[?] this-[?] this | daughter-Lord-Jesus
+ 1  buy-this in_turn then +to-baptize-son want-+from-world-king
+ 2  redeem-this exist exist from God-?seal +from-world-king
+ 3  for_ever_and_ever = say this +from-world-king of-+from-world-king
+ 4  +to-baptize-son this-+to-baptize-son this | daughter-Lord-Jesus
  5  Christ-believe ?son grab | to
- 6  scatter every of-[?] ~rich and say this
- 7  to-[?] of-[?] the_father-[?] | this
- 8  to-[?] this daughter-Lord-Jesus-Christ-believe | want
+ 6  scatter every of-+to-baptize-son ~rich and say this
+ 7  +to-baptize-son of-+to-baptize-son the_father-+world-king | this
+ 8  +to-baptize-son this daughter-Lord-Jesus-Christ-believe | want
 
 
 === 158v ===
- 1  to-[?] grab then this time | to-of-+woman
+ 1  +to-baptize-son grab then this time | to-of-+woman
  2  son righteous wife and [?]-son righteous.
  3  ~until Lord-daughter-Jesus-believe-Christ and | want-+woman
  4  son-daughter-Lord-Jesus-Christ-believe living °happily exist.
@@ -5681,15 +5681,15 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 
 === 222v ===
- 1  °on_the_holy_day Monday inside wound go-+the_name_of_the_author-somebody °I_went to-house
- 2  brother-trespass carry-+the_name_of_the_author-somebody °to_the_Lord's_house inside Friday
- 3  °and_then +the_name_of_the_author-somebody °to_the_Lord's_house inside Sunday go-+the_name_of_the_author-somebody ?seal-to
+ 1  °on_the_holy_day Monday inside wound go-+NAME.author-somebody °I_went to-house
+ 2  brother-trespass carry-+NAME.author-somebody °to_the_Lord's_house inside Friday
+ 3  °and_then +NAME.author-somebody °to_the_Lord's_house inside Sunday go-+NAME.author-somebody ?seal-to
  4  °I_went remit half-year °to_the_Lord's_house this out one
- 5  holy-Philip-year °on_the_feast_of Monday inside DATE grab-+the_name_of_the_author-somebody
+ 5  holy-Philip-year °on_the_feast_of Monday inside DATE grab-+NAME.author-somebody
  6  +until half-year in_turn ?from half-year one in_turn °reckoned
  7  °I_pray °my_sins Lord have_mercy in_turn °my_soul one °reckoned in_turn +amid
- 8  somebody °to_the_Lord's_house ?more_than_these this say °gave-[?] +the_name_of_the_author °wrote
- 9  Friday °I_fasted °lunatic +the_name_of_the_author-somebody this out two Sunday +name
+ 8  somebody °to_the_Lord's_house ?more_than_these this say °gave-[?] +NAME.author °wrote
+ 9  Friday °I_fasted °lunatic +NAME.author-somebody this out two Sunday +name
 10  Sunday +three second-two +SUBJ Sunday +three Lord | father
 11  son-spirit inside Monday exist °the_Holy_Ghost +conceive to
 

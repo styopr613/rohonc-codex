@@ -568,21 +568,21 @@ The Lord is the redeemer. The good thief declared that Jesus was righteous and a
 
 After leaving the body, a soul may enter the fire of purification rather than the torment of hell. It has joy because it will come before the face of Lord Jesus Christ. Here ends this holy gospel. One day of repentance and atonement in this world spares a person one hundred years in the fire of purification. Therefore live righteously, fast, and repent. (154r)
 
-The righteous and repentant person shares in the suffering of Lord Christ and is saved. Amen. This is attributed to the holy prophet Elijah and Saint Luke. A new story begins: a robber took a son captive and sold him into bondage to the king of the world. (154v)
+The righteous and repentant person shares in the suffering of Lord Christ and is saved. Amen. This is attributed to the holy prophet Elijah and Saint Luke. A new story begins: a robber captured a baptized son, a son of the king of the world. The son wrote to his father, the king of the world, to redeem him. (154v)
 
-The captive son could not escape his bondage to the king of the world. He remained humble but sorrowful. The robber also kept a daughter inside a house for many years. At last the daughter came to believe, left the house, and returned home. She then began to speak to the captive son. (155r)
+But the baptized son could not get out of bondage. He remained humble but sorrowful. The robber also kept a daughter inside a house for many years. At last the daughter came to believe, left the house, and went home, to this baptized son of the king of the world. She began to speak to him. (155r)
 
-At first the daughter could not speak because of her sadness. No one could buy the son back, and the believing daughter departed. Once she believed, however, she began to talk. She asked how she could be ransomed from the king of the world. (155v)
+At first the daughter could not speak, because the baptized son was sad: his father, the king of the world, could not redeem him. The believing daughter went away from him and came a second time. Then she began to talk to the baptized son. She spoke to him of the king of the world and asked how the believing daughter might redeem him. (155v)
 
-The son also believed. The king of the world is the evil one, and the question remained: how could the believing daughter be ransomed from him? The robber said that if she wished to be ransomed, she must become the son's wife. [The remaining terms he gave the son are unclear.] (156r)
+She asked how she might redeem the baptized son from this bondage; the king of the world is called evil. The robber's believing daughter said that if the baptized son would take her as his wife, she would redeem him from this bondage. [What the son answered about the king of the world is unclear.] (156r)
 
-The believing daughter took the son as her husband. She fled by night, and [a rich man] carried her away. The rest of her escape is broken, but she saw the son and went to him. (156v)
+The believing daughter had the son for her husband. She fled by night with the baptized son and carried away what riches she could. The rest of the escape is broken, but they came to the son's father, the king of the world. (156v)
 
-The father departed sorrowfully from the world. The believing daughter went on in love. She is now called a virgin, and the text identifies her as the believing daughter who had escaped the robber. The robber himself was taken prisoner. (157r)
+The father, the king of the world, went away sad. Then the baptized son and the believing daughter came to him. The king of the world spoke to his son and asked about this virgin. The baptized son said, “This is the believing daughter of the robber who captured me.” (157r)
 
-The believing daughter escaped and was led before God the Father. From this point the text calls her “the believing daughter of Lord Jesus Christ.” She possessed wealth from God the Father and asked for forgiveness. The king of the world sold the riches, and a ransom was discussed, but the broken text does not securely identify the buyers and sellers. (157v–158r)
+The king of the world spoke of the woman who had eloped. The believing daughter was led before the Father; from this point the text calls her “the believing daughter of Lord Jesus Christ.” The king of the world spoke of his riches being sold and of buying his son back, and he told the baptized son that this daughter would scatter all his riches. The lines are broken. The baptized son answered his father, the king of the world, that he wanted this believing daughter of Lord Jesus Christ. (157v–158r)
 
-At last the righteous son took the believing daughter of Lord Jesus Christ as his wife, and they lived [happily]. Here ends the story. Amen. Here begins a gospel attributed to the fourth chapter of Saint Luke. Jesus was thirty-two years old when he went to the shore of the sea. (158v)
+At last the baptized son took the believing daughter of Lord Jesus Christ as his righteous wife, and they lived [happily]. Here ends the story. Amen. Here begins a gospel attributed to the fourth chapter of Saint Luke. Jesus was thirty-two years old when he went to the shore of the sea. (158v)
 
 On the shore of the sea, where there were a hundred pigs, Jesus met two men possessed by spirits near a mountain. The devils within them numbered [six thousand six hundred and sixty-six]. The two men came toward the Lord. (159r)
 
@@ -837,7 +837,7 @@ The manuscript reckons one thousand five hundred and sixty years from the ascens
 
 Hallowed be the name of the Lord and Father God. [After two thousand years ... one day] judgment will come through the Son of God. The sinful dead will be damned, while the saved will enter the light. Jesus told the apostles that the earth, water, sun, and everything in creation will be shaken. Amen. (222r)
 
-The writer of this book now records his own calendar. [He went] to a house on Monday, carried [a trespassing brother] to the Lord's house on Friday, and [went] there again on Sunday. He mentions the beginning of the year, a year of Saint Philip, another Monday, and something he received. Six times he marks these actions with his own name. He prays, “[Forgive my sins], Lord, have mercy on [my soul].” He records [fasting] on Friday and counts Sundays, then names the Lord as Father, Son, and Spirit. [The final Monday entry is incomplete.] (222v)
+The writer of this book now records his own calendar. [He went] to a house on Monday, carried [a trespassing brother] to the Lord's house on Friday, and [went] there again on Sunday. He mentions the beginning of the year, a year of Saint Philip, another Monday, and something he received. Seven times he marks these actions with his own name. He prays, “[Forgive my sins], Lord, have mercy on [my soul].” He records [fasting] on Friday and counts Sundays, then names the Lord as Father, Son, and Spirit. [The final Monday entry is incomplete.] (222v)
 
 The damaged calendar continues with the number ninety-six and the names Michael, Mark, and Matthew. It repeatedly marks Saturdays and [the same week], records [a good deed], a death, [one year], and Matthew's [feast] day. It also mentions a cup [at the table], a rich person's [good deed], two groups of one [and a half] and three, and [portions of wine]. Much of the page is unreadable. (224r)
 

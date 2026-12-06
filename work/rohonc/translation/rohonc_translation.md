@@ -11028,8 +11028,8 @@ in Király & Tokai's dictionary, so the person is not named here.
 **8**  one, from the world's king, and
 `one from-world-~king and`
 
-**9**  and then it is written, this baptized son, of […]
-`then write this ~baptize-son of-[?]`
+**9**  and then this baptized son writes, of the baptized son
+`then write this baptize-son of-+baptize-son`
 
 **10**  the father, the world's king; then the baptized son redeemed
 `the_father-world-~king then ~baptize-son redeem`
@@ -11061,11 +11061,11 @@ in Király & Tokai's dictionary, so the person is not named here.
 **7**  believed; the believing daughter went out, home
 `believe out(ward) go-daughter-believe to-home`
 
-**8**  and then the believing daughter went home, this from […]
-`and then-exist go daughter-believe to-home this from-[?]`
+**8**  and then the believing daughter went home, this [one] from the world's king,
+`and then go daughter-believe to-home this from-world-king`
 
-**9**  the baptized son; and the believing daughter began to […]
-`~baptize-son and begin-daughter-believe to-[?]`
+**9**  the baptized son; and the believing daughter began, to the baptized son,
+`baptize-son and begin-daughter-believe to-+baptize-son`
 
 > The daughter of the house comes to believe. *Believing daughter* is one
 > compound written without a space, and it stands more than twenty times in
@@ -11076,8 +11076,8 @@ in Király & Tokai's dictionary, so the person is not named here.
 **1**  speak; and the daughter could not speak, because there was
 `speak and can_not daughter speak because exist`
 
-**2**  sad, the baptized son on this, of […], the father, the world's king
-`sad ~baptize-son on-this of-[?] the_father-world-~king`
+**2**  sad, the baptized son on this, of the baptized son, the father, the world's king
+`sad baptize-son on-this of-+baptize-son the_father-world-~king`
 
 **3**  who, the baptized son, cannot redeem; and | went away
 `who ~baptize-son cannot redeem and | go_away`
@@ -11088,14 +11088,14 @@ in Király & Tokai's dictionary, so the person is not named here.
 **5**  the believing daughter, and the two, the believing daughter went; then
 `daughter-believe and two go-daughter-believe then-exist`
 
-**6**  the baptized son, good, all the world; and then to […] | the daughter
-`~baptize-son good all_the_world and then to-[?] | daughter`
+**6**  the baptized son, good, all the world; and then to the baptized son | the daughter
+`baptize-son good all_the_world and then to-baptize-son | daughter`
 
 **7**  believed, and began to talk; and the believing daughter,
 `believe +begin_to_talk and daughter-believe.`
 
-**8**  spoke to […], said to […] this.
-`speak to-[?] say to-[?] this.`
+**8**  spoke to the baptized son, said to the baptized son this.
+`speak to-baptize-son say to-baptize-son this.`
 
 **9**  From the world's king: if, how shall we [do]? The daughter believes; | redeem the daughter.
 `from-world-~king if how_shall_we* daughter-believe | redeem-daughter.`
@@ -11104,10 +11104,10 @@ in Király & Tokai's dictionary, so the person is not named here.
 > Tokai's own word, and the book puts it immediately after she believes.
 > Line 9 asks the question the rest of the story answers.
 
-## 156r — how shall she be ransomed
+## 156r — how shall she ransom him
 
-**1**  believe, to […] this bondage, said this | daughter
-`believe to-[?] this bondage say this | daughter`
+**1**  believe, to the baptized son this bondage, said this | daughter
+`believe to-baptize-son this bondage say this | daughter`
 
 **2**  believing; how is this believing daughter to be ransomed?
 `believe how?-exist this-daughter-believe redeem-daughter-believe`
@@ -11116,22 +11116,22 @@ in Király & Tokai's dictionary, so the person is not named here.
 `this bondage before of-daughter-believe | the_father`
 
 **4**  the world's king, evil. And then this daughter, believing, this robber
-`world-~king evil and_said this daughter-believe this robber`
+`world-king evil and_said this daughter-believe this robber`
 
-**5**  if the believing daughter wants […] to take | this
-`if daughter-believe want-[?] grab | this`
+**5**  if the believing daughter wants to take the baptized son | this
+`if daughter-believe want-+to-baptize-son grab | this`
 
-**6**  to […] the […] son, the wife | this daughter
-`to-[?] [?]-son +wife | this-daughter`
+**6**  baptized son, the […] son, the wife | this daughter
+`to-baptize-son [?]-son wife | this-daughter`
 
-**7**  believing, this […] the believing daughter wants
-`believe this-[?] want-daughter-believe`
+**7**  believing, this baptized son the believing daughter wants
+`believe this-+to-baptize-son want-daughter-believe`
 
 **8**  redeem this bondage; said this to the son's son, this
 `redeem this bondage say this to-son-son this`
 
-**9**  from the world's king, this […] wants […]
-`from-world-~king this-[?] want-[?]`
+**9**  from the world's king, this baptized son wants the baptized son
+`from-world-~king this-+to-baptize-son want-+to-baptize-son`
 
 > The king of the world is called *the evil one* on line 4, which is the
 > book's word for the devil throughout. The daughter is to be ransomed and
@@ -11146,26 +11146,26 @@ in Király & Tokai's dictionary, so the person is not named here.
 **2**  and then this time; and then the believing daughter
 `then-exist this time and then-exist daughter-believe`
 
-**3**  to […] in the night | fled, the daughter
-`to-[?] inside night | escape-daughter`
+**3**  to the baptized son in the night | fled, the daughter
+`to-baptize-son inside night | escape-daughter`
 
-**4**  believing […]; and the rich | carried away the daughter
-`believe-[?] and ~rich | from-carry-daughter`
+**4**  believing, to the baptized son; and the rich | carried away the daughter
+`believe-+to-baptize-son and ~rich | from-carry-daughter`
 
-**5**  believe […] who | the daughter believes
-`believe-[?] who | daughter-believe`
+**5**  believing, to the baptized son, who | the daughter believes
+`believe-+to-baptize-son who | daughter-believe`
 
-**6**  to […] the rich could carry; and then
-`to-[?] ~rich can carry and then-exist`
+**6**  to the baptized son the rich could carry; and then
+`to-baptize-son ~rich can carry and then`
 
-**7**  […] to […] | to the woman
-`[?]-to-[?] | to-<preposition_of_genitive>-+woman`
+**7**  […] to the baptized son | to the woman
+`[?]-+to-baptize-son | to-of-+woman`
 
-**8**  son, the father, the world's king; and | […] daughter
-`son the_father-world-~king and | [?]-daughter`
+**8**  son, the father, the world's king; and | to the baptized son, the daughter
+`son the_father-world-~king and | to-baptize-son-daughter`
 
-**9**  believing, saw; and went, this of the […]
-`believe see and go this <preposition_of_genitive>-[?]`
+**9**  believing, saw; and went, this of the baptized son
+`believe see and go this of-+to-baptize-son`
 
 > The escape, at night. The page is the most broken of the six: four of the
 > nine lines carry a hole this project cannot fill, and the *[…] son* sign
@@ -11173,32 +11173,32 @@ in Király & Tokai's dictionary, so the person is not named here.
 
 ## 157r — the virgin daughter
 
-**1**  the father, the world's king; and sad left the father […]; and then
-`the_father-world-~king and sad leave-father-[?] and then`
+**1**  the father, the world's king; and sad left the father, the world's king; and then
+`the_father-world-~king and sad leave-father-+world-king and then`
 
-**2**  to […] the believing daughter went to […] | to
-`to-[?] daughter-believe go-to-[?] | to`
+**2**  to the baptized son the believing daughter went, to the baptized son | to
+`to-baptize-son daughter-believe go-+to-baptize-son | to`
 
-**3**  of […], the father […]. And then this from […]
-`of-[?] the_father-[?] and_said this from-[?]`
+**3**  of the baptized son, the father, the world's king. And said this [one] from the world's king:
+`of-+to-baptize-son the_father-+world-king and_said this from-world-king`
 
-**4**  oh, of […], to […], wish, from […]
-`oh of-[?] to-[?] wish from-[?]`
+**4**  oh, of the world's king, to the baptized son, wish, from the world's king
+`oh of-+from-world-king to-baptize-son wish from-world-king`
 
-**5**  love went to […] | judged from […] | this
-`+<subject_marker> love go-to-[?] | judge from-[?] | this`
+**5**  love went to the baptized son | judged from the world's king | this
+`SUBJ love go-+to-baptize-son | judge from-world-king | this`
 
-**6**  to […], as this virgin, the daughter, believes, said
-`to-[?] as this virgin-daughter-believe say`
+**6**  to the baptized son, as this virgin, the daughter, believes, said
+`to-baptize-son as this virgin-daughter-believe say`
 
-**7**  this to […]: this is the believing daughter, from the robber
-`this to-[?] +this_is daughter-believe from +robber`
+**7**  this to the baptized son: this is the believing daughter, from the robber
+`this to-baptize-son this_is daughter-believe from robber`
 
-**8**  he who is to […], the robber taken prisoner
-`+he_who exist to-[?] take_prisoner-+robber`
+**8**  he who is to the baptized son, the robber taken prisoner
+`he_who exist to-baptize-son capture-+robber`
 
-**9**  said this from […]: as this daughter believes, this woman
-`say this from-[?] as this-daughter-believe this woman`
+**9**  said this [one] from the world's king: as this daughter believes, this woman
+`say this from-world-king as this-daughter-believe this woman`
 
 > She is called a virgin on line 6, and the robber is himself taken prisoner
 > on line 8. The story is not finished here; 157v continues it.
@@ -11214,8 +11214,8 @@ in Király & Tokai's dictionary, so the person is not named here.
 **3**  [the mother] of the daughter of the Lord Jesus Christ, the Father; and said this | the daughter of the Lord
 `[the_mother] of-daughter-Lord-Jesus-Christ the_Father and say this | daughter-Lord`
 
-**4**  Jesus Christ, this from […], [named] this daughter of the Lord Jesus Christ, believing
-`Jesus-Christ this from-[?] [named] this-daughter-Lord-Jesus-Christ-believe`
+**4**  Jesus Christ, this [one] from the world's king, [named] this daughter of the Lord Jesus Christ, believing
+`Jesus-Christ this from-world-king [named] this-daughter-Lord-Jesus-Christ-believe`
 
 **5**  within unbelief [the mother] of the daughter of the Lord Jesus Christ, believing | from
 `inside not_believe [the_mother] of-daughter-Lord-Jesus-Christ-believe | from`
@@ -11226,11 +11226,11 @@ in Király & Tokai's dictionary, so the person is not named here.
 **7**  she has; remit, the man, [talent] [asked]; in turn | then
 `have remit man* [talent] [asked] in_turn | then`
 
-**8**  was this, from the world's king; was every […] rich | sold
-`exist this-from-world-~king exist every of-[?] ~rich | sell`
+**8**  was this, from the world's king; was every [thing] of the world's king, rich | sold
+`exist this-from-world-~king exist every of-+from-world-king ~rich | sell`
 
-**9**  from […] not is, to […]: how shall we | from
-`from-[?] not exist to-[?] how_shall_we* | from`
+**9**  from the world's king not is, to the baptized son: how shall we | from
+`from-world-king not exist to-baptize-son how_shall_we* | from`
 
 > Her name has grown across the story: she is *the believing daughter* on
 > 155r, and from here she is *the believing daughter of the Lord Jesus
@@ -11239,29 +11239,29 @@ in Király & Tokai's dictionary, so the person is not named here.
 
 ## 158r — the buying and the selling
 
-**1**  buy this, in turn; and then to […] he wanted from […]
-`buy-this in_turn then-exist to-[?] want-from-[?]`
+**1**  buy this, in turn; and then to the baptized son he wanted, from the world's king,
+`buy-this in_turn then to-baptize-son want-+from-world-king`
 
-**2**  redeem this; is, is, from God, seal, from […]
-`redeem-this exist exist from God-?seal from-[?]`
+**2**  redeem this; is, is, from God, seal, from the world's king
+`redeem-this exist exist from God-?seal from-world-king`
 
-**3**  for ever and ever; said this from […] of […]
-`for_ever_and_ever = say this from-[?] of-[?]`
+**3**  for ever and ever; said this [one] from the world's king, of the world's king,
+`for_ever_and_ever = say this from-world-king of-+from-world-king`
 
-**4**  to […] this […] this | the daughter of the Lord Jesus
-`to-[?] this-[?] this | daughter-Lord-Jesus`
+**4**  to the baptized son, this baptized son, this | the daughter of the Lord Jesus
+`to-baptize-son this-+to-baptize-son this | daughter-Lord-Jesus`
 
 **5**  Christ who believes, […] took | to
 `Christ-believe [?] grab | to`
 
-**6**  scatter every one of […] the rich; and said this
-`scatter each,_every <preposition_of_genitive>-[?] ~rich and say this`
+**6**  scatter every one of the baptized son's riches; and said this
+`scatter every of-+to-baptize-son ~rich and say this`
 
-**7**  to […] of […] the father […] | this
-`to-[?] of-[?] the_father-[?] | this`
+**7**  to the baptized son, of the baptized son, the father, the world's king | this
+`to-baptize-son of-+to-baptize-son the_father-+world-king | this`
 
-**8**  to […] this daughter of the Lord Jesus Christ, believing | wanted
-`to-[?] this daughter-Lord-Jesus-Christ-believe | want`
+**8**  to the baptized son, this daughter of the Lord Jesus Christ, believing | wanted
+`to-baptize-son this daughter-Lord-Jesus-Christ-believe | want`
 
 > The most broken page of the legend: six of the eight lines carry a hole,
 > and the same unread sign stands for whoever is being addressed. The sense
@@ -11269,8 +11269,8 @@ in Király & Tokai's dictionary, so the person is not named here.
 
 ## 158v — a wife, and the end of it
 
-**1**  to […] took; and then this time | to the woman
-`to-[?] grab then-exist this time | to-<preposition_of_genitive>-+woman`
+**1**  to the baptized son, took; and then this time | to the woman
+`to-baptize-son grab then this time | to-of-+woman`
 
 **2**  the son, righteous, a wife; and the […] son, righteous.
 `son righteous(ly) wife and [?]-son righteous(ly).`
@@ -13634,7 +13634,7 @@ in Király & Tokai's dictionary, so the person is not named here.
 > John 1:29, folded in -- the codex does this constantly, and it is why its
 > gospel readings so rarely match one book cleanly.
 
-## 193r — Simeon carries the news to the fathers in hell
+## 193r — Simeon carries the news to the fathers in hell; the scribe marks the end of each line (EOL)
 
 **1**  ever, amen. Here ends this holy gospel. The Lord God <subject marker> love this.
 `ever amen here_ends this holy_gospel Lord_God SUBJ love this EOL`
@@ -15977,19 +15977,19 @@ in Király & Tokai's dictionary, so the person is not named here.
 ## 222v — a calendar, with the writer's own name in it
 
 **1**  [on the holy day] Monday, within Thursday, went somebody [of] the name of the author [I went] to the house,
-`[on_the_holy_day] Monday inside Thursday go-+the_name_of_the_author-somebody [I_went] to-house`
+`[on_the_holy_day] Monday inside Thursday go-+NAME.author-somebody [I_went] to-house`
 
 **2**  the brother, trespassing, he carried, the writer of this book [to the Lord's house] on the Friday,
-`brother-trespass carry-+the_name_of_the_author-somebody [?] inside Friday`
+`brother-trespass carry-+NAME.author-somebody [?] inside Friday`
 
 **3**  [and then] the writer of this book [to the Lord's house] on the Sunday he went, the writer of this book, to the seal
-`[?] the_name_of_the_author-somebody [?] inside Sunday go-+the_name_of_the_author-somebody seal-to`
+`[?] NAME.author-somebody [?] inside Sunday go-+NAME.author-somebody seal-to`
 
 **4**  [I went] remitted, half year [to the Lord's house] this, out, one
 `[I_went] remit half-year [to_the_Lord's_house] this out one`
 
 **5**  holy Philip's year [on the feast of] Monday, within [a date] he took, the writer of this book,
-`holy-Philip-year [on_the_feast_of] Monday inside DATE grab-+the_name_of_the_author-somebody`
+`holy-Philip-year [on_the_feast_of] Monday inside DATE grab-+NAME.author-somebody`
 
 **6**  until half year; in turn from half year one, in turn [reckoned]
 `until half-year in_turn from* half-year one in_turn [reckoned]`
@@ -15998,10 +15998,10 @@ in Király & Tokai's dictionary, so the person is not named here.
 `[?] [?] Lord have_mercy in_turn [?] one [?] in_turn in_the_middle`
 
 **8**  the man [to the Lord's house] more than these; this said, gave […], the writer of this book [wrote]
-`somebody [to_the_Lord's_house] more_than_these* this say °gave-[?] the_name_of_the_author [wrote]`
+`somebody [to_the_Lord's_house] more_than_these* this say °gave-[?] NAME.author [wrote]`
 
 **9**  Friday [I fasted] [lunatic] the writer of this book; this, out, two; Sunday, by name,
-`Friday [?] [?] the_name_of_the_author-somebody this out(ward) two Sunday name`
+`Friday [?] [?] NAME.author-somebody this out(ward) two Sunday name`
 
 **10**  Sunday three, fourth <subject marker> Sunday three, the Lord | Father,
 `Sunday three second-two SUBJ Sunday three Lord | father`
