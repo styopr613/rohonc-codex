@@ -58,9 +58,12 @@ HEAD = """# The Rohonc Codex
 Every line of all {folios} folios, in the order the manuscript has them.
 
 The script is undeciphered. The dictionary that makes this possible is
-**Levente Király and Gábor Tokai's**, published at rechnitzer-kodex.hu, and
-roughly three quarters of the words below are theirs or follow directly from
-theirs. Their grammar paper is unpublished, so nothing here chooses between
+**Levente Király and Gábor Tokai's**, published at rechnitzer-kodex.hu.
+{ktdirect:.0f}% of the words below are theirs as their dictionary gives them, and
+another {ktfollow:.0f}% follow directly from theirs: their signs read in combination,
+or a spelling their own apparatus files as a variant. The rest were read here,
+by their method and from their signs. Their grammar paper is unpublished, so
+nothing here chooses between
 the senses of a word that has several; the first sense is printed. This is not
 their translation, which has never been published.
 
@@ -260,8 +263,21 @@ def main(argv):
         pages.append((p.page, lines))
 
     w = n["read"] + n["soft"] + n["rest"] + n["dark"]
+    # The credit sentence at the head. It said "roughly three quarters" in
+    # typed prose; the saved run (kttranslate.txt, rebuilt just before this by
+    # ktpush.sh and ktcommit.sh) gives the shares, so they are read from it.
+    kt = open(os.path.join(corpus.ROOT, "work", "rohonc", "kttranslate.txt"),
+              encoding="utf-8").read()
+    def _share(label):
+        m = re.search(r"^\s*" + re.escape(label) + r"\s+\d+\s+([\d.]+)%", kt, re.M)
+        if not m:
+            raise SystemExit("ktreader: no '%s' in kttranslate.txt" % label)
+        return float(m.group(1))
+    ktdirect = _share("one sense") + _share("several senses")
+    ktfollow = _share("by composition") + _share("their variant spelling")
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(HEAD.format(
+            ktdirect=ktdirect, ktfollow=ktfollow,
             folios=len(pages), words=w,
             read=n["read"], readpc=n["read"] / w * 100,
             soft=n["soft"], softpc=n["soft"] / w * 100,

@@ -5,9 +5,12 @@
 Every line of all 441 folios, in the order the manuscript has them.
 
 The script is undeciphered. The dictionary that makes this possible is
-**Levente Király and Gábor Tokai's**, published at rechnitzer-kodex.hu, and
-roughly three quarters of the words below are theirs or follow directly from
-theirs. Their grammar paper is unpublished, so nothing here chooses between
+**Levente Király and Gábor Tokai's**, published at rechnitzer-kodex.hu.
+59% of the words below are theirs as their dictionary gives them, and
+another 23% follow directly from theirs: their signs read in combination,
+or a spelling their own apparatus files as a variant. The rest were read here,
+by their method and from their signs. Their grammar paper is unpublished, so
+nothing here chooses between
 the senses of a word that has several; the first sense is printed. This is not
 their translation, which has never been published.
 
