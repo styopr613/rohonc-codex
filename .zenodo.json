@@ -1,6 +1,6 @@
 {
   "title": "The Rohonc Codex, read: an attempt, and everything needed to check it",
-  "description": "<p>An attempt to read the Rohonc Codex (MTAK MS K 114), a paper book of the sixteenth century in a script found in no other document, building on the dictionary and grammar published by Levente Zoltán Király and Gábor Tokai in 2018.</p><p><strong>It has not been peer reviewed. It is published so that it can be examined.</strong></p><p>Every word of the reading carries its evidence: a plain word is read, a word marked * is read from one passage with nothing in the book able to refuse it, and a word in [brackets] is a restoration counted as a reading nowhere. 95.1% of the manuscript's 29,997 words have a reading; 81.7% of its 4,372 lines have every word read, and 99.2% are complete once the bracketed guesses are counted. The gap between those two figures is how much is being guessed at.</p><p>Fourteen of seventeen attempts to extend the dictionary failed and all fourteen are written up beside the ones that worked. Every test had its bar declared before it ran and no bar was moved afterwards. We found one external test to validate the signal: an anonymous transcription published in 2014, made independently in its own glyph alphabet, agrees with Király and Tokai's on 91.1% of comparable glyphs against 12.9% for the same rows paired at random.</p><p>Király and Tokai's dictionary is their published work and is not redistributed here, nor are the manuscript scans.</p>",
+  "description": "<p>An attempt to read the Rohonc Codex (MTAK MS K 114), a paper book of the sixteenth century in a script found in no other document, building on the dictionary and grammar published by Levente Zoltán Király and Gábor Tokai in 2018.</p><p><strong>It has not been peer reviewed. It is published so that it can be examined.</strong></p><p>Every word of the reading carries its evidence: a plain word is read, a word marked * is read from one passage with nothing in the book able to refuse it, and a word in [brackets] is a restoration counted as a reading nowhere. 95.1% of the manuscript's 29,997 words have a reading; 81.7% of its 4,372 lines have every word read, and 99.2% are complete once the bracketed guesses are counted. The gap between those two figures is how much is being guessed at.</p><p>Fourteen of seventeen attempts to extend the dictionary failed and all fourteen are written up beside the ones that worked. Every test had its bar declared before it ran and no bar was moved afterwards. We found one external test to validate the signal: an anonymous transcription published in 2014, made independently in its own glyph alphabet, agrees with Király and Tokai's on 91.1% of comparable glyphs against 12.9% for the same rows paired at random.</p><p>Király and Tokai's dictionary is their published work and is not redistributed here, nor are the manuscript scans.</p><p>The whole edition is free to read at <a href=\"https://oona13.com/rohonc/\">oona13.com/rohonc</a>.</p>",
   "creators": [
     {
       "name": "Taylor, Stephen"
@@ -23,6 +23,12 @@
       "relation": "isDerivedFrom",
       "resource_type": "publication-article",
       "scheme": "doi"
+    },
+    {
+      "identifier": "https://oona13.com/rohonc/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other",
+      "scheme": "url"
     }
   ],
   "notes": "Three licences, by part. The programs are MIT; the data and saved runs are CC BY 4.0; the translation and the editorial prose are CC BY-NC-ND 4.0, which reserves the commercial rights to the English text. The record as a whole is marked with the most restrictive of the three. See LICENSE in the repository. Király and Tokai's dictionary and transcription are their published work, are not redistributed, and no licence over them is claimed. The meanings of their signs are used as facts; the English wording of the gloss is this edition's own."
