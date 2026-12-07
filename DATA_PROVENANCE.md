@@ -337,6 +337,15 @@ check:
   middle of the eighth, from an Eastern original of 630 to 636. Abstract at
   `https://www.lunduniversity.lu.se/publication/9ad2b6ac-fd3c-4655-9b21-f84b6e0ac5a5`;
   the article itself was not read.
+- **The *Gesta Romanorum*, tale 5, "Of Fidelity", in Charles Swan's
+  translation (London: Routledge, 1905, with a preface by E. A. Baker).** A
+  king's son taken by pirates is freed by his captor's daughter on his
+  promise to marry her; the moral makes the father the world and the
+  daughter the divinity of Christ. Identified on 2026-12-07 from this
+  edition's reading of 154v-158v, which was first published on 2026-09-22;
+  it was not used in making that reading. Public domain, at
+  `https://archive.org/details/gestaromanorumen00swan`.
+
 ## Citations owed in any write-up
 
 - Levente Zoltán Király and Gábor Tokai, "Cracking the code of the Rohonc
@@ -370,14 +379,6 @@ names, rather than the four canonical gospels alone. 1,746,498 words.
 - **Wake, *The suppressed Gospels and Epistles of the original New Testament***
   — Gutenberg ebooks 6507–6515, public domain. Supplies the Protevangelium,
   the infancy gospels and the Gospel of Nicodemus.
-- **The *Gesta Romanorum* in Charles Swan's English, revised by Wynnard
-  Hooper (1905)** — archive.org item `gestaromanorumen00swan`, the OCR text
-  `gestaromanorumen00swan_djvu.txt`, public domain. Fetched 2026-12-07, one
-  request, kept as `data/ref/rohonc/gesta/swan1905_djvu.txt`. Twenty of its
-  181 tales, with their morals, are what the judges of Test 20 were shown;
-  those twenty are saved with the test in
-  `work/rohonc/outside/source_judge/inputs.json`, so the test replays
-  without the download.
 - **York, Towneley, Chester and N-Town (Ludus Coventriae) play cycles** —
   archive.org scans of 19th- and early-20th-century editions, public domain.
 - **Caxton's *Golden Legend*** — archive.org, public domain.
@@ -480,3 +481,18 @@ dictionary, drawn from the outlines `ktsigns.py` took from their font
 **Fonts.** EB Garamond and Cinzel (both SIL Open Font License) were installed
 under `~/.fonts` on Rachel so the PNG proofs render in the same face the site
 uses; the SVGs name the family and the page supplies it.
+
+## 9. The *Gesta Romanorum*, found after the reading — 2026-12-07
+
+The one text in section 6 that was downloaded. Archive.org item
+`gestaromanorumen00swan`, the OCR text `gestaromanorumen00swan_djvu.txt`,
+fetched 2026-12-07 in one request and kept as
+`data/ref/rohonc/gesta/swan1905_djvu.txt`. It is Swan's translation as
+published by Routledge in 1905 with a preface by E. A. Baker; that preface
+mentions Wynnard Hooper's 1877 preface for Bohn's Library, and nothing on the
+title page says Hooper revised this text, so it is not credited to him. Twenty
+of its 181 tales, with their morals, are what the judges of Test 20 were
+shown; those twenty are saved with the test in
+`work/rohonc/outside/source_judge/inputs.json`, so the test replays without
+the download. It is not part of the corpus in section 4: the reading of
+154v-158v was made and published before the tale was found.

@@ -12,7 +12,7 @@ The person who found the match cannot judge it. So two models from other
 labs judge it blind. Neither is told there is a codex, a project or a claim.
 
   SHOWN    the text, and twenty tales of the Gesta Romanorum in Swan's
-           English (revised by Hooper, 1905), each whole with its moral,
+           translation (London, 1905), each whole with its moral,
            titles and numbers removed, lettered A to T, in a fresh order
            every trial.
   ASKED    "Does the text retell one of these tales? Answer with one letter,
