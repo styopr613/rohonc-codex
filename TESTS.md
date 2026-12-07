@@ -784,12 +784,6 @@ this tale everywhere. With the sentences of the same text shuffled the
 answer mostly becomes *none*: what the judges recognise is the sequence of
 the story and not only its words.
 
-A plain count of shared words, attempted first on all 181 tales, could not
-isolate the tale: it ranked second, behind another tale about a king and
-his daughters. A word count cannot see that *robber* and *pirate*, or
-*bondage* and *prison*, are the same thing, and it cannot see the order of
-events. That attempt was set aside for this one.
-
 Read by hand against Swan's English, eleven of the tale's eighteen steps
 appear on the page plainly, five in part and two not, in the tale's order.
 The page also contains elements the tale lacks: it credits the story to
