@@ -10998,11 +10998,11 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 
 ## 154v — the captive and the king
 
-The page turns from purgatory to a story, and the story runs to 157v. A
-robber takes a son captive; a king holds him in bondage; a daughter comes to
-believe; she is ransomed, and at the end she is a bride. One sign stands
-eleven times in four folios for the captive — *the […] son* — and it is not
-in Király & Tokai's dictionary, so the person is not named here.
+The page turns from purgatory to a story, and the story runs to 158v.
+Robbers take a son captive, the son of the king of the world; he writes to
+his father, who cannot redeem him; the robber's believing daughter comes to
+him, and at the end she is his wife. The captive is *the baptized son*,
+Király & Tokai's *baptize* and their *son* written as one word.
 
 **1**  this man, repentance, leave; because the man, the righteous man
 `this somebody repentance leave because somebody +<subject_marker> righteous(ly)-somebody`
@@ -11121,8 +11121,8 @@ in Király & Tokai's dictionary, so the person is not named here.
 **5**  if the believing daughter wants to take the baptized son | this
 `if daughter-believe want-+to-baptize-son grab | this`
 
-**6**  baptized son, the […] son, the wife | this daughter
-`to-baptize-son [?]-son wife | this-daughter`
+**6**  baptized son, the baptized son, to wife | this daughter
+`to-baptize-son to-of-baptize-son wife | this-daughter`
 
 **7**  believing, this baptized son the believing daughter wants
 `believe this-+to-baptize-son want-daughter-believe`
@@ -11134,14 +11134,15 @@ in Király & Tokai's dictionary, so the person is not named here.
 `from-world-~king this-+to-baptize-son want-+to-baptize-son`
 
 > The king of the world is called *the evil one* on line 4, which is the
-> book's word for the devil throughout. The daughter is to be ransomed and
-> to be a wife. Whether the book means this as a story or as the standing
-> allegory of the soul redeemed from the devil, it does not say here.
+> book's word for the devil throughout. The daughter asks how she is to
+> redeem him, and the answer is a marriage: *take … to wife* on lines 5 and 6
+> is Király & Tokai's own expression for *marry*, and their entry for *wife*
+> cites this line.
 
 ## 156v — the escape by night
 
-**1**  this believing daughter has the […] son as husband
-`this-daughter-believe have [?]-son wife`
+**1**  this believing daughter has the baptized son to wife
+`this-daughter-believe have to-of-baptize-son wife`
 
 **2**  and then this time; and then the believing daughter
 `then-exist this time and then-exist daughter-believe`
@@ -11167,9 +11168,9 @@ in Király & Tokai's dictionary, so the person is not named here.
 **9**  believing, saw; and went, this of the baptized son
 `believe see and go this of-+to-baptize-son`
 
-> The escape, at night. The page is the most broken of the six: four of the
-> nine lines carry a hole this project cannot fill, and the *[…] son* sign
-> is one of them.
+> Line 1 is a wedding: *have … to wife* is Király & Tokai's own expression
+> for *marry*, and their dictionary quotes it from this line. Then the
+> escape, at night. Line 7 still carries a hole.
 
 ## 157r — the virgin daughter
 
@@ -11194,14 +11195,15 @@ in Király & Tokai's dictionary, so the person is not named here.
 **7**  this to the baptized son: this is the believing daughter, from the robber
 `this to-baptize-son this_is daughter-believe from robber`
 
-**8**  he who is to the baptized son, the robber taken prisoner
+**8**  he who was to the baptized son the robber that captured
 `he_who exist to-baptize-son capture-+robber`
 
 **9**  said this [one] from the world's king: as this daughter believes, this woman
 `say this from-world-king as this-daughter-believe this woman`
 
-> She is called a virgin on line 6, and the robber is himself taken prisoner
-> on line 8. The story is not finished here; 157v continues it.
+> She is called a virgin on line 6. On lines 7 and 8 the son says whose
+> daughter she is: the robber's, the one who held him captive. The story is
+> not finished here; 157v continues it.
 
 ## 157v — she is led before the Father
 
@@ -11263,17 +11265,17 @@ in Király & Tokai's dictionary, so the person is not named here.
 **8**  to the baptized son, this daughter of the Lord Jesus Christ, believing | wanted
 `to-baptize-son this daughter-Lord-Jesus-Christ-believe | want`
 
-> The most broken page of the legend: six of the eight lines carry a hole,
-> and the same unread sign stands for whoever is being addressed. The sense
-> is a ransom paid and goods scattered, but the actors cannot be named.
+> The king of the world speaks to the baptized son: of buying and redeeming,
+> and of the daughter scattering every one of his riches. Line 5 still
+> carries a hole.
 
 ## 158v — a wife, and the end of it
 
 **1**  to the baptized son, took; and then this time | to the woman
 `to-baptize-son grab then this time | to-of-+woman`
 
-**2**  the son, righteous, a wife; and the […] son, righteous.
-`son righteous(ly) wife and [?]-son righteous(ly).`
+**2**  the son, righteous, a wife; and the baptized son, righteous.
+`son righteous(ly) wife and to-of-baptize-son righteous(ly).`
 
 **3**  until the Lord's daughter, Jesus, believing, Christ, and | the woman wanted
 `~until Lord-daughter-Jesus-believe-Christ and | want-+woman`

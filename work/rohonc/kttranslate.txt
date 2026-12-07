@@ -15,7 +15,7 @@ lines                            4372
   every word read                1267   29.0%
 
 WITH THIS PROJECT'S PROPOSED READINGS (tiers A and B), marked +word
-  proposed here                  3526   11.8%
+  proposed here                  3529   11.8%
   GUESSED here (tier G)           978    3.3%
   no reading                       51    0.2%
   lines with every word read     3564   81.5%

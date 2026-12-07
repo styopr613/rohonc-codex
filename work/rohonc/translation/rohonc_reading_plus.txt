@@ -3952,14 +3952,14 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  3  this hide-~year-which before of-daughter-believe | the_father
  4  +world-king evil and_said this daughter-believe this +robber
  5  if daughter-believe want-+to-baptize-son grab | this
- 6  +to-baptize-son [?]-son +wife | this-daughter
+ 6  +to-baptize-son +to-of-baptize-son +wife | this-daughter
  7  believe this-+to-baptize-son want-daughter-believe
  8  redeem this hide-~year-which say this to-son-son this
  9  from-world-~king this-+to-baptize-son want-+to-baptize-son
 
 
 === 156v ===
- 1  this-daughter-believe have [?]-son wife
+ 1  this-daughter-believe have +to-of-baptize-son wife
  2  then this time and then daughter-believe
  3  +to-baptize-son inside night | escape-daughter
  4  believe-+to-baptize-son and ~rich | from-carry-daughter
@@ -4007,7 +4007,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 === 158v ===
  1  +to-baptize-son grab then this time | to-of-+woman
- 2  son righteous wife and [?]-son righteous.
+ 2  son righteous wife and +to-of-baptize-son righteous.
  3  ~until Lord-daughter-Jesus-believe-Christ and | want-+woman
  4  son-daughter-Lord-Jesus-Christ-believe living °happily exist.
  5  God all_the_world for_ever_and_ever = amen Lord_God +be_loved

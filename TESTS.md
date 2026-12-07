@@ -7,7 +7,7 @@ repository root with `python3 harness/reproduce_tests.py`. The checker first
 verifies the exact source inputs and never contacts an outside model API.
 
 The question: Király and Tokai published a dictionary of 841 signs. This
-project added 923 readings on top (tiers A–D) and 847 bracketed
+project added 924 readings on top (tiers A–D) and 847 bracketed
 restorations (tier G), which are counted as readings nowhere. Are the
 additions true?
 
@@ -130,7 +130,7 @@ K&T's dictionary quotes 172 example sentences from the codex with their own
 English and a folio cite. Those sentences contain signs they never glossed
 on their own, so their translation says what each such sign means there, in
 their words, before this project existed. Every reading whose evidence so
-much as mentions them is excluded as circular — 615 of them. Control:
+much as mentions them is excluded as circular — 616 of them. Control:
 glosses shuffled among the tested signs, twenty times. Ceiling: K&T's own
 headwords standing in the same sentences.
 
@@ -170,7 +170,7 @@ reported as a diagnostic rather than an independent test.
 
     cited folios 299      K&T-only match total 1356
 
-    A+B, evidence-excluded   674 signs   gain +25    shuffled -36.8 (sd 5.0)   12.3 sigma   reported
+    A+B, evidence-excluded   675 signs   gain +25    shuffled -38.3 (sd 5.3)   12.0 sigma   reported
 
 That is one deal of the shuffle. On twenty other seeds with a hundred
 shuffles each (`harness/ktseedspread.py`) the figure runs from 4.8 sigma to
@@ -251,8 +251,8 @@ mapped another way, the pictures cannot be used.
 Two questions. First: hide every one of K&T's 841 glosses and render the
 book from this project's readings alone. Does it still read?
 
-    words read           3526 / 29997    11.8%
-    lines touched        2446 /  4372    55.9%
+    words read           3529 / 29997    11.8%
+    lines touched        2448 /  4372    56.0%
     lines fully read        3 /  4372     0.1%
 
 No. Our readings are an extension of their dictionary and read nothing
@@ -270,12 +270,12 @@ same method with the whole dictionary as anchors.
     617 K&T signs, 1395 occurrences, capped at three per sign
 
     anchors        presence   top-1   no anchor
-    ours A+B          2.6%     0.4%      89.2%
-    ours A-D          3.8%     0.5%      84.5%
+    ours A+B          2.7%     0.4%      89.2%
+    ours A-D          3.9%     0.5%      84.4%
     K&T + ours       10.8%     1.8%      39.7%
-    shuffled          0.7%     0.1%   (sd 0.38, 100 shuffles)
+    shuffled          0.7%     0.0%   (sd 0.35, 100 shuffles)
 
-    ours A-D vs shuffled   8.2 sigma   needed 5   PASS
+    ours A-D vs shuffled   9.1 sigma   needed 5   PASS
 
 On twenty other seeds, a hundred shuffles each (`harness/ktseedspread.py`):
 7.3 sigma to 14.3 sigma, median 10.1 sigma, the bar cleared on all 20.
@@ -289,7 +289,7 @@ ten shuffles it gave 8.4. The presence figure had barely moved, 3.7% to
 Ten was too few to hold a control still, so the shuffle count was raised to
 a hundred, declared in the script before it ran, with the bar left at 5. The
 hundred-shuffle control gave 10.3 sigma, 10.9 on the readings of 28
-September, 10.8 on those of 29 September, and 8.2 on those of 6 December.
+September, 10.8 on those of 29 September, 8.2 on those of 6 December, and 9.1 on those of 7 December.
 All three runs are kept
 (`ktrecover_v2_prevariantfix.txt`, `ktrecover_v3_tenshuffles.txt`,
 `ktrecover.txt`). What the table also says: with our readings alone, nine
@@ -306,28 +306,30 @@ shuffle of themselves by ten sigma.
 A random 30% of every readable sign, K&T's and ours together, kept; the
 other 70% hidden. Two stages, both bars declared first.
 
-    readable signs 1578   seed 473   hidden 865 on cited folios
-    the seed covers 9.4% of the tokens on those folios
+    readable signs 1579   seed 473   hidden 869 on cited folios
+    the seed covers 12.0% of the tokens on those folios
 
 Stage 1, which passage is this folio: render each cited folio with the seed
 words only and pick, from the 288 passages any folio note cites, the one
 that contains most of what is rendered.
 
-    seed words         13.4% of folios right
-    seed shuffled       0.3%  (chance 0.3%)      55.2 sigma     PASS
+    seed words         13.0% of folios right
+    seed shuffled       0.3%  (chance 0.3%)      85.4 sigma     PASS
 
 Stage 2, fill the holes: bracket each hidden sign's slot in the passage
 between the nearest seed word before and after it, fill the narrowest
 windows first with the rarest candidate, make the fills anchors, go round
 again.
 
-    true passages        filled 21.3%   recovered  0.8%
-    predicted passages   filled 37.2%   recovered  0.7%
-    seed shuffled                       recovered  0.1%   13.9 sigma   PASS
+    true passages        filled 18.5%   recovered  0.5%
+    predicted passages   filled 46.8%   recovered  0.1%
+    seed shuffled                       recovered  0.1%   4.2 sigma    FAIL
 
-Both bars are cleared on the seed the test was declared with, and the
-absolute numbers are small. That seed was one deal of the cards, and its
-control was five shuffles. The same program on twenty other seeds, a hundred
+Stage 1 clears its bar on the seed the test was declared with. Stage 2 does
+not, on the readings of 7 December: it had cleared it, at 13.9 sigma, on the
+readings of the day before, when the list was one sign shorter and the same
+seed dealt differently. That seed is one deal of the cards, and its control
+is five shuffles. The same program on twenty other seeds, a hundred
 shuffles each (`harness/ktseedspread.py`, its rule declared before it ran):
 
     stage 1, which passage     7.6 sigma to 29.1 sigma, median 16.9 sigma   cleared on 20 of 20   HOLDS
@@ -339,7 +341,7 @@ short of 5 sigma, so the PASS printed for it from 21 September to 6 December
 the hidden signs can then be filled in by this machine is not shown. The
 machine that does the filling is the weak part, as it was in Test 7: it
 knows only "between these two words", and with the seed covering one token
-in ten, most lines give it nothing to stand between. The step that actually
+in eight, most lines give it nothing to stand between. The step that actually
 grew the reading was a person reading the line against the passage, and no
 machine here stands in for that person. What this test shows is that the
 seed points the right way; how far it can be grown is Test 3's question.
@@ -359,9 +361,9 @@ glosses shuffled among the hidden signs as control, five times per split.
 K&T's own hidden signs, scored against the same seed, are the ceiling.
 
     source    bracketed   fit    shuffle   sigma
-    K&T's         1295   19.1%     3.1%    19.2
-    ours A+B       624   26.1%     4.0%    10.6    PASS   137% of K&T's rate
-    ours C+D       284   23.9%     3.2%     6.9
+    K&T's         1304   18.3%     3.0%    17.4
+    ours A+B       609   24.8%     4.3%     8.6    PASS   136% of K&T's rate
+    ours C+D       264   28.0%     3.3%    10.2
 
 On twenty other seeds, a hundred shuffles each (`harness/ktseedspread.py`),
 the A+B row runs from 7.6 sigma to 13.4 sigma, median 10.8 sigma, and clears
@@ -451,7 +453,7 @@ tell a search from a decipherment either way. What the held-out column does
 say is consistent: on the real book the rule's readings land where they
 were not derived from, 8 to 9 sigma over shuffle, and on the null books they do
 not. The count criterion has no power at any scale, because "in the
-passage at every occurrence" is not the rule that produced the 674
+passage at every occurrence" is not the rule that produced the 675
 readings — a word is checked for sense at every occurrence, not for
 presence in a verse. The test that would settle Grok's point is the human
 loop run on a rotated book by a reader who does not know it is rotated.
@@ -538,8 +540,8 @@ corpus; a random stem as rare as the chosen gloss survives every chapter
 three times in a thousand. The census does not reach the question of
 whether a second word fits each reading's own lines. That needs a
 line-level count, which is the Mad-Libs companion Grok also asked for:
-82 of the 674 A/B signs are the only K&T-unread sign on some line of their
-evidence folio, 12.2%; the rest were read in company. The earlier 50 (7.5%)
+83 of the 675 A/B signs are the only K&T-unread sign on some line of their
+evidence folio, 12.3%; the rest were read in company. The earlier 50 (7.5%)
 was another consequence of the compact-reference parser bug corrected in
 Tests 1 and 6.
 
@@ -736,6 +738,106 @@ in five. It is the only measured rate there is for a reading of this
 project's against a key it had not seen, and it is the number to hold
 against the readings that remain.
 
+## Test 20 and 20b — a source found from the reading: the Gesta Romanorum
+
+`harness/ktgesta.py`, `harness/ktgesta2.py` · `work/rohonc/ktgesta.txt`, `work/rohonc/ktgesta2.txt`
+
+Folios 154v to 158v tell a story for which Király and Tokai's notes cite no
+source, and this project's own source search had only weak guesses (Barlaam,
+Josephus). On 6 December 2026 the reading of those folios was released as
+version 1.21.0. On 7 December its outline was put to a web search: robbers
+capture a king's son, his father cannot redeem him, the captor's daughter
+asks how she is to free him, he is to take her to wife, they go to his
+father. The search returned one tale: number 5 of the *Gesta Romanorum*, a
+Latin collection of moral tales made about 1300 and printed many times
+before 1500, the tale known as the pirate's daughter. Its moral says that
+the father who would not redeem his son is the world, and that the daughter
+is the divinity of Christ. On the page the father is *the king of the
+world* throughout, and from 157v the daughter is *the daughter of the Lord
+Jesus Christ*.
+
+That match was made by eye, and an eye that wants a match finds one. So a
+machine was asked, with the bars written into the script before either
+number was computed: is tale 5 the FIRST of all 181 tales for these nine
+folios, and are these nine folios the BEST run of nine in the whole codex
+for tale 5? The tales are Swan's English as revised by Hooper (1905), each
+with its moral; the scoring is the one Test 11 uses, content stems weighted
+by rarity and compared by cosine.
+
+    Test 20, the signs as read on 6 December (K&T's glosses and this project's)
+      tale 5 among the 181 tales             rank 8      bar: first     FAIL
+      154v-158v among 417 runs of nine       rank 2      bar: first     FAIL
+      from K&T's glosses alone               rank 9, and rank 23 of 417
+      glosses shuffled, a hundred times      tale 5 first in 0; median rank 38
+
+    Test 20b, the English released on 6 December
+      tale 5 among the 181 tales             rank 2      bar: first     FAIL
+      154v-158v among 417 runs of nine       rank 4      bar: first     FAIL
+      tale 5's rank folio by folio           2  8  2  2  5  2  3  3  4
+
+Both fail. Test 20b was written after Test 20 had failed and its failure had
+been looked into: Test 20 pools every dictionary sense of every sign and
+cuts no compounds, so *father*, the commonest word of the tale and of the
+reading, was not in what it scored. Test 20b asks the same two questions of
+the English a person reads. It is a second try made with the first result in
+view, it says so in its own docstring, and it failed too: another tale about
+a king and his daughters (75) scores a little higher, and three other runs
+of folios score a little higher against tale 5. A near miss is a miss. What
+the machine does show: the tale is near the top of 181 on eight of the nine
+folios taken one at a time, and a shuffled dictionary never puts it first.
+The readings are pinned to the files tagged v1.21.0, so later corrections to
+these folios, made with the tale in view, cannot move either run.
+
+A bag of words cannot see the order of a story. Read by hand, step by step,
+against Swan's English of the tale:
+
+    the tale                                        the page                              stands?
+     1  a king's son is taken by pirates            154v:6-8, robbers                     yes
+     2  he writes to his father                     154v:9-10                             yes
+     3  the father will not redeem him              154v:10-155r:1, and 155v:2-3          yes
+     4  the youth wastes away in prison             155r:1-3, bondage, humble, sad        yes
+     5  the captor has a daughter, aged twenty      155r:4-5, the daughter; "many years"  the daughter, not the age
+     6  she visits him often                        155r:6-9 and 155v:4-5                 yes
+     7  he is too sad to listen                     155v:1-3                              yes
+     8  how can I free you, if your father won't?   155v:8-156r:3                         yes
+     9  she fears her own father's anger            --                                    not found
+    10  her condition: marry me                     156r:5-6, K&T's own "marry"           yes
+    11  he promises                                 156r:7-9                              unclear
+    12  she frees him and flees with him            156v:2-3, by night                    yes
+    13  they come to his father, who is glad        156v:8-157r:3; the page says "sad"    the arrival, not the gladness
+    14  the father asks who the lady is             157r:3-6                              loosely
+    15  the son: a king's daughter, my betrothed    157r:6-8, "the robber's daughter"     an answer, with a different word
+    16  the father forbids it: she fled her father  157r:9-157v:2, "this woman eloped"    partly
+    17  her father is rich; yours would be ruined   157v:6-158r:2, wealth, sell, buy      yes
+    18  the father yields and they marry            158r:3-158v:4                         yes
+    moral: the father is the world                  on every line that names him          yes
+    moral: the daughter is the divinity of Christ   157v:1-158v:4                         yes
+    moral: the heavenly Father is rich              157v:6                                yes
+
+Eleven of the tale's eighteen steps stand on the page plainly, five in part,
+two not, and they stand in the tale's order. The page also has things the
+tale has not: it credits the story to Elijah and Luke, it has the daughter
+*in one house many years*, it has riches carried at the escape (156v:4-6),
+and a seal (158r:2). This count was made by the reader who found the tale,
+after finding it. It is reported and is not a verdict.
+
+One reading came out of the comparison, and it is Király and Tokai's own.
+Their entry for *wife* cites three lines, 156r06, 156v01 and 158v02, and
+gives the phrase on them as *take wife, marry*. The word in front of *wife*
+on those lines had printed as an unread piece and *son*. It is their marker
+521 before *the baptized son*, and it was entered on 7 December as this
+project's 924th reading. The tale was what sent the reader back to their
+entry; the reading rests on the entry.
+
+What this is and is not. No file of this project named the tale before the
+search, and one search found no one else naming it for the codex; that is
+not proof that no one has. Most of the words that carry the plot (robber,
+daughter, bondage, redeem, write, wife) are Király and Tokai's, so the find
+speaks first for their dictionary and for reading it line by line; the part
+that is this project's is *the baptized son* and *the king of the world* as
+single words. And the model that helped make the readings has read the
+*Gesta Romanorum*.
+
 ## Every run regenerated — 2026-09-22
 
 Before publication every deterministic test was rerun from scratch and
@@ -918,6 +1020,31 @@ September, is withdrawn. Tests 7 and 9 and the first stage of Test 8 keep
 theirs on every seed. Test 6 was not a verdict and is not one now. The
 single-seed figures stay in each test's section as what they are, one deal.
 
+## Seven runs rerun again — 2026-12-07
+
+One reading was entered on 7 December (the baptized son with Király and
+Tokai's marker 521, in their expression for *marry*; see Test 20). The same
+seven runs moved, for the same reason as the day before: one more sign in
+the list, a different deal. Each was rerun with the same seeds and bars and
+its diff read.
+
+    test   figure                              6 December      7 December
+    2      A+B signs / agree / sigma       441 / 63.0% / 4.2  442 / 62.9% / 5.0
+    5      readings excluded as circular       615             616
+    6      A+B signs / sigma               674 / 12.3         675 / 12.0
+    7      recovery sigma, hundred shuffles    8.2             9.1
+    8      seed covers, of cited tokens        9.4%           12.0%
+    8      passage sigma (absolute)        55.2 (13.4%)     85.4 (13.0%)
+    8      recovery sigma (absolute)       13.9 (0.8%)       4.2 (0.5%)
+    9      A+B sigma / of K&T's rate       10.6 / 137%       8.6 / 136%
+    13     companion, A/B signs            82 of 674         83 of 675
+
+One line changed on its declared seed: the second stage of Test 8 fell from
+13.9 sigma to 4.2 and no longer clears its bar. That is what the seed spread
+above had already said of it, and its PASS had already been withdrawn. No
+other verdict changed. The seed spread itself was run on the readings of 6
+December and has not been rerun.
+
 ## Summary
 
     The transcription every other test reads, checked against an independent one:
@@ -926,13 +1053,13 @@ single-seed figures stay in each test's section as what they are, one deal.
     The readings:
     Test 1  | source presence, evidence-excluded folios | A+B 9.4 sigma; 95% of K&T's own rate, after correcting compact folio references; selection-conditioned | reported, not a verdict
     Test 5  | K&T's own sentence translations | A+B 13.9 sigma; 159% of K&T | PASS
-    Test 6  | word order, evidence-excluded folios | A+B 12.3 sigma on the declared seed, median 6.6 sigma over twenty seeds, after correcting compact folio references; selection-conditioned | reported, not a verdict
+    Test 6  | word order, evidence-excluded folios | A+B 12.0 sigma on the declared seed, median 6.6 sigma over twenty seeds, after correcting compact folio references; selection-conditioned | reported, not a verdict
     Test 2  | part of speech from context | the instrument fails on K&T's own words (68.3% against a needed 70%; 4.7 sigma against a needed 5); the readings were never scored | NO VERDICT
     Test 3  | the blindfold, run clean | 4 of 24 strict, 16.7%; the declared band for that result was 15-30%, and its declared consequence, tier C passage readings become tier D, was applied | IN BAND
-    Test 7  | K&T's words removed | reads 11.8% from this project's readings alone, by design: the readings extend the dictionary. Recovery of a hidden K&T word: 8.2 sigma against a declared 5, on a hundred-shuffle control, and 7.3 sigma or more on each of twenty other seeds; the ten-shuffle runs gave 4.4 before the variant fix and 8.4 after, and all three are kept | PASS
-    Test 8  | bootstrap from a random 30%, which passage | 55.2 sigma (13.4% absolute) on the declared seed; 7.6 sigma or more on each of twenty other seeds, median 16.9 sigma | PASS
-    Test 8  | the same, hidden signs recovered | 13.9 sigma (0.8% absolute) on the declared seed, but 5 sigma is reached on only 6 of twenty other seeds, median 3.7 sigma; the earlier PASS is withdrawn | SEED-DEPENDENT
-    Test 9  | hidden 70% validated by the 30% | A+B 10.6 sigma; 137% of K&T's own rate; 7.6 sigma or more on each of twenty other seeds | PASS
+    Test 7  | K&T's words removed | reads 11.8% from this project's readings alone, by design: the readings extend the dictionary. Recovery of a hidden K&T word: 9.1 sigma against a declared 5, on a hundred-shuffle control, and 7.3 sigma or more on each of twenty other seeds; the ten-shuffle runs gave 4.4 before the variant fix and 8.4 after, and all three are kept | PASS
+    Test 8  | bootstrap from a random 30%, which passage | 85.4 sigma (13.0% absolute) on the declared seed; 7.6 sigma or more on each of twenty other seeds, median 16.9 sigma | PASS
+    Test 8  | the same, hidden signs recovered | 4.2 sigma (0.5% absolute) on the declared seed, short of 5; it had been 13.9 the day before on a list one sign shorter; 5 sigma is reached on 6 of twenty other seeds, median 3.7 sigma; the earlier PASS is withdrawn | SEED-DEPENDENT
+    Test 9  | hidden 70% validated by the 30% | A+B 8.6 sigma; 136% of K&T's own rate; 7.6 sigma or more on each of twenty other seeds | PASS
 
     After the outside review by Gemini 2.5 Pro and Grok 4.7, same day:
     Test 11 | passage map from K&T's words alone | median rank 25 of 1,334; top-1 12.7%; p 8e-29 | PASS
@@ -947,6 +1074,9 @@ single-seed figures stay in each test's section as what they are, one deal.
     Test 17 | memory check on Test 15's reader | asked by folio number with no page shown, it names 0 of 20 cited chapters and declines 19; Test 15's nine were not recalled by label | NO MEMORY SHOWN
     Test 18 | two blind models, reader and judge | K&T's known words transfer to another chapter 46.5% against 33.3% chance, p 0.015, short of the declared 0.01; the reader lands on the project's word 12.7% of the time and on K&T's 14.1% | NO VERDICT
     Test 19 | readings Király and Tokai turned out to have read themselves | 51 signs scored against their entries, found after the readings were made: 15 share a stem, 29.4%, against 0.52 of 51 shuffled, 20.4 sigma; 11 agree once four reversed senses are taken out; tiers A and B 23.1%, C and D 36.0%; no bar, the pairs were seen first | reported, not a verdict
+    Test 20 | a source found from the reading: 154v–158v and tale 5 of the Gesta Romanorum, scored on the signs as read the day before the search | the tale comes 8th of 181 and the folios 2nd of 417 runs; the bar was first on both | FAIL
+    Test 20b | the same two questions asked of the released English | the tale comes 2nd of 181 and the folios 4th of 417; the bar was first on both | FAIL
+    Test 20, by hand | the tale's eighteen steps against the page | eleven stand plainly, five in part, two not, in the tale's order; its moral names the father the world and the daughter the divinity of Christ, as the page does; counted by the reader who found it | reported, not a verdict
 
     PASS and FAIL are verdicts on the readings against a bar declared before the run.
     NO VERDICT means the instrument failed its own check on Király and Tokai's words,
@@ -957,7 +1087,7 @@ single-seed figures stay in each test's section as what they are, one deal.
     SEED-DEPENDENT is a test that cleared its bar on the one random seed it was declared
     with and on fewer than 18 of twenty other seeds. It is not counted as a PASS.
 
-Where that leaves the 674 tier A/B readings. The passage map survives
+Where that leaves the 675 tier A/B readings. The passage map survives
 without them (Test 11), so the tests still have a target. Test 9 retains its
 PASS, while Tests 1 and 6 are selection-conditioned diagnostics rather than
 independent confirmation. Test 5 likewise measures agreement with K&T's
@@ -970,5 +1100,5 @@ covers.
 
 Also on record, from earlier the same day: K&T's own citations land on the
 folio they name 89.2% of the time and the exact line 97.5% of those, against
-1.9% by chance (`ktkeycheck.py`); and across all 923 readings there are zero
+1.9% by chance (`ktkeycheck.py`); and across all 924 readings there are zero
 conflicts with their dictionary (`ktagree.py`).

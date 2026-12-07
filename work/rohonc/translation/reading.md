@@ -576,7 +576,7 @@ At first the daughter could not speak, because the baptized son was sad: his fat
 
 She asked how she might redeem the baptized son from this bondage; the king of the world is called evil. The robber's believing daughter said that if the baptized son would take her as his wife, she would redeem him from this bondage. [What the son answered about the king of the world is unclear.] (156r)
 
-The believing daughter had the son for her husband. She fled by night with the baptized son and carried away what riches she could. The rest of the escape is broken, but they came to the son's father, the king of the world. (156v)
+The believing daughter married the baptized son. She fled by night with the baptized son and carried away what riches she could. The rest of the escape is broken, but they came to the son's father, the king of the world. (156v)
 
 The father, the king of the world, went away sad. Then the baptized son and the believing daughter came to him. The king of the world spoke to his son and asked about this virgin. The baptized son said, “This is the believing daughter of the robber who captured me.” (157r)
 

@@ -4606,23 +4606,23 @@ words. There are 981 of them now.
 
 ## 156r — how shall she ransom him
 
-> believe, to the baptized son this bondage, said this | daughter believing; how is this believing daughter to be ransomed? this bondage before the daughter's belief | the father the world's king, evil. And then this daughter, believing, this robber if the believing daughter wants to take the baptized son | this baptized son, the […] son, the wife | this daughter believing, this baptized son the believing daughter wants redeem this bondage; said this to the son's son, this from the world's king, this baptized son wants the baptized son
+> believe, to the baptized son this bondage, said this | daughter believing; how is this believing daughter to be ransomed? this bondage before the daughter's belief | the father the world's king, evil. And then this daughter, believing, this robber if the believing daughter wants to take the baptized son | this baptized son, the baptized son, to wife | this daughter believing, this baptized son the believing daughter wants redeem this bondage; said this to the son's son, this from the world's king, this baptized son wants the baptized son
 
   1  believe to-baptize-son this bondage say this | daughter
   2  believe how?-exist this-daughter-believe redeem-daughter-believe
   3  this bondage before of-daughter-believe | the_father
   4  world-king evil and_said this daughter-believe this robber
   5  if daughter-believe want-+to-baptize-son grab | this
-  6  to-baptize-son [?]-son wife | this-daughter
+  6  to-baptize-son to-of-baptize-son wife | this-daughter
   7  believe this-+to-baptize-son want-daughter-believe
   8  redeem this bondage say this to-son-son this
   9  from-world-~king this-+to-baptize-son want-+to-baptize-son
 
 ## 156v — the escape by night
 
-> this believing daughter has the […] son as husband and then this time; and then the believing daughter to the baptized son in the night | fled, the daughter believing, to the baptized son; and the rich | carried away the daughter believing, to the baptized son, who | the daughter believes to the baptized son the rich could carry; and then […] to the baptized son | to the woman son, the father, the world's king; and | to the baptized son, the daughter believing, saw; and went, this of the baptized son
+> this believing daughter has the baptized son to wife and then this time; and then the believing daughter to the baptized son in the night | fled, the daughter believing, to the baptized son; and the rich | carried away the daughter believing, to the baptized son, who | the daughter believes to the baptized son the rich could carry; and then […] to the baptized son | to the woman son, the father, the world's king; and | to the baptized son, the daughter believing, saw; and went, this of the baptized son
 
-  1  this-daughter-believe have [?]-son wife
+  1  this-daughter-believe have to-of-baptize-son wife
   2  then this time and then daughter-believe
   3  to-baptize-son inside night | escape-daughter
   4  believe-+to-baptize-son and ~rich | from-carry-daughter
@@ -4634,7 +4634,7 @@ words. There are 981 of them now.
 
 ## 157r — the virgin daughter
 
-> the father, the world's king; and sad left the father, the world's king; and then to the baptized son the believing daughter went, to the baptized son | to of the baptized son, the father, the world's king. And said this [one] from the world's king: oh, of the world's king, to the baptized son, wish, from the world's king love went to the baptized son | judged from the world's king | this to the baptized son, as this virgin, the daughter, believes, said this to the baptized son: this is the believing daughter, from the robber he who is to the baptized son, the robber taken prisoner said this [one] from the world's king: as this daughter believes, this woman
+> the father, the world's king; and sad left the father, the world's king; and then to the baptized son the believing daughter went, to the baptized son | to of the baptized son, the father, the world's king. And said this [one] from the world's king: oh, of the world's king, to the baptized son, wish, from the world's king love went to the baptized son | judged from the world's king | this to the baptized son, as this virgin, the daughter, believes, said this to the baptized son: this is the believing daughter, from the robber he who was to the baptized son the robber that captured said this [one] from the world's king: as this daughter believes, this woman
 
   1  the_father-world-~king and sad leave-father-+world-king and then
   2  to-baptize-son daughter-believe go-+to-baptize-son | to
@@ -4675,10 +4675,10 @@ words. There are 981 of them now.
 
 ## 158v — a wife, and the end of it
 
-> to the baptized son, took; and then this time | to the woman the son, righteous, a wife; and the […] son, righteous. until the Lord's daughter, Jesus, believing, Christ, and | the woman wanted the son of the daughter of the Lord Jesus Christ, believing, living [happily] was. God, all the world, for ever and ever, amen. The Lord God, be loved. Before the Word, written by holy Luke, in the fourth chapter | of the writing; the time | then the Lord Jesus was, in the thirtieth
+> to the baptized son, took; and then this time | to the woman the son, righteous, a wife; and the baptized son, righteous. until the Lord's daughter, Jesus, believing, Christ, and | the woman wanted the son of the daughter of the Lord Jesus Christ, believing, living [happily] was. God, all the world, for ever and ever, amen. The Lord God, be loved. Before the Word, written by holy Luke, in the fourth chapter | of the writing; the time | then the Lord Jesus was, in the thirtieth
 
   1  to-baptize-son grab then this time | to-of-+woman
-  2  son righteous wife and [?]-son righteous.
+  2  son righteous wife and to-of-baptize-son righteous.
   3  ~until Lord-daughter-Jesus-believe-Christ and | want-+woman
   4  son-daughter-Lord-Jesus-Christ-believe living [happily] exist.
   5  God all_the_world for_ever_and_ever = amen Lord_God be_loved

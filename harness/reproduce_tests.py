@@ -56,6 +56,8 @@ CASES = [
     ("Test 17", ["harness/ktmemory.py"], "work/rohonc/ktmemory.txt"),
     ("Test 18", ["harness/kttwomodel.py"], "work/rohonc/kttwomodel.txt"),
     ("Test 19", ["harness/ktsuperseded.py"], "work/rohonc/ktsuperseded.txt"),
+    ("Test 20", ["harness/ktgesta.py"], "work/rohonc/ktgesta.txt"),
+    ("Test 20b", ["harness/ktgesta2.py"], "work/rohonc/ktgesta2.txt"),
 ]
 
 INPUTS = {
@@ -64,6 +66,7 @@ INPUTS = {
     "data/rohonc/kt/pagelist.json": "466154fcc6e13ef8cbce4c67549dd9222576ede1a5cc708ca8262589938a8864",
     "data/ref/rohonc/bible_kjv_verses.txt": "0204adaed1f25700aa854218cae63c7172228c41088f335e99167a071eed83c0",
     "data/ref/rohonc/bible_dr_verses.txt": "65ffc9eff384c1c8ffe1cbd2bf58964b228f8057c516ac7594196068f6a65c4b",
+    "data/ref/rohonc/gesta/swan1905_djvu.txt": "9f04ff29a8f56e260953efd888c4d8ab61b62b0d362e9c65a952548c90a3d0b6",
 }
 PAGES_SHA256 = "6a1be6144883e6d74505c82b3926f6ffb64b393fc3b3189f904a0794d58d4064"
 PYTHON_VERSION = (3, 10, 12)
