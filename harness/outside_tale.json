@@ -1,5 +1,5 @@
 {
- "_about": "Words of the tale feature at the head of outside.html, built by ktoutside.py. Figures are not typed here: {braces} are filled from gesta_steps.json, the git tags and the judges' saved replies. The wording is DeepSeek V4 Pro's (2026-12-07), checked against the facts by hand.",
+ "_about": "Words of the tale feature at the head of outside.html, built by ktoutside.py. Figures are not typed here: {braces} are filled from gesta_steps.json, the git tags and the judges' saved replies. The wording is DeepSeek V4 Pro's (2026-12-07), checked against the facts by hand. The story-in-brief, history, both summaries and the comparison (2026-12-07) were written by DeepSeek V4 Pro from a fact sheet drawn from E. A. Baker's 1905 preface, Swan's tale 5 and Book One, and checked against that sheet.",
  "kicker": "Outside sources",
  "title": "A medieval story found in the Rohonc Codex",
  "dek": "Nine pages of the codex contain a story whose source was unknown. A reading of the pages appeared in September. In December the story was matched to a moral tale written around 1300. Two readers outside the project, given no information, identified the same match.",
@@ -24,8 +24,6 @@
    "Two readers outside the project are asked, without context, which tale the September text retells."
   ]
  ],
- "tale_h": "The tale",
- "tale_p": "The Gesta Romanorum is a Latin collection of short moral stories, compiled around 1300 and printed many times before the codex was made. Each story is followed by a moral that explains its meaning. In tale 5 a king's son is captured by pirates and writes to his father, who refuses to ransom him. The captor's daughter visits him in prison and frees him after he promises to marry her. They travel to his father, who objects and then consents.",
  "names_h": "Two names that were unclear",
  "names_p": "Before the tale was located, two names in the reading posed a challenge. The moral within the tale itself clarifies both.",
  "story_h": "Step-by-step comparison of the two stories",
@@ -46,5 +44,51 @@
  "old_h": "The story in older books",
  "old_p": "The story was copied and printed long before the codex was written. Here are two of those copies.",
  "cap_61v": "The story in a German manuscript made in Upper Swabia about 1452, folio 61v. The red heading reads “Von ainem Jüngling der ward gefangen”: of a youth who was captured. The daughter stands at the prison tower, and the youth looks out through the bars. The text beside the picture says he was captured by robbers on the sea. Badische Landesbibliothek Karlsruhe, Cod. Donaueschingen 145.",
- "cap_schott": "The start of the story in Latin, chapter 5, “De sectanda fidelitate”, in the edition printed by Martin Schott in Strasbourg in the late fifteenth century. A young man captured by pirates writes to his father for ransom, and the father will not redeem him."
+ "cap_schott": "The start of the story in Latin, chapter 5, “De sectanda fidelitate”, in the edition printed by Martin Schott in Strasbourg in the late fifteenth century. A young man captured by pirates writes to his father for ransom, and the father will not redeem him.",
+ "brief_h": "The story in brief",
+ "brief": "This is a medieval moral tale known as \"the pirate's daughter,\" tale 5 of the *Gesta Romanorum*. A captive young man is freed by his captor's daughter. Its moral reads the story as Christ freeing humankind.",
+ "origin_h": "History of the tale",
+ "origin": "The story is tale 5 of the Gesta Romanorum, a Latin collection of short stories. Each story is followed by a moral explaining it as a Christian lesson. According to E. A. Baker's preface to the 1905 edition, the scholar Hermann Oesterley thought it was first compiled in England towards the end of the thirteenth century. It then spread to the Continent, where copyists added and changed stories. Oesterley knew of 165 manuscripts, and they differ widely in which stories they contain. It was first printed between 1472 and 1475. It stayed popular into the sixteenth century. A German manuscript made about 1452 contains this tale, and an edition printed in Strasbourg in the late fifteenth century contains it in Latin.",
+ "theirs_h": "The tale as the Gesta Romanorum tells it",
+ "theirs": "A king's son is captured by pirates. His father refuses to pay the ransom. The captor's daughter, about twenty years old, visits him often. He asks her to free him. She frees him on the condition that he promise to marry her. While her father is away she frees him, secretly taking the ransom money, and they flee. His father welcomes him but forbids the marriage. She answers that her father lost nothing and that compassion moved her. The father gives way, and they marry. The moral reads the captive as humankind, the father as the world, and the daughter as the divinity of Christ.",
+ "ours_h": "The codex's version",
+ "ours": "This project's reading of the Rohonc Codex tells of a robber who captures a baptized son, a son of the king of the world. The son's father cannot redeem him. The robber keeps a daughter in a house for many years. She comes to believe, goes to the captive, and asks how she can redeem him. She says she will redeem him if he takes her as his wife. She marries him, and they flee by night, carrying away riches. They come to his father, who is sad. The son says she is the believing daughter of the robber. The father speaks of the woman who eloped. The book later calls her the believing daughter of Lord Jesus Christ. The son says he wants her, and they marry and live happily. Some pages are damaged and cannot be read.",
+ "compare_h": "Comparing the two versions",
+ "compare_intro": "The two versions share a core story but differ in several details.",
+ "same": [
+  "A captured son.",
+  "A father who will not or cannot ransom him.",
+  "The captor's daughter.",
+  "She asks how she can free him.",
+  "The condition is marriage.",
+  "A flight with the captor's riches.",
+  "A meeting with the son's father, who objects.",
+  "The marriage at the end.",
+  "The father is linked with the world.",
+  "The daughter is linked with Christ.",
+  "The heavenly Father is rich."
+ ],
+ "diff": [
+  [
+   "Robbers",
+   "Pirates"
+  ],
+  [
+   "The daughter comes to believe",
+   "She acts out of compassion"
+  ],
+  [
+   "They marry before they flee",
+   "He only promises before they flee"
+  ],
+  [
+   "The father is sad when they arrive",
+   "The father welcomes his son gladly"
+  ],
+  [
+   "The moral’s meanings are in the people’s names",
+   "The meanings are given in a moral after the story"
+  ]
+ ],
+ "compare_count": "Of the tale’s {n} steps, {plain} are plainly on the codex’s pages, {part} in part, and {not} not at all."
 }
