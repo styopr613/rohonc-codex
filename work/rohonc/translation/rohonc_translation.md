@@ -11134,10 +11134,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `from-world-~king this-+to-baptize-son want-+to-baptize-son`
 
 > The king of the world is called *the evil one* on line 4, which is the
-> book's word for the devil throughout. The daughter asks how she is to
-> redeem him, and the answer is a marriage: *take … to wife* on lines 5 and 6
-> is Király & Tokai's own expression for *marry*, and their entry for *wife*
-> cites this line.
+> book's word for the devil throughout. Line 2 asks how the believing
+> daughter is to be redeemed, or is to redeem: the signs do not say which.
+> *Take … to wife* on lines 5 and 6 is Király & Tokai's own expression for
+> *marry*, and their entry for *wife* cites this line.
 
 ## 156v — the escape by night
 

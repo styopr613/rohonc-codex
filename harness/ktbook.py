@@ -361,8 +361,10 @@ could read it. It dates itself: on one of its last leaves it counts one
 thousand five hundred and sixty years from the Ascension, which is 1593.
 
 In 2018 **Levente Zoltán Király** and **Gábor Tokai** published, in
-*Cryptologia*, the dictionary and grammar that opened it: 841 signs read. The
-script runs right to left, several hundred signs, mostly logographic, and the
+*Cryptologia*, how they cracked it, with sample passages read. Their
+dictionary, 841 signs read, is published on their website; their grammar has
+not yet appeared in print.
+The script runs right to left, several hundred signs, mostly logographic, and the
 language is not Hungarian but something the scribe built for the purpose. The
 book is a Christian devotional compilation: the apocryphal Life of Adam and
 Eve running straight into the legend of the Rood, the story of Joachim and
@@ -734,8 +736,8 @@ where the folios are shuffled against their passages. That is the result the
 whole book stands on.
 
 **The transcription itself, checked from outside.** The one thing no other test
-here could reach: every one of them reads the same transcription. The 2014 open
-transcription, made independently and in its own alphabet, agrees with it on
+here could reach: every one of them reads the same transcription. The 2014 open transcription, made in its own alphabet and taken to be
+independent of theirs, agrees with it on
 91.1% of the glyphs that can be compared, against a 12.9% control, and on 83.8%
 of the words. A quarter of the lines can be compared; the rest are where the
 two split lines or read damage differently, and they are counted rather than
@@ -891,10 +893,12 @@ the folios themselves can be read sign by sign."""},
         {"type": "appendix", "pos": 6, "title": "References for the endnotes",
          "text": note_references()},
         {"type": "appendix", "pos": 7, "title": "Acknowledgment",
-         "text": """The dictionary and the grammar of the Rohonc Codex are the
-work of **Levente Zoltán Király** and **Gábor Tokai**, published as "Cracking
-the code of the Rohonc Codex", *Cryptologia* 42:4 (2018), 285-315, with
-Király's later paper on the book's theological character (2023). The
+         "text": """The dictionary of the Rohonc Codex, with the grammar its entries carry, is the
+work of **Levente Zoltán Király** and **Gábor Tokai**. Their decipherment was
+published as "Cracking the code of the Rohonc Codex", *Cryptologia* 42:4
+(2018), 285-315, with Király's later paper on the book's theological character
+(2023); the dictionary itself is published on their website, and their grammar
+has not yet appeared in print. The
 observation that the manuscript's repeated sequences break at the line, on
 which the whole reading rests, is **Ottó Gyurk's**: "Megfejthető-e a
 Rohonci-kódex?", *Élet és Tudomány* 25 (1970), 1923-1928. **Benedek
@@ -902,8 +906,9 @@ Láng's** *The Rohonc Code: Tracing a Historical Riddle* (Penn State Press,
 2021) is the history of the problem.
 
 The transcription read throughout is Király and Tokai's own, published with
-their dictionary at rechnitzer-kodex.hu. The anonymous open transcription of
-2014 is used for one test only, as an independent check on theirs. The
+their dictionary at rechnitzer-kodex.hu. The anonymous open transcription of 2014 is used for one test only, as an
+outside check on theirs; that the two were made independently is inferred, not
+established. The
 manuscript is in the Library of the Hungarian Academy of Sciences. The plates
 in this book are redrawn from the manuscript's own drawings; they are not
 reproductions of it.
@@ -1127,15 +1132,12 @@ def build():
         "meta": {
             "notes_placement": "back", "notes_numbering": "book",
             "description": ("The Rohonc Codex rendered into English, all 441 written "
-                            "folios, on the dictionary and grammar Levente "
-                            "Zoltán Király and Gábor Tokai published in 2018. "
+                            "folios, " + "on the dictionary of Levente Zoltán Király and Gábor Tokai, whose decipherment was published in 2018. "
                             "Every word carries a mark saying how well it is "
                             "known: " + figures()["read"][1] + "% read, "
                             + figures()["rest"][1] + "% restored in brackets."),
             "rights": ("The manuscript is of the sixteenth century and is not "
-                       "in copyright. The dictionary and grammar on which this "
-                       "rendering depends are the work of Levente Zoltán "
-                       "Király and Gábor Tokai and are theirs; the meanings "
+                       "in copyright. " + "The dictionary on which this rendering depends, with the grammar its entries carry, is the work of Levente Zoltán Király and Gábor Tokai and is theirs; the meanings "
                        "of the signs are used here as facts, and the English "
                        "wording of the gloss is this edition's own. Their own "
                        "translation of the codex is unpublished and this is "

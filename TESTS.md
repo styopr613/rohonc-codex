@@ -15,7 +15,7 @@ Every earlier check was run by the process that made the readings. These
 were designed to break that. Test 16 comes first: it checks the transcription
 they are all read from.
 
-## Test 16 — a second, independent transcription
+## Test 16 — a second transcription, from 2014
 
 `harness/ktopen.py` · `work/rohonc/ktopen.txt`
 
@@ -28,7 +28,7 @@ about it.
 There is one outside witness. An anonymous author published an open
 transcription of the codex in 2014, glyph by glyph, in an alphabet of their
 own, with no word division, four years before Király and Tokai published.
-Different person, different alphabet, different page numbering, same book. No
+Apparently a different person; a different alphabet, a different page numbering, the same book. No
 dictionary and no reading are involved: if both are honestly recording the
 same physical marks, some bijection carries one alphabet onto the other, and
 it has to hold across the whole manuscript.
@@ -1019,7 +1019,7 @@ December and has not been rerun.
 ## Summary
 
     The transcription every other test reads, checked against an independent one:
-    Test 16 | a second, independent transcription | 91.1% of glyphs agree where both can be compared, against a 12.9% control, 458.5 sigma; 83.8% of the words identical | PASS
+    Test 16 | a second transcription, from 2014 | 91.1% of glyphs agree where both can be compared, against a 12.9% control, 458.5 sigma; 83.8% of the words identical | PASS
 
     The readings:
     Test 1  | source presence, evidence-excluded folios | A+B 9.4 sigma; 95% of K&T's own rate, after correcting compact folio references; selection-conditioned | reported, not a verdict

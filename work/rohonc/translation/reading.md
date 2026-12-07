@@ -572,9 +572,9 @@ The righteous and repentant person shares in the suffering of Lord Christ and is
 
 But the baptized son could not get out of bondage. He remained humble but sorrowful. The robber also kept a daughter inside a house for many years. At last the daughter came to believe, left the house, and went home, to this baptized son of the king of the world. She began to speak to him. (155r)
 
-At first the daughter could not speak, because the baptized son was sad: his father, the king of the world, could not redeem him. The believing daughter went away from him and came a second time. Then she began to talk to the baptized son. She spoke to him of the king of the world and asked how the believing daughter might redeem him. (155v)
+At first the daughter could not speak, because the baptized son was sad: his father, the king of the world, could not redeem him. The believing daughter went away from him and came a second time. Then she began to talk to the baptized son. She spoke to him of the king of the world and asked how it could be done; the line ends on redeeming the believing daughter, and the signs do not say who is to redeem whom. (155v)
 
-She asked how she might redeem the baptized son from this bondage; the king of the world is called evil. The robber's believing daughter said that if the baptized son would take her as his wife, she would redeem him from this bondage. [What the son answered about the king of the world is unclear.] (156r)
+She spoke of this bondage and asked how the believing daughter was to be redeemed, or was to redeem; the signs do not say which. The king of the world is called evil. The robber's believing daughter wanted to marry the baptized son, and the redeeming of this bondage is tied to it. [What the son answered about the king of the world is unclear.] (156r)
 
 The believing daughter married the baptized son. She fled by night with the baptized son and carried away what riches she could. The rest of the escape is broken, but they came to the son's father, the king of the world. (156v)
 

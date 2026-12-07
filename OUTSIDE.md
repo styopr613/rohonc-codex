@@ -6,7 +6,7 @@ The reading was tested almost entirely from within its own materials: the same v
 
 ## 2. A second transcription of the book
 
-In 2014 an anonymous author put out an open transcription of the codex. Király and Tokai issued theirs four years later. The two transcribers worked independently, used different alphabets, and numbered the pages differently.
+In 2014 an anonymous author put out an open transcription of the codex. Király and Tokai issued theirs four years later. The two used different alphabets and numbered the pages differently. That they worked independently is inferred from what the two documents are; it cannot be established, because the 2014 author is anonymous.
 
     glyphs that agree where both can be compared    91.1%
     the same comparison with rows paired at random  12.9%

@@ -42,8 +42,8 @@ word to the start of the next. Those are different things.
 
 A test pointed at only one book is not a test. So the line-break measurement
 was run on a second uncracked manuscript, the Rohonc Codex, which ought to come
-out the other way. It does, on two independent transcriptions made years apart
-by different methods.
+out the other way. It does, on two transcriptions made years apart by
+different methods.
 
 On the scholarly transcription, more than a third of the word sequences that
 straddle a line break also appear inside a line somewhere else in the book,
