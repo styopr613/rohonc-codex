@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "A",
+ "trial": 3,
+ "tale5_letter": "O",
+ "key": {
+  "A": 80,
+  "B": 159,
+  "C": 166,
+  "D": 42,
+  "E": 155,
+  "F": 40,
+  "G": 75,
+  "H": 85,
+  "I": 39,
+  "J": 169,
+  "K": 168,
+  "L": 88,
+  "M": 29,
+  "N": 8,
+  "O": 5,
+  "P": 9,
+  "Q": 24,
+  "R": 83,
+  "S": 141,
+  "T": 23
+ },
+ "prompt_sha256": "6042a4b30d971d045f544b2f76eb63767ab26348080cda9024a1a46cc9fee62a",
+ "reply": "O\nThe text retells Tale O, following the exact sequence of a son being taken captive, his family failing to ransom him, his captor's daughter securing his freedom in exchange for marriage, their escape, and their eventual union, while heavily garbling the narrative with the tale's Christian allegory.",
+ "usage": {
+  "prompt_tokens": 14772,
+  "completion_tokens": 2233,
+  "total_tokens": 17005,
+  "cost": 0.05634,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05634,
+   "upstream_inference_prompt_cost": 0.029544,
+   "upstream_inference_completions_cost": 0.026796
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2170,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

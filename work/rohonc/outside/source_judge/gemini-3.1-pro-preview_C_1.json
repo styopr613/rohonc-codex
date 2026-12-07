@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "C",
+ "trial": 1,
+ "tale5_letter": "T",
+ "key": {
+  "A": 85,
+  "B": 166,
+  "C": 29,
+  "D": 83,
+  "E": 168,
+  "F": 42,
+  "G": 141,
+  "H": 75,
+  "I": 8,
+  "J": 80,
+  "K": 23,
+  "L": 39,
+  "M": 169,
+  "N": 155,
+  "O": 9,
+  "P": 40,
+  "Q": 159,
+  "R": 24,
+  "S": 88,
+  "T": 5
+ },
+ "prompt_sha256": "4325af149df846c80d6b8a3c7c4a8bcc89062850cb786070afe8dbc47132b14c",
+ "reply": "NONE\nThe text describes a completely different narrative about a captive son sold to the king of the world and a captive daughter who escapes a robber, which does not match the events, characters, or plot of any of the provided tales.",
+ "usage": {
+  "prompt_tokens": 14765,
+  "completion_tokens": 3277,
+  "total_tokens": 18042,
+  "cost": 0.068854,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.068854,
+   "upstream_inference_prompt_cost": 0.02953,
+   "upstream_inference_completions_cost": 0.039324
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3230,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "A",
+ "trial": 3,
+ "tale5_letter": "O",
+ "key": {
+  "A": 80,
+  "B": 159,
+  "C": 166,
+  "D": 42,
+  "E": 155,
+  "F": 40,
+  "G": 75,
+  "H": 85,
+  "I": 39,
+  "J": 169,
+  "K": 168,
+  "L": 88,
+  "M": 29,
+  "N": 8,
+  "O": 5,
+  "P": 9,
+  "Q": 24,
+  "R": 83,
+  "S": 141,
+  "T": 23
+ },
+ "prompt_sha256": "6042a4b30d971d045f544b2f76eb63767ab26348080cda9024a1a46cc9fee62a",
+ "reply": "O\nThe damaged passage still follows the same captivity, failed family ransom, marriage-for-freedom bargain, night flight, and final union found in Tale O.",
+ "usage": {
+  "prompt_tokens": 15742,
+  "completion_tokens": 2487,
+  "total_tokens": 18229,
+  "cost": 0.044678,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.044678,
+   "upstream_inference_prompt_cost": 0.029756,
+   "upstream_inference_completions_cost": 0.014922
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2454,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

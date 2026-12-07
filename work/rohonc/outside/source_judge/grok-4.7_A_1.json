@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "A",
+ "trial": 1,
+ "tale5_letter": "T",
+ "key": {
+  "A": 40,
+  "B": 85,
+  "C": 169,
+  "D": 8,
+  "E": 80,
+  "F": 168,
+  "G": 159,
+  "H": 75,
+  "I": 9,
+  "J": 29,
+  "K": 141,
+  "L": 24,
+  "M": 42,
+  "N": 23,
+  "O": 83,
+  "P": 88,
+  "Q": 166,
+  "R": 39,
+  "S": 155,
+  "T": 5
+ },
+ "prompt_sha256": "7dae0f8a04c386487cdeac2f7a5c01aa16d05ef1e05b569c68f59628e519b6e6",
+ "reply": "T\nThe garbled passage still follows the captive son, the captor’s daughter, the refused ransom, marriage as the price of freedom, the night flight, and the final wedding, which is the plot of Tale T.",
+ "usage": {
+  "prompt_tokens": 15742,
+  "completion_tokens": 2577,
+  "total_tokens": 18319,
+  "cost": 0.045218,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.045218,
+   "upstream_inference_prompt_cost": 0.029756,
+   "upstream_inference_completions_cost": 0.015462
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2531,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

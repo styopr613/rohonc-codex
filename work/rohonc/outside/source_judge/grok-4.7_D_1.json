@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "D",
+ "trial": 1,
+ "tale5_letter": "A",
+ "key": {
+  "A": 5,
+  "B": 141,
+  "C": 85,
+  "D": 9,
+  "E": 29,
+  "F": 83,
+  "G": 8,
+  "H": 24,
+  "I": 39,
+  "J": 42,
+  "K": 168,
+  "L": 80,
+  "M": 75,
+  "N": 40,
+  "O": 23,
+  "P": 166,
+  "Q": 88,
+  "R": 159,
+  "S": 155,
+  "T": 169
+ },
+ "prompt_sha256": "9227ae87148ec83dcc33ca85e50e0a87e7229c2658455adf581e2a99bfcb6fdd",
+ "reply": "NONE\nThe text compiles disjointed Christian teachings and biblical events about brotherly love, Elijah, and Jesus’ ministry, death, and redemption, matching none of the tales’ plots, characters, or order.",
+ "usage": {
+  "prompt_tokens": 16014,
+  "completion_tokens": 1507,
+  "total_tokens": 17521,
+  "cost": 0.04107,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.04107,
+   "upstream_inference_prompt_cost": 0.032028,
+   "upstream_inference_completions_cost": 0.009042
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1465,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

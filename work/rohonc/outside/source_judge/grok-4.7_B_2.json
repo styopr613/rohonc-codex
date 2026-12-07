@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "B",
+ "trial": 2,
+ "tale5_letter": "C",
+ "key": {
+  "A": 166,
+  "B": 80,
+  "C": 5,
+  "D": 42,
+  "E": 9,
+  "F": 8,
+  "G": 24,
+  "H": 85,
+  "I": 40,
+  "J": 83,
+  "K": 155,
+  "L": 23,
+  "M": 169,
+  "N": 75,
+  "O": 29,
+  "P": 39,
+  "Q": 159,
+  "R": 88,
+  "S": 141,
+  "T": 168
+ },
+ "prompt_sha256": "c5a2340cbae51b004a22073259dde3709e8969df21b35bba2e152eabb652ca9f",
+ "reply": "C\nThe garbled text follows the same sequence as the pirate-captive tale: a king’s son is held by robbers, his father will not ransom him, the captor’s daughter frees him on a promise of marriage, they flee, the father objects, she answers him, and they marry, with the same Christ-and-the-world moral.",
+ "usage": {
+  "prompt_tokens": 16558,
+  "completion_tokens": 1815,
+  "total_tokens": 18373,
+  "cost": 0.042278,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042278,
+   "upstream_inference_prompt_cost": 0.031388,
+   "upstream_inference_completions_cost": 0.01089
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1740,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

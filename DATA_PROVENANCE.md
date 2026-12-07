@@ -346,11 +346,11 @@ names, rather than the four canonical gospels alone. 1,746,498 words.
 - **The *Gesta Romanorum* in Charles Swan's English, revised by Wynnard
   Hooper (1905)** — archive.org item `gestaromanorumen00swan`, the OCR text
   `gestaromanorumen00swan_djvu.txt`, public domain. Fetched 2026-12-07, one
-  request, and kept as `data/ref/rohonc/gesta/swan1905_djvu.txt` (sha256
-  9f04ff29a8f56e26…, pinned in `harness/ktgesta.py`). All 181 tales with
-  their morals: the candidate set for Tests 20 and 20b. Six tale headings are
-  garbled by the OCR; the split is by position and checked against tale 5.
-  Tale 5 was first read on Wikisource (`Gesta Romanorum (1905)/Of Fidelity`).
+  request, kept as `data/ref/rohonc/gesta/swan1905_djvu.txt`. Twenty of its
+  181 tales, with their morals, are what the judges of Test 20 were shown;
+  those twenty are saved with the test in
+  `work/rohonc/outside/source_judge/inputs.json`, so the test replays
+  without the download.
 - **York, Towneley, Chester and N-Town (Ludus Coventriae) play cycles** —
   archive.org scans of 19th- and early-20th-century editions, public domain.
 - **Caxton's *Golden Legend*** — archive.org, public domain.

@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "B",
+ "trial": 2,
+ "tale5_letter": "C",
+ "key": {
+  "A": 166,
+  "B": 80,
+  "C": 5,
+  "D": 42,
+  "E": 9,
+  "F": 8,
+  "G": 24,
+  "H": 85,
+  "I": 40,
+  "J": 83,
+  "K": 155,
+  "L": 23,
+  "M": 169,
+  "N": 75,
+  "O": 29,
+  "P": 39,
+  "Q": 159,
+  "R": 88,
+  "S": 141,
+  "T": 168
+ },
+ "prompt_sha256": "c5a2340cbae51b004a22073259dde3709e8969df21b35bba2e152eabb652ca9f",
+ "reply": "C\nThe text recounts the story of a young man captured by robbers whose father refuses to pay his ransom, leading him to promise marriage to his captor's daughter in exchange for her help escaping with her father's riches, which perfectly matches the plot and allegorical meaning of Tale C.",
+ "usage": {
+  "prompt_tokens": 15578,
+  "completion_tokens": 2542,
+  "total_tokens": 18120,
+  "cost": 0.06166,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.06166,
+   "upstream_inference_prompt_cost": 0.031156,
+   "upstream_inference_completions_cost": 0.030504
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2482,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "C",
+ "trial": 3,
+ "tale5_letter": "N",
+ "key": {
+  "A": 159,
+  "B": 155,
+  "C": 168,
+  "D": 42,
+  "E": 23,
+  "F": 9,
+  "G": 8,
+  "H": 141,
+  "I": 40,
+  "J": 24,
+  "K": 85,
+  "L": 80,
+  "M": 83,
+  "N": 5,
+  "O": 75,
+  "P": 169,
+  "Q": 166,
+  "R": 39,
+  "S": 88,
+  "T": 29
+ },
+ "prompt_sha256": "2258c5ba4f3b7c6233f682c69592578488e3cf824599b787daaaf9ceeb1cef7d",
+ "reply": "NONE\nThe passage shares captivity, ransom, and marriage motifs with the pirate’s-daughter story, but it reverses who is held and who sets the marriage condition, and its escape, conversion, and imprisonment sequence matches none of the tales.",
+ "usage": {
+  "prompt_tokens": 15741,
+  "completion_tokens": 10889,
+  "total_tokens": 26630,
+  "cost": 0.09432,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.09432,
+   "upstream_inference_prompt_cost": 0.028986,
+   "upstream_inference_completions_cost": 0.065334
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10841,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "B",
+ "trial": 0,
+ "tale5_letter": "L",
+ "key": {
+  "A": 9,
+  "B": 80,
+  "C": 168,
+  "D": 141,
+  "E": 88,
+  "F": 23,
+  "G": 29,
+  "H": 42,
+  "I": 169,
+  "J": 75,
+  "K": 83,
+  "L": 5,
+  "M": 159,
+  "N": 85,
+  "O": 24,
+  "P": 166,
+  "Q": 8,
+  "R": 39,
+  "S": 155,
+  "T": 40
+ },
+ "prompt_sha256": "1dab87f4ff99b43999baf8b9ca1a73577e94c76abc0487a7a59d9e7c72ce5766",
+ "reply": "L\nThe garbled text follows the same sequence as Tale L: a youth captured by robbers cannot be ransomed by his father, is freed by the captor’s daughter who marries him after they escape with riches, and she then answers the father’s objections about deception and motive so that they live happily.",
+ "usage": {
+  "prompt_tokens": 16558,
+  "completion_tokens": 3043,
+  "total_tokens": 19601,
+  "cost": 0.049646,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.049646,
+   "upstream_inference_prompt_cost": 0.031388,
+   "upstream_inference_completions_cost": 0.018258
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2980,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

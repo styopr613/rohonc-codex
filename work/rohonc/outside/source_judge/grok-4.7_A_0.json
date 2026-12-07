@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "A",
+ "trial": 0,
+ "tale5_letter": "A",
+ "key": {
+  "A": 5,
+  "B": 9,
+  "C": 29,
+  "D": 168,
+  "E": 24,
+  "F": 83,
+  "G": 159,
+  "H": 39,
+  "I": 75,
+  "J": 169,
+  "K": 40,
+  "L": 80,
+  "M": 42,
+  "N": 85,
+  "O": 23,
+  "P": 88,
+  "Q": 141,
+  "R": 155,
+  "S": 8,
+  "T": 166
+ },
+ "prompt_sha256": "ab31deb69cfc93c441039c3b9d1e33f37384fd5d23912577790b3c5129d18811",
+ "reply": "A\nThe damaged text is a garbled retelling of the captive son, the captor’s daughter, the marriage-for-ransom bargain, the night flight, the father’s objection, and the Christ-and-devil allegory.",
+ "usage": {
+  "prompt_tokens": 15742,
+  "completion_tokens": 2103,
+  "total_tokens": 17845,
+  "cost": 0.042374,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.042374,
+   "upstream_inference_prompt_cost": 0.029756,
+   "upstream_inference_completions_cost": 0.012618
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2054,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

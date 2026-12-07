@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "D",
+ "trial": 3,
+ "tale5_letter": "D",
+ "key": {
+  "A": 39,
+  "B": 83,
+  "C": 8,
+  "D": 5,
+  "E": 24,
+  "F": 42,
+  "G": 9,
+  "H": 23,
+  "I": 155,
+  "J": 166,
+  "K": 88,
+  "L": 159,
+  "M": 85,
+  "N": 29,
+  "O": 40,
+  "P": 168,
+  "Q": 169,
+  "R": 141,
+  "S": 75,
+  "T": 80
+ },
+ "prompt_sha256": "c62df5cf1acab19d1106cf88003d131b6e4c40dfc683bd0d1b6790fda76c167f",
+ "reply": "NONE\nThe text is a theological summary of biblical events and Christian doctrine—such as the miracles of Elijah, the life and crucifixion of Jesus, and the harrowing of hell—which does not match the plot or characters of any of the provided tales.",
+ "usage": {
+  "prompt_tokens": 15039,
+  "completion_tokens": 1701,
+  "total_tokens": 16740,
+  "cost": 0.05049,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.05049,
+   "upstream_inference_prompt_cost": 0.030078,
+   "upstream_inference_completions_cost": 0.020412
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1651,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

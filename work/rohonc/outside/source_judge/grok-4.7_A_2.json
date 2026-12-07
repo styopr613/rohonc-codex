@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "A",
+ "trial": 2,
+ "tale5_letter": "K",
+ "key": {
+  "A": 23,
+  "B": 159,
+  "C": 40,
+  "D": 85,
+  "E": 141,
+  "F": 29,
+  "G": 24,
+  "H": 83,
+  "I": 9,
+  "J": 166,
+  "K": 5,
+  "L": 42,
+  "M": 39,
+  "N": 155,
+  "O": 8,
+  "P": 75,
+  "Q": 168,
+  "R": 80,
+  "S": 169,
+  "T": 88
+ },
+ "prompt_sha256": "5611fb2e58fff71384d60ff2b83375b5dd7959473a12df030bd771b0f974f523",
+ "reply": "K\nThe garbled text mixes a literal plot of captivity, refused ransom, marriage as the price of release, nocturnal flight, and a final happy union with its allegory of the devil, the world, and Christ, which is the story and moral of Tale K.",
+ "usage": {
+  "prompt_tokens": 15742,
+  "completion_tokens": 6600,
+  "total_tokens": 22342,
+  "cost": 0.069356,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.069356,
+   "upstream_inference_prompt_cost": 0.029756,
+   "upstream_inference_completions_cost": 0.0396
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 6545,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

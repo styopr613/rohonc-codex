@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "C",
+ "trial": 3,
+ "tale5_letter": "N",
+ "key": {
+  "A": 159,
+  "B": 155,
+  "C": 168,
+  "D": 42,
+  "E": 23,
+  "F": 9,
+  "G": 8,
+  "H": 141,
+  "I": 40,
+  "J": 24,
+  "K": 85,
+  "L": 80,
+  "M": 83,
+  "N": 5,
+  "O": 75,
+  "P": 169,
+  "Q": 166,
+  "R": 39,
+  "S": 88,
+  "T": 29
+ },
+ "prompt_sha256": "2258c5ba4f3b7c6233f682c69592578488e3cf824599b787daaaf9ceeb1cef7d",
+ "reply": "N\nThe text is a garbled retelling of Tale N, as both feature a son taken captive by robbers or pirates, a refused ransom, and his eventual escape and marriage to a daughter who represents the Divinity of Christ.",
+ "usage": {
+  "prompt_tokens": 14765,
+  "completion_tokens": 1691,
+  "total_tokens": 16456,
+  "cost": 0.049822,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.049822,
+   "upstream_inference_prompt_cost": 0.02953,
+   "upstream_inference_completions_cost": 0.020292
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1646,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

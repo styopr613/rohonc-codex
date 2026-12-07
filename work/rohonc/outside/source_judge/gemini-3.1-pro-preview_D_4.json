@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "D",
+ "trial": 4,
+ "tale5_letter": "I",
+ "key": {
+  "A": 169,
+  "B": 9,
+  "C": 39,
+  "D": 75,
+  "E": 85,
+  "F": 29,
+  "G": 88,
+  "H": 42,
+  "I": 5,
+  "J": 168,
+  "K": 141,
+  "L": 24,
+  "M": 83,
+  "N": 23,
+  "O": 40,
+  "P": 166,
+  "Q": 155,
+  "R": 8,
+  "S": 159,
+  "T": 80
+ },
+ "prompt_sha256": "075fb881d849a15bbb5cb7561a6e9c04bce153db95044b5f9e8ae12bf270ef1d",
+ "reply": "NONE\nThe text is a theological summary of biblical events concerning Elijah, Jesus, and Christian doctrine, which does not match the plot, characters, or events of any of the provided tales.",
+ "usage": {
+  "prompt_tokens": 15039,
+  "completion_tokens": 1719,
+  "total_tokens": 16758,
+  "cost": 0.050706,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.050706,
+   "upstream_inference_prompt_cost": 0.030078,
+   "upstream_inference_completions_cost": 0.020628
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1681,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

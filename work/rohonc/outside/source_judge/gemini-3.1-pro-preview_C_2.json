@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "C",
+ "trial": 2,
+ "tale5_letter": "L",
+ "key": {
+  "A": 29,
+  "B": 75,
+  "C": 166,
+  "D": 83,
+  "E": 23,
+  "F": 88,
+  "G": 40,
+  "H": 159,
+  "I": 24,
+  "J": 169,
+  "K": 9,
+  "L": 5,
+  "M": 42,
+  "N": 8,
+  "O": 155,
+  "P": 85,
+  "Q": 168,
+  "R": 80,
+  "S": 39,
+  "T": 141
+ },
+ "prompt_sha256": "54d2da44274484a35e7e55dbf775207c15912946c3c0e221a82d51ce750d1bb1",
+ "reply": "NONE\nThe text describes a completely different narrative involving a captive son sold to the king of the world, a believing daughter, and references to Jesus, Elijah, and Saint Luke, which does not match the plot, characters, or events of any of the provided tales.",
+ "usage": {
+  "prompt_tokens": 14765,
+  "completion_tokens": 2798,
+  "total_tokens": 17563,
+  "cost": 0.063106,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.063106,
+   "upstream_inference_prompt_cost": 0.02953,
+   "upstream_inference_completions_cost": 0.033576
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2744,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

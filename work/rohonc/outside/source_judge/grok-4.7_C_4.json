@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "C",
+ "trial": 4,
+ "tale5_letter": "O",
+ "key": {
+  "A": 39,
+  "B": 85,
+  "C": 8,
+  "D": 169,
+  "E": 9,
+  "F": 159,
+  "G": 168,
+  "H": 141,
+  "I": 83,
+  "J": 29,
+  "K": 166,
+  "L": 23,
+  "M": 40,
+  "N": 88,
+  "O": 5,
+  "P": 80,
+  "Q": 75,
+  "R": 42,
+  "S": 24,
+  "T": 155
+ },
+ "prompt_sha256": "87f55a223e739dfb6806f52c275065fbfa9c23d1825393b360761eea028d6358",
+ "reply": "O\nThe text, though badly garbled and incomplete, follows the same capture by a robber, refused ransom, release bargained for marriage, nighttime flight, and final wedding (plus the Christian reading of that plot) that structure Tale O.",
+ "usage": {
+  "prompt_tokens": 15741,
+  "completion_tokens": 12220,
+  "total_tokens": 27961,
+  "cost": 0.102306,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1664,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.102306,
+   "upstream_inference_prompt_cost": 0.028986,
+   "upstream_inference_completions_cost": 0.07332
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12171,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

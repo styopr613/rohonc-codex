@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "B",
+ "trial": 3,
+ "tale5_letter": "S",
+ "key": {
+  "A": 85,
+  "B": 159,
+  "C": 23,
+  "D": 40,
+  "E": 88,
+  "F": 29,
+  "G": 169,
+  "H": 155,
+  "I": 168,
+  "J": 166,
+  "K": 75,
+  "L": 39,
+  "M": 141,
+  "N": 83,
+  "O": 8,
+  "P": 42,
+  "Q": 24,
+  "R": 9,
+  "S": 5,
+  "T": 80
+ },
+ "prompt_sha256": "f63f179abcd6e5110aa425742cef3e1b6483c3b26408e68280efd326cada0eb2",
+ "reply": "S\nThe text retells Tale S, as both feature a young man captured by robbers whose father refuses to pay his ransom, leading the captor's daughter to help him escape on the condition of marriage, which she later successfully defends against his father's objections.",
+ "usage": {
+  "prompt_tokens": 15578,
+  "completion_tokens": 2216,
+  "total_tokens": 17794,
+  "cost": 0.057748,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.057748,
+   "upstream_inference_prompt_cost": 0.031156,
+   "upstream_inference_completions_cost": 0.026592
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2161,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

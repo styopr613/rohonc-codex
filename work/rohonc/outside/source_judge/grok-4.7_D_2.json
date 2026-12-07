@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "D",
+ "trial": 2,
+ "tale5_letter": "D",
+ "key": {
+  "A": 166,
+  "B": 8,
+  "C": 39,
+  "D": 5,
+  "E": 83,
+  "F": 155,
+  "G": 9,
+  "H": 169,
+  "I": 29,
+  "J": 159,
+  "K": 42,
+  "L": 80,
+  "M": 40,
+  "N": 168,
+  "O": 23,
+  "P": 24,
+  "Q": 85,
+  "R": 141,
+  "S": 75,
+  "T": 88
+ },
+ "prompt_sha256": "46e32c5837c6fa2a0896ab30d1062f989e5de7220d6f84da72e2c21a76a92ce3",
+ "reply": "NONE\nThe text strings together biblical and apocryphal remarks on brotherly love, Elijah, Jesus’ ministry, crucifixion, and the harrowing of hell, none of which reproduce the characters, actions, or order of any tale.",
+ "usage": {
+  "prompt_tokens": 16014,
+  "completion_tokens": 2151,
+  "total_tokens": 18165,
+  "cost": 0.043206,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1152,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.043206,
+   "upstream_inference_prompt_cost": 0.0303,
+   "upstream_inference_completions_cost": 0.012906
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2102,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

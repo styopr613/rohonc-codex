@@ -1,0 +1,17 @@
+TEST 20: A BLIND READER, TWENTY TALES, FOLIOS 154v-158v
+  tales shown: 5, 8, 9, 23, 24, 29, 39, 40, 42, 75, 80, 83, 85, 88, 141, 155, 159, 166, 168, 169  (tale 5 is the candidate)
+  judges: grok-4.7, gemini-3.1-pro-preview; 5 trials an arm; chance 1 in 20
+
+  grok-4.7
+    A  first edition, 22 Sept (BAR)    tale 5 in 5 of 5   answers: 5 5 5 5 5
+    B  close English, 6 Dec            tale 5 in 5 of 5   answers: 5 5 5 5 5
+    C  arm A, sentences shuffled       tale 5 in 2 of 5   answers: none none 5 none 5
+    D  control: other folios (BAR)     tale 5 in 0 of 5   answers: none none none none none
+
+  gemini-3.1-pro-preview
+    A  first edition, 22 Sept (BAR)    tale 5 in 5 of 5   answers: 5 5 5 5 5
+    B  close English, 6 Dec            tale 5 in 5 of 5   answers: 5 5 5 5 5
+    C  arm A, sentences shuffled       tale 5 in 1 of 5   answers: none none none 5 none
+    D  control: other folios (BAR)     tale 5 in 0 of 5   answers: none none none none none
+
+  BAR: both judges name tale 5 in >= 4 of 5 on arm A and <= 1 of 5 on arm D  ->  PASS

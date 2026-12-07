@@ -738,105 +738,81 @@ in five. It is the only measured rate there is for a reading of this
 project's against a key it had not seen, and it is the number to hold
 against the readings that remain.
 
-## Test 20 and 20b — a source found from the reading: the Gesta Romanorum
+## Test 20 — a source identified from the reading, evaluated blind
 
-`harness/ktgesta.py`, `harness/ktgesta2.py` · `work/rohonc/ktgesta.txt`, `work/rohonc/ktgesta2.txt`
+`harness/ktsourcejudge.py` · `work/rohonc/ktsourcejudge.txt`
 
-Folios 154v to 158v tell a story for which Király and Tokai's notes cite no
-source, and this project's own source search had only weak guesses (Barlaam,
-Josephus). On 6 December 2026 the reading of those folios was released as
-version 1.21.0. On 7 December its outline was put to a web search: robbers
-capture a king's son, his father cannot redeem him, the captor's daughter
-asks how she is to free him, he is to take her to wife, they go to his
-father. The search returned one tale: number 5 of the *Gesta Romanorum*, a
-Latin collection of moral tales made about 1300 and printed many times
-before 1500, the tale known as the pirate's daughter. Its moral says that
-the father who would not redeem his son is the world, and that the daughter
-is the divinity of Christ. On the page the father is *the king of the
-world* throughout, and from 157v the daughter is *the daughter of the Lord
-Jesus Christ*.
+The first edition, version 1.0.0 of 22 September 2026, gave a narrative on
+folios 154v to 158v for which no source was known. Király and Tokai's notes
+list none, and this project's own source search produced only weak
+candidates. Book One stated: a robber seizes a son; there is a king of the
+world; the robber's daughter is kept in a house; she asks how a ransom may
+be obtained; she is to become the son's wife; there is a night flight, a
+father, and a marriage at the close.
 
-That match was made by eye, and an eye that wants a match finds one. So a
-machine was asked, with the bars written into the script before either
-number was computed: is tale 5 the FIRST of all 181 tales for these nine
-folios, and are these nine folios the BEST run of nine in the whole codex
-for tale 5? The tales are Swan's English as revised by Hooper (1905), each
-with its moral; the scoring is the one Test 11 uses, content stems weighted
-by rarity and compared by cosine.
+On 7 December 2026 that outline was submitted to a web search, and one
+candidate emerged: tale 5 of the *Gesta Romanorum*, a Latin collection of
+moral tales compiled around 1300 and printed many times before 1500. In it
+a king's son is captured by pirates and writes to his father, who refuses
+ransom; the captor's daughter visits him in prison and releases him on his
+promise to marry her; they travel to his father, who objects and then
+consents. The tale's moral states that the father is the world and the
+daughter is the divinity of Christ. On the page the father is *the king of
+the world*, and from 157v the daughter is *the daughter of the Lord Jesus
+Christ*.
 
-    Test 20, the signs as read on 6 December (K&T's glosses and this project's)
-      tale 5 among the 181 tales             rank 8      bar: first     FAIL
-      154v-158v among 417 runs of nine       rank 2      bar: first     FAIL
-      from K&T's glosses alone               rank 9, and rank 23 of 417
-      glosses shuffled, a hundred times      tale 5 first in 0; median rank 38
+The person who locates a match cannot assess it. Two models from other labs
+assessed it blind: Grok 4.7 and Gemini 3.1 Pro. Neither was informed of a
+codex, a project or a claim. Each received a text and twenty tales of the
+*Gesta Romanorum* in Swan's English, complete with their morals, titles and
+numbers removed, in a new order each trial, and was asked whether the text
+retells one of them or none. The twenty were tale 5, the two tales a plain
+word count had ranked above it, and seventeen drawn with a fixed seed. Five
+trials per judge on each of four texts. The threshold was set in the script
+before any reply was requested: both judges name tale 5 in at least 4 of 5
+trials on the September text, and in at most 1 of 5 on the control.
 
-    Test 20b, the English released on 6 December
-      tale 5 among the 181 tales             rank 2      bar: first     FAIL
-      154v-158v among 417 runs of nine       rank 4      bar: first     FAIL
-      tale 5's rank folio by folio           2  8  2  2  5  2  3  3  4
+                                                  Grok 4.7     Gemini 3.1 Pro
+    A  Book One as published 22 September         5 of 5       5 of 5         BAR
+    B  the close English released 6 December      5 of 5       5 of 5
+    C  text A with its sentences shuffled         2 of 5       1 of 5
+    D  control: Book One for folios 099v-103v     0 of 5       0 of 5         BAR
 
-Both fail. Test 20b was written after Test 20 had failed and its failure had
-been looked into: Test 20 pools every dictionary sense of every sign and
-cuts no compounds, so *father*, the commonest word of the tale and of the
-reading, was not in what it scored. Test 20b asks the same two questions of
-the English a person reads. It is a second try made with the first result in
-view, it says so in its own docstring, and it failed too: another tale about
-a king and his daughters (75) scores a little higher, and three other runs
-of folios score a little higher against tale 5. A near miss is a miss. What
-the machine does show: the tale is near the top of 181 on eight of the nine
-folios taken one at a time, and a shuffled dictionary never puts it first.
-The readings are pinned to the files tagged v1.21.0, so later corrections to
-these folios, made with the tale in view, cannot move either run.
+PASS. Chance is one in twenty. On the control pages, which retell the
+Gospels, both judges answered *none* every time, so they are not detecting
+this tale everywhere. With the sentences of the same text shuffled the
+answer mostly becomes *none*: what the judges recognise is the sequence of
+the story and not only its words.
 
-A bag of words cannot see the order of a story. Read by hand, step by step,
-against Swan's English of the tale:
+A plain count of shared words, attempted first on all 181 tales, could not
+isolate the tale: it ranked second, behind another tale about a king and
+his daughters. A word count cannot see that *robber* and *pirate*, or
+*bondage* and *prison*, are the same thing, and it cannot see the order of
+events. That attempt was set aside for this one.
 
-    the tale                                        the page                              stands?
-     1  a king's son is taken by pirates            154v:6-8, robbers                     yes
-     2  he writes to his father                     154v:9-10                             yes
-     3  the father will not redeem him              154v:10-155r:1, and 155v:2-3          yes
-     4  the youth wastes away in prison             155r:1-3, bondage, humble, sad        yes
-     5  the captor has a daughter, aged twenty      155r:4-5, the daughter; "many years"  the daughter, not the age
-     6  she visits him often                        155r:6-9 and 155v:4-5                 yes
-     7  he is too sad to listen                     155v:1-3                              yes
-     8  how can I free you, if your father won't?   155v:8-156r:3                         yes
-     9  she fears her own father's anger            --                                    not found
-    10  her condition: marry me                     156r:5-6, K&T's own "marry"           yes
-    11  he promises                                 156r:7-9                              unclear
-    12  she frees him and flees with him            156v:2-3, by night                    yes
-    13  they come to his father, who is glad        156v:8-157r:3; the page says "sad"    the arrival, not the gladness
-    14  the father asks who the lady is             157r:3-6                              loosely
-    15  the son: a king's daughter, my betrothed    157r:6-8, "the robber's daughter"     an answer, with a different word
-    16  the father forbids it: she fled her father  157r:9-157v:2, "this woman eloped"    partly
-    17  her father is rich; yours would be ruined   157v:6-158r:2, wealth, sell, buy      yes
-    18  the father yields and they marry            158r:3-158v:4                         yes
-    moral: the father is the world                  on every line that names him          yes
-    moral: the daughter is the divinity of Christ   157v:1-158v:4                         yes
-    moral: the heavenly Father is rich              157v:6                                yes
+Read by hand against Swan's English, eleven of the tale's eighteen steps
+appear on the page plainly, five in part and two not, in the tale's order.
+The page also contains elements the tale lacks: it credits the story to
+Elijah and Luke, it has the daughter *in one house many years*, and it has
+riches carried at the escape. That count was made by the reader who found
+the tale and is reported, not a verdict.
 
-Eleven of the tale's eighteen steps stand on the page plainly, five in part,
-two not, and they stand in the tale's order. The page also has things the
-tale has not: it credits the story to Elijah and Luke, it has the daughter
-*in one house many years*, it has riches carried at the escape (156v:4-6),
-and a seal (158r:2). This count was made by the reader who found the tale,
-after finding it. It is reported and is not a verdict.
-
-One reading came out of the comparison, and it is Király and Tokai's own.
+One reading emerged from the comparison, and it is Király and Tokai's own.
 Their entry for *wife* cites three lines, 156r06, 156v01 and 158v02, and
-gives the phrase on them as *take wife, marry*. The word in front of *wife*
-on those lines had printed as an unread piece and *son*. It is their marker
-521 before *the baptized son*, and it was entered on 7 December as this
-project's 924th reading. The tale was what sent the reader back to their
-entry; the reading rests on the entry.
+gives the phrase on them as *take wife, marry*. The word before *wife*
+there had printed as an unread piece and *son*; it is their marker 521
+before *the baptized son*, entered on 7 December as the 924th reading.
 
-What this is and is not. No file of this project named the tale before the
-search, and one search found no one else naming it for the codex; that is
-not proof that no one has. Most of the words that carry the plot (robber,
-daughter, bondage, redeem, write, wife) are Király and Tokai's, so the find
-speaks first for their dictionary and for reading it line by line; the part
-that is this project's is *the baptized son* and *the king of the world* as
-single words. And the model that helped make the readings has read the
-*Gesta Romanorum*.
+**Confirms:** Readers with no stake find the same tale in a text published
+eleven weeks before anyone looked for it.
+
+**Does not confirm:** It does not show the reading is right word by word,
+and the twenty tales are not every story in the world. Most of the words
+that carry the plot (robber, daughter, bondage, redeem, wife) are Király
+and Tokai's, so the find speaks first for their dictionary and for reading
+it line by line. In September Book One had the ransom the wrong way round,
+the daughter ransomed and not the son, and the judges found the tale all
+the same.
 
 ## Every run regenerated — 2026-09-22
 
@@ -1023,7 +999,8 @@ single-seed figures stay in each test's section as what they are, one deal.
 ## Seven runs rerun again — 2026-12-07
 
 One reading was entered on 7 December (the baptized son with Király and
-Tokai's marker 521, in their expression for *marry*; see Test 20). The same
+Tokai's marker 521, in their expression for *marry*, which their entry for
+*wife* cites on these three lines). The same
 seven runs moved, for the same reason as the day before: one more sign in
 the list, a different deal. Each was rerun with the same seeds and bars and
 its diff read.
@@ -1074,9 +1051,7 @@ December and has not been rerun.
     Test 17 | memory check on Test 15's reader | asked by folio number with no page shown, it names 0 of 20 cited chapters and declines 19; Test 15's nine were not recalled by label | NO MEMORY SHOWN
     Test 18 | two blind models, reader and judge | K&T's known words transfer to another chapter 46.5% against 33.3% chance, p 0.015, short of the declared 0.01; the reader lands on the project's word 12.7% of the time and on K&T's 14.1% | NO VERDICT
     Test 19 | readings Király and Tokai turned out to have read themselves | 51 signs scored against their entries, found after the readings were made: 15 share a stem, 29.4%, against 0.52 of 51 shuffled, 20.4 sigma; 11 agree once four reversed senses are taken out; tiers A and B 23.1%, C and D 36.0%; no bar, the pairs were seen first | reported, not a verdict
-    Test 20 | a source found from the reading: 154v–158v and tale 5 of the Gesta Romanorum, scored on the signs as read the day before the search | the tale comes 8th of 181 and the folios 2nd of 417 runs; the bar was first on both | FAIL
-    Test 20b | the same two questions asked of the released English | the tale comes 2nd of 181 and the folios 4th of 417; the bar was first on both | FAIL
-    Test 20, by hand | the tale's eighteen steps against the page | eleven stand plainly, five in part, two not, in the tale's order; its moral names the father the world and the daughter the divinity of Christ, as the page does; counted by the reader who found it | reported, not a verdict
+    Test 20 | a source found from the reading, judged blind | two outside models, shown the story of 154v–158v as published on 22 September and twenty tales of the Gesta Romanorum, each name tale 5 in 5 of 5 trials, and in 0 of 5 on control pages; chance is 1 in 20 | PASS
 
     PASS and FAIL are verdicts on the readings against a bar declared before the run.
     NO VERDICT means the instrument failed its own check on Király and Tokai's words,

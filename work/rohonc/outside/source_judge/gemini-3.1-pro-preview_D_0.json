@@ -1,0 +1,53 @@
+{
+ "judge": "google/gemini-3.1-pro-preview",
+ "arm": "D",
+ "trial": 0,
+ "tale5_letter": "N",
+ "key": {
+  "A": 8,
+  "B": 168,
+  "C": 83,
+  "D": 9,
+  "E": 85,
+  "F": 40,
+  "G": 23,
+  "H": 75,
+  "I": 169,
+  "J": 155,
+  "K": 42,
+  "L": 39,
+  "M": 80,
+  "N": 5,
+  "O": 141,
+  "P": 166,
+  "Q": 24,
+  "R": 29,
+  "S": 159,
+  "T": 88
+ },
+ "prompt_sha256": "8444c8880abc90b1c3dd4c18b9108777ba1d7ae289a00cdf06bb22023d263cf8",
+ "reply": "NONE\nThe text recounts biblical events and Christian doctrines concerning figures like Jesus, Elijah, and Simeon, which does not match the plot, characters, or sequence of events in any of the provided allegorical tales.",
+ "usage": {
+  "prompt_tokens": 15039,
+  "completion_tokens": 2224,
+  "total_tokens": 17263,
+  "cost": 0.056766,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.056766,
+   "upstream_inference_prompt_cost": 0.030078,
+   "upstream_inference_completions_cost": 0.026688
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2182,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}

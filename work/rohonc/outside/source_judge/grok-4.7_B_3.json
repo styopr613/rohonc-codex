@@ -1,0 +1,53 @@
+{
+ "judge": "x-ai/grok-4.7",
+ "arm": "B",
+ "trial": 3,
+ "tale5_letter": "S",
+ "key": {
+  "A": 85,
+  "B": 159,
+  "C": 23,
+  "D": 40,
+  "E": 88,
+  "F": 29,
+  "G": 169,
+  "H": 155,
+  "I": 168,
+  "J": 166,
+  "K": 75,
+  "L": 39,
+  "M": 141,
+  "N": 83,
+  "O": 8,
+  "P": 42,
+  "Q": 24,
+  "R": 9,
+  "S": 5,
+  "T": 80
+ },
+ "prompt_sha256": "f63f179abcd6e5110aa425742cef3e1b6483c3b26408e68280efd326cada0eb2",
+ "reply": "S\nThe garbled text follows the same sequence as Tale S: a king’s son is held by robbers whose father will not ransom him, the captor’s daughter frees him on promise of marriage and flees with him, the father objects that she deceived her parent and acted from passion, she answers that her father is too rich to be harmed and that compassion not desire moved her, and they marry and live in peace.",
+ "usage": {
+  "prompt_tokens": 16558,
+  "completion_tokens": 3057,
+  "total_tokens": 19615,
+  "cost": 0.049538,
+  "is_byok": false,
+  "prompt_tokens_details": {
+   "cached_tokens": 1280,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0,
+   "video_tokens": 0
+  },
+  "cost_details": {
+   "upstream_inference_cost": 0.049538,
+   "upstream_inference_prompt_cost": 0.031196,
+   "upstream_inference_completions_cost": 0.018342
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2970,
+   "image_tokens": 0,
+   "audio_tokens": 0
+  }
+ }
+}
