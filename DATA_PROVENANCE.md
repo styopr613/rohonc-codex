@@ -98,6 +98,17 @@ educational use, do not pass on. Analysed locally and not redistributed, which
 is within that. The high-resolution colour version on the same page is
 restricted to repository staff and was not obtained.
 
+### 3b. Five openings redrawn for the site, 2026-12-07
+
+The outside-sources page shows folios 154v to 159r. Those pictures are not
+the scan: by the owner's decision, Google's Nano Banana Pro (through
+DeepInfra, about 14 cents a picture) was given the scan of each opening,
+spreads 155 to 159, and asked to redraw it as a colour photograph keeping
+every sign in place. Each was compared with its scan by eye before use: the
+lines, the signs and the two drawings (154v, 158v) stand where the scan has
+them; single strokes can differ. The captions say they are redrawn. The
+scan itself is still not copied anywhere.
+
 ## 5. Two sources added for the reading edition, 2026-09-22
 
 The reading edition (`harness/ktreading.py`) is shown the passages each folio

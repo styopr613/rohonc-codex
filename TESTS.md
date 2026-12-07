@@ -784,12 +784,12 @@ this tale everywhere. With the sentences of the same text shuffled the
 answer mostly becomes *none*: what the judges recognise is the sequence of
 the story and not only its words.
 
-Read by hand against Swan's English, eleven of the tale's eighteen steps
+Read by hand against Swan's English, twelve of the tale's nineteen steps
 appear on the page plainly, five in part and two not, in the tale's order.
 The page also contains elements the tale lacks: it credits the story to
-Elijah and Luke, it has the daughter *in one house many years*, and it has
-riches carried at the escape. That count was made by the reader who found
-the tale and is reported, not a verdict.
+Elijah and Luke, and it has the daughter *in one house many years*. That
+count was made by the reader who found the tale and is reported, not a
+verdict; the steps are in `harness/gesta_steps.json`.
 
 One reading emerged from the comparison, and it is Király and Tokai's own.
 Their entry for *wife* cites three lines, 156r06, 156v01 and 158v02, and

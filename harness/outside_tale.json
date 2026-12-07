@@ -1,0 +1,49 @@
+{
+ "_about": "Words of the tale feature at the head of outside.html, built by ktoutside.py. Figures are not typed here: {braces} are filled from gesta_steps.json, the git tags and the judges' saved replies. The wording is DeepSeek V4 Pro's (2026-12-07), checked against the facts by hand.",
+ "kicker": "Outside sources",
+ "title": "A medieval story found in the Rohonc Codex",
+ "dek": "Nine pages of the codex contain a story whose source was unknown. A reading of the pages appeared in September. In December the story was matched to a moral tale written around 1300. Two readers outside the project, given no information, identified the same match.",
+ "hero_cap": "Folios 154v and 155r, where the story begins.",
+ "time_h": "Publication timeline",
+ "time_p": "The sequence of events matters. The reading was published first. The search for a source began only after publication.",
+ "time_events": [
+  [
+   "{v100}",
+   "The first edition is published. Book One narrates the story on folios 154v to 158v, with no known source."
+  ],
+  [
+   "{v121}",
+   "A corrected reading of the same pages is released. The father is named the king of the world."
+  ],
+  [
+   "{found}",
+   "The outline is submitted to a web search. One tale is returned: number 5 of the Gesta Romanorum."
+  ],
+  [
+   "{found}",
+   "Two readers outside the project are asked, without context, which tale the September text retells."
+  ]
+ ],
+ "tale_h": "The tale",
+ "tale_p": "The Gesta Romanorum is a Latin collection of short moral stories, compiled around 1300 and printed many times before the codex was made. Each story is followed by a moral that explains its meaning. In tale 5 a king's son is captured by pirates and writes to his father, who refuses to ransom him. The captor's daughter visits him in prison and frees him after he promises to marry her. They travel to his father, who objects and then consents.",
+ "names_h": "Two names that were unclear",
+ "names_p": "Before the tale was located, two names in the reading posed a challenge. The moral within the tale itself clarifies both.",
+ "story_h": "Step-by-step comparison of the two stories",
+ "story_p": "Each step of the tale is placed beside the lines of the codex that tell it. Select a step to see its position in the book.",
+ "story_sum": "{plain} of the tale's {n} steps appear on the page, {part} in part, and {not} not at all.",
+ "story_who": "This comparison was made manually by the reader who found the tale, after finding it. It shows the basis of the match. It is not the test.",
+ "judges_h": "The blind test",
+ "judges_p": "The person who finds a match should not judge it. Two models from other labs, Grok 4.7 and Gemini 3.1 Pro, were given no information about the codex. Each received a text and twenty tales from the Gesta Romanorum, with titles and numbers removed and the order changed each time, and was asked which tale the text retells, or none. The criterion was set before any answer was seen.",
+ "judges_arms": {
+  "A": "Book One as published in September",
+  "B": "The close English of December",
+  "C": "The September text, sentences shuffled",
+  "D": "Control: other pages of the book"
+ },
+ "judges_read": "In the September text, both readers always chose tale 5. On the control pages, which retell the Gospels, they always answered none. With the sentences in random order they mostly answered none, so they identify the story sequence, not just the vocabulary.",
+ "judges_not": "This does not confirm a word-for-word correct reading, and twenty tales do not cover all stories. Király and Tokai supplied most of the plot-carrying words.",
+ "pages_h": "The five openings",
+ "pages_p": "The story occupies five openings of the codex.",
+ "pages_note": "An image model redrew these pictures from the low-resolution black and white scan of the Hungarian Academy of Sciences Library. The arrangement matches the scan; individual strokes may vary.",
+ "more_h": "Four additional external checks"
+}
