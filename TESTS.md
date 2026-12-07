@@ -157,7 +157,7 @@ from them.
 
 ## Test 6 — word order after excluding named evidence folios
 
-`harness/ktorder.py` · `work/rohonc/ktorder.txt`
+`harness/ktorder.py` · `work/rohonc/ktorder.txt` · `work/rohonc/ktseedspread.txt`
 
 Test 1 asks whether a word is in the passage; a right word on the wrong
 sign passes that. This asks whether it lands in the right place: the
@@ -171,6 +171,10 @@ reported as a diagnostic rather than an independent test.
     cited folios 299      K&T-only match total 1356
 
     A+B, evidence-excluded   674 signs   gain +25    shuffled -36.8 (sd 5.0)   12.3 sigma   reported
+
+That is one deal of the shuffle. On twenty other seeds with a hundred
+shuffles each (`harness/ktseedspread.py`) the figure runs from 4.8 sigma to
+11.0 sigma, median 6.6 sigma, and is above the old bar on 19 of the 20.
 
 ## Test 2 and 2b — part of speech from context: the instrument is no good
 
@@ -242,7 +246,7 @@ mapped another way, the pictures cannot be used.
 
 ## Test 7 — take K&T's words away
 
-`harness/ktrecover.py` · `work/rohonc/ktrecover.txt`
+`harness/ktrecover.py` · `work/rohonc/ktrecover.txt` · `work/rohonc/ktseedspread.txt`
 
 Two questions. First: hide every one of K&T's 841 glosses and render the
 book from this project's readings alone. Does it still read?
@@ -273,6 +277,9 @@ same method with the whole dictionary as anchors.
 
     ours A-D vs shuffled   8.2 sigma   needed 5   PASS
 
+On twenty other seeds, a hundred shuffles each (`harness/ktseedspread.py`):
+7.3 sigma to 14.3 sigma, median 10.1 sigma, the bar cleared on all 20.
+
 The bar is met, and the history of this line has to be told, because the
 verdict on it changed. The first run, on the readings as they stood before
 the variant-loader fix of 21 September, gave 4.4 sigma against ten shuffles:
@@ -294,7 +301,7 @@ shuffle of themselves by ten sigma.
 
 ## Test 8 — from a random 30% of the words, can the rest be got back?
 
-`harness/ktbootstrap.py` · `work/rohonc/ktbootstrap.txt`
+`harness/ktbootstrap.py` · `work/rohonc/ktbootstrap.txt` · `work/rohonc/ktseedspread.txt`
 
 A random 30% of every readable sign, K&T's and ours together, kept; the
 other 70% hidden. Two stages, both bars declared first.
@@ -318,8 +325,18 @@ again.
     predicted passages   filled 37.2%   recovered  0.7%
     seed shuffled                       recovered  0.1%   13.9 sigma   PASS
 
-Both bars pass and the absolute numbers are small. The seed carries real
-signal — a shuffled seed identifies nothing and recovers nothing — but the
+Both bars are cleared on the seed the test was declared with, and the
+absolute numbers are small. That seed was one deal of the cards, and its
+control was five shuffles. The same program on twenty other seeds, a hundred
+shuffles each (`harness/ktseedspread.py`, its rule declared before it ran):
+
+    stage 1, which passage     7.6 sigma to 29.1 sigma, median 16.9 sigma   cleared on 20 of 20   HOLDS
+    stage 2, signs recovered   -0.1 sigma to 10.4 sigma, median 3.7 sigma   cleared on 6 of 20    SEED-DEPENDENT
+
+Stage 1 holds on every deal. Stage 2 does not: fourteen deals in twenty fall
+short of 5 sigma, so the PASS printed for it from 21 September to 6 December
+2026 is withdrawn. The seed finds the right passage far above chance; that
+the hidden signs can then be filled in by this machine is not shown. The
 machine that does the filling is the weak part, as it was in Test 7: it
 knows only "between these two words", and with the seed covering one token
 in ten, most lines give it nothing to stand between. The step that actually
@@ -329,7 +346,7 @@ seed points the right way; how far it can be grown is Test 3's question.
 
 ## Test 9 — the hidden 70% validated against the random 30% seed
 
-`harness/ktseedcheck.py` · `work/rohonc/ktseedcheck.txt`
+`harness/ktseedcheck.py` · `work/rohonc/ktseedcheck.txt` · `work/rohonc/ktseedspread.txt`
 
 The owner's correction to Test 8: we already hold readings for the hidden
 70%; the seed should validate them. Keep a random 30% of every readable
@@ -345,6 +362,10 @@ K&T's own hidden signs, scored against the same seed, are the ceiling.
     K&T's         1295   19.1%     3.1%    19.2
     ours A+B       624   26.1%     4.0%    10.6    PASS   137% of K&T's rate
     ours C+D       284   23.9%     3.2%     6.9
+
+On twenty other seeds, a hundred shuffles each (`harness/ktseedspread.py`),
+the A+B row runs from 7.6 sigma to 13.4 sigma, median 10.8 sigma, and clears
+both parts of its bar on all 20.
 
 This is the two codes proving each other. A random third of the dictionary
 — theirs and ours mixed — places the other two thirds, theirs and ours
@@ -869,6 +890,34 @@ No verdict changed. Test 2's rows are not a result, because its instrument
 fails on Király and Tokai's own words. Test 6 is still reported and not a
 verdict. Test 13's counts and its FAIL did not move.
 
+## The seed spread — 2026-12-07
+
+The rerun of 6 December showed something the single runs had hidden. Four
+more signs in the list changed the deal of each test's fixed seed, and the
+sigmas of Tests 6 and 8 moved by far more than four readings could move
+them. A figure that moves that much with the deal was never measured by one
+deal. Tests 6, 8 and 9 had controls of 20, 5 and 5 shuffles.
+
+`harness/ktseedspread.py` runs Tests 6, 7, 8 and 9, unchanged, on seeds 1 to
+20 with a hundred shuffles in each control. Its rule was written into the
+script before the run: a test HOLDS if it clears its own bar on at least 18
+of the 20, is SEED-DEPENDENT on 3 to 17, and DOES NOT HOLD on 2 or fewer;
+anything short of HOLDS loses its PASS. The run is `work/rohonc/ktseedspread.txt`
+and the eighty outputs are in `work/rohonc/seedspread/`. It takes most of an
+hour, so it is not part of the replay.
+
+    test                                  cleared   least   median   most
+    6   word order, A+B (diagnostic)      19 / 20     4.8      6.6   11.0   HOLDS
+    7   recovery of a hidden K&T word     20 / 20     7.3     10.1   14.3   HOLDS
+    8   stage 1, which passage            20 / 20     7.6     16.9   29.1   HOLDS
+    8   stage 2, hidden signs recovered    6 / 20    -0.1      3.7   10.4   SEED-DEPENDENT
+    9   hidden 70% against the seed, A+B  20 / 20     7.6     10.8   13.4   HOLDS
+
+One verdict changed. Test 8's second stage, which had printed PASS since 21
+September, is withdrawn. Tests 7 and 9 and the first stage of Test 8 keep
+theirs on every seed. Test 6 was not a verdict and is not one now. The
+single-seed figures stay in each test's section as what they are, one deal.
+
 ## Summary
 
     The transcription every other test reads, checked against an independent one:
@@ -877,12 +926,13 @@ verdict. Test 13's counts and its FAIL did not move.
     The readings:
     Test 1  | source presence, evidence-excluded folios | A+B 9.4 sigma; 95% of K&T's own rate, after correcting compact folio references; selection-conditioned | reported, not a verdict
     Test 5  | K&T's own sentence translations | A+B 13.9 sigma; 159% of K&T | PASS
-    Test 6  | word order, evidence-excluded folios | A+B 12.3 sigma after correcting compact folio references; selection-conditioned | reported, not a verdict
+    Test 6  | word order, evidence-excluded folios | A+B 12.3 sigma on the declared seed, median 6.6 sigma over twenty seeds, after correcting compact folio references; selection-conditioned | reported, not a verdict
     Test 2  | part of speech from context | the instrument fails on K&T's own words (68.3% against a needed 70%; 4.7 sigma against a needed 5); the readings were never scored | NO VERDICT
     Test 3  | the blindfold, run clean | 4 of 24 strict, 16.7%; the declared band for that result was 15-30%, and its declared consequence, tier C passage readings become tier D, was applied | IN BAND
-    Test 7  | K&T's words removed | reads 11.8% from this project's readings alone, by design: the readings extend the dictionary. Recovery of a hidden K&T word: 8.2 sigma against a declared 5, on a hundred-shuffle control; the ten-shuffle runs gave 4.4 before the variant fix and 8.4 after, and all three are kept | PASS
-    Test 8  | bootstrap from a random 30% | passage 55.2 sigma (13.4% absolute); recovery 13.9 sigma (0.8% absolute) | PASS
-    Test 9  | hidden 70% validated by the 30% | A+B 10.6 sigma; 137% of K&T's own rate | PASS
+    Test 7  | K&T's words removed | reads 11.8% from this project's readings alone, by design: the readings extend the dictionary. Recovery of a hidden K&T word: 8.2 sigma against a declared 5, on a hundred-shuffle control, and 7.3 sigma or more on each of twenty other seeds; the ten-shuffle runs gave 4.4 before the variant fix and 8.4 after, and all three are kept | PASS
+    Test 8  | bootstrap from a random 30%, which passage | 55.2 sigma (13.4% absolute) on the declared seed; 7.6 sigma or more on each of twenty other seeds, median 16.9 sigma | PASS
+    Test 8  | the same, hidden signs recovered | 13.9 sigma (0.8% absolute) on the declared seed, but 5 sigma is reached on only 6 of twenty other seeds, median 3.7 sigma; the earlier PASS is withdrawn | SEED-DEPENDENT
+    Test 9  | hidden 70% validated by the 30% | A+B 10.6 sigma; 137% of K&T's own rate; 7.6 sigma or more on each of twenty other seeds | PASS
 
     After the outside review by Gemini 2.5 Pro and Grok 4.7, same day:
     Test 11 | passage map from K&T's words alone | median rank 25 of 1,334; top-1 12.7%; p 8e-29 | PASS
@@ -904,6 +954,8 @@ verdict. Test 13's counts and its FAIL did not move.
     readings either way, and it is kept on the page because it was specified.
     IN BAND is a test with declared bands rather than a bar: the result fell in the
     band it was predicted to, and the consequence declared for that band was applied.
+    SEED-DEPENDENT is a test that cleared its bar on the one random seed it was declared
+    with and on fewer than 18 of twenty other seeds. It is not counted as a PASS.
 
 Where that leaves the 674 tier A/B readings. The passage map survives
 without them (Test 11), so the tests still have a target. Test 9 retains its

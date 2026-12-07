@@ -1,0 +1,22 @@
+SEED SPREAD: Tests 6, 7, 8, 9 on seeds 1-20, 100 shuffles each
+  bar on each: 5 sigma (Test 9 also 70% of K&T's rate)
+  HOLDS >= 18 of 20   SEED-DEPENDENT 3-17   DOES NOT HOLD <= 2
+
+  test                                    cleared    min  median    max   reading
+  6  word order, A+B (diagnostic)         19/20      4.8     6.6   11.0   HOLDS
+  7  recovery of a hidden K&T word        20/20      7.3    10.1   14.3   HOLDS
+  8  stage 1, which passage               20/20      7.6    16.9   29.1   HOLDS
+  8  stage 2, hidden signs recovered       6/20     -0.1     3.7   10.4   SEED-DEPENDENT
+  9  hidden 70% against the seed, A+B     20/20      7.6    10.8   13.4   HOLDS
+
+  sigma by seed
+  6  word order, A+B (diagnostic)
+    11.0  9.3  6.3  6.3  6.0  9.1  10.6  9.9  8.5  4.8  5.3  6.2  10.2  5.8  9.8  6.2  8.9  6.4  5.7  6.8
+  7  recovery of a hidden K&T word
+    7.3  9.7  9.4  11.7  9.4  12.8  10.9  9.2  8.5  10.0  11.2  11.6  7.8  11.9  10.1  12.7  9.6  12.8  14.3  10.0
+  8  stage 1, which passage
+    16.4  23.2  25.3  14.0  18.8  18.6  17.5  13.8  29.1  16.1  11.2  24.5  24.3  9.1  7.6  10.6  11.7  17.9  13.3  24.2
+  8  stage 2, hidden signs recovered
+    5.3  3.5  5.2  3.3  2.8  -0.1  3.0  0.9  3.6  4.6  3.1  4.9  2.4  5.1  5.2  5.3  3.3  3.7  3.9  10.4
+  9  hidden 70% against the seed, A+B
+    11.5  9.9  10.1  10.9  10.3  10.7  13.4  11.9  9.3  10.9  11.8  10.5  9.9  10.2  11.6  7.6  10.8  10.7  12.8  11.3

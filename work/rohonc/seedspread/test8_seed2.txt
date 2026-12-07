@@ -1,0 +1,14 @@
+TEST 8: BOOTSTRAP FROM A RANDOM 30% OF THE WORDS  (seed 2)
+  readable signs 1578   seed 473   hidden 854 with an occurrence on a cited folio
+  seed covers 21.2% of the tokens on cited folios
+
+  STAGE 1  which passage is this folio      cited folios 299   candidates 288  (chance 0.3%)
+    seed words            8.0%
+    seed shuffled         0.4%  (sd 0.33)   23.2 sigma
+    BAR: >= 5 sigma  ->  PASS
+
+  STAGE 2  the hidden 854 signs filled from the slot the seed brackets
+    true passages       filled  31.7%   recovered   0.8%
+    predicted passages  filled  50.9%   recovered   0.5%
+    seed shuffled       recovered   0.2%  (sd 0.18)   3.5 sigma
+    BAR: >= 5 sigma  ->  FAIL

@@ -1,0 +1,6 @@
+TEST 6: ORDER OF WORDS ON EVIDENCE-EXCLUDED FOLIOS
+  selection-conditioned diagnostic; not an independent held-out test
+  cited folios 299   K&T-only LCS total 1356
+  A+B, ev-excluded   signs  674   gain   +25   shuffled   -37.4 (sd 11.8)   5.3 sigma
+  OLD BAR: >= 5 sigma  ->  PASS (reported; not a verdict)
+  G, all folios      signs  847   gain  +103   shuffled   -36.5 (sd 3.4)   41.0 sigma

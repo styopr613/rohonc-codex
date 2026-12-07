@@ -88,8 +88,8 @@ selection-conditioned diagnostic, not evidence from somewhere nobody looked.
 An earlier run said 25.5% against 5.5%. Its evidence parser recognized
 `033v` but missed the usual compact form `033v05`, so named evidence folios
 were incorrectly counted as excluded. The corrected run also reduces the
-word-order diagnostic from 8.3 to 5.7 sigma (12.3 on the readings of 6
-December 2026, after a fresh deal of its shuffle). Neither diagnostic now carries
+word-order diagnostic from 8.3 to 5.7 sigma (over twenty seeds it runs from 4.8
+to 11.0, median 6.6). Neither diagnostic now carries
 an independent PASS verdict.
 
 **Király and Tokai's own work checks out.** When their dictionary cites a page

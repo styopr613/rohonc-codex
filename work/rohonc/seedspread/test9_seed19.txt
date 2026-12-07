@@ -1,0 +1,8 @@
+TEST 9: THE HIDDEN 70% VALIDATED AGAINST A RANDOM 30% SEED  (5 splits, 20 shuffles each)
+  source    bracketed  unanchored     fit  shuffle    sd  sigma
+  K&T            1320        3566   18.0%     3.5%  1.21   11.9
+  A+B             649        1975   27.9%     4.7%  1.80   12.8
+  C+D             272         704   22.8%     3.6%  2.73    7.0
+
+  ours A+B reach 155% of K&T's own fit rate
+  BAR A+B: >= 5 sigma and >= 70% of K&T  ->  PASS
