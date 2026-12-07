@@ -68,7 +68,3 @@ After this project's readings were produced, 51 of the same signs were found alr
 
 **Confirms:** the additions match an outside key far more often than chance.
 **Does not confirm:** most of them. Fewer than one in three matched.
-
-## What has not happened
-
-No independent reader of the manuscript has checked this edition. The strongest remaining test is a sealed key: Király and Tokai write down their meanings for a list of signs before seeing this project's, and the two sets are compared. Until that happens, this is a checked attempt, not a settled result.
