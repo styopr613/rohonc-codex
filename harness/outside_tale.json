@@ -3,7 +3,7 @@
  "kicker": "Outside sources",
  "title": "A medieval story found in the Rohonc Codex",
  "dek": "Nine pages of the codex contain a story whose source was unknown. A reading of the pages appeared in September. In December the story was matched to a moral tale written around 1300. Two readers outside the project, given no information, identified the same match.",
- "hero_cap": "Folios 154v and 155r, where the story begins.",
+ "hero_cap": "Folios 154v and 155r, where the story begins. An image model redrew the picture from the Academy's black and white scan; single strokes may differ.",
  "time_h": "Publication timeline",
  "time_p": "The sequence of events matters. The reading was published first. The search for a source began only after publication.",
  "time_events": [
@@ -42,8 +42,9 @@
  },
  "judges_read": "In the September text, both readers always chose tale 5. On the control pages, which retell the Gospels, they always answered none. With the sentences in random order they mostly answered none, so they identify the story sequence, not just the vocabulary.",
  "judges_not": "This does not confirm a word-for-word correct reading, and twenty tales do not cover all stories. Király and Tokai supplied most of the plot-carrying words.",
- "pages_h": "The five openings",
- "pages_p": "The story occupies five openings of the codex.",
- "pages_note": "An image model redrew these pictures from the low-resolution black and white scan of the Hungarian Academy of Sciences Library. The arrangement matches the scan; individual strokes may vary.",
- "more_h": "Four additional external checks"
+ "more_h": "Four additional external checks",
+ "old_h": "The story in older books",
+ "old_p": "The story was copied and printed long before the codex was written. Here are two of those copies.",
+ "cap_61v": "The story in a German manuscript made in Upper Swabia about 1452, folio 61v. The red heading reads “Von ainem Jüngling der ward gefangen”: of a youth who was captured. The daughter stands at the prison tower, and the youth looks out through the bars. The text beside the picture says he was captured by robbers on the sea. Badische Landesbibliothek Karlsruhe, Cod. Donaueschingen 145.",
+ "cap_schott": "The start of the story in Latin, chapter 5, “De sectanda fidelitate”, in the edition printed by Martin Schott in Strasbourg in the late fifteenth century. A young man captured by pirates writes to his father for ransom, and the father will not redeem him."
 }

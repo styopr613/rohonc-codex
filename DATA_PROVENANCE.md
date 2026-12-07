@@ -109,6 +109,22 @@ lines, the signs and the two drawings (154v, 158v) stand where the scan has
 them; single strokes can differ. The captions say they are redrawn. The
 scan itself is still not copied anywhere.
 
+### 3c. Two old pictures of the tale, 2026-12-07
+
+Both public domain, from Wikimedia Commons, fetched 2026-12-07 and shown on
+the outside-sources page with a link to each file page. Kept in
+`work/rohonc/outside_pics/` (gitignored, like the Discoveries pictures).
+
+- `File:Gesta Romanorum - Donaueschingen 61v.jpg`: the German Gesta
+  Romanorum of Upper Swabia, about 1452, Badische Landesbibliothek
+  Karlsruhe, Cod. Donaueschingen 145, folio 61v. The tale of the captured
+  youth, with a painting of the daughter at the prison tower. The page shows
+  the painted scene, cropped; the whole page opens on click.
+- `File:GestaRomanorum.04r.jpg`: the Latin Gesta Romanorum printed by
+  Martin Schott in Strasbourg (GW 10894), folio II recto, where chapter 5,
+  De sectanda fidelitate, begins. The page shows the opening of the
+  chapter, cropped; the whole page opens on click.
+
 ## 5. Two sources added for the reading edition, 2026-09-22
 
 The reading edition (`harness/ktreading.py`) is shown the passages each folio
