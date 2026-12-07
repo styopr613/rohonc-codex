@@ -50,13 +50,13 @@
  "origin_h": "History of the tale",
  "origin": "The story is tale 5 of the Gesta Romanorum, a Latin collection of short stories. Each story is followed by a moral explaining it as a Christian lesson. According to E. A. Baker's preface to the 1905 edition, the scholar Hermann Oesterley thought it was first compiled in England towards the end of the thirteenth century. It then spread to the Continent, where copyists added and changed stories. Oesterley knew of 165 manuscripts, and they differ widely in which stories they contain. It was first printed between 1472 and 1475. It stayed popular into the sixteenth century. A German manuscript made about 1452 contains this tale, and an edition printed in Strasbourg in the late fifteenth century contains it in Latin.",
  "theirs_h": "The tale as the Gesta Romanorum tells it",
- "theirs": "A king's son is captured by pirates. His father refuses to pay the ransom. The captor's daughter, about twenty years old, visits him often. He asks her to free him. She frees him on the condition that he promise to marry her. While her father is away she frees him, secretly taking the ransom money, and they flee. His father welcomes him but forbids the marriage. She answers that her father lost nothing and that compassion moved her. The father gives way, and they marry. The moral reads the captive as humankind, the father as the world, and the daughter as the divinity of Christ.",
+ "theirs": "A young man, a subject of a king, is captured by pirates. He writes to his father asking for ransom, but his father refuses. The pirate has a daughter, about twenty years old, who often visits the young man in prison. He asks her to help, and she questions how that is possible when his own father will not help and the pirate would be angry. She agrees to free him on the condition that he promises to marry her. While the pirate is away, she frees the young man, takes the ransom money, and flees with him to his country. His father welcomes him home but forbids the marriage, saying she deceived the pirate and acted out of passion. She answers that the pirate is so rich he lost nothing, and that compassion moved her, not passion. The young man's father gives way, and the young man and the pirate's daughter marry. The tale's moral reads the young man as humankind, the young man's father as the world, and the pirate's daughter as the divinity of Christ.",
  "ours_h": "The codex's version",
  "ours": "This project's reading of the Rohonc Codex tells of a robber who captures a baptized son, a son of the king of the world. The son's father cannot redeem him. The robber keeps a daughter in a house for many years. She comes to believe, goes to the captive, and asks how she can redeem him. She says she will redeem him if he takes her as his wife. She marries him, and they flee by night, carrying away riches. They come to his father, who is sad. The son says she is the believing daughter of the robber. The father speaks of the woman who eloped. The book later calls her the believing daughter of Lord Jesus Christ. The son says he wants her, and they marry and live happily. Some pages are damaged and cannot be read.",
  "compare_h": "Comparing the two versions",
  "compare_intro": "The two versions share a core story but differ in several details.",
  "same": [
-  "A captured son.",
+  "A captured young man.",
   "A father who will not or cannot ransom him.",
   "The captor's daughter.",
   "She asks how she can free him.",
@@ -72,6 +72,10 @@
   [
    "Robbers",
    "Pirates"
+  ],
+  [
+   "The captive’s father is called the king of the world",
+   "The captive’s father is not named; the moral calls him the world"
   ],
   [
    "The daughter comes to believe",

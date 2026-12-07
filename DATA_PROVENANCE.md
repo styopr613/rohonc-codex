@@ -339,9 +339,9 @@ check:
   the article itself was not read.
 - **The *Gesta Romanorum*, tale 5, "Of Fidelity", in Charles Swan's
   translation (London: Routledge, 1905, with a preface by E. A. Baker).** A
-  king's son taken by pirates is freed by his captor's daughter on his
-  promise to marry her; the moral makes the father the world and the
-  daughter the divinity of Christ. Identified on 2026-12-07 from this
+  young man, a subject of a king, is taken by pirates and freed by the
+  pirate's daughter on his promise to marry her; the moral makes the young
+  man's father the world and the pirate's daughter the divinity of Christ. Identified on 2026-12-07 from this
   edition's reading of 154v-158v, which was first published on 2026-09-22;
   it was not used in making that reading. Public domain, at
   `https://archive.org/details/gestaromanorumen00swan`.

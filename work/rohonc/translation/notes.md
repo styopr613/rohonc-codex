@@ -557,12 +557,13 @@ source: 147r:1-7, 144r:5-8, 146r:4, 147v:1-2; Caxton's Golden Legend, The Nativi
 
 The Gesta Romanorum is a Latin book of moral tales compiled about 1300 and
 printed many times before 1500. The story that starts here and runs to 158v is
-tale 5. In the tale a king’s son is taken by pirates and writes to his father,
-who will not ransom him. The captor’s daughter frees him on his promise to
-marry her, and his father objects and then gives way. The tale’s moral says
-the father is the world and the daughter is the divinity of Christ. This book
-calls the father the king of the world, and from 157v it calls the daughter
-the daughter of the Lord Jesus Christ. Where the tale has pirates, this book
-has a robber. This edition identified the tale on 7 December 2026, from its
-reading of these folios, which was first published on 22 September 2026.
+tale 5. In the tale a young man, a subject of a king, is taken by pirates and
+writes to his father, who will not ransom him. The pirate’s daughter frees him
+on his promise to marry her, and his father objects and then gives way. The
+tale’s moral says the young man’s father is the world and the pirate’s
+daughter is the divinity of Christ. This book calls the father the king of the
+world, and from 157v it calls the daughter the daughter of the Lord Jesus
+Christ. Where the tale has pirates, this book has a robber. This edition
+identified the tale on 7 December 2026, from its reading of these folios,
+which was first published on 22 September 2026.
 source: 154v:6-10, 155v:2-3, 157v:2-6, 158v:1-4; Gesta Romanorum, tale 5, "Of Fidelity", in Charles Swan's translation (London: Routledge, 1905)

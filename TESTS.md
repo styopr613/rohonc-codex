@@ -753,11 +753,11 @@ father, and a marriage at the close.
 On 7 December 2026 that outline was submitted to a web search, and one
 candidate emerged: tale 5 of the *Gesta Romanorum*, a Latin collection of
 moral tales compiled around 1300 and printed many times before 1500. In it
-a king's son is captured by pirates and writes to his father, who refuses
-ransom; the captor's daughter visits him in prison and releases him on his
-promise to marry her; they travel to his father, who objects and then
-consents. The tale's moral states that the father is the world and the
-daughter is the divinity of Christ. On the page the father is *the king of
+a young man, a subject of a king, is captured by pirates and writes to his
+father, who refuses ransom; the pirate's daughter visits him in prison and
+releases him on his promise to marry her; they travel to his father, who
+objects and then consents. The tale's moral states that the young man's
+father is the world and the pirate's daughter is the divinity of Christ. On the page the father is *the king of
 the world*, and from 157v the daughter is *the daughter of the Lord Jesus
 Christ*.
 
