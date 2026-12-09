@@ -1,0 +1,27 @@
+{
+ "overview_words_t": "How much the edition reads",
+ "overview_words_c": "Of all 29,997 words, 95.1% are read and another 1.5% are read from one passage only; 3.3% are restored in brackets and 0.1% remain dark. Every word is read in 81.7% of lines; 99.2% are complete once bracketed guesses are counted.",
+ "tests_sigma_t": "Each test's distance from chance",
+ "tests_sigma_c": "The bar was 5 times the noise, set before each run. Bars are coloured by verdict; a long bar is not a pass if the test failed another clause.",
+ "tests_pair_t": "Six tests beside their controls",
+ "tests_pair_c": "In Test 15, an outside reader identified 9 of 20 chapters, against 0 of 20 with shuffled pages. In Test 14, the reader made 13 of 18 matches with the real book, against 0 matches with the rotated book.",
+ "skeptic_cross_t": "Does the text run across lines",
+ "skeptic_cross_c": "Using Király and Tokai's words, the Rohonc scores 37.14% against 18.23% with the same lines shuffled. It sits with running prose, unlike the Voynich manuscript and a poem kept in its poet's own lines.",
+ "overview_brief": [
+  "The Rohonc Codex is a small sixteenth-century paper book kept at the Library of the Hungarian Academy of Sciences in Budapest.",
+  "For almost two hundred years, nobody could read it, and in 1866 it was called a forgery.",
+  "Levente Zoltán Király and Gábor Tokai published their decipherment in 2018, with a dictionary of 841 signs.",
+  "This edition reads 95.1% of the words, building on their dictionary: an attempt, not peer reviewed, published to be checked.",
+  "An angel speaks to Elijah through stories of Adam and Eve, Christ's Passion, sermons and parables, with a man's diary at the end.",
+  "This project checked the transcription against an independent copy and tested readings against source passages, shuffled controls and outside readers."
+ ],
+ "tests_brief": [
+  "The transcription behind every test was checked against an independent transcription: 91.1% of comparable signs agree, and 83.8% of words are identical.",
+  "Strong passes include Test 8 for finding passages from a random 30% of words and Test 5 for agreement with Király and Tokai's sentence translations.",
+  "Without seeing answers, outside readers identified chapters in 9 of 20 cases in Test 15 and the source tale in every trial in Test 20.",
+  "Test 12 failed its answer-leakage rule; Test 13 failed on rival readings; Tests 2, 10 and 18 gave no verdict.",
+  "The results support a checked attempt, not a settled result."
+ ],
+ "_by": "openai/gpt-6.1-sol",
+ "_read_back": "2026-12-09: titles put in sentence case; overview_words_c corrected (the 1.5% is beside the 95.1%, not inside it); overview_brief line 4 says what the edition is built on."
+}

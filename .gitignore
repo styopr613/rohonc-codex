@@ -83,6 +83,8 @@ harness/ktoutside.py
 harness/ktvoynichpage.py
 harness/ktvoynichcopy.py
 harness/ktvoynichpics.py
+harness/ktsitecharts.py
+harness/ktsitebrief.py
 work/rohonc/repictured/
 work/rohonc/outside_pics/
 
