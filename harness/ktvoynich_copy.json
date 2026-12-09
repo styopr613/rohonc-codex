@@ -12,7 +12,7 @@
  "cliff_h": "The link stops at every margin",
  "keep_t": "What survives a line break",
  "keep_c": "Prose keeps nearly all its link: Italian retains 95.8% and Latin 88.4%. The Voynich retains 1.9% to 4.9% across four transcriptions, while a poem in its own lines also keeps little: this test separates prose from text composed a line at a time.",
- "two_h": "Another unread book faces the test",
+ "two_h": "Two unread books, one test",
  "cross_t": "Pairs that cross the margin",
  "cross_c": "Compare repeated word pairs across real and shuffled line breaks. With three words on each side, Rohonc repeats 2.06% of these six-word runs inside lines; the Voynich repeats none.",
  "poem_h": "Is it a poem?",
@@ -56,8 +56,8 @@
   "At the end of the line, the connection disappears. Inside a line it measures 0.179 bits; across the break it falls to 0.006 bits, no higher than noise. A sentence does not stop at the margin. Ordinary prose carries its links onward, while the Voynich starts afresh on the next line."
  ],
  "two_p": [
-  "The Rohonc Codex is a paper book from the 1500s, kept in Budapest, with a script found nowhere else. This project asks a concrete question of its lines. When a margin splits a pair of words, does that same pair stand together inside a line elsewhere in the book?",
-  "In Rohonc, 37.14% of split pairs also appear inside a line, against 18.23% after the lines are shuffled. In the Voynich, the figures are 6.46% and 5.85%, no real difference. Rohonc behaves like text that existed before its line layout. The Voynich behaves like text made one line at a time."
+  "Side by side stand two unread books. The Voynich manuscript holds about 240 pages of calfskin from the early 1400s, covered in writing nobody has read. The Rohonc Codex is a paper book of the 1500s, kept in Budapest, in a script found nowhere else. This project asks a concrete question of their lines: when a margin splits a pair of words, does that same pair stand together inside a line elsewhere in the book?",
+  "In the Rohonc, 37.14% of word pairs split by a margin also stand together inside a line, against 18.23% after shuffling the lines. The Voynich gives 6.46% against a shuffled 5.85%. The Rohonc behaves like text that existed before its lines were laid out; the Voynich behaves like text made one line at a time."
  ],
  "poem_p": [
   "A line of verse is as long as the metre says. A Voynich line is as long as the page allows, stretching or shrinking with the available space. Drawings interrupt lines that continue on the other side. Paragraphs run out before the margin, but the words still treat each line as a unit."
@@ -114,5 +114,23 @@
   "The second unread book behaves like a text that runs across its margins. This site carries an attempt at reading all of it in English, built on Levente Zoltán Király and Gábor Tokai’s dictionary, not peer reviewed and published to be checked."
  ],
  "_by": "openai/gpt-6.1-sol",
- "_read_back": "2026-12-09: two phrases corrected against the fact sheet after reading (rhyme_c: the figures are for lines two apart; wall_p: it is the random choice, not the disguises, that destroys the link)."
+ "_read_back": "2026-12-09: two phrases corrected against the fact sheet after reading (rhyme_c: the figures are for lines two apart; wall_p: it is the random choice, not the disguises, that destroys the link).",
+ "brief": [
+  "The Rohonc Codex behaves like text laid out after composition, the Voynich like text made one line at a time.",
+  "The Voynich’s letters are far more predictable than any language’s, ruling out plain language in a simple cipher.",
+  "The link between neighbouring words stops at every line break, ruling out running prose.",
+  "Its lines fill the available space and do not rhyme, ruling out verse written as verse.",
+  "The closest fit of everything tested is a rule with no message in it.",
+  "That does not show the book says nothing, and not one word has been read."
+ ],
+ "_rewritten": [
+  {
+   "keys": [
+    "two_h",
+    "two_p",
+    "brief"
+   ],
+   "by": "openai/gpt-6.1-sol"
+  }
+ ]
 }
