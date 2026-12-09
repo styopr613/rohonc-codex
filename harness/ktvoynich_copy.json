@@ -1,0 +1,118 @@
+{
+ "meta": "Explore the Voynich manuscript through interactive charts comparing its words, line breaks and letters with ciphers, generators and the Rohonc Codex.",
+ "kicker": "Words under scrutiny",
+ "title": "The Voynich manuscript at the margin",
+ "dek": "This project ran every published explanation with a working method through one set of measurements. Then it took the sharpest test to another unread book, the Rohonc Codex, which behaves differently.",
+ "game_h": "Pick the scribe’s line",
+ "game_t": "Scribe against a rule",
+ "game_c": "The rule picks each word from the previous word’s last letter, starts from a small stock of opening words, flourishes the last word and stops when the line is full. Guessing blind scores 5 of 10.",
+ "link_h": "Word endings predict word openings",
+ "grid_t": "Where word edges meet",
+ "grid_c": "Each square shows how much more or less often than chance a word ending meets a word opening. Switch to “across a line break” and the grid empties.",
+ "cliff_h": "The link stops at every margin",
+ "keep_t": "What survives a line break",
+ "keep_c": "Prose keeps nearly all its link: Italian retains 95.8% and Latin 88.4%. The Voynich retains 1.9% to 4.9% across four transcriptions, while a poem in its own lines also keeps little: this test separates prose from text composed a line at a time.",
+ "two_h": "Another unread book faces the test",
+ "cross_t": "Pairs that cross the margin",
+ "cross_c": "Compare repeated word pairs across real and shuffled line breaks. With three words on each side, Rohonc repeats 2.06% of these six-word runs inside lines; the Voynich repeats none.",
+ "poem_h": "Is it a poem?",
+ "pages_t": "Line length page by page",
+ "pages_c": "Average Voynich line length ranges from 27 to 71 characters across pages. Dante’s lines stay between 30 and 39.",
+ "last_t": "Where the last line stops",
+ "last_c": "In the Voynich, 67% of paragraphs finish with a last line shorter than 70% of the lines above it. In the poem, 0% do.",
+ "rhyme_t": "Matching sounds at line endings",
+ "rhyme_c": "Voynich line endings two lines apart match 10.8% of the time, against 10.3% after shuffling. Dante’s match 66.6% of the time, against 4.2%.",
+ "ent_h": "Letters more predictable than any language’s",
+ "ent_t": "How predictable the next letter is",
+ "ent_c": "A simple substitution cipher cannot move the number away from its source language. The generators and Michael Greshko’s Naibbe cipher reach the Voynich’s level.",
+ "wall_h": "Right letters but disconnected words",
+ "wall_t": "Two demands on one process",
+ "wall_c": "The gold box marks the combination of predictable letters and linked words found in the manuscript. Nothing but the generators lands inside it.",
+ "mach_h": "Copying words and sliding cards",
+ "copy_t": "Turning the copying down",
+ "copy_c": "Move from 72% copying to none: the next-letter figure falls from 2.82 to 1.79 bits, while the word link rises from 0.05 to 0.175. Both approach the manuscript’s figures of 1.85 and 0.179.",
+ "grille_t": "Making the syllable table larger",
+ "grille_c": "A table of 172 rows produces 580 different words; 8,000 rows produce 3,964, near the manuscript’s 4,526. As the table grows, the word link falls from 0.036 to 0.005 bits.",
+ "rank_h": "The closest fits come first",
+ "rank_t": "Distance from the manuscript",
+ "rank_c": "Each bar measures distance in units based on the manuscript’s own halves. The order holds whichever half supplies the examples used to build each process.",
+ "edges_h": "Structure gathers at the line’s ends",
+ "anat_t": "The edges of a paragraph",
+ "anat_c": "Gold marks the word opening each line; red marks the word ending it. Point at any word to see how well its ending fits the next word’s opening.",
+ "open_t": "Words that open a line",
+ "open_c": "Words beginning y make up 17.3% of line openers but 3.2% of mid-line words; d accounts for 18.4% against 7.5%. For ch, the balance reverses: 3.9% against 20.3%.",
+ "strip_t": "Stripping words from both ends",
+ "strip_c": "Remove two words from each end and no positional pattern remains: the measurement is 0.002 bits, inside the noise. A poem retains a little.",
+ "concl_h": "What the measurements can establish",
+ "others_h": "Earlier eyes on the patterns",
+ "cta_h": "Turn to the Rohonc Codex",
+ "game_p": [
+  "You face two lines: one written by the manuscript’s scribe, the other made by a rule with no meaning in it. Pick the scribe’s line, then try the next pair."
+ ],
+ "link_p": [
+  "One word reaches into the next through its last letter. Prescott Currier noticed in 1976 that words ending in y attract words beginning qo. The link measures 0.179 bits inside a Voynich line, stronger than in Italian or Latin. Even the stronger Italian comparison reaches only 0.158 bits; the grid below shows which endings and openings draw together."
+ ],
+ "cliff_p": [
+  "At the end of the line, the connection disappears. Inside a line it measures 0.179 bits; across the break it falls to 0.006 bits, no higher than noise. A sentence does not stop at the margin. Ordinary prose carries its links onward, while the Voynich starts afresh on the next line."
+ ],
+ "two_p": [
+  "The Rohonc Codex is a paper book from the 1500s, kept in Budapest, with a script found nowhere else. This project asks a concrete question of its lines. When a margin splits a pair of words, does that same pair stand together inside a line elsewhere in the book?",
+  "In Rohonc, 37.14% of split pairs also appear inside a line, against 18.23% after the lines are shuffled. In the Voynich, the figures are 6.46% and 5.85%, no real difference. Rohonc behaves like text that existed before its line layout. The Voynich behaves like text made one line at a time."
+ ],
+ "poem_p": [
+  "A line of verse is as long as the metre says. A Voynich line is as long as the page allows, stretching or shrinking with the available space. Drawings interrupt lines that continue on the other side. Paragraphs run out before the margin, but the words still treat each line as a unit."
+ ],
+ "ent_p": [
+  "Each letter narrows the choice of what comes next. The Voynich’s next-letter measurement is 1.84 bits, against a range from 3.12 to 3.8 in the languages tested: lower means easier to predict. Two kinds of process reach the manuscript’s level. Generators without messages do it, and so does a cipher laid over real Latin."
+ ],
+ "wall_p": [
+  "The Naibbe cipher gives each plain letter several disguises and chooses among them at random. The disguises make the letters predictable enough, but choosing among them at random wipes out the link between neighbouring words. This project also built a version that kept the original word breaks. Keeping those breaks did not restore the lost connection."
+ ],
+ "mach_p": [
+  "Torsten Timm and Andreas Schinner’s self-citation method has a scribe copy nearby words and change them; this project rebuilt it and turned the copying down in steps. Gordon Rugg’s table and grille works differently: a card with holes slides across a table of syllables to make words."
+ ],
+ "rank_p": [
+  "The scale uses the distance between the manuscript’s halves as its unit: one means as different as the book is from itself. The book’s other half comes first, followed by Dzianis Sachak’s five-part generator, the line rule and the Naibbe cipher. Plain languages and volunteers’ invented text fall far behind."
+ ],
+ "edges_p": [
+  "The words at a line’s edges do different work from those in its middle. Opening words favour particular letters, while the letter m gathers at the far end. Remove words from both edges and the pattern fades. The drawing below marks those positions before the next chart strips them away."
+ ],
+ "concl_p": [
+  "The Voynich’s predictable letters, linked words and sharp line boundaries set demands that none of the tested ciphers or plain languages meets together. Rules with no message come closest, but these measurements do not establish that the book says nothing."
+ ],
+ "concl_say": [
+  "It is not plain language in a simple cipher: the letters are too predictable.",
+  "It is not running prose: the word link stops at every line break.",
+  "It is not verse written as verse: lines fit the page and do not rhyme.",
+  "The cipher that matches the letters loses the word link.",
+  "Copying does not explain it: the fit is best without copying.",
+  "The closest explanation tested is a rule with no message."
+ ],
+ "concl_not": [
+  "These results do not establish that the book says nothing.",
+  "They do not rule out prose with altered first and last words on every line.",
+  "They establish nothing about the pictures, labels, makers or purpose.",
+  "Not one word has been read."
+ ],
+ "concl_settle": [
+  "A cipher or language matching both predictable letters and word links, inside lines but not across them.",
+  "Readable text from pages the method was not fitted on.",
+  "Independent reruns of the public code and saved runs."
+ ],
+ "others_p": [
+  "Most of the patterns measured here were first seen by others, listed with their work. This project added one set of measurements for every explanation, traced the cipher’s lost word link to its random disguises rather than its changed word spacing, turned copying down to nothing, and brought in a second unread book for comparison."
+ ],
+ "notes": [
+  "An earlier conclusion said “there is very probably nothing to translate,” relying on a comparison with prose poured over a margin. A poem in its own lines is not separated from the Voynich by the line-break test, and the conclusion was corrected in December 2026.",
+  "Two of the six transcription files lack paragraph marks, mixing paragraph breaks with ordinary line breaks and giving across-break figures of 7.3% and 6.6%. Ignoring paragraph marks in a file that includes them gives 6.0%.",
+  "The ranking uses one transcription, Takahashi’s in EVA. The line-break result was repeated on all six.",
+  "The verse comparison uses one poem. That poem is in Italian.",
+  "The bits used for the word-edge link measure how much a word’s last letter predicts the next word’s first letter. The amount found after shuffling is subtracted.",
+  "Liudmila Rozanova and Alexander Temerev published the word-edge link, its loss in the Naibbe cipher and copying generator, and its absence at line breaks on 17 August 2026, five weeks before this project’s first release on 22 September 2026. This project found their work only in December 2026."
+ ],
+ "cta_p": [
+  "The second unread book behaves like a text that runs across its margins. This site carries an attempt at reading all of it in English, built on Levente Zoltán Király and Gábor Tokai’s dictionary, not peer reviewed and published to be checked."
+ ],
+ "_by": "openai/gpt-6.1-sol",
+ "_read_back": "2026-12-09: two phrases corrected against the fact sheet after reading (rhyme_c: the figures are for lines two apart; wall_p: it is the random choice, not the disguises, that destroys the link)."
+}

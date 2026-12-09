@@ -1,0 +1,19 @@
+{
+ "_about": "Pictures for the site page 'The Voynich test' (voynich.html). Site only. Every one is a Beinecke Library scan of MS 408, public domain, on Wikimedia Commons; ktvoynichpics.py fetches them into work/voynich/img/, which git ignores, so the repository carries only this list.",
+ "pictures": [
+  {"file": "cosmos.jpg", "commons": "File:Voynich Manuscript (121).jpg", "role": "hero",
+   "caption": "An opening from the manuscript's astronomical pages."},
+  {"file": "herbal.jpg", "commons": "File:Voynich Manuscript (66).jpg", "role": "wrap",
+   "caption": "A herbal page. The writing runs up to the plant and carries on past it."},
+  {"file": "pool.jpg", "commons": "File:Voynich Manuscript (135).jpg", "role": "pool",
+   "caption": "A page from the bathing section, with the text fitted round the drawing."},
+  {"file": "recipes.jpg", "commons": "File:Voynich Manuscript (198).jpg", "role": "recipes",
+   "caption": "A page from the last section: short paragraphs, each marked with a star in the margin."},
+  {"file": "rosettes.jpg", "commons": "File:Voynich Manuscript (158).jpg", "role": "rosettes",
+   "caption": "The large fold-out sheet of nine linked circles."},
+  {"file": "zodiac.jpg", "commons": "File:Voynich Manuscript (127).jpg", "role": "zodiac",
+   "caption": "A page of the zodiac section, with figures in rings round a central sign."},
+  {"file": "jars.jpg", "commons": "File:Voynich Manuscript (175).jpg", "role": "jars",
+   "caption": "A page from the section of jars, roots and leaves."}
+ ]
+}

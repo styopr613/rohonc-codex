@@ -78,5 +78,14 @@ harness/ktsite.py
 harness/ktsitecopy.py
 harness/ktglass.py
 harness/ktoutside.py
+# the Voynich page's layout, its copy-writer and its picture fetcher, on the same footing (2026-12-09);
+# the measurements (harness/ktvoynich.py), their saved run and the check are tracked
+harness/ktvoynichpage.py
+harness/ktvoynichcopy.py
+harness/ktvoynichpics.py
 work/rohonc/repictured/
 work/rohonc/outside_pics/
+
+# The Voynich page's pictures: fetched from Wikimedia Commons by harness/ktvoynichpics.py
+# from the list in harness/voynich_pictures.json, which is tracked.
+work/voynich/img/

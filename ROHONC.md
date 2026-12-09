@@ -150,6 +150,15 @@ the Rohonc sits inside the natural-language band — beside Italian and Hebrew,
 above Latin — and the Voynich sits at the bottom with the meaning-free
 generators. That is the positive control `RESULTS.md` never had.
 
+**What the test separates, corrected 2026-12-09.** Every prose row above is
+prose poured over a margin. A poem cut to the Voynich's paragraphs and left
+in its own verse lines also sits at the bottom: its figure is 3.65% against
+2.98% by chance, a headroom of 0.7%. So the test separates text that runs on
+over the margin from text made a line at a time, not meaning from no meaning.
+For the Rohonc that is the point being made here and it stands. For the
+Voynich it says less than this document first took it to; `RESULTS.md` §4.2.5
+has the measurements.
+
 **The mechanism.** The Rohonc repeats passages, and repeats them at different
 positions relative to the line breaks. Text that is split across a break in
 one place sits whole inside a line somewhere else. That is a direct

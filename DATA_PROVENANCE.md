@@ -496,3 +496,19 @@ shown; those twenty are saved with the test in
 `work/rohonc/outside/source_judge/inputs.json`, so the test replays without
 the download. It is not part of the corpus in section 4: the reading of
 154v-158v was made and published before the tale was found.
+
+## 10. Pictures of the Voynich manuscript on the site — 2026-12-09
+
+Seven page images of Beinecke MS 408 (Beinecke Rare Book and Manuscript
+Library, Yale University) are shown on the site's Voynich page. They are the
+library's own scans as uploaded to Wikimedia Commons, each marked public
+domain there; `harness/ktvoynichpics.py` reads that mark and stops if it is
+anything else. The list, with each file's Commons title, is
+`harness/voynich_pictures.json`. The images are fetched into `work/voynich/img/`,
+which is not in this repository. Credit line on the page: "Beinecke Rare Book
+and Manuscript Library, Yale University, MS 408. Public domain, via Wikimedia
+Commons."
+
+The verse control on that page is Dante's *Commedia* in the Italian text
+already listed among the reference corpora (`data/ref/dante_it.txt`), read
+here line by line as verse instead of as running words.

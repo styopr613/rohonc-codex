@@ -17,8 +17,9 @@ where the margin falls, so word pairs that straddle a line break also turn up
 inside lines elsewhere. In the Rohonc, more than a third of them do, against
 about a fifth by chance. That puts it in the same range as Italian and Hebrew
 prose. The same test on the Voynich lands with the meaningless text
-generators. So the test can tell the difference, and the Rohonc comes out on
-the language side. It holds on two transcriptions made years apart by
+generators, and so does a poem set out in its own verse lines. So the test
+tells text that runs on over the margin from text made a line at a time, and
+the Rohonc comes out on the running side. It holds on two transcriptions made years apart by
 different methods.
 
     found / chance   (crossline.txt)

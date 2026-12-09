@@ -11,8 +11,8 @@ noise rather than explanation.
 
 **This is a ranking with caveats, not a verdict.** Nothing here reads the
 manuscript, and no result below is a decipherment. Read §7 before quoting §3,
-and §6 for the five conclusions this document has already had to withdraw —
-including, in §4.2.2 to §4.2.4, the three it found most interesting.
+and §6 for the six conclusions this document has already had to withdraw —
+including, in §4.2.2 to §4.2.5, the ones it found most interesting.
 
 Built 2026-09-19 on Rachel. Private working repository; see §9.
 
@@ -361,8 +361,9 @@ The word-level structure is real, but it is bounded by the line. Whatever
 produced this text worked a line at a time, and what happened at the end of one
 line carried nothing into the next.
 
-That is very hard to square with language. Sentences do not stop at the right
-margin. It is easy to square with a process that fills lines: a scribe reading
+That is very hard to square with running prose. Sentences do not stop at the
+right margin. (Verse does, and §4.2.5 measures it: this paragraph said
+"language" until 2026-12-09 and that was too wide.) It is easy to square with a process that fills lines: a scribe reading
 from a table, a grille laid over a page, a procedure that generates text to fit
 a measured space. The five-component model shows the same pattern — 0.1509
 inside a line, 0.0177 across — because it too composes by the line.
@@ -373,9 +374,10 @@ theories", is **withdrawn in its suggestive form**. The number is still correct.
 Its interpretation was not. The dependence is confined to the line, and a
 line-bound process explains it without any message.
 
-This is the sharpest evidence in the whole table for the meaning-free side of
-the argument, and it was produced by testing this project's own most
-interesting claim rather than defending it.
+This was called the sharpest evidence in the whole table for the meaning-free
+side of the argument. §4.2.5 takes that back: a poem in its own lines gives
+the same result, so the evidence is for composition by the line, which a
+meaning-free process and a poet both do.
 
 A narrower statement survives, and it is worth keeping. Currier observed in 1976
 that lines behave as self-contained units, and `voynich-toolkit` confirmed it
@@ -507,10 +509,15 @@ value that seemed right down to zero:
 |---:|---:|---:|---:|---:|
 | *the manuscript* | *1.85* | *0.222* | *0.179* | *7.9* |
 | 0.72 | 2.82 | 0.545 | 0.050 | 278.2 |
-| 0.45 | 2.55 | 0.447 | 0.064 | 219.4 |
-| 0.25 | 2.26 | 0.340 | 0.108 | 44.2 |
-| 0.10 | 1.98 | 0.247 | 0.159 | 32.5 |
+| 0.45 | 2.42 | 0.419 | 0.084 | 121.3 |
+| 0.25 | 2.15 | 0.321 | 0.110 | 91.1 |
+| 0.10 | 1.95 | 0.245 | 0.150 | 31.3 |
 | **0.00** | **1.79** | **0.189** | **0.175** | **6.3** |
+
+(The three middle rows were regenerated on 2026-12-09 by `harness/ktvoynich.py`
+with every other setting at its published default; the rows first printed here
+could not be reproduced from the code as released. Both ends and the direction
+are unchanged.)
 
 **Every measure improves monotonically as the copying is removed, and is best
 when there is none of it at all** — including the spelling similarity that the
@@ -538,6 +545,88 @@ reaches 0.020 bits of within-line dependence against the manuscript's 0.179,
 and a model that removes its central mechanism reaches 0.175. Copying is not
 what produces the manuscript's word structure, and on this evidence it does not
 help.
+
+### 4.2.5 The control that was missing: a poem in its own lines
+
+Added 2026-12-09, after a second parser and a second set of statistics were
+written that import nothing from this harness (`harness/ktvoynich.py`, saved in
+`work/voynich/page.json`). They reproduce §4.2.2 and then undo part of what was
+made of it.
+
+**The measurement holds, on every transliteration file.** The share of the
+within-line dependence that survives a line break:
+
+| | within a line | across a break | sigma | kept |
+|---|---:|---:|---:|---:|
+| Takahashi (EVA) | 0.1732 | 0.0033 | 1.0 | 1.9% |
+| Zandbergen–Landini (EVA) | 0.1893 | 0.0038 | 1.1 | 2.0% |
+| Claston (v101) | 0.2378 | 0.0116 | 1.9 | 4.9% |
+| First Study Group (FSG) | 0.1694 | 0.0059 | 1.6 | 3.5% |
+| Italian poured over a margin | 0.1009 | 0.0967 | 22.9 | 95.8% |
+| Latin poured over a margin | 0.0341 | 0.0302 | 7.7 | 88.4% |
+
+Two further files carry no paragraph marks and give 7.3% and 6.6% at 4.6 and
+4.0 sigma. That is paragraph breaks mixed in with line breaks: ignoring the
+paragraph marks in Takahashi's file gives 6.0% at 3.6 sigma.
+
+**The control was the wrong one.** Every language row in §4.2.2 to §4.2.4 is
+prose laid out on the manuscript's line budgets, where a break falls anywhere.
+A text composed in lines had never been tried. Dante's *Commedia* in his own
+verse lines:
+
+| | within a line | across a break | sigma | kept |
+|---|---:|---:|---:|---:|
+| the whole poem (14,162 breaks) | 0.1161 | 0.0135 | 17.3 | 11.7% |
+| cut to the manuscript's size, median of 30 | 0.1201 | 0.0082 | 3.1 | 7.2% |
+
+Thirty cuts ran from 2.0% to 14.1% kept, and six of the thirty came out under
+2 sigma, as the manuscript does. Run through this harness's own instruments at
+the manuscript's size and paragraph shapes, the poem gives 0.0032 across a
+break at 0.6 sigma against the manuscript's 0.0058 at 0.7; on the cross-line
+test (`crossline.py`) 3.65% against 2.98% by chance, a headroom of 0.7%
+against the manuscript's 0.6%; line openings distinct at 0.0804 where prose
+sits at zero; and position structure of 0.0305 that falls to 0.0181 and
+0.0114 as one and two words are stripped from each end.
+
+**So the line-break tests separate prose from text composed a line at a time.
+They do not separate a message from no message,** and §4.2.2's reading of them
+as "the sharpest evidence for the meaning-free side" is withdrawn. One
+measurement in this group does still tell the two apart: neighbouring words
+inside a Voynich line are more alike than chance (+7.9 sigma) and in the poem
+they are less alike (−8.2), as in prose (−9.9).
+
+**What rules verse out is the page.** A line of verse is as long as the metre
+says. A Voynich line is as long as the page allows:
+
+| | the manuscript | the poem |
+|---|---:|---:|
+| average line length by page, 5th to 95th percentile | 27 to 71 characters | 30 to 39 |
+| paragraphs whose last line is under 70% of the lines above | 67% | 0% |
+| neighbouring lines' lengths, correlation | 0.52 | −0.36 |
+| lines broken by a drawing that carry on beyond it | 15% | — |
+| line endings two lines apart that match, against shuffled | 10.8% / 10.3% | 66.6% / 4.2% |
+
+The text is poured to a margin and round the drawings, paragraphs run out in
+mid-line, and nothing rhymes. It is not verse written as verse. Verse run on
+like prose would keep its dependence across the breaks, and it does not.
+
+**What stays open.** A text composed one line at a time to fit the space
+available, with no metre and no rhyme, would give everything measured here,
+and nothing in this harness can tell it from a line-filling rule with no
+message. And running prose whose first and last word on each line the scribe
+altered would hide from every test in §4.2.2 to §4.2.5; that has not been
+tested.
+
+**Others had most of this first.** Rozanova & Temerev (arXiv 2608.17096,
+17 August 2026) report the edge-glyph coupling at 0.197 bits, above every
+continuous-text control they ran, its absence in the Naibbe cipher's and the
+self-citation generator's output, and a continuation line break that sits at
+their independence anchor. Stolfi's notebook of 1997 records that glyph pairs
+common in the text almost never straddle a line break. Feaster (2022) notes
+that poetry shows line-position patterns like the manuscript's. None was known
+to this project before December 2026. What §4.2.1 and §4.2.4 add to them is
+the cause of the cipher's loss (the homophony, not the respacing, which
+Rozanova & Temerev give as the reason) and the copy-rate ablation.
 
 ### 4.3 The line and paragraph block, and how much of it is just decoration
 
@@ -679,11 +768,11 @@ grows, cross-word mutual information collapses:
 
 | table rows | types | TTR | h2 | cross-word MI |
 |---:|---:|---:|---:|---:|
-| 172 | 577 | 0.039 | 2.02 | 0.041 |
-| 600 | 1,344 | 0.092 | 2.10 | 0.017 |
-| 1,200 | 2,076 | 0.142 | 2.08 | 0.008 |
-| 3,000 | 3,123 | 0.214 | 2.10 | 0.008 |
-| 8,000 | 3,974 | 0.272 | 2.11 | 0.005 |
+| 172 | 580 | 0.039 | 2.02 | 0.036 |
+| 600 | 1,353 | 0.093 | 2.10 | 0.016 |
+| 1,200 | 2,076 | 0.142 | 2.08 | 0.010 |
+| 3,000 | 3,150 | 0.215 | 2.12 | 0.008 |
+| 8,000 | 3,964 | 0.270 | 2.10 | 0.005 |
 | *the manuscript* | *4,526* | *0.275* | *1.84* | *0.068* |
 
 A small table gives local dependence because the grille keeps revisiting
@@ -1461,8 +1550,18 @@ Five worst metrics, in floor units, held-out half.
 Recorded because a result that was corrected mid-flight is more useful to the
 next person than a clean-looking table.
 
-**Five of this document's own conclusions have now been overturned by tests it
-recommended.** The fifth, §4.2.4, is the one whose failure was most useful. This
+**The sixth, 2026-12-09, is §4.2.5.** This document read the line-break result
+as evidence against any message, on the strength of a control that was prose
+poured over a margin. A poem in its own lines was never tried. Tried, it
+behaves as the manuscript does on every line-break test here, so the result is
+evidence for composition by the line and no more. `CONCLUSION.md` said "there
+is very probably nothing to translate"; that sentence is withdrawn there. The
+same pass found that the copy-rate table in §4.2.4 and the table-size table in
+§4.5 could not be regenerated to the digit from the released code; both now
+print what `harness/ktvoynich.py` produces, and neither conclusion moved.
+
+**Five of this document's own conclusions had already been overturned by tests
+it recommended.** The fifth, §4.2.4, is the one whose failure was most useful. This
 document proposed that the within-line word dependence came from a scribe
 copying the word he had just written, with a reset at the margin. Built and
 swept, the copying makes every measure worse, monotonically, and the model is
@@ -1563,8 +1662,14 @@ this protocol exists to prevent.
   vocabulary on the section label it was handed. None of them do, which is a
   real finding, but it is a finding about the processes as published, not a
   proof that they could not be extended.
-- **One transcription, one manuscript, no external validation.** No result here
-  has been reproduced by anyone else.
+- **Composition by the line is not absence of a message.** §4.2.5. A poem
+  passes the line-break tests as the manuscript does. The page layout rules
+  out verse written as verse; it does not rule out a text made one line at a
+  time to fit the space, or prose with its line-edge words altered.
+- **One transcription, one manuscript, no external validation.** The ranking
+  is measured on Takahashi's EVA alone; only the line-break result has been
+  repeated on all six files. Rozanova & Temerev's independent measurements of
+  the edge coupling agree with §4.2 (0.197 bits against 0.179 here).
 
 ## 8. Reproducing it
 
@@ -1605,6 +1710,10 @@ their own code.
 | Lindemann, L. & Bowern, C. (2020); Bowern & Lindemann (2021) | Character entropy; the abbreviation hypothesis §4.4 tests. |
 | Montemurro, M. & Zanette, D. (2013) | Word-by-section mutual information. |
 | Currier, P. (1976); Stolfi, J.; Davis, L. F. (2020) | Line-level properties; the A/B split; the scribal hands. |
+| Stolfi, J. (1997) | Notebook entry of 7 October 1997: glyph pairs common in the text rarely or never straddle a line break. |
+| Feaster, P. (2022) | "Rightward and Downward Grapheme Distributions in the Voynich Manuscript", CEUR-WS Vol-3313: line-position effects, and the remark that poetry shows similar ones. |
+| Parisel, C. (2026) | arXiv:2604.19762. Dependency at word boundaries; a slot generator and a grille scored against four signatures. |
+| Rozanova, L. & Temerev, A. (2026) | arXiv:2608.17096, 17 August 2026. Edge-glyph coupling, its absence in Naibbe and self-citation output and at the line break. Published before this work and not known to it until December 2026; §4.2.5. |
 | Zandbergen, R., voynich.nu | The IVTFF transliterations. CC0 per the host's statement. |
 
 Published 2026-09-22 alongside the Rohonc work, under the DOI in the README.

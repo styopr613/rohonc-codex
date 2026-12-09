@@ -83,6 +83,7 @@ blocked and has no result to reproduce.
 | [`notes/`](notes) | the working documents the stages were done from, published as they were written |
 | [`archive/`](archive) | files no longer part of the edition, kept because the record of how a reading changed is itself evidence |
 | [`RESULTS.md`](RESULTS.md) | the Voynich harness this project began as. See the last section |
+| `work/voynich/page.json` | every figure on the site's Voynich page, written by `harness/ktvoynich.py`: the line-break result on six transliteration files, the verse control, the page-layout measurements |
 
 Three things are named in the documents and are deliberately not here. `data/`
 holds the sources — Király and Tokai's dictionary and transcription, the
@@ -158,12 +159,15 @@ this follows and whose own code computes two of the three metric blocks — and
 §9 sets out what is whose.
 
 Its finding, in one line: the manuscript's word-to-word structure stops dead at
-the right-hand margin, where a real language's does not, so whatever made this
+the right-hand margin, where running prose's does not, so whatever made this
 text worked one line at a time — and on the letter statistics everyone argues
 about, a meaning-free generator and a verbose cipher over real Latin both
-already match it. Five of the project's own conclusions were overturned by its
-own follow-up tests; all five are recorded in `RESULTS.md` §6 and none was
-quietly amended.
+already match it. A poem in its own lines stops at the margin too, so this is
+evidence of composition by the line and not of an empty text (`RESULTS.md`
+§4.2.5, added 2026-12-09, which also names the people who measured much of it
+first). Six of the project's own conclusions were overturned by its own
+follow-up tests; all six are recorded in `RESULTS.md` §6 and none was quietly
+amended.
 
 The Rohonc work started as this harness's positive control: a book whose script
 was genuinely solved, to check that the instruments could tell a solved book

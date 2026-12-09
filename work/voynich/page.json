@@ -1,0 +1,5289 @@
+{
+ "_about": "Every number on oona13.com/rohonc/voynich.html. Written by harness/ktvoynich.py; do not edit.",
+ "alike": {
+  "italian": {
+   "across_z": 0.2,
+   "within_z": -9.9
+  },
+  "verse": {
+   "across_z": -1.3,
+   "within_z": -8.2
+  },
+  "voynich": {
+   "across_z": -19.1,
+   "within_z": 7.9
+  }
+ },
+ "anatomy": {
+  "folio": "f112v",
+  "lines": [
+   [
+    "poly",
+    "keedain",
+    "she",
+    "kchdy",
+    "chotshe",
+    "otechy",
+    "qokchdy",
+    "otaray",
+    "shain",
+    "qokedy"
+   ],
+   [
+    "ooeeor",
+    "oeeal",
+    "olkeol",
+    "ol",
+    "chol",
+    "chl",
+    "alchedy",
+    "ykeedy",
+    "chtal",
+    "kar",
+    "opchy",
+    "famom"
+   ],
+   [
+    "qokchal",
+    "qokey",
+    "qaiin",
+    "otol",
+    "teol",
+    "okal",
+    "otedar",
+    "opalchdy",
+    "alpchdy"
+   ],
+   [
+    "ycheey",
+    "chokeey",
+    "okar",
+    "al",
+    "tchedy",
+    "oteol",
+    "chcthy",
+    "alaiin",
+    "char",
+    "al",
+    "kamdam"
+   ],
+   [
+    "ykeey",
+    "lor",
+    "chaiin",
+    "cheky",
+    "chokain",
+    "charam",
+    "chey",
+    "kain",
+    "chdal",
+    "okaiin",
+    "daldy"
+   ],
+   [
+    "eotar",
+    "aim",
+    "oar",
+    "al",
+    "alor",
+    "aiiin",
+    "olkaiin",
+    "oty",
+    "ary"
+   ]
+  ]
+ },
+ "copy": {
+  "manuscript": {
+   "alike_z": 7.9,
+   "h2": 1.85,
+   "mi": 0.179,
+   "ttr": 0.222
+  },
+  "rows": [
+   {
+    "alike_z": 278.2,
+    "h2": 2.82,
+    "mi": 0.05,
+    "rate": 0.72,
+    "ttr": 0.545
+   },
+   {
+    "alike_z": 121.3,
+    "h2": 2.42,
+    "mi": 0.084,
+    "rate": 0.45,
+    "ttr": 0.419
+   },
+   {
+    "alike_z": 91.1,
+    "h2": 2.15,
+    "mi": 0.11,
+    "rate": 0.25,
+    "ttr": 0.321
+   },
+   {
+    "alike_z": 31.3,
+    "h2": 1.95,
+    "mi": 0.15,
+    "rate": 0.1,
+    "ttr": 0.245
+   },
+   {
+    "alike_z": 6.3,
+    "h2": 1.79,
+    "mi": 0.175,
+    "rate": 0.0,
+    "ttr": 0.189
+   }
+  ]
+ },
+ "cross": [
+  {
+   "id": "rohonc",
+   "label": "The Rohonc Codex (Király and Tokai's words)",
+   "n2": {
+    "chance": 18.23,
+    "headroom": 23.1,
+    "n": 3931,
+    "obs": 37.14,
+    "z": 39.3
+   },
+   "n4": {
+    "chance": 0.87,
+    "headroom": 7.0,
+    "n": 3907,
+    "obs": 7.78,
+    "z": 39.5
+   },
+   "n6": {
+    "chance": 0.24,
+    "headroom": 1.8,
+    "n": 3783,
+    "obs": 2.06,
+    "z": 37.3
+   }
+  },
+  {
+   "id": "rohonc2014",
+   "label": "Rohonc, 2014 transcription (glyphs)",
+   "n2": {
+    "chance": 76.7,
+    "headroom": 32.9,
+    "n": 4036,
+    "obs": 84.37,
+    "z": 15.5
+   },
+   "n4": {
+    "chance": 19.96,
+    "headroom": 20.5,
+    "n": 3993,
+    "obs": 36.39,
+    "z": 39.1
+   },
+   "n6": {
+    "chance": 4.88,
+    "headroom": 11.5,
+    "n": 3922,
+    "obs": 15.81,
+    "z": 30.2
+   }
+  },
+  {
+   "id": "voynich",
+   "label": "The Voynich manuscript (EVA)",
+   "n2": {
+    "chance": 5.85,
+    "headroom": 0.6,
+    "n": 3345,
+    "obs": 6.46,
+    "z": 2.1
+   },
+   "n4": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 3322,
+    "obs": 0.0,
+    "z": 0.0
+   },
+   "n6": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 3262,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "v101",
+   "label": "The Voynich manuscript (v101)",
+   "n2": {
+    "chance": 5.73,
+    "headroom": 0.7,
+    "n": 3353,
+    "obs": 6.38,
+    "z": 2.3
+   },
+   "n4": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 3329,
+    "obs": 0.03,
+    "z": 2.9
+   },
+   "n6": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 3245,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "natlang_italian",
+   "label": "Italian prose",
+   "n2": {
+    "chance": 9.64,
+    "headroom": 17.3,
+    "n": 1652,
+    "obs": 25.24,
+    "z": 23.0
+   },
+   "n4": {
+    "chance": 0.03,
+    "headroom": 0.1,
+    "n": 1633,
+    "obs": 0.12,
+    "z": 2.9
+   },
+   "n6": {
+    "chance": 0.04,
+    "headroom": 0.1,
+    "n": 1591,
+    "obs": 0.13,
+    "z": 2.1
+   }
+  },
+  {
+   "id": "natlang_latin",
+   "label": "Latin prose",
+   "n2": {
+    "chance": 5.68,
+    "headroom": 7.1,
+    "n": 1652,
+    "obs": 12.41,
+    "z": 16.4
+   },
+   "n4": {
+    "chance": 0.09,
+    "headroom": 0.3,
+    "n": 1602,
+    "obs": 0.44,
+    "z": 5.0
+   },
+   "n6": {
+    "chance": 0.06,
+    "headroom": 0.2,
+    "n": 1466,
+    "obs": 0.27,
+    "z": 2.6
+   }
+  },
+  {
+   "id": "natlang_hebrew",
+   "label": "Hebrew prose",
+   "n2": {
+    "chance": 6.79,
+    "headroom": 15.7,
+    "n": 1652,
+    "obs": 21.43,
+    "z": 23.8
+   },
+   "n4": {
+    "chance": 0.3,
+    "headroom": 2.0,
+    "n": 1632,
+    "obs": 2.27,
+    "z": 14.0
+   },
+   "n6": {
+    "chance": 0.09,
+    "headroom": 0.5,
+    "n": 1600,
+    "obs": 0.56,
+    "z": 6.0
+   }
+  },
+  {
+   "id": "fivecomp",
+   "label": "Five-component generator",
+   "n2": {
+    "chance": 8.23,
+    "headroom": 4.1,
+    "n": 1782,
+    "obs": 12.01,
+    "z": 6.0
+   },
+   "n4": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 1779,
+    "obs": 0.0,
+    "z": 0.0
+   },
+   "n6": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 1743,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "selfcite",
+   "label": "Self-citation generator",
+   "n2": {
+    "chance": 13.69,
+    "headroom": 0.5,
+    "n": 1652,
+    "obs": 14.16,
+    "z": 0.9
+   },
+   "n4": {
+    "chance": 0.15,
+    "headroom": 0.1,
+    "n": 1652,
+    "obs": 0.24,
+    "z": 1.3
+   },
+   "n6": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 1626,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "linereset",
+   "label": "Line-reset generator",
+   "n2": {
+    "chance": 8.5,
+    "headroom": 0.0,
+    "n": 1652,
+    "obs": 8.54,
+    "z": 0.1
+   },
+   "n4": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 1628,
+    "obs": 0.0,
+    "z": 0.0
+   },
+   "n6": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 1559,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "verse",
+   "label": "Italian verse, the poet's own lines",
+   "n2": {
+    "chance": 2.98,
+    "headroom": 0.7,
+    "n": 3345,
+    "obs": 3.65,
+    "z": 3.1
+   },
+   "n6": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 3345,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  }
+ ],
+ "game": [
+  {
+   "made": "dair ag shedy chol oam ykeedain sheey chckhy qokol",
+   "real": "chdchy ytcheeky ypchedy schdyytedy cthey chees oteey otal dam"
+  },
+  {
+   "made": "sain cphedy qol ydaiin aol qotaiin cheey",
+   "real": "sain sheyk chody kchedaiin chedaiin otain daiin"
+  },
+  {
+   "made": "qokar cheeos dal ytal chol kal sholdolchean ytaiin cty",
+   "real": "otshy dal dar oldar ar orqoto l chees g"
+  },
+  {
+   "made": "qokal dchy otytam ol cheey choteey charaiin chedar shekor dy",
+   "real": "dcheo dain sheol qotchedy qokchedy qokchedy chotar orar aiin olchdy"
+  },
+  {
+   "made": "tchey qetal ol qodaiin daiin chey okedy aiin chol qokaiin",
+   "real": "olkeey ol or ocheey ol ol o keeedy checkhy aror"
+  },
+  {
+   "made": "ycheey qotor okedy qotar shey okeeedy lkam",
+   "real": "dshody ckhody qokol dykaiin chyqokey daiin cthy"
+  },
+  {
+   "made": "daiin choy chor cthy oky dkshey om",
+   "real": "dshedy qokal olkeey oteey olshey otey lol"
+  },
+  {
+   "made": "daiin shedy otaiin okal okaiin oroiiin cheo lkaiin ytechy otal",
+   "real": "daiin or orol chas or kaiin okchd ykar odaiin chdolaiin"
+  },
+  {
+   "made": "ychol chdar oty ckhol chol chey qoty olchcthy lkeeor daiin",
+   "real": "qokol cheol qokol dal chol dam qoeey saiin ols chokaiin"
+  },
+  {
+   "made": "chol otor s okaiin daiiry saiin cheol",
+   "real": "tcheey qokeey qokol lchedy cheol kaiin okol"
+  },
+  {
+   "made": "qokeey soiinydeysor octhedy qotchdy ol ldyokeaiin ol qokain shedy",
+   "real": "tol cheody qokol okoly okoldy qokoly qokal okchol qokold"
+  },
+  {
+   "made": "solaiin shoda sheey olr chetar okeaiin otalal",
+   "real": "otchy daiin y dain ykolokchy okald dytaiin"
+  },
+  {
+   "made": "qotchor chey qotaiin shol qochedy o dy",
+   "real": "yees ykchol oty ytor ytar ytchor ytaiin"
+  },
+  {
+   "made": "qokedy or ar airod aiin shedy karal qokeedy",
+   "real": "y shedy qokched oltshey otchotor ol okaiin chckhy"
+  },
+  {
+   "made": "lshedy qolkeeey daiiin charain chekal ytor chor ry chokyt",
+   "real": "qokal qol oiin cheey dal lohedy shedy sal chtedytar"
+  },
+  {
+   "made": "sal daiin cheal okey qoteey daim dal cthodam shar dairl",
+   "real": "sor sheky qokain okal dal olchedydaiin chckhy lkar chckhy rom"
+  },
+  {
+   "made": "ycheey daiin ydy olshedy okedam dam s lchedy otytam",
+   "real": "qotchy qotshy cheesees sheear s chain daiin chain dein"
+  },
+  {
+   "made": "olkeedy lky scheo shol qoteedy lkam",
+   "real": "qokechy olchoiin chol cpheyshckhy chochy kchod"
+  },
+  {
+   "made": "sor chor chear chedy dy qoty",
+   "real": "shoeor cheor chokeody cho cthor shy"
+  },
+  {
+   "made": "dcheol chedal tchdy qokain dorody dal qokeedy ky cthy cheom",
+   "real": "dsheol ckhey ckheol okeol ctheol qokey ckhol okeol okeey dald"
+  },
+  {
+   "made": "qokeey qoforom otam otam okair chaiin dtoaiin okaifhy qod",
+   "real": "qokeey chol okeoldy qokol qokeolo lchol okeol sheodol qokeechom"
+  },
+  {
+   "made": "daiir chdar d qoteedy okedal sho",
+   "real": "dain ockhedy otedy okedylchdy okaiin daiiiny"
+  },
+  {
+   "made": "shol sheetey chol yky tair shedy lshed odain chckhdy dy",
+   "real": "qokees aiin okain ol oiin qokoin sheky qokeedy qokar ol"
+  },
+  {
+   "made": "okchey qotor ckheey chey dol shcthhy qoteedy",
+   "real": "ycho okaiin okeol eees oldaiin okeeordaiin qotcholm"
+  },
+  {
+   "made": "sarar shaiin olaiin okal daid dar chokor shey shckhar chseeor",
+   "real": "y or aiin okal chol kchoy pchtchdy oekaiin okasor olkam"
+  },
+  {
+   "made": "daiin shaiin y ram qokalcheol shey sar alold qokeor",
+   "real": "qotor shees otol ykoiin shol daiin cthor okchy taiin"
+  },
+  {
+   "made": "qokeey qotedy kcholy lkeedar otal kal",
+   "real": "qockhol aiin shody qokol aiidalaii daiim"
+  },
+  {
+   "made": "qokain sheedy opshody qokain ckhhy chty",
+   "real": "okchy qockhy dain dail dair shy"
+  },
+  {
+   "made": "okaiin arolkeey saim shee ykar ol tedo lkeo raiin sshokey",
+   "real": "okain cheor olkaiin oain cheary raiin okaiin odaiin okaiin y"
+  },
+  {
+   "made": "kcho qokedy qotaily olkeedy opchody chtedy chocpheod",
+   "real": "qoto okchochor dchor chy daiinychey kol daiir"
+  },
+  {
+   "made": "dchor sheey chcthedy qokeedy otain chokchy chckhy chody",
+   "real": "okcho chy kcheed chl chol kodo oksho doeeeesm"
+  },
+  {
+   "made": "tal cheo qokedy qokeedy otaly chedy lkeey chetey shedy",
+   "real": "qokain sheeky okar okey qokey tedy skain oteedy qoky"
+  },
+  {
+   "made": "tor aiin she lo lsair shey otedy chckhy",
+   "real": "ycheo saiin oekey chey qokeey ycheey dy qoy"
+  },
+  {
+   "made": "ychol sain shol cheky qokaiin qor shey qokaim",
+   "real": "chedaiin shedy qokeedy qokedy qokeey chedy shear olaiiny"
+  },
+  {
+   "made": "qo kaiin saiin cthy okeeedy shokshor oiin sheo seeey qoteeey",
+   "real": "ral ol oloin olkey olshed qokalyqokar chedy qokain ty lshdyqo"
+  },
+  {
+   "made": "ychol olor sharal otar olaiin qotaiin choty otal ain ol",
+   "real": "shor okol chol dol ky darshol dchor otcho dar shody"
+  },
+  {
+   "made": "dsheol shedy qotedy qokain dchor sheeky dshar shedy qoty choteey",
+   "real": "sain cheey qokeey chey tain olain okeeedy chekain chckhey lchar"
+  },
+  {
+   "made": "dar kchdy s shdair shedy salo otcheody ldaiin cheom",
+   "real": "olsheol qokchy dal chey deey kchy keey okaiin ykeey"
+  },
+  {
+   "made": "qokedy qotedy qokaiin oteey qokeey qokchdy cheey chetedy dam chom",
+   "real": "oiiin chees otainos losdy cheokeeo llchs olr aiiin chkain sham"
+  },
+  {
+   "made": "sain ar chetchy chckhdy qoeechy otedy keody chyky",
+   "real": "okeey shedy qokedy qokal shety otedy shcthy oraiin"
+  },
+  {
+   "made": "sol otey daiin odaiin qokar oram dal sheedy",
+   "real": "daiin sheekey qokeedy daiin dail qokedy qotedy sol"
+  },
+  {
+   "made": "odaiin qokeom oar ol qokiir cheeo ckhey okshy daiin",
+   "real": "solkedy okal dar oty otar otar ol kain olkedy"
+  },
+  {
+   "made": "ychos ychol raiin okoy cphal shckhy okal cthdy qokeody keody",
+   "real": "dshedy tedy ckhedy chekcheey dy keody otedy cheetam okedar amam"
+  },
+  {
+   "made": "sar ar am chdy shcphhy chckhy chedyty lpychol",
+   "real": "dalohey qol chedy oqokain olkaiin chckhy qokal dar"
+  },
+  {
+   "made": "shor chodar cheeol korchy qokain olkam cthy oteal kal",
+   "real": "qotol keeees chotchy tcho choty chor qotol daiin dal"
+  },
+  {
+   "made": "ycheedy qotchy sol s ol oeedy olkeedy qokar okeody",
+   "real": "sain qokain qol keeolysaiin chedysol or shedy okchdy qoky"
+  },
+  {
+   "made": "daiin dal oltaiin ytedy okain qokaiin qotar aiin qoeedy okaiir",
+   "real": "todaiin chor chckhy qokol chkar ol otaiin ofar okain aram"
+  },
+  {
+   "made": "yched ol loroin ar chol qokeedy chedam",
+   "real": "qokaiin chaiin ykain ykan odydaiin chedy talam"
+  },
+  {
+   "made": "s ykaly cthy qokeody qoeedy cheekan chckhey s aral daiin",
+   "real": "qokaiin okain cheeky dy ol kaiin dain dy daiin chckhy"
+  },
+  {
+   "made": "y chckhy dy ty daiin sheol chol daiin y oifhedy",
+   "real": "dyteey qokdy chedy chedy dol qoked shedy qoteody cheedy ot"
+  },
+  {
+   "made": "okol dy qoty ol sho arals cheo dy qopcheololtoiin",
+   "real": "ykaky qokchy okal chey oror aiin okaiin ykain otaky"
+  },
+  {
+   "made": "sho daiin chtain chekol otol chedy dady qokain chckychor olaiin",
+   "real": "ykcheodain lkchedy otechdy qotar ar al ytchedy lched otchd chokeedy"
+  },
+  {
+   "made": "sar oty okeol qokal qokaiin d otol",
+   "real": "dsheol oiiin olkeedy tedy cheky shckhedy chal"
+  },
+  {
+   "made": "ycheol n chotar oky shcphhy okeey olcheo chol",
+   "real": "tos she keodaiin fcheos sheo so shkeody soraiin"
+  },
+  {
+   "made": "soin s yty otal sheey shekeey lkain",
+   "real": "lkaiin chckhhy chody otchar or otary olaiin"
+  },
+  {
+   "made": "soiin ochedy otal eeedy ytedy qokar or olaldy shey",
+   "real": "qolcheol chor od qol chedy qockheos cholor daar oraro"
+  },
+  {
+   "made": "ytchor chey qopy yteol shedy olkeedy",
+   "real": "dshedy qokedy c qoteey qoteedy dar"
+  },
+  {
+   "made": "ycheor ar shekshol chdam dalor okary lkaiin ychedy daim",
+   "real": "tain shol qokain chckhy rorol chdy raly oraiin chary"
+  },
+  {
+   "made": "sho shy ctyytoda arol qokar ykchol shockhey",
+   "real": "los ar shedy qokshey qoseey or aiinog"
+  },
+  {
+   "made": "dchor chey shfy ypchey dam chal chey qokain",
+   "real": "y cheey qokeey okeey lkees ol qoteedy ykeedy"
+  },
+  {
+   "made": "dar chol kair arshey chydy opchedy cheoain chedar okeedy lshedy",
+   "real": "qotaiin cheol shey qokeey cheol dal cheeaiin olkeedy qokal chaloly"
+  },
+  {
+   "made": "sol sheedy cthy rchedy qotaiin dal okol sols qkhey",
+   "real": "chol dain cthal dar shear kaiin dar shey cthar"
+  },
+  {
+   "made": "ycheo dain yochedy tshy okaiin oteey",
+   "real": "y dchody ckhey oty ckheodar qoky"
+  },
+  {
+   "made": "ytchedy chol choiin shedy qoteedy qoty qokeey lam",
+   "real": "teodaiin oekeey qokees ody chekaiin chekaiin chky chaiin"
+  },
+  {
+   "made": "sain chy keedy ary dam dr shedy cthy",
+   "real": "y shey otechd ar okol dal shedy qokaly"
+  },
+  {
+   "made": "or olkaiin cheky oty qotol shedaiin ar okeedy ochey",
+   "real": "ototar sheey qokey qokchey qokchey ral rchos oty lchedy"
+  },
+  {
+   "made": "oar alkeain or sar ctho lo dain oteeor opchdy",
+   "real": "ydair shoky okshy qodar ckhody dor otchol qodcthy ods"
+  },
+  {
+   "made": "ol chody darala daiin ytal chdy",
+   "real": "oko qokol chodal otchol cphol choty"
+  },
+  {
+   "made": "ytol kalos ol chokaiin checthey lchey",
+   "real": "dor chy kshol chol ctholotol oloiir"
+  },
+  {
+   "made": "saiin shor chey sar chey aiin octhom",
+   "real": "yteody oteeeos aiin odal oiir oteedy oral"
+  },
+  {
+   "made": "qokar cheey shokol kas ar qokain ol sheeoy qokaiin",
+   "real": "qokeedy qokain olyqokeedy dy qokal okar shedy dor chekam"
+  },
+  {
+   "made": "sol qokeedy qopol chcfheor choltal aiin cty",
+   "real": "qotchey shes s y chy tchey dy"
+  },
+  {
+   "made": "daiin sheedy chedy opchor yom am cheor chaiin chckhy",
+   "real": "qodar ees eey kcheol okal do r chear een"
+  },
+  {
+   "made": "dshedy qokey lky loeey tar ypchor or arod chedy dy",
+   "real": "yteey sheal shey qoain ol keey qokain shckhy lchedy rain"
+  },
+  {
+   "made": "oees olteody chetedy qokeol chedchey okchdal kedy",
+   "real": "tchtod otal cthor ytaly cho talsho qocthy"
+  },
+  {
+   "made": "sarar alar chekar chy teedy okaiin shcthy qotol",
+   "real": "saiin ar ckheos chedy okeey qoear oraiin cheom"
+  },
+  {
+   "made": "ol odor chkain chckhedy qokedy dos chteeor chkchean otar olkeol",
+   "real": "ykeeo alshey ykedy keshdy dydor ycheoky qokeed chpy qokedy dy"
+  },
+  {
+   "made": "tol ydaiin or sholkshy qokeody qokedy tar tchy teedaram shaly",
+   "real": "okol ok shy qokol dydal dshe qokeees y olydaiin dal"
+  },
+  {
+   "made": "sar lkain chdal olchedy okeedal ykeeody ykchey shedy",
+   "real": "oteey cho chdy chy key chykydchy daiin chy"
+  },
+  {
+   "made": "dol keeey shey orcheos al shey pcholy ykchdy tody shokal",
+   "real": "dcheocy daiin cthol daiin daldy okeor ytey keor cheyty ochy"
+  },
+  {
+   "made": "daiin cheodar s ysaiin shy chery",
+   "real": "daiin shody tor or okain chckhey"
+  },
+  {
+   "made": "tol lkeey ykedy sdydyykeechy shcthy kchy",
+   "real": "qo ytchey shckhh cphyykchhdy chedy shckhdy"
+  },
+  {
+   "made": "saiin shedy qopeedy qo daiin chcthd okain qokomo",
+   "real": "daiin ctheey ckheckhy cthody chor sal dar chor"
+  },
+  {
+   "made": "otchol aiin qckhear sheedy lchy dary chy qokeody",
+   "real": "oeeesoy qokchy chody qotchy qokchy choty tchol daiin"
+  },
+  {
+   "made": "sain shedy qoteo lchedy qokal cheety qokedy soty",
+   "real": "tchor sheey qokain qokain sheol qokeedy qokal dary"
+  },
+  {
+   "made": "qokar chol oky qokchdy tchedy pchedy chol oiin cheol",
+   "real": "shoy ckhey kodaiin cphy cphodaiils cthey she oldain d"
+  },
+  {
+   "made": "soiin chedy lchedy or ail daiin oar chedy",
+   "real": "daiin shedy qotshedy oteeedy oteedy chey qokaiin ol"
+  },
+  {
+   "made": "sal odain ykeey chtody rain qockhey",
+   "real": "tshoky cthody qotchol ckhol dchog solooteocchodaiindy"
+  },
+  {
+   "made": "or chaiin osaiin chcty qokam dar dal eedy otaiin",
+   "real": "totchy keor chy ky qotaiin qotchol ty ctheey otaiin"
+  },
+  {
+   "made": "oty qokain chockhedy keesho chokar chody olkain qokeedy okedy",
+   "real": "lchor oiin shedy qokaiin saiin dal sheedy qokeedy ral"
+  },
+  {
+   "made": "sair y rar aiin dol shedy",
+   "real": "qokaiin chedy qokal otal chedy qotals"
+  },
+  {
+   "made": "sain okeedy qokoeey qokear alos am",
+   "real": "qotchey choty kaiin otchy r aiin"
+  },
+  {
+   "made": "ykeeor chdy tokain okeey qotedy schey",
+   "real": "shar shkaiin qokchy yty cthal chky"
+  },
+  {
+   "made": "sain tcheo s sho ro chey daiin sheey shorchey qol",
+   "real": "yches o aiin or al chy cheody rodaiin cheockhy oeeady"
+  },
+  {
+   "made": "dchor chody ral shedy sol ykeeol or aildy",
+   "real": "ykey chor ykaiin daiin cthy otaiin okyoeees daiin"
+  },
+  {
+   "made": "qokeedy lkeedy qotain otar ar ytched shepdaiin chckychor",
+   "real": "dcheey daiin okeedy qokees s aiin shckhey qef"
+  },
+  {
+   "made": "ychol doiin aral cheedy oleeol chdam",
+   "real": "sal chedy qokedy olkedy dol qokchedy"
+  },
+  {
+   "made": "dchy qokeedy qoteoly qotedor xar chaiin okam oram okey dal",
+   "real": "daiin shody chkain chol chckhy otain oty oteedy kar okam"
+  },
+  {
+   "made": "ykar oky otcheor arody ykain ykcholqod qoty lchy am",
+   "real": "coy choiin sho s chy s chy tor ols"
+  },
+  {
+   "made": "ydaiin opaldy or shey qopydaiin chary",
+   "real": "ksheol qoar cfhs ykaiinsaral aiim am"
+  },
+  {
+   "made": "y qokchdy otaiin cheor oiiin sheol shy keey",
+   "real": "otchor dy kchy tchy qokchdoky chol dy dy"
+  },
+  {
+   "made": "sain cham cheody otal chdy dy qoteedy otodaiin cheey",
+   "real": "olor ol sheckhal daiin qokeedal daiin chckhy schedy qol"
+  },
+  {
+   "made": "yaiin cheey lshedy shcthy qokar olaiin ykar oky qokedy qokal",
+   "real": "oain ckhy dl oiiin daiin okaiin chelal qokaiin okain r"
+  },
+  {
+   "made": "ykchy otcheoly qokeedy koldal daiin otedam",
+   "real": "soral olaiin chor okaiin chkain okaiin"
+  },
+  {
+   "made": "oaiin chot otoydy chodol chchsty chckhy teol",
+   "real": "daiin sheek l odyyteo air cheoteey dalam"
+  },
+  {
+   "made": "qotaiin okar shokor chedar alchd ykedy qockhey",
+   "real": "soraiin qockhos cheodor ckheokey chcthody s odar"
+  },
+  {
+   "made": "otol okaly qokal olkeeor shedy tchey sho qokchey doroiin cthy",
+   "real": "dchedy tedy qokeey roiin shedy okor air cheoor olkchedy chotam"
+  },
+  {
+   "made": "otchy chal eeey qod chos ar she chodam dar oldam",
+   "real": "dair or cheol chomqol cheo lcheo lor cheo daiin chkam"
+  },
+  {
+   "made": "saiin olkaiin shets ar sheedy cheom choaiin cheody kchy opchy",
+   "real": "olkor chdaiin chol kaiin qokeedy qoky chedy lchedy chedy alod"
+  },
+  {
+   "made": "dain chdy daiin qokain okshy okain okeol dy okeeeykchy qokedy",
+   "real": "tchedy qokal oty shekshey otaldy okshey ytshedy akarar yty chdy"
+  },
+  {
+   "made": "qokchey lor qodaiin oteedy daiiin qoteedy chody shedy",
+   "real": "dchody sheos qodaiin fchodaiin chtal dar okedy okchedy"
+  },
+  {
+   "made": "dshol cheol daropchaikhy qoky dain oteor sheaiin",
+   "real": "dshedy okeody qokdshckhy choky chokeody okey dy"
+  },
+  {
+   "made": "yteedy lar chedy sykeeol chdy daiin",
+   "real": "qokain chckhy qokeey qotedy qotedy qotary"
+  },
+  {
+   "made": "qokchy shey opshey shar sheo daiin sam charam qoom",
+   "real": "qokeedy lchey lsheey qokeedy qokeedy qokar qokeey laiin chey"
+  },
+  {
+   "made": "soiin okeey qorain shek chey dyky",
+   "real": "qokchy qotchey ldaiin shedy qotaiin sal"
+  },
+  {
+   "made": "dair am cheeor olor chedy shedy lshody dy okeey",
+   "real": "ykeeey qokeey lshey qoky tchedy orsheedy otain sheor oly"
+  },
+  {
+   "made": "qotchy qotal qotedy aiiny okedy okeol tedy qoky lolom",
+   "real": "tchoarorshy qokaiin shey chckhhy sheolkchy qokeol kaiin checkhy ralchs"
+  },
+  {
+   "made": "daiin sheeor shedy daiin oky qockheey",
+   "real": "qokol cheor ckhal s or aldyotal"
+  },
+  {
+   "made": "dcheol olaiin shoty qokchy ol keeedy rshed",
+   "real": "oc theody shody qodal cthody sheor shodaiin"
+  },
+  {
+   "made": "olaen shedy daiiin cheey dol eedy chokor opalkaiin",
+   "real": "daiin or cheky olkeechy slar aiin daiin otam"
+  }
+ ],
+ "grid": {
+  "across": [
+   [
+    [
+     178,
+     195.3
+    ],
+    [
+     60,
+     50.7
+    ],
+    [
+     201,
+     187.7
+    ],
+    [
+     66,
+     70.0
+    ],
+    [
+     242,
+     233.1
+    ],
+    [
+     3,
+     3.8
+    ],
+    [
+     23,
+     25.0
+    ],
+    [
+     11,
+     10.2
+    ],
+    [
+     208,
+     220.7
+    ],
+    [
+     150,
+     152.9
+    ],
+    [
+     89,
+     81.4
+    ]
+   ],
+   [
+    [
+     73,
+     72.2
+    ],
+    [
+     19,
+     18.7
+    ],
+    [
+     77,
+     69.4
+    ],
+    [
+     37,
+     25.9
+    ],
+    [
+     79,
+     86.2
+    ],
+    [
+     1,
+     1.4
+    ],
+    [
+     6,
+     9.2
+    ],
+    [
+     4,
+     3.8
+    ],
+    [
+     76,
+     81.6
+    ],
+    [
+     58,
+     56.5
+    ],
+    [
+     24,
+     30.1
+    ]
+   ],
+   [
+    [
+     55,
+     60.2
+    ],
+    [
+     10,
+     15.6
+    ],
+    [
+     61,
+     57.8
+    ],
+    [
+     19,
+     21.6
+    ],
+    [
+     74,
+     71.8
+    ],
+    [
+     0,
+     1.2
+    ],
+    [
+     15,
+     7.7
+    ],
+    [
+     5,
+     3.1
+    ],
+    [
+     66,
+     68.0
+    ],
+    [
+     57,
+     47.1
+    ],
+    [
+     20,
+     25.1
+    ]
+   ],
+   [
+    [
+     53,
+     42.7
+    ],
+    [
+     14,
+     11.1
+    ],
+    [
+     40,
+     41.1
+    ],
+    [
+     13,
+     15.3
+    ],
+    [
+     51,
+     51.0
+    ],
+    [
+     1,
+     0.8
+    ],
+    [
+     6,
+     5.5
+    ],
+    [
+     2,
+     2.2
+    ],
+    [
+     51,
+     48.3
+    ],
+    [
+     22,
+     33.5
+    ],
+    [
+     14,
+     17.8
+    ]
+   ],
+   [
+    [
+     9,
+     6.9
+    ],
+    [
+     3,
+     1.8
+    ],
+    [
+     7,
+     6.7
+    ],
+    [
+     1,
+     2.5
+    ],
+    [
+     7,
+     8.3
+    ],
+    [
+     1,
+     0.1
+    ],
+    [
+     1,
+     0.9
+    ],
+    [
+     0,
+     0.4
+    ],
+    [
+     7,
+     7.8
+    ],
+    [
+     7,
+     5.4
+    ],
+    [
+     1,
+     2.9
+    ]
+   ],
+   [
+    [
+     24,
+     18.7
+    ],
+    [
+     2,
+     4.8
+    ],
+    [
+     20,
+     17.9
+    ],
+    [
+     10,
+     6.7
+    ],
+    [
+     17,
+     22.3
+    ],
+    [
+     0,
+     0.4
+    ],
+    [
+     2,
+     2.4
+    ],
+    [
+     1,
+     1.0
+    ],
+    [
+     23,
+     21.1
+    ],
+    [
+     10,
+     14.6
+    ],
+    [
+     7,
+     7.8
+    ]
+   ],
+   [
+    [
+     20,
+     16.2
+    ],
+    [
+     6,
+     4.2
+    ],
+    [
+     19,
+     15.6
+    ],
+    [
+     4,
+     5.8
+    ],
+    [
+     19,
+     19.3
+    ],
+    [
+     1,
+     0.3
+    ],
+    [
+     4,
+     2.1
+    ],
+    [
+     1,
+     0.8
+    ],
+    [
+     18,
+     18.3
+    ],
+    [
+     8,
+     12.7
+    ],
+    [
+     4,
+     6.7
+    ]
+   ]
+  ],
+  "first": [
+   "o",
+   "ch",
+   "qo",
+   "sh",
+   "d",
+   "a",
+   "l",
+   "k",
+   "y",
+   "s",
+   "t"
+  ],
+  "last": [
+   "y",
+   "n",
+   "l",
+   "r",
+   "o",
+   "s",
+   "d"
+  ],
+  "n_across": 3345,
+  "n_within": 29524,
+  "within": [
+   [
+    [
+     2269,
+     2635.0
+    ],
+    [
+     1510,
+     2168.9
+    ],
+    [
+     3374,
+     1913.7
+    ],
+    [
+     709,
+     1156.1
+    ],
+    [
+     1142,
+     1049.4
+    ],
+    [
+     95,
+     673.9
+    ],
+    [
+     791,
+     521.4
+    ],
+    [
+     505,
+     415.5
+    ],
+    [
+     298,
+     400.2
+    ],
+    [
+     342,
+     282.8
+    ],
+    [
+     346,
+     220.5
+    ]
+   ],
+   [
+    [
+     1481,
+     1092.9
+    ],
+    [
+     1267,
+     899.5
+    ],
+    [
+     376,
+     793.7
+    ],
+    [
+     652,
+     479.5
+    ],
+    [
+     362,
+     435.2
+    ],
+    [
+     242,
+     279.5
+    ],
+    [
+     41,
+     216.2
+    ],
+    [
+     28,
+     172.3
+    ],
+    [
+     238,
+     166.0
+    ],
+    [
+     73,
+     117.3
+    ],
+    [
+     27,
+     91.5
+    ]
+   ],
+   [
+    [
+     891,
+     1047.4
+    ],
+    [
+     1066,
+     862.1
+    ],
+    [
+     398,
+     760.7
+    ],
+    [
+     623,
+     459.6
+    ],
+    [
+     625,
+     417.1
+    ],
+    [
+     142,
+     267.9
+    ],
+    [
+     187,
+     207.2
+    ],
+    [
+     313,
+     165.1
+    ],
+    [
+     106,
+     159.1
+    ],
+    [
+     129,
+     112.4
+    ],
+    [
+     100,
+     87.7
+    ]
+   ],
+   [
+    [
+     1240,
+     1020.3
+    ],
+    [
+     983,
+     839.8
+    ],
+    [
+     239,
+     741.0
+    ],
+    [
+     605,
+     447.7
+    ],
+    [
+     207,
+     406.3
+    ],
+    [
+     821,
+     260.9
+    ],
+    [
+     51,
+     201.9
+    ],
+    [
+     50,
+     160.9
+    ],
+    [
+     198,
+     155.0
+    ],
+    [
+     69,
+     109.5
+    ],
+    [
+     26,
+     85.4
+    ]
+   ],
+   [
+    [
+     83,
+     201.6
+    ],
+    [
+     101,
+     165.9
+    ],
+    [
+     78,
+     146.4
+    ],
+    [
+     42,
+     88.5
+    ],
+    [
+     128,
+     80.3
+    ],
+    [
+     39,
+     51.6
+    ],
+    [
+     139,
+     39.9
+    ],
+    [
+     78,
+     31.8
+    ],
+    [
+     26,
+     30.6
+    ],
+    [
+     34,
+     21.6
+    ],
+    [
+     28,
+     16.9
+    ]
+   ],
+   [
+    [
+     213,
+     184.1
+    ],
+    [
+     144,
+     151.5
+    ],
+    [
+     31,
+     133.7
+    ],
+    [
+     82,
+     80.8
+    ],
+    [
+     20,
+     73.3
+    ],
+    [
+     227,
+     47.1
+    ],
+    [
+     15,
+     36.4
+    ],
+    [
+     7,
+     29.0
+    ],
+    [
+     53,
+     28.0
+    ],
+    [
+     11,
+     19.8
+    ],
+    [
+     3,
+     15.4
+    ]
+   ],
+   [
+    [
+     82,
+     88.8
+    ],
+    [
+     57,
+     73.1
+    ],
+    [
+     97,
+     64.5
+    ],
+    [
+     34,
+     39.0
+    ],
+    [
+     18,
+     35.4
+    ],
+    [
+     37,
+     22.7
+    ],
+    [
+     29,
+     17.6
+    ],
+    [
+     4,
+     14.0
+    ],
+    [
+     25,
+     13.5
+    ],
+    [
+     9,
+     9.5
+    ],
+    [
+     1,
+     7.4
+    ]
+   ]
+  ]
+ },
+ "grille": {
+  "manuscript": {
+   "h2": 1.84,
+   "mi": 0.068,
+   "ttr": 0.275,
+   "types": 4526
+  },
+  "rows": [
+   {
+    "h2": 2.02,
+    "mi": 0.036,
+    "rows": 172,
+    "ttr": 0.039,
+    "types": 580
+   },
+   {
+    "h2": 2.1,
+    "mi": 0.016,
+    "rows": 600,
+    "ttr": 0.093,
+    "types": 1353
+   },
+   {
+    "h2": 2.08,
+    "mi": 0.01,
+    "rows": 1200,
+    "ttr": 0.142,
+    "types": 2076
+   },
+   {
+    "h2": 2.12,
+    "mi": 0.008,
+    "rows": 3000,
+    "ttr": 0.215,
+    "types": 3150
+   },
+   {
+    "h2": 2.1,
+    "mi": 0.005,
+    "rows": 8000,
+    "ttr": 0.27,
+    "types": 3964
+   }
+  ]
+ },
+ "manuscript": {
+  "h1": 3.86,
+  "h2": 1.84,
+  "mi": 0.068,
+  "ttr": 0.275,
+  "wordlen": 5.17,
+  "zipf": -0.904
+ },
+ "openers": {
+  "gallows_para_lift": 73.3,
+  "m_line_final_pct": 67.0,
+  "n_lines": 3274,
+  "onsets": [
+   {
+    "g": "o",
+    "mid": 21.1,
+    "start": 15.4
+   },
+   {
+    "g": "ch",
+    "mid": 20.3,
+    "start": 3.9
+   },
+   {
+    "g": "qo",
+    "mid": 16.7,
+    "start": 15.0
+   },
+   {
+    "g": "d",
+    "mid": 7.5,
+    "start": 18.4
+   },
+   {
+    "g": "sh",
+    "mid": 9.5,
+    "start": 5.6
+   },
+   {
+    "g": "y",
+    "mid": 3.2,
+    "start": 17.3
+   },
+   {
+    "g": "a",
+    "mid": 5.2,
+    "start": 0.3
+   },
+   {
+    "g": "l",
+    "mid": 4.0,
+    "start": 2.0
+   },
+   {
+    "g": "s",
+    "mid": 2.1,
+    "start": 11.9
+   },
+   {
+    "g": "k",
+    "mid": 3.5,
+    "start": 0.8
+   },
+   {
+    "g": "t",
+    "mid": 1.9,
+    "start": 6.5
+   },
+   {
+    "g": "cth",
+    "mid": 1.6,
+    "start": 0.3
+   }
+  ],
+  "top_mid": [
+   "daiin",
+   "chedy",
+   "ol",
+   "chol",
+   "aiin",
+   "shedy"
+  ],
+  "top_start": [
+   "daiin",
+   "saiin",
+   "dain",
+   "sol",
+   "sor",
+   "sain"
+  ]
+ },
+ "opening": {
+  "verse": 0.0804,
+  "voynich": 0.193
+ },
+ "page_lengths": {
+  "p5": 27.4,
+  "p95": 70.8,
+  "pages": [
+   {
+    "f": "f1r",
+    "mean": 45.2,
+    "n": 18,
+    "s": "Text only"
+   },
+   {
+    "f": "f2r",
+    "mean": 41.8,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f3r",
+    "mean": 27.1,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f3v",
+    "mean": 34.7,
+    "n": 10,
+    "s": "Herbal"
+   },
+   {
+    "f": "f4r",
+    "mean": 23.4,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f4v",
+    "mean": 37.2,
+    "n": 10,
+    "s": "Herbal"
+   },
+   {
+    "f": "f6r",
+    "mean": 32.6,
+    "n": 12,
+    "s": "Herbal"
+   },
+   {
+    "f": "f6v",
+    "mean": 27.4,
+    "n": 17,
+    "s": "Herbal"
+   },
+   {
+    "f": "f7r",
+    "mean": 44.3,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f8r",
+    "mean": 42.5,
+    "n": 15,
+    "s": "Herbal"
+   },
+   {
+    "f": "f8v",
+    "mean": 41,
+    "n": 13,
+    "s": "Herbal"
+   },
+   {
+    "f": "f9v",
+    "mean": 29.8,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f10r",
+    "mean": 44.2,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f13v",
+    "mean": 36.7,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f14r",
+    "mean": 33.2,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f14v",
+    "mean": 45.3,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f15r",
+    "mean": 33.1,
+    "n": 13,
+    "s": "Herbal"
+   },
+   {
+    "f": "f15v",
+    "mean": 30.6,
+    "n": 10,
+    "s": "Herbal"
+   },
+   {
+    "f": "f16v",
+    "mean": 33.7,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f17v",
+    "mean": 33.1,
+    "n": 21,
+    "s": "Herbal"
+   },
+   {
+    "f": "f18r",
+    "mean": 31.9,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f18v",
+    "mean": 37.1,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f19r",
+    "mean": 30.8,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f19v",
+    "mean": 31.7,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f20v",
+    "mean": 40.6,
+    "n": 5,
+    "s": "Herbal"
+   },
+   {
+    "f": "f21v",
+    "mean": 44,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f22v",
+    "mean": 27.6,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f23v",
+    "mean": 41.6,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f24r",
+    "mean": 27.6,
+    "n": 17,
+    "s": "Herbal"
+   },
+   {
+    "f": "f24v",
+    "mean": 29.4,
+    "n": 10,
+    "s": "Herbal"
+   },
+   {
+    "f": "f25r",
+    "mean": 44.4,
+    "n": 5,
+    "s": "Herbal"
+   },
+   {
+    "f": "f25v",
+    "mean": 49.6,
+    "n": 5,
+    "s": "Herbal"
+   },
+   {
+    "f": "f27r",
+    "mean": 37.2,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f27v",
+    "mean": 43.2,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f28r",
+    "mean": 46.1,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f30r",
+    "mean": 46.1,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f30v",
+    "mean": 34.9,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f31r",
+    "mean": 39.4,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f31v",
+    "mean": 62.6,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f32r",
+    "mean": 21.2,
+    "n": 15,
+    "s": "Herbal"
+   },
+   {
+    "f": "f32v",
+    "mean": 44.3,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f33r",
+    "mean": 62.8,
+    "n": 5,
+    "s": "Herbal"
+   },
+   {
+    "f": "f33v",
+    "mean": 50.6,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f34r",
+    "mean": 53.5,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f34v",
+    "mean": 65.9,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f35r",
+    "mean": 37.6,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f35v",
+    "mean": 23.6,
+    "n": 19,
+    "s": "Herbal"
+   },
+   {
+    "f": "f36v",
+    "mean": 21.6,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f37v",
+    "mean": 23.9,
+    "n": 17,
+    "s": "Herbal"
+   },
+   {
+    "f": "f38v",
+    "mean": 41.2,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f39r",
+    "mean": 63.1,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f39v",
+    "mean": 56.1,
+    "n": 10,
+    "s": "Herbal"
+   },
+   {
+    "f": "f40r",
+    "mean": 51,
+    "n": 5,
+    "s": "Herbal"
+   },
+   {
+    "f": "f40v",
+    "mean": 30.6,
+    "n": 14,
+    "s": "Herbal"
+   },
+   {
+    "f": "f41r",
+    "mean": 58.7,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f41v",
+    "mean": 60.4,
+    "n": 5,
+    "s": "Herbal"
+   },
+   {
+    "f": "f42r",
+    "mean": 38.5,
+    "n": 14,
+    "s": "Herbal"
+   },
+   {
+    "f": "f42v",
+    "mean": 40.5,
+    "n": 12,
+    "s": "Herbal"
+   },
+   {
+    "f": "f43r",
+    "mean": 68.7,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f43v",
+    "mean": 61.1,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f46r",
+    "mean": 62.3,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f46v",
+    "mean": 50.9,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f47r",
+    "mean": 42.4,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f47v",
+    "mean": 36,
+    "n": 10,
+    "s": "Herbal"
+   },
+   {
+    "f": "f48r",
+    "mean": 65.1,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f48v",
+    "mean": 63.1,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f49r",
+    "mean": 30.5,
+    "n": 14,
+    "s": "Herbal"
+   },
+   {
+    "f": "f49v",
+    "mean": 31.6,
+    "n": 18,
+    "s": "Herbal"
+   },
+   {
+    "f": "f50r",
+    "mean": 56.8,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f50v",
+    "mean": 56.3,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f51r",
+    "mean": 36.7,
+    "n": 13,
+    "s": "Herbal"
+   },
+   {
+    "f": "f51v",
+    "mean": 38.2,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f52r",
+    "mean": 46.5,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f52v",
+    "mean": 32.7,
+    "n": 10,
+    "s": "Herbal"
+   },
+   {
+    "f": "f53r",
+    "mean": 36.6,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f53v",
+    "mean": 35.8,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f54r",
+    "mean": 48.2,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f54v",
+    "mean": 30.7,
+    "n": 14,
+    "s": "Herbal"
+   },
+   {
+    "f": "f55r",
+    "mean": 53.9,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f55v",
+    "mean": 47.4,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f56r",
+    "mean": 29.7,
+    "n": 15,
+    "s": "Herbal"
+   },
+   {
+    "f": "f56v",
+    "mean": 32.6,
+    "n": 12,
+    "s": "Herbal"
+   },
+   {
+    "f": "f57r",
+    "mean": 56.4,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f58r",
+    "mean": 56,
+    "n": 35,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f58v",
+    "mean": 58.0,
+    "n": 27,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f66r",
+    "mean": 59.9,
+    "n": 19,
+    "s": "Text only"
+   },
+   {
+    "f": "f66v",
+    "mean": 55.5,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f70r2",
+    "mean": 36.8,
+    "n": 12,
+    "s": "Cosmological"
+   },
+   {
+    "f": "f75r",
+    "mean": 44.8,
+    "n": 45,
+    "s": "Balneological"
+   },
+   {
+    "f": "f75v",
+    "mean": 49.9,
+    "n": 29,
+    "s": "Balneological"
+   },
+   {
+    "f": "f76r",
+    "mean": 71.0,
+    "n": 39,
+    "s": "Text only"
+   },
+   {
+    "f": "f76v",
+    "mean": 65.8,
+    "n": 28,
+    "s": "Balneological"
+   },
+   {
+    "f": "f77r",
+    "mean": 50.7,
+    "n": 34,
+    "s": "Balneological"
+   },
+   {
+    "f": "f77v",
+    "mean": 53.8,
+    "n": 31,
+    "s": "Balneological"
+   },
+   {
+    "f": "f78r",
+    "mean": 40.2,
+    "n": 37,
+    "s": "Balneological"
+   },
+   {
+    "f": "f78v",
+    "mean": 51.3,
+    "n": 28,
+    "s": "Balneological"
+   },
+   {
+    "f": "f79r",
+    "mean": 54.5,
+    "n": 24,
+    "s": "Balneological"
+   },
+   {
+    "f": "f79v",
+    "mean": 52.9,
+    "n": 26,
+    "s": "Balneological"
+   },
+   {
+    "f": "f80r",
+    "mean": 60.8,
+    "n": 31,
+    "s": "Balneological"
+   },
+   {
+    "f": "f80v",
+    "mean": 52.6,
+    "n": 23,
+    "s": "Balneological"
+   },
+   {
+    "f": "f81r",
+    "mean": 36.6,
+    "n": 25,
+    "s": "Balneological"
+   },
+   {
+    "f": "f81v",
+    "mean": 54.1,
+    "n": 23,
+    "s": "Balneological"
+   },
+   {
+    "f": "f82r",
+    "mean": 56.2,
+    "n": 25,
+    "s": "Balneological"
+   },
+   {
+    "f": "f82v",
+    "mean": 56.8,
+    "n": 20,
+    "s": "Balneological"
+   },
+   {
+    "f": "f83r",
+    "mean": 44.9,
+    "n": 36,
+    "s": "Balneological"
+   },
+   {
+    "f": "f83v",
+    "mean": 52.6,
+    "n": 25,
+    "s": "Balneological"
+   },
+   {
+    "f": "f84r",
+    "mean": 57.4,
+    "n": 21,
+    "s": "Balneological"
+   },
+   {
+    "f": "f84v",
+    "mean": 43.3,
+    "n": 39,
+    "s": "Balneological"
+   },
+   {
+    "f": "f85r1",
+    "mean": 66.9,
+    "n": 8,
+    "s": "Text only"
+   },
+   {
+    "f": "f85r2",
+    "mean": 31.4,
+    "n": 14,
+    "s": "Cosmological"
+   },
+   {
+    "f": "f86v6",
+    "mean": 64.8,
+    "n": 37,
+    "s": "Text only"
+   },
+   {
+    "f": "f86v5",
+    "mean": 56.7,
+    "n": 28,
+    "s": "Text only"
+   },
+   {
+    "f": "f86v3",
+    "mean": 53.0,
+    "n": 21,
+    "s": "Cosmological"
+   },
+   {
+    "f": "f87r",
+    "mean": 41.8,
+    "n": 12,
+    "s": "Herbal"
+   },
+   {
+    "f": "f87v",
+    "mean": 33.2,
+    "n": 12,
+    "s": "Herbal"
+   },
+   {
+    "f": "f88r",
+    "mean": 50.1,
+    "n": 10,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f88v",
+    "mean": 53.8,
+    "n": 11,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f89r1",
+    "mean": 54.5,
+    "n": 6,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f89r2",
+    "mean": 91,
+    "n": 5,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f89v1",
+    "mean": 57.1,
+    "n": 12,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f90r1",
+    "mean": 51,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f90v1",
+    "mean": 55.7,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f93r",
+    "mean": 26.3,
+    "n": 30,
+    "s": "Herbal"
+   },
+   {
+    "f": "f93v",
+    "mean": 55.2,
+    "n": 8,
+    "s": "Herbal"
+   },
+   {
+    "f": "f94r",
+    "mean": 57.2,
+    "n": 6,
+    "s": "Herbal"
+   },
+   {
+    "f": "f95r1",
+    "mean": 58.6,
+    "n": 7,
+    "s": "Herbal"
+   },
+   {
+    "f": "f95v2",
+    "mean": 53.2,
+    "n": 5,
+    "s": "Herbal"
+   },
+   {
+    "f": "f96r",
+    "mean": 41.3,
+    "n": 9,
+    "s": "Herbal"
+   },
+   {
+    "f": "f96v",
+    "mean": 27.5,
+    "n": 11,
+    "s": "Herbal"
+   },
+   {
+    "f": "f99v",
+    "mean": 39.8,
+    "n": 5,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f100v",
+    "mean": 56.9,
+    "n": 7,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f102r2",
+    "mean": 52,
+    "n": 9,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f102v2",
+    "mean": 55.6,
+    "n": 10,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f102v1",
+    "mean": 55.1,
+    "n": 8,
+    "s": "Pharmaceutical"
+   },
+   {
+    "f": "f103v",
+    "mean": 59,
+    "n": 5,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f104r",
+    "mean": 68.3,
+    "n": 6,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f104v",
+    "mean": 72.3,
+    "n": 6,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f105r",
+    "mean": 71.4,
+    "n": 8,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f105v",
+    "mean": 67.6,
+    "n": 9,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f107v",
+    "mean": 64.2,
+    "n": 6,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f108v",
+    "mean": 71.2,
+    "n": 29,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f111r",
+    "mean": 75.8,
+    "n": 37,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f111v",
+    "mean": 70.8,
+    "n": 32,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f112r",
+    "mean": 51.5,
+    "n": 15,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f112v",
+    "mean": 58.5,
+    "n": 11,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f113r",
+    "mean": 70.2,
+    "n": 5,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f113v",
+    "mean": 68,
+    "n": 6,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f114r",
+    "mean": 69.4,
+    "n": 11,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f114v",
+    "mean": 65.3,
+    "n": 10,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f115r",
+    "mean": 71.6,
+    "n": 8,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f115v",
+    "mean": 64.5,
+    "n": 12,
+    "s": "Stars (recipes)"
+   },
+   {
+    "f": "f116r",
+    "mean": 64.4,
+    "n": 30,
+    "s": "Stars (recipes)"
+   }
+  ],
+  "ratio": 2.6
+ },
+ "pen": [
+  {
+   "across": 0.0058,
+   "id": "voynich",
+   "label": "The Voynich manuscript",
+   "n_across": 3345,
+   "sd": 0.008,
+   "within": 0.1794,
+   "z": 0.7
+  },
+  {
+   "across": 0.0112,
+   "id": "v101",
+   "label": "The Voynich, second transliteration (v101)",
+   "n_across": 3353,
+   "sd": 0.008,
+   "within": 0.2321,
+   "z": 1.4
+  },
+  {
+   "across": 0.1464,
+   "id": "italian",
+   "label": "Italian prose on the manuscript's layout",
+   "n_across": 1652,
+   "sd": 0.0206,
+   "within": 0.1576,
+   "z": 7.1
+  },
+  {
+   "across": 0.0032,
+   "id": "verse",
+   "label": "Italian verse, the poet's own lines",
+   "n_across": 3345,
+   "sd": 0.0057,
+   "within": 0.1137,
+   "z": 0.6
+  },
+  {
+   "across": 0.0177,
+   "id": "fivecomp",
+   "label": "Five-component generator",
+   "n_across": 1782,
+   "sd": 0.0135,
+   "within": 0.1509,
+   "z": 1.3
+  },
+  {
+   "across": -0.0119,
+   "id": "selfcite",
+   "label": "Self-citation generator",
+   "n_across": 1652,
+   "sd": 0.0153,
+   "within": 0.0201,
+   "z": -0.8
+  },
+  {
+   "across": 0.0009,
+   "id": "naibbe",
+   "label": "Naibbe cipher over Latin",
+   "n_across": 1652,
+   "sd": 0.0221,
+   "within": 0.0052,
+   "z": 0.0
+  }
+ ],
+ "ranking": [
+  {
+   "ape": 2.0,
+   "family": "book",
+   "fp42": 0.16,
+   "fp42_rev": 0.16,
+   "h1": 3.86,
+   "h2": 1.85,
+   "id": "noise_floor",
+   "label": "manuscript, other half",
+   "line": 0.35,
+   "median": 0.12,
+   "median_rev": 0.13,
+   "mi": 0.068,
+   "note": "not a hypothesis: the sampling floor between two halves of one book",
+   "ttr": 0.273,
+   "wordlen": 5.2,
+   "zipf": -0.919
+  },
+  {
+   "ape": 51.1,
+   "family": "language",
+   "fp42": 4.78,
+   "fp42_rev": 4.56,
+   "h1": 3.97,
+   "h2": 3.19,
+   "id": "natlang_latin",
+   "label": "plain latin, invented alphabet",
+   "line": 3.17,
+   "median": 4.13,
+   "median_rev": 4.22,
+   "mi": 0.016,
+   "note": "control: an ordinary language in an unfamiliar script",
+   "ttr": 0.351,
+   "wordlen": 5.33,
+   "zipf": -0.934
+  },
+  {
+   "ape": 45.3,
+   "family": "language",
+   "fp42": 5.56,
+   "fp42_rev": 5.38,
+   "h1": 4.12,
+   "h2": 3.12,
+   "id": "natlang_italian",
+   "label": "plain italian, invented alphabet",
+   "line": 3.75,
+   "median": 3.64,
+   "median_rev": 3.97,
+   "mi": 0.056,
+   "note": "control: an ordinary language in an unfamiliar script",
+   "ttr": 0.239,
+   "wordlen": 3.95,
+   "zipf": -0.994
+  },
+  {
+   "ape": 52.4,
+   "family": "language",
+   "fp42": 6.6,
+   "fp42_rev": 6.39,
+   "h1": 4.27,
+   "h2": 3.8,
+   "id": "natlang_hebrew",
+   "label": "plain hebrew, invented alphabet",
+   "line": 3.93,
+   "median": 4.23,
+   "median_rev": 3.98,
+   "mi": 0.024,
+   "note": "control: an ordinary language in an unfamiliar script",
+   "ttr": 0.349,
+   "wordlen": 3.74,
+   "zipf": -0.833
+  },
+  {
+   "ape": 49.3,
+   "family": "cipher",
+   "fp42": 4.71,
+   "fp42_rev": 4.48,
+   "h1": 3.97,
+   "h2": 3.19,
+   "id": "subst",
+   "label": "substitution cipher over Latin",
+   "line": 3.15,
+   "median": 3.96,
+   "median_rev": 4.11,
+   "mi": 0.016,
+   "note": "control: one-to-one, cannot move conditional entropy",
+   "ttr": 0.351,
+   "wordlen": 5.33,
+   "zipf": -0.934
+  },
+  {
+   "ape": 97.7,
+   "family": "cipher",
+   "fp42": 12.87,
+   "fp42_rev": 12.17,
+   "h1": 5.56,
+   "h2": 4.74,
+   "id": "subst_homophonic",
+   "label": "homophonic cipher over Latin (k=3)",
+   "line": 3.24,
+   "median": 6.05,
+   "median_rev": 5.34,
+   "mi": 0.037,
+   "note": "control: homophony raises entropy, it cannot lower it",
+   "ttr": 0.746,
+   "wordlen": 5.33,
+   "zipf": -0.762
+  },
+  {
+   "ape": 3.3,
+   "family": "generator",
+   "fp42": 0.29,
+   "fp42_rev": 0.31,
+   "h1": 3.85,
+   "h2": 1.86,
+   "id": "fivecomp",
+   "label": "five-component model (fingerprint)",
+   "line": 2.96,
+   "median": 0.25,
+   "median_rev": 0.29,
+   "mi": 0.065,
+   "note": "frozen config, tuned on this same TRAIN half by its author",
+   "ttr": 0.251,
+   "wordlen": 5.16,
+   "zipf": -0.918
+  },
+  {
+   "ape": 18.6,
+   "family": "generator",
+   "fp42": 2.38,
+   "fp42_rev": 1.42,
+   "h1": 3.84,
+   "h2": 2.31,
+   "id": "selfcite",
+   "label": "self-citation (Timm & Schinner)",
+   "line": 2.93,
+   "median": 1.64,
+   "median_rev": 1.18,
+   "mi": 0.01,
+   "note": "their own jar; switches swept on TRAIN, best kept",
+   "ttr": 0.335,
+   "wordlen": 5.21,
+   "zipf": -0.706
+  },
+  {
+   "ape": 9.0,
+   "family": "generator",
+   "fp42": 1.15,
+   "fp42_rev": 1.03,
+   "h1": 3.79,
+   "h2": 1.91,
+   "id": "manual",
+   "label": "hand-executable manual (fingerprint)",
+   "line": 2.99,
+   "median": 0.61,
+   "median_rev": 0.65,
+   "mi": 0.049,
+   "note": "tables + a die; parameters from its own SCRIBE_RESULT.json",
+   "ttr": 0.232,
+   "wordlen": 5.2,
+   "zipf": -0.728
+  },
+  {
+   "ape": 15.6,
+   "family": "cipher",
+   "fp42": 1.24,
+   "fp42_rev": 1.09,
+   "h1": 3.87,
+   "h2": 1.78,
+   "id": "naibbe_latin",
+   "label": "Naibbe verbose cipher over latin",
+   "line": 3.24,
+   "median": 1.07,
+   "median_rev": 0.86,
+   "mi": 0.005,
+   "note": "Greshko 2025, his own code; same plaintext as the control row",
+   "ttr": 0.271,
+   "wordlen": 5.23,
+   "zipf": -0.954
+  },
+  {
+   "ape": 15.4,
+   "family": "cipher",
+   "fp42": 1.19,
+   "fp42_rev": 1.03,
+   "h1": 3.86,
+   "h2": 1.79,
+   "id": "naibbe_italian",
+   "label": "Naibbe verbose cipher over italian",
+   "line": 3.3,
+   "median": 0.87,
+   "median_rev": 0.73,
+   "mi": 0.004,
+   "note": "Greshko 2025, his own code; same plaintext as the control row",
+   "ttr": 0.262,
+   "wordlen": 5.2,
+   "zipf": -0.973
+  },
+  {
+   "ape": 19.6,
+   "family": "cipher",
+   "fp42": 1.47,
+   "fp42_rev": 1.3,
+   "h1": 3.86,
+   "h2": 1.69,
+   "id": "naibbe_wb",
+   "label": "Naibbe, word breaks kept (Latin)",
+   "line": 3.32,
+   "median": 1.4,
+   "median_rev": 1.08,
+   "mi": 0.005,
+   "note": "NEW: cut points never straddle a plaintext space",
+   "ttr": 0.223,
+   "wordlen": 5.15,
+   "zipf": -1.041
+  },
+  {
+   "ape": 186.9,
+   "family": "cipher",
+   "fp42": 10.77,
+   "fp42_rev": 10.18,
+   "h1": 3.86,
+   "h2": 2.19,
+   "id": "naibbe_word",
+   "label": "Naibbe, one word per word (Latin)",
+   "line": 3.21,
+   "median": 1.73,
+   "median_rev": 1.75,
+   "mi": 0.007,
+   "note": "NEW: strict reading, a plaintext word is written as one ciphertext word",
+   "ttr": 0.905,
+   "wordlen": 18.39,
+   "zipf": -0.53
+  },
+  {
+   "ape": 19.6,
+   "family": "cipher",
+   "fp42": 1.4,
+   "fp42_rev": 1.24,
+   "h1": 3.86,
+   "h2": 1.69,
+   "id": "naibbe_wb_italian",
+   "label": "Naibbe, word breaks kept (Italian)",
+   "line": 3.43,
+   "median": 1.25,
+   "median_rev": 1.07,
+   "mi": 0.004,
+   "note": "NEW: the decisive row -- a plaintext that HAS cross-word dependence",
+   "ttr": 0.208,
+   "wordlen": 5.08,
+   "zipf": -1.077
+  },
+  {
+   "ape": 53.1,
+   "family": "cipher",
+   "fp42": 4.64,
+   "fp42_rev": 4.06,
+   "h1": 3.77,
+   "h2": 1.11,
+   "id": "verbose_det",
+   "label": "verbose cipher, no homophony (Latin)",
+   "line": 4.57,
+   "median": 4.0,
+   "median_rev": 3.78,
+   "mi": 0.012,
+   "note": "NEW: one-to-many but deterministic -- the untested form of the idea",
+   "ttr": 0.018,
+   "wordlen": 5.0,
+   "zipf": -1.522
+  },
+  {
+   "ape": 51.0,
+   "family": "cipher",
+   "fp42": 4.36,
+   "fp42_rev": 3.77,
+   "h1": 3.77,
+   "h2": 1.11,
+   "id": "verbose_det_italian",
+   "label": "verbose cipher, no homophony (Italian)",
+   "line": 5.03,
+   "median": 3.21,
+   "median_rev": 3.31,
+   "mi": 0.009,
+   "note": "NEW: the plaintext with enough cross-word dependence to reach the target",
+   "ttr": 0.017,
+   "wordlen": 4.97,
+   "zipf": -1.5
+  },
+  {
+   "ape": 34.8,
+   "family": "generator",
+   "fp42": 3.34,
+   "fp42_rev": 2.83,
+   "h1": 3.84,
+   "h2": 2.02,
+   "id": "grille",
+   "label": "table-and-grille (Rugg)",
+   "line": 2.48,
+   "median": 1.47,
+   "median_rev": 1.42,
+   "mi": 0.017,
+   "note": "sliding grille, table height tuned on TRAIN",
+   "ttr": 0.079,
+   "wordlen": 4.6,
+   "zipf": -0.642
+  },
+  {
+   "ape": 23.0,
+   "family": "generator",
+   "fp42": 2.68,
+   "fp42_rev": 2.53,
+   "h1": 3.84,
+   "h2": 2.1,
+   "id": "grille_bigtable",
+   "label": "table-and-grille, large table",
+   "line": 2.83,
+   "median": 1.58,
+   "median_rev": 1.51,
+   "mi": 0.005,
+   "note": "table pinned at 8000 rows to show the vocabulary/dependence trade-off",
+   "ttr": 0.269,
+   "wordlen": 4.59,
+   "zipf": -0.799
+  },
+  {
+   "ape": 51.6,
+   "family": "generator",
+   "fp42": 5.18,
+   "fp42_rev": 4.57,
+   "h1": 3.57,
+   "h2": 2.33,
+   "id": "llull",
+   "label": "Llull combinatoric disks",
+   "line": 4.04,
+   "median": 3.24,
+   "median_rev": 2.54,
+   "mi": 0.001,
+   "note": "rotating disks over the manuscript's own syllable inventory",
+   "ttr": 0.181,
+   "wordlen": 7.13,
+   "zipf": -0.42
+  },
+  {
+   "ape": 50.1,
+   "family": "cipher",
+   "fp42": 5.66,
+   "fp42_rev": 4.74,
+   "h1": 4.22,
+   "h2": 3.22,
+   "id": "abbrev",
+   "label": "Latin scribal abbreviation",
+   "line": 3.22,
+   "median": 4.61,
+   "median_rev": 4.22,
+   "mi": 0.024,
+   "note": "NEW: suspension + contraction + signs + positional allographs",
+   "ttr": 0.368,
+   "wordlen": 5.04,
+   "zipf": -0.928
+  },
+  {
+   "ape": 65.7,
+   "family": "human",
+   "fp42": 7.79,
+   "fp42_rev": 7.34,
+   "h1": 4.4,
+   "h2": 3.94,
+   "id": "gibberish",
+   "label": "human gibberish (42 volunteers)",
+   "line": 2.75,
+   "median": 5.06,
+   "median_rev": 4.64,
+   "mi": 0.021,
+   "note": "real people improvising; small sample, some metrics undefined",
+   "ttr": 0.68,
+   "wordlen": 4.94,
+   "zipf": -0.65
+  },
+  {
+   "ape": 4.4,
+   "family": "generator",
+   "fp42": 0.37,
+   "fp42_rev": 0.41,
+   "h1": 3.87,
+   "h2": 1.87,
+   "id": "fivecomp_scribe",
+   "label": "five-component model + a scribe's page habits",
+   "line": 1.43,
+   "median": 0.37,
+   "median_rev": 0.31,
+   "mi": 0.064,
+   "note": "TEST: does ordinary page decoration close the line/paragraph gap for free?",
+   "ttr": 0.261,
+   "wordlen": 5.17,
+   "zipf": -0.908
+  },
+  {
+   "ape": 4.5,
+   "family": "generator",
+   "fp42": 0.31,
+   "fp42_rev": 0.33,
+   "h1": 3.86,
+   "h2": 1.84,
+   "id": "fivecomp_lines",
+   "label": "five-component model + page habits + a line-opening rule",
+   "line": 1.31,
+   "median": 0.3,
+   "median_rev": 0.33,
+   "mi": 0.048,
+   "note": "TEST: can a line-start rule buy the entry-like line structure for free?",
+   "ttr": 0.239,
+   "wordlen": 5.12,
+   "zipf": -0.9
+  },
+  {
+   "ape": 12.1,
+   "family": "generator",
+   "fp42": 0.91,
+   "fp42_rev": 0.74,
+   "h1": 3.87,
+   "h2": 1.79,
+   "id": "linereset",
+   "label": "line-reset scribe, no copying",
+   "line": 2.86,
+   "median": 0.57,
+   "median_rev": 0.44,
+   "mi": 0.063,
+   "note": "NEW: open from a line-opener pool, chain words end-to-start, flourish; copy rate swept, best at zero",
+   "ttr": 0.189,
+   "wordlen": 5.0,
+   "zipf": -0.9
+  }
+ ],
+ "rule": {
+  "any": [
+   [
+    "daiin",
+    366
+   ],
+   [
+    "ol",
+    258
+   ],
+   [
+    "chedy",
+    254
+   ],
+   [
+    "shedy",
+    218
+   ],
+   [
+    "aiin",
+    201
+   ],
+   [
+    "chol",
+    186
+   ],
+   [
+    "or",
+    174
+   ],
+   [
+    "qokeedy",
+    163
+   ],
+   [
+    "chey",
+    162
+   ],
+   [
+    "ar",
+    155
+   ],
+   [
+    "qokeey",
+    149
+   ],
+   [
+    "qokedy",
+    148
+   ],
+   [
+    "qokain",
+    132
+   ],
+   [
+    "dar",
+    130
+   ],
+   [
+    "qokaiin",
+    125
+   ],
+   [
+    "shey",
+    119
+   ],
+   [
+    "al",
+    107
+   ],
+   [
+    "dal",
+    102
+   ],
+   [
+    "chor",
+    100
+   ],
+   [
+    "dy",
+    93
+   ],
+   [
+    "qokal",
+    93
+   ],
+   [
+    "s",
+    92
+   ],
+   [
+    "shol",
+    86
+   ],
+   [
+    "otedy",
+    84
+   ],
+   [
+    "okaiin",
+    83
+   ],
+   [
+    "dain",
+    82
+   ],
+   [
+    "qokar",
+    82
+   ],
+   [
+    "cheol",
+    81
+   ],
+   [
+    "otaiin",
+    79
+   ],
+   [
+    "cheey",
+    78
+   ],
+   [
+    "chdy",
+    76
+   ],
+   [
+    "okedy",
+    73
+   ],
+   [
+    "okeey",
+    73
+   ],
+   [
+    "okain",
+    71
+   ],
+   [
+    "otal",
+    70
+   ],
+   [
+    "sheey",
+    70
+   ],
+   [
+    "chckhy",
+    69
+   ],
+   [
+    "okal",
+    69
+   ],
+   [
+    "qoky",
+    69
+   ],
+   [
+    "saiin",
+    68
+   ]
+  ],
+  "budget": 42,
+  "flourish": 0.68,
+  "next": {
+   "d": [
+    [
+     "aiin",
+     11
+    ],
+    [
+     "ar",
+     6
+    ],
+    [
+     "qokedy",
+     6
+    ],
+    [
+     "al",
+     5
+    ],
+    [
+     "chedy",
+     5
+    ],
+    [
+     "ol",
+     4
+    ],
+    [
+     "s",
+     4
+    ],
+    [
+     "chody",
+     3
+    ],
+    [
+     "l",
+     3
+    ],
+    [
+     "or",
+     3
+    ],
+    [
+     "qokchy",
+     3
+    ],
+    [
+     "qotedy",
+     3
+    ],
+    [
+     "qoteedy",
+     3
+    ],
+    [
+     "chol",
+     2
+    ],
+    [
+     "daiin",
+     2
+    ],
+    [
+     "lchedy",
+     2
+    ],
+    [
+     "okain",
+     2
+    ],
+    [
+     "okchdy",
+     2
+    ],
+    [
+     "otain",
+     2
+    ],
+    [
+     "otedy",
+     2
+    ],
+    [
+     "qodaiin",
+     2
+    ],
+    [
+     "qokain",
+     2
+    ],
+    [
+     "qokar",
+     2
+    ],
+    [
+     "qokeol",
+     2
+    ],
+    [
+     "qokeor",
+     2
+    ],
+    [
+     "qokol",
+     2
+    ],
+    [
+     "qotain",
+     2
+    ],
+    [
+     "qotar",
+     2
+    ],
+    [
+     "qotol",
+     2
+    ],
+    [
+     "qoty",
+     2
+    ],
+    [
+     "sheo",
+     2
+    ],
+    [
+     "shol",
+     2
+    ],
+    [
+     "ykedy",
+     2
+    ],
+    [
+     "ain",
+     1
+    ],
+    [
+     "air",
+     1
+    ],
+    [
+     "akaiin",
+     1
+    ],
+    [
+     "chaim",
+     1
+    ],
+    [
+     "char",
+     1
+    ],
+    [
+     "chcphy",
+     1
+    ],
+    [
+     "chees",
+     1
+    ]
+   ],
+   "e": [
+    [
+     "aiin",
+     2
+    ],
+    [
+     "keedy",
+     2
+    ],
+    [
+     "shodaiin",
+     2
+    ],
+    [
+     "alys",
+     1
+    ],
+    [
+     "chckhy",
+     1
+    ],
+    [
+     "cheol",
+     1
+    ],
+    [
+     "chodam",
+     1
+    ],
+    [
+     "chor",
+     1
+    ],
+    [
+     "ckhos",
+     1
+    ],
+    [
+     "cthol",
+     1
+    ],
+    [
+     "daiin",
+     1
+    ],
+    [
+     "dalshedo",
+     1
+    ],
+    [
+     "do",
+     1
+    ],
+    [
+     "dy",
+     1
+    ],
+    [
+     "kaithy",
+     1
+    ],
+    [
+     "kar",
+     1
+    ],
+    [
+     "kchdy",
+     1
+    ],
+    [
+     "kchor",
+     1
+    ],
+    [
+     "keeodol",
+     1
+    ],
+    [
+     "lo",
+     1
+    ],
+    [
+     "od",
+     1
+    ],
+    [
+     "oeor",
+     1
+    ],
+    [
+     "okeey",
+     1
+    ],
+    [
+     "okshey",
+     1
+    ],
+    [
+     "olaiin",
+     1
+    ],
+    [
+     "olkeear",
+     1
+    ],
+    [
+     "otechy",
+     1
+    ],
+    [
+     "otedy",
+     1
+    ],
+    [
+     "qokeas",
+     1
+    ],
+    [
+     "qoteol",
+     1
+    ],
+    [
+     "ry",
+     1
+    ],
+    [
+     "sheaiin",
+     1
+    ],
+    [
+     "tal",
+     1
+    ],
+    [
+     "teoteey",
+     1
+    ],
+    [
+     "yfchey",
+     1
+    ],
+    [
+     "ykar",
+     1
+    ]
+   ],
+   "l": [
+    [
+     "chedy",
+     82
+    ],
+    [
+     "daiin",
+     73
+    ],
+    [
+     "shedy",
+     60
+    ],
+    [
+     "chol",
+     57
+    ],
+    [
+     "ol",
+     37
+    ],
+    [
+     "chey",
+     32
+    ],
+    [
+     "or",
+     32
+    ],
+    [
+     "shol",
+     29
+    ],
+    [
+     "dal",
+     25
+    ],
+    [
+     "dar",
+     25
+    ],
+    [
+     "chor",
+     24
+    ],
+    [
+     "cheol",
+     23
+    ],
+    [
+     "dy",
+     23
+    ],
+    [
+     "aiin",
+     21
+    ],
+    [
+     "s",
+     20
+    ],
+    [
+     "shey",
+     20
+    ],
+    [
+     "chdy",
+     19
+    ],
+    [
+     "kedy",
+     18
+    ],
+    [
+     "keedy",
+     18
+    ],
+    [
+     "sheol",
+     17
+    ],
+    [
+     "ar",
+     15
+    ],
+    [
+     "cheey",
+     15
+    ],
+    [
+     "kaiin",
+     15
+    ],
+    [
+     "kain",
+     14
+    ],
+    [
+     "okaiin",
+     14
+    ],
+    [
+     "dol",
+     13
+    ],
+    [
+     "sheedy",
+     13
+    ],
+    [
+     "dain",
+     12
+    ],
+    [
+     "kar",
+     12
+    ],
+    [
+     "okedy",
+     12
+    ],
+    [
+     "sheey",
+     12
+    ],
+    [
+     "chcthy",
+     11
+    ],
+    [
+     "chy",
+     11
+    ],
+    [
+     "al",
+     10
+    ],
+    [
+     "dam",
+     10
+    ],
+    [
+     "qokeedy",
+     10
+    ],
+    [
+     "sheody",
+     10
+    ],
+    [
+     "chckhy",
+     9
+    ],
+    [
+     "cheedy",
+     9
+    ],
+    [
+     "okal",
+     9
+    ]
+   ],
+   "m": [
+    [
+     "chdy",
+     4
+    ],
+    [
+     "dal",
+     3
+    ],
+    [
+     "dam",
+     3
+    ],
+    [
+     "ol",
+     3
+    ],
+    [
+     "otam",
+     3
+    ],
+    [
+     "s",
+     3
+    ],
+    [
+     "chal",
+     2
+    ],
+    [
+     "chcthy",
+     2
+    ],
+    [
+     "cheody",
+     2
+    ],
+    [
+     "cheol",
+     2
+    ],
+    [
+     "chor",
+     2
+    ],
+    [
+     "cthom",
+     2
+    ],
+    [
+     "dy",
+     2
+    ],
+    [
+     "okaiin",
+     2
+    ],
+    [
+     "qokaiin",
+     2
+    ],
+    [
+     "qokal",
+     2
+    ],
+    [
+     "qokar",
+     2
+    ],
+    [
+     "sham",
+     2
+    ],
+    [
+     "sheol",
+     2
+    ],
+    [
+     "ytam",
+     2
+    ],
+    [
+     "aiin",
+     1
+    ],
+    [
+     "aldam",
+     1
+    ],
+    [
+     "am",
+     1
+    ],
+    [
+     "araiin",
+     1
+    ],
+    [
+     "chairal",
+     1
+    ],
+    [
+     "charam",
+     1
+    ],
+    [
+     "chchetal",
+     1
+    ],
+    [
+     "chckhyockhor",
+     1
+    ],
+    [
+     "chcth",
+     1
+    ],
+    [
+     "chdam",
+     1
+    ],
+    [
+     "chdar",
+     1
+    ],
+    [
+     "checthy",
+     1
+    ],
+    [
+     "ched",
+     1
+    ],
+    [
+     "chedy",
+     1
+    ],
+    [
+     "cheeor",
+     1
+    ],
+    [
+     "cheomam",
+     1
+    ],
+    [
+     "cheor",
+     1
+    ],
+    [
+     "cher",
+     1
+    ],
+    [
+     "chey",
+     1
+    ],
+    [
+     "cheykeeed",
+     1
+    ]
+   ],
+   "n": [
+    [
+     "ol",
+     60
+    ],
+    [
+     "chey",
+     54
+    ],
+    [
+     "shedy",
+     53
+    ],
+    [
+     "chedy",
+     41
+    ],
+    [
+     "shey",
+     30
+    ],
+    [
+     "daiin",
+     28
+    ],
+    [
+     "al",
+     26
+    ],
+    [
+     "ar",
+     26
+    ],
+    [
+     "or",
+     25
+    ],
+    [
+     "okaiin",
+     24
+    ],
+    [
+     "chckhy",
+     23
+    ],
+    [
+     "okain",
+     23
+    ],
+    [
+     "otain",
+     23
+    ],
+    [
+     "otal",
+     22
+    ],
+    [
+     "otaiin",
+     21
+    ],
+    [
+     "okal",
+     20
+    ],
+    [
+     "cheey",
+     19
+    ],
+    [
+     "chcthy",
+     18
+    ],
+    [
+     "okar",
+     18
+    ],
+    [
+     "chol",
+     17
+    ],
+    [
+     "okeey",
+     17
+    ],
+    [
+     "chdy",
+     16
+    ],
+    [
+     "cheol",
+     16
+    ],
+    [
+     "okeedy",
+     16
+    ],
+    [
+     "otar",
+     16
+    ],
+    [
+     "dain",
+     14
+    ],
+    [
+     "otedy",
+     14
+    ],
+    [
+     "oteedy",
+     14
+    ],
+    [
+     "cheody",
+     13
+    ],
+    [
+     "cthy",
+     13
+    ],
+    [
+     "dar",
+     13
+    ],
+    [
+     "qokaiin",
+     13
+    ],
+    [
+     "sheey",
+     13
+    ],
+    [
+     "char",
+     12
+    ],
+    [
+     "dal",
+     12
+    ],
+    [
+     "oteey",
+     12
+    ],
+    [
+     "oty",
+     12
+    ],
+    [
+     "shol",
+     12
+    ],
+    [
+     "y",
+     12
+    ],
+    [
+     "chor",
+     11
+    ]
+   ],
+   "o": [
+    [
+     "daiin",
+     15
+    ],
+    [
+     "dain",
+     11
+    ],
+    [
+     "aiin",
+     8
+    ],
+    [
+     "raiin",
+     7
+    ],
+    [
+     "dar",
+     6
+    ],
+    [
+     "or",
+     6
+    ],
+    [
+     "r",
+     6
+    ],
+    [
+     "chey",
+     5
+    ],
+    [
+     "chol",
+     5
+    ],
+    [
+     "cthy",
+     5
+    ],
+    [
+     "dy",
+     5
+    ],
+    [
+     "lkaiin",
+     5
+    ],
+    [
+     "qokol",
+     5
+    ],
+    [
+     "s",
+     5
+    ],
+    [
+     "sho",
+     5
+    ],
+    [
+     "ykeey",
+     5
+    ],
+    [
+     "kaiin",
+     4
+    ],
+    [
+     "l",
+     4
+    ],
+    [
+     "lchey",
+     4
+    ],
+    [
+     "ol",
+     4
+    ],
+    [
+     "ro",
+     4
+    ],
+    [
+     "cheor",
+     3
+    ],
+    [
+     "chy",
+     3
+    ],
+    [
+     "ckhey",
+     3
+    ],
+    [
+     "dal",
+     3
+    ],
+    [
+     "kchol",
+     3
+    ],
+    [
+     "lchedy",
+     3
+    ],
+    [
+     "otor",
+     3
+    ],
+    [
+     "rol",
+     3
+    ],
+    [
+     "ror",
+     3
+    ],
+    [
+     "shy",
+     3
+    ],
+    [
+     "al",
+     2
+    ],
+    [
+     "ar",
+     2
+    ],
+    [
+     "char",
+     2
+    ],
+    [
+     "chdy",
+     2
+    ],
+    [
+     "chedy",
+     2
+    ],
+    [
+     "chky",
+     2
+    ],
+    [
+     "ckhy",
+     2
+    ],
+    [
+     "cthody",
+     2
+    ],
+    [
+     "cthol",
+     2
+    ]
+   ],
+   "r": [
+    [
+     "aiin",
+     105
+    ],
+    [
+     "ar",
+     66
+    ],
+    [
+     "ol",
+     63
+    ],
+    [
+     "shedy",
+     46
+    ],
+    [
+     "al",
+     44
+    ],
+    [
+     "or",
+     44
+    ],
+    [
+     "chedy",
+     35
+    ],
+    [
+     "chol",
+     33
+    ],
+    [
+     "shey",
+     32
+    ],
+    [
+     "chor",
+     31
+    ],
+    [
+     "ain",
+     29
+    ],
+    [
+     "daiin",
+     29
+    ],
+    [
+     "chey",
+     27
+    ],
+    [
+     "cheey",
+     22
+    ],
+    [
+     "sheey",
+     21
+    ],
+    [
+     "am",
+     17
+    ],
+    [
+     "okedy",
+     17
+    ],
+    [
+     "y",
+     17
+    ],
+    [
+     "aiiin",
+     16
+    ],
+    [
+     "okain",
+     16
+    ],
+    [
+     "cheor",
+     15
+    ],
+    [
+     "chdy",
+     14
+    ],
+    [
+     "otal",
+     14
+    ],
+    [
+     "air",
+     13
+    ],
+    [
+     "cheol",
+     12
+    ],
+    [
+     "chy",
+     12
+    ],
+    [
+     "otaiin",
+     12
+    ],
+    [
+     "shol",
+     12
+    ],
+    [
+     "shy",
+     12
+    ],
+    [
+     "char",
+     11
+    ],
+    [
+     "oky",
+     11
+    ],
+    [
+     "oty",
+     11
+    ],
+    [
+     "sheol",
+     11
+    ],
+    [
+     "chckhy",
+     10
+    ],
+    [
+     "okaiin",
+     10
+    ],
+    [
+     "okeedy",
+     10
+    ],
+    [
+     "otar",
+     10
+    ],
+    [
+     "otedy",
+     10
+    ],
+    [
+     "otol",
+     10
+    ],
+    [
+     "shor",
+     10
+    ]
+   ],
+   "s": [
+    [
+     "aiin",
+     38
+    ],
+    [
+     "ar",
+     22
+    ],
+    [
+     "al",
+     14
+    ],
+    [
+     "ol",
+     12
+    ],
+    [
+     "or",
+     10
+    ],
+    [
+     "air",
+     7
+    ],
+    [
+     "am",
+     7
+    ],
+    [
+     "chedy",
+     6
+    ],
+    [
+     "aiiin",
+     5
+    ],
+    [
+     "chy",
+     5
+    ],
+    [
+     "ain",
+     4
+    ],
+    [
+     "cheey",
+     4
+    ],
+    [
+     "chey",
+     4
+    ],
+    [
+     "chol",
+     4
+    ],
+    [
+     "chor",
+     4
+    ],
+    [
+     "sheey",
+     4
+    ],
+    [
+     "shey",
+     4
+    ],
+    [
+     "aiir",
+     3
+    ],
+    [
+     "cheol",
+     3
+    ],
+    [
+     "cheor",
+     3
+    ],
+    [
+     "okaiin",
+     3
+    ],
+    [
+     "otal",
+     3
+    ],
+    [
+     "sho",
+     3
+    ],
+    [
+     "chedaiin",
+     2
+    ],
+    [
+     "cheeo",
+     2
+    ],
+    [
+     "cheo",
+     2
+    ],
+    [
+     "cheody",
+     2
+    ],
+    [
+     "cheos",
+     2
+    ],
+    [
+     "ocphy",
+     2
+    ],
+    [
+     "odaiin",
+     2
+    ],
+    [
+     "odan",
+     2
+    ],
+    [
+     "oly",
+     2
+    ],
+    [
+     "os",
+     2
+    ],
+    [
+     "oteey",
+     2
+    ],
+    [
+     "qokeey",
+     2
+    ],
+    [
+     "sheol",
+     2
+    ],
+    [
+     "sheor",
+     2
+    ],
+    [
+     "sheos",
+     2
+    ],
+    [
+     "shy",
+     2
+    ],
+    [
+     "sor",
+     2
+    ]
+   ],
+   "y": [
+    [
+     "daiin",
+     141
+    ],
+    [
+     "qokeedy",
+     126
+    ],
+    [
+     "qokedy",
+     108
+    ],
+    [
+     "qokeey",
+     103
+    ],
+    [
+     "qokain",
+     95
+    ],
+    [
+     "qokaiin",
+     81
+    ],
+    [
+     "chedy",
+     77
+    ],
+    [
+     "qokal",
+     67
+    ],
+    [
+     "dar",
+     60
+    ],
+    [
+     "chol",
+     58
+    ],
+    [
+     "ol",
+     57
+    ],
+    [
+     "qokey",
+     52
+    ],
+    [
+     "shedy",
+     51
+    ],
+    [
+     "qol",
+     50
+    ],
+    [
+     "qokar",
+     48
+    ],
+    [
+     "dy",
+     47
+    ],
+    [
+     "otedy",
+     47
+    ],
+    [
+     "qoky",
+     47
+    ],
+    [
+     "dal",
+     44
+    ],
+    [
+     "lchedy",
+     44
+    ],
+    [
+     "s",
+     40
+    ],
+    [
+     "qotedy",
+     39
+    ],
+    [
+     "qoty",
+     38
+    ],
+    [
+     "okedy",
+     35
+    ],
+    [
+     "okeey",
+     35
+    ],
+    [
+     "or",
+     35
+    ],
+    [
+     "chey",
+     33
+    ],
+    [
+     "qokol",
+     33
+    ],
+    [
+     "otaiin",
+     32
+    ],
+    [
+     "dol",
+     31
+    ],
+    [
+     "okeedy",
+     29
+    ],
+    [
+     "okal",
+     28
+    ],
+    [
+     "qotaiin",
+     28
+    ],
+    [
+     "okar",
+     27
+    ],
+    [
+     "qokchdy",
+     26
+    ],
+    [
+     "shey",
+     26
+    ],
+    [
+     "qoteedy",
+     25
+    ],
+    [
+     "chckhy",
+     24
+    ],
+    [
+     "otal",
+     24
+    ],
+    [
+     "raiin",
+     24
+    ]
+   ]
+  },
+  "openers": [
+   [
+    "daiin",
+    72
+   ],
+   [
+    "saiin",
+    32
+   ],
+   [
+    "sain",
+    21
+   ],
+   [
+    "sor",
+    21
+   ],
+   [
+    "or",
+    18
+   ],
+   [
+    "qokeey",
+    18
+   ],
+   [
+    "sho",
+    18
+   ],
+   [
+    "sol",
+    18
+   ],
+   [
+    "dshedy",
+    17
+   ],
+   [
+    "ol",
+    17
+   ],
+   [
+    "qokeedy",
+    17
+   ],
+   [
+    "dar",
+    16
+   ],
+   [
+    "qokedy",
+    16
+   ],
+   [
+    "sar",
+    16
+   ],
+   [
+    "dain",
+    15
+   ],
+   [
+    "shor",
+    14
+   ],
+   [
+    "tol",
+    14
+   ],
+   [
+    "y",
+    13
+   ],
+   [
+    "dair",
+    12
+   ],
+   [
+    "qokaiin",
+    12
+   ],
+   [
+    "dchedy",
+    11
+   ],
+   [
+    "qokain",
+    11
+   ],
+   [
+    "shol",
+    9
+   ],
+   [
+    "ycheol",
+    9
+   ],
+   [
+    "chol",
+    8
+   ],
+   [
+    "dor",
+    8
+   ],
+   [
+    "okaiin",
+    8
+   ],
+   [
+    "qotchor",
+    8
+   ],
+   [
+    "qotchy",
+    8
+   ],
+   [
+    "soiin",
+    8
+   ],
+   [
+    "tor",
+    8
+   ],
+   [
+    "ycheey",
+    8
+   ],
+   [
+    "ychor",
+    8
+   ],
+   [
+    "chor",
+    7
+   ],
+   [
+    "dcheey",
+    7
+   ],
+   [
+    "dchey",
+    7
+   ],
+   [
+    "qokal",
+    7
+   ],
+   [
+    "sair",
+    7
+   ],
+   [
+    "dchor",
+    6
+   ],
+   [
+    "dol",
+    6
+   ]
+  ]
+ },
+ "second_opinion": {
+  "edge": [
+   {
+    "across": 0.0033,
+    "id": "IT2a-n",
+    "keeps": 1.9,
+    "kind": "voynich",
+    "label": "Takahashi (EVA)",
+    "n_across": 3339,
+    "n_within": 30329,
+    "paragraphs_marked": true,
+    "sd": 0.0032,
+    "within": 0.1732,
+    "z": 1.0
+   },
+   {
+    "across": 0.0038,
+    "id": "ZL3b-n",
+    "keeps": 2.0,
+    "kind": "voynich",
+    "label": "Zandbergen and Landini (EVA)",
+    "n_across": 3361,
+    "n_within": 30842,
+    "paragraphs_marked": true,
+    "sd": 0.0033,
+    "within": 0.1893,
+    "z": 1.1
+   },
+   {
+    "across": 0.0116,
+    "id": "GC2a-n",
+    "keeps": 4.9,
+    "kind": "voynich",
+    "label": "Claston (v101)",
+    "n_across": 3224,
+    "n_within": 32339,
+    "paragraphs_marked": true,
+    "sd": 0.0061,
+    "within": 0.2378,
+    "z": 1.9
+   },
+   {
+    "across": 0.0059,
+    "id": "FG2a-n",
+    "keeps": 3.5,
+    "kind": "voynich",
+    "label": "First Study Group (FSG)",
+    "n_across": 3190,
+    "n_within": 29134,
+    "paragraphs_marked": true,
+    "sd": 0.0036,
+    "within": 0.1694,
+    "z": 1.6
+   },
+   {
+    "across": 0.0134,
+    "id": "RF1b-e",
+    "keeps": 7.3,
+    "kind": "voynich",
+    "label": "Zandbergen (reference) (EVA)",
+    "n_across": 3808,
+    "n_within": 29437,
+    "paragraphs_marked": false,
+    "sd": 0.0029,
+    "within": 0.1833,
+    "z": 4.6
+   },
+   {
+    "across": 0.0114,
+    "id": "VT0e-n",
+    "keeps": 6.6,
+    "kind": "voynich",
+    "label": "Voynich Transcription 0 (EVA)",
+    "n_across": 3912,
+    "n_within": 30368,
+    "paragraphs_marked": false,
+    "sd": 0.0029,
+    "within": 0.1731,
+    "z": 4.0
+   },
+   {
+    "across": 0.0104,
+    "id": "IT-merged",
+    "keeps": 6.0,
+    "kind": "check",
+    "label": "Takahashi, paragraph marks ignored",
+    "n_across": 3902,
+    "n_within": 30329,
+    "sd": 0.0029,
+    "within": 0.1731,
+    "z": 3.6
+   },
+   {
+    "across": 0.0967,
+    "id": "it-prose",
+    "keeps": 95.8,
+    "kind": "prose",
+    "label": "Italian, poured over a margin",
+    "n_across": 4300,
+    "n_within": 35551,
+    "sd": 0.0042,
+    "within": 0.1009,
+    "z": 22.9
+   },
+   {
+    "across": 0.0302,
+    "id": "la-prose",
+    "keeps": 88.4,
+    "kind": "prose",
+    "label": "Latin, poured over a margin",
+    "n_across": 4300,
+    "n_within": 35551,
+    "sd": 0.0039,
+    "within": 0.0341,
+    "z": 7.7
+   },
+   {
+    "across": 0.0135,
+    "id": "verse-all",
+    "keeps": 11.7,
+    "kind": "verse",
+    "label": "Italian verse, the poet's own lines (whole poem)",
+    "n_across": 14162,
+    "n_within": 83033,
+    "sd": 0.0008,
+    "within": 0.1161,
+    "z": 17.3
+   },
+   {
+    "across": 0.0082,
+    "across_hi": 0.0172,
+    "across_lo": 0.0026,
+    "draws": 30,
+    "draws_z_under_2": 6,
+    "id": "verse-cut",
+    "keeps": 7.2,
+    "keeps_hi": 14.1,
+    "keeps_lo": 2.0,
+    "kind": "verse",
+    "label": "Italian verse, cut to the manuscript's size",
+    "n_across": 3339,
+    "within": 0.1201,
+    "z": 3.1
+   }
+  ],
+  "facts": {
+   "lines": 4118,
+   "pages": 206,
+   "paragraphs": 772,
+   "types": 7142,
+   "words": 34491
+  },
+  "layout": {
+   "cv": {
+    "verse": 6.3,
+    "voynich": 4.8
+   },
+   "interrupted": {
+    "n": 636,
+    "of": 4118,
+    "pct": 15
+   },
+   "last_line": {
+    "bins_from": 0.0,
+    "bins_to": 1.6,
+    "verse": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     1.3,
+     12.5,
+     31.2,
+     39.7,
+     13.2,
+     1.9,
+     0.1,
+     0.1,
+     0.0
+    ],
+    "verse_median": 1.0,
+    "verse_short": 0,
+    "voynich": [
+     0.0,
+     1.2,
+     4.6,
+     7.0,
+     15.6,
+     17.4,
+     21.6,
+     12.6,
+     9.0,
+     7.6,
+     1.4,
+     1.2,
+     0.4,
+     0.2,
+     0.0,
+     0.2
+    ],
+    "voynich_median": 0.62,
+    "voynich_n": 500,
+    "voynich_short": 67
+   },
+   "neighbour_r": {
+    "verse": -0.36,
+    "voynich": 0.52
+   },
+   "verse_line_chars": {
+    "median": 34.0,
+    "p5": 30,
+    "p95": 39
+   }
+  },
+  "rhyme": {
+   "verse_end": [
+    {
+     "chance": 4.2,
+     "lag": 1,
+     "obs": 2.7,
+     "z": -9.1
+    },
+    {
+     "chance": 4.2,
+     "lag": 2,
+     "obs": 66.6,
+     "z": 403.6
+    },
+    {
+     "chance": 4.2,
+     "lag": 3,
+     "obs": 2.6,
+     "z": -9.7
+    },
+    {
+     "chance": 4.2,
+     "lag": 4,
+     "obs": 34.1,
+     "z": 169.1
+    }
+   ],
+   "verse_start": [
+    {
+     "chance": 3.4,
+     "lag": 1,
+     "obs": 1.9,
+     "z": -9.6
+    },
+    {
+     "chance": 3.4,
+     "lag": 2,
+     "obs": 3.0,
+     "z": -1.9
+    },
+    {
+     "chance": 3.4,
+     "lag": 3,
+     "obs": 3.6,
+     "z": 1.1
+    },
+    {
+     "chance": 3.4,
+     "lag": 4,
+     "obs": 3.2,
+     "z": -0.8
+    }
+   ],
+   "voynich_end": [
+    {
+     "chance": 10.3,
+     "lag": 1,
+     "obs": 10.3,
+     "z": -0.0
+    },
+    {
+     "chance": 10.3,
+     "lag": 2,
+     "obs": 10.8,
+     "z": 1.2
+    },
+    {
+     "chance": 10.2,
+     "lag": 3,
+     "obs": 10.9,
+     "z": 1.5
+    },
+    {
+     "chance": 10.2,
+     "lag": 4,
+     "obs": 10.0,
+     "z": -0.3
+    }
+   ],
+   "voynich_start": [
+    {
+     "chance": 6.1,
+     "lag": 1,
+     "obs": 3.1,
+     "z": -7.9
+    },
+    {
+     "chance": 6.3,
+     "lag": 2,
+     "obs": 7.2,
+     "z": 2.5
+    },
+    {
+     "chance": 6.3,
+     "lag": 3,
+     "obs": 7.2,
+     "z": 2.6
+    },
+    {
+     "chance": 6.2,
+     "lag": 4,
+     "obs": 7.0,
+     "z": 1.8
+    }
+   ]
+  }
+ },
+ "strip": {
+  "v101": [
+   {
+    "drop": 0,
+    "value": 0.0383,
+    "z": 41.0
+   },
+   {
+    "drop": 1,
+    "value": 0.0115,
+    "z": 11.2
+   },
+   {
+    "drop": 2,
+    "value": 0.0009,
+    "z": 0.7
+   },
+   {
+    "drop": 3,
+    "value": -0.0021,
+    "z": -1.2
+   }
+  ],
+  "verse": [
+   {
+    "drop": 0,
+    "value": 0.0305,
+    "z": 29.7
+   },
+   {
+    "drop": 1,
+    "value": 0.0181,
+    "z": 17.7
+   },
+   {
+    "drop": 2,
+    "value": 0.0114,
+    "z": 6.2
+   },
+   {
+    "drop": 3,
+    "value": 0.1271,
+    "z": 2.9
+   }
+  ],
+  "voynich": [
+   {
+    "drop": 0,
+    "value": 0.0428,
+    "z": 60.7
+   },
+   {
+    "drop": 1,
+    "value": 0.0121,
+    "z": 9.0
+   },
+   {
+    "drop": 2,
+    "value": 0.002,
+    "z": 1.0
+   },
+   {
+    "drop": 3,
+    "value": -0.0014,
+    "z": -0.9
+   }
+  ]
+ }
+}

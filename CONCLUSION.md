@@ -5,11 +5,18 @@ numbers and the tables. This one has what they add up to.
 
 ## The short version
 
-There is very probably nothing to translate.
+It is not plain language in a simple cipher. It is not running prose. It is
+not verse written as verse. The closest fit of anything tested is a rule with
+no message in it.
+
+That is not the same as showing there is nothing to translate. This file said
+until 2026-12-09 "There is very probably nothing to translate." That sentence
+is withdrawn: it leaned on a control that was the wrong one, and the section
+"The control that was wrong" below says how.
 
 The text has the surface look of writing. Underneath, it behaves like a
 process that fills one line at a time with word-shaped strings, not like
-a message that happens to be written in lines. Every cipher we built
+prose that happens to be written in lines. Every cipher we built
 failed for a structural reason, not a tuning reason. Every mindless
 line-filling process we built came close, and the one with the fewest
 rules came closest.
@@ -19,9 +26,14 @@ rules came closest.
 **1. The structure stops at the right margin.**
 In real language the link between one word and the next carries on
 across a line break, because sentences do not care where the margin is.
-Italian keeps 93% of it across a break. The manuscript drops to zero at
-every line, on two independent transcriptions. Whatever made this text
-started fresh at each line.
+Italian prose keeps 93% of it across a break. The manuscript drops to zero at
+every line: on the four transcription files that mark paragraphs it keeps
+between 1.9% and 4.9%. Whatever made this text started fresh at each line.
+
+A poem starts fresh at each line too. Dante in his own verse lines, cut to
+the manuscript's size, keeps 7.2% (thirty cuts ran from 2.0% to 14.1%). So
+this finding separates running prose from text composed a line at a time. It
+does not separate meaning from no meaning.
 
 **2. Ciphers cannot buy both properties at once.**
 The manuscript's letters are unusually predictable from the one before,
@@ -50,7 +62,8 @@ straddle a line break also appear inside a line somewhere else in the book,
 against a chance level of about a fifth. In the Voynich the two numbers are the
 same. Normalised so the books are comparable, the Rohonc sits in the same band
 as Italian and Hebrew prose and the Voynich sits with the meaning-free
-generators. The Rohonc repeats long passages at different distances from the
+generators, and with a poem set out in its own lines (3.65% against 2.98% by
+chance). The Rohonc repeats long passages at different distances from the
 margin, so text split across a break in one place sits whole inside a line in
 another. That is what a real text laid out by a scribe looks like. The Voynich
 never does it once.
@@ -58,6 +71,51 @@ never does it once.
 The first write-up got the unit wrong -- it counted glyphs where the other
 manuscripts were counted in words -- and the number moved when that was fixed.
 It moved into the language band, not out of it.
+
+## The control that was wrong
+
+Added 2026-12-09. The line-break finding was first read as evidence that the
+text carries no message, because Italian keeps its word-to-word link across a
+line break and the Voynich does not. But that Italian was prose poured over
+the manuscript's margins, where a break falls anywhere. A text composed in
+lines is a different thing, and it had not been tried.
+
+Tried, it behaves much as the Voynich does. Dante's own verse lines keep 7.2%
+of the link across a break at the manuscript's size, and on the word-pair
+test a poem cut to the manuscript's paragraphs gives 3.65% against 2.98% by
+chance, where the Voynich gives 6.46% against 5.85%. Its lines also have
+distinctive openings and endings and little structure between them. The
+line-break tests cannot tell the Voynich from a poem.
+
+What does tell them apart is the page, not the statistics. A line of verse is
+as long as the metre says. A Voynich line is as long as the page allows:
+
+    average line length, page by page     27 to 71 characters
+    the same for the poem                 30 to 39
+    paragraphs ending in a short line     67%      (the poem: 0%)
+    lines broken by a drawing that
+      carry on the other side             15%
+    line endings two lines apart that
+      match                               10.8% against 10.3% shuffled
+    the same for the poem                 66.6% against 4.2%
+
+So it is not verse written as verse. Two things stay open, and neither can be
+closed with what is here: a text composed one line at a time to fit the space,
+with no metre and no rhyme; and running prose in which the scribe altered the
+first and last word of every line, which would blind the line-break test and
+has not been tested.
+
+The other two findings do not depend on that control and stand as they were.
+
+**Others had measured most of this first.** Liudmila Rozanova and Alexander
+Temerev (arXiv 2608.17096, 17 August 2026, five weeks before this work was
+first released) report the link between word edges, its absence in the Naibbe
+cipher's output and the self-citation generator's, and its absence at the line
+break, and conclude that the features are consistent with meaningless text but
+do not establish it. Stolfi's notes of 1997 already record that letter pairs
+common in the text almost never straddle a line break, and Feaster (2022) that
+poetry shows line-position patterns of the same kind. This project did not
+know of them until December 2026. `RESULTS.md` section 9 lists what is whose.
 
 ## Is the Rohonc solved?
 
@@ -482,13 +540,21 @@ the last word, fit to the space. No memory, no copying, no message.
   for them.
 - **The pictures and labels.** Only the running text was measured.
   Labels and the circular text were excluded.
+- **Line-by-line composition.** A text made one line at a time to fit the
+  space would give the numbers measured here. Nothing here can tell that
+  from a rule with no message.
+- **Altered line edges.** Prose whose first and last word on each line the
+  scribe changed would hide from the line-break test. Not tested.
 
 ## Where things are
 
 - `RESULTS.md` — every number, every table, every correction.
 - `harness/` — the code. `gate.py` must pass after any change.
-- Five of our own conclusions were overturned by our own follow-up tests.
+- Six of our own conclusions were overturned by our own follow-up tests.
   All are recorded in `RESULTS.md` section 6, none quietly amended.
+- `work/voynich/page.json` — the saved figures for the verse control, the
+  layout measurements and the six-file repeat, written by
+  `harness/ktvoynich.py`.
 
 Published 2026-09-22 with everything needed to check it, under the DOI in
 the README. An earlier version of this file ended "Private for now. Publish if

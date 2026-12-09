@@ -14,3 +14,4 @@ ktatlascheck.py
 ktrecount.py
 check_skeptic.py
 check_outside.py
+check_voynich.py
