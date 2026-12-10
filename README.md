@@ -9,7 +9,7 @@ opened it, and their dictionary of its signs is on their website. This
 repository is an attempt to read the rest of it, and everything needed to
 check that attempt.
 
-**It has not been peer reviewed. It is published so that it can be examined.**
+**It is published so that it can be examined.**
 
 ## Frontier models used
 

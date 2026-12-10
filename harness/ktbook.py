@@ -398,8 +398,7 @@ independence is inferred from what the two documents are, not established: the
 2014 author is anonymous and what they worked from cannot be audited. It is
 the weight-bearing assumption of this check and it is stated as an assumption.
 
-**What this is, and is not.** This is an attempt, not peer reviewed, and
-published to be checked. As of now, the tests, for what they are, find it
+**What this is, and is not.** This is an attempt, published to be checked. As of now, the tests, for what they are, find it
 internally consistent. Tests and all programs and documents can be found in
 the repository at
 [github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
