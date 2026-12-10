@@ -350,6 +350,10 @@ check:
 
 - Levente Zoltán Király and Gábor Tokai, "Cracking the code of the Rohonc
   Codex", *Cryptologia* 42:4 (2018), 285-315.
+- Levente Zoltán Király and Gábor Tokai, "The grammar of the Rohonc Codex",
+  *Cryptologia* (2026), doi:10.1080/01611194.2026.2693467. Published after the
+  first edition of this reading. It translates 088v-090v word for word; that
+  passage was compared with this edition and five readings corrected from it.
 - Levente Zoltán Király, "A Rohonci kódex teológiai karaktere", in *Hagyomány,
   Identitás, Történelem 2022*, KRE HTK, Budapest 2023, 363-376.
 - Ottó Gyürk, "Megfejthető-e a Rohonci-kódex?", *Élet és Tudomány* 25
@@ -440,6 +444,17 @@ whether the multiple senses per code are an artefact of translating into
 English. They are not: see ROHONC.md. It is theirs, it is not republished
 here, and only derived statistics are reported.
 
+
+### 7c. Their grammar paper, 2026
+
+"The grammar of the Rohonc Codex", *Cryptologia* (2026),
+doi:10.1080/01611194.2026.2693467, is a journal article in copyright,
+published after the first edition of this reading. A copy is read locally and
+is not in the repository. Nothing of its text, figures or translation is
+reproduced. The readings it prints for 088v-090v were compared with this
+edition's, and where this edition was wrong the reading was corrected and the
+entry says so (`harness/proposals.json`, `harness/glossfix.json`). The English
+of the corrected lines is this edition's own.
 
 ## 8. `data/geo/` and the atlas — 2026-09-23
 

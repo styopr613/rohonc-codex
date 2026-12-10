@@ -42,7 +42,7 @@ A word in `[brackets]` is a restoration, a guess, and is counted as a reading
 nowhere. `[...]` is a word nobody can read.
 
 Of the manuscript's 29,997 words this edition has a reading for 95.1%. Of its
-4,372 lines, 81.7% have every word read; 99.2% are complete once the bracketed
+4,372 lines, 81.8% have every word read; 99.2% are complete once the bracketed
 guesses are counted. The gap between those two numbers is how much is being
 guessed at, and it is meant to be visible.
 
@@ -140,7 +140,8 @@ Rohonc Codex", *Cryptologia* 42(4):285-315, doi:10.1080/01611194.2018.1449147.
 
 The dictionary, the grammar and the transcription this edition stands on are
 **Levente Zoltán Király's and Gábor Tokai's**, and the reading would not exist
-without them. What is theirs and what was added here is separated in writing in
+without them. Their grammar paper was published after this edition first
+appeared. What is theirs and what was added here is separated in writing in
 [`ROHONC.md`](ROHONC.md), under "what is new here and what is not". The
 manuscript scans are the Library of the Hungarian Academy of Sciences'. Every
 other source, down to the individual public-domain text a folio was read

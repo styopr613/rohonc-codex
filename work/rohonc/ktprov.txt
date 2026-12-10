@@ -1,8 +1,8 @@
 READINGS PROPOSED BY THIS PROJECT, BY TIER
   A  survives every occurrence, or proved by an identical formula,
      a numeral, or K&T's own citation                 492
-  B  survives most occurrences                        183
-  C  one passage, or source-checked                   197
+  B  survives most occurrences                        184
+  C  one passage, or source-checked                   196
   D  a single occurrence, read from one line           52
   G  a GUESS, never counted as read                   847
      total                                           1771
@@ -16,15 +16,15 @@ THE SAME READINGS BY WHERE THE WORD CAME FROM
   judgments flagged in the evidence: 4
 
 TESTABILITY -- can the codex itself ever refuse the reading?
-  verified      331 signs  18.7%     2505 word tokens  55.6%   every occurrence takes it, or a shared frame confirms it
-  testable      206 signs  11.6%      777 word tokens  17.2%   occurs more than once; a second occurrence could refuse it
+  verified      332 signs  18.7%     2507 word tokens  55.6%   every occurrence takes it, or a shared frame confirms it
+  testable      205 signs  11.6%      775 word tokens  17.2%   occurs more than once; a second occurrence could refuse it
   untestable   1234 signs  69.7%     1225 word tokens  27.2%   occurs once, no frame; nothing inside the book can check it
 
 CROSS-TABLE, signs: tier down, provenance across
            KT-anchored    KT-chained       passage         guess
   A              273            45           174             0
-  B              108            22            53             0
-  C              132            30            35             0
+  B              108            22            54             0
+  C              132            30            34             0
   D                0             1            51             0
   G                0             0             0           847
 

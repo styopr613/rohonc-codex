@@ -10,5 +10,6 @@ WORDING = ("The English words of the gloss are this edition's. Which sign means 
 
 # That they have not seen or approved it.
 ENDORSE = ("This edition has not been reviewed, approved, or endorsed by Levente "
-           "Zoltán Király or Gábor Tokai, and does not use their unpublished "
-           "translation or grammar material.")
+           "Zoltán Király or Gábor Tokai, and uses nothing of theirs that is "
+           "unpublished. Their grammar paper was published after this edition "
+           "first appeared.")

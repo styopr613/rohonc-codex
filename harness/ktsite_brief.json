@@ -1,6 +1,6 @@
 {
  "overview_words_t": "How much the edition reads",
- "overview_words_c": "Of all 29,997 words, 95.1% are read and another 1.5% are read from one passage only; 3.3% are restored in brackets and 0.1% remain dark. Every word is read in 81.7% of lines; 99.2% are complete once bracketed guesses are counted.",
+ "overview_words_c": "Of all 29,997 words, 95.1% are read and another 1.5% are read from one passage only; 3.3% are restored in brackets and 0.1% remain dark. Every word is read in 81.8% of lines; 99.2% are complete once bracketed guesses are counted.",
  "tests_sigma_t": "Each test's distance from chance",
  "tests_sigma_c": "The bar was 5 times the noise, set before each run. Bars are coloured by verdict; a long bar is not a pass if the test failed another clause.",
  "tests_pair_t": "Six tests beside their controls",

@@ -6238,11 +6238,11 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **11**  head until toe covered wounds, Lazarus; at that time this rich man
 `[?] until [?] [?] wound ~Lazarus time this rich`
 
-**12**  to table sat the rich man, husband [fared sumptuously], king, Lord [in purple]
-`to table sit-rich man^ husband^ [fared_sumptuously] king-Lord [in_purple]`
+**12**  to table the rich man sat a man, a lord, a lady, a king, an emperor,
+`to table sit-rich man^ lord lady king-Lord emperor`
 
-**13**  various husbands; and then the rich [man] was [there]; this poor man asked
-`various husband^ and then rich exist this poor_man ask`
+**13**  lords of every kind; and then the rich [man] was [there]; this poor man asked
+`various lord and then rich exist this poor_man ask`
 
 > Luke 16:19–20, *there was a certain rich man, which was clothed in purple
 > and fine linen, and fared sumptuously every day: and there was a certain
@@ -6259,8 +6259,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  the poor man, out at the rich man's gate, alone, because the poor man was [full of sores]
 `poor_man out gate to-of-rich exist-+one because exist poor_man [full_of_sores]`
 
-**4**  was [laid]; and then the poor man wanted [what] passed from the crumbs; the dogs
-`exist [laid] and then want poor_man trespass from crumbs the_dogs*`
+**4**  was [laid]; and then the poor man wanted [what] passed from the crumbs
+`exist [laid] and then want poor_man trespass from crumbs crumbs`
 
 **5**  on the rich man's table [fell from]; the poor man did not take; and then | have
 `on-of-rich table^ [fell_from] poor_man not_take and then | have`
@@ -6325,8 +6325,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **11**  rich blind [lifted up his eyes] this rich man, Lazarus took the crumbs that fell
 `rich [?] [?] this-~rich grab-Lazarus trespass from crumbs`
 
-**12**  the dogs […] the rich man's table; the rich man took [fell from]; the rich man; Lazarus did not take.
-`the_dogs* [?]-~rich table ~rich grab [fell_from] ~rich Lazarus not_take`
+**12**  […] the rich man's table; the rich man took [fell from]; the rich man; Lazarus did not take.
+`crumbs [?]-~rich table ~rich grab [fell_from] ~rich Lazarus not_take`
 
 > Luke 16:23–25, *in hell he lift up his eyes... send Lazarus, that he may
 > dip the tip of his finger in water, and cool my tongue... Son, remember
@@ -6349,8 +6349,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  Abraham; and a second time this rich man cried, father Abraham,
 `Abraham and two who-shout this-~rich father-<suffix_of_divine_name> Abraham`
 
-**6**  go, Lazarus, [great gulf], up [to] the world; the rich man has trespass; these four, of the rich man
-`go Lazarus [great_gulf] up world have-~rich trespass this-two-two of-rich`
+**6**  go, Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man
+`go Lazarus [great_gulf] up world have-~rich up five of-rich`
 
 **7**  brethren, because the brethren […] of the rich man, how in this rich man's suffering
 `~exist-exist because ~exist-exist [?] from-~rich how? inside this-rich suffer`
@@ -6361,8 +6361,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  the man, as the rich man, this rich man is damned. Said father Abraham, they have
 `somebody how?-rich this-rich be_damned say father-<suffix_of_divine_name> Abraham have`
 
-**10**  brothers; trespass; this prophet, and preach, in order that this prophet preach
-`brother trespass this prophet and preach in_order_that this prophet preach`
+**10**  brothers; up [there] this prophet, and preach, in order that this prophet preach
+`brother up this prophet and preach in_order_that this prophet preach`
 
 **11**  hear, somebody, brother, be damned; and a third [time] who shouts, this
 `hear somebody brother be_damned* and three who-shout this`
@@ -7393,8 +7393,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  redeem heavenly, until for ever and ever.
 `redeem heavenly until for_ever_and_ever =`
 
-**4**  amen. From every ghost, and from [fared sumptuously] the Lord, from the heavenly, on this
-`amen from each,_every ghost and from [?] Lord from ?heavenly on-this`
+**4**  amen. From every ghost, and from [the lady] the Lord, from the heavenly, on this
+`amen from every ghost and from [lady] Lord from heavenly* on-this`
 
 **5**  the world believe, woman, woman; and [sent] the Lord [his] angel. | On
 `world believe woman woman and [sent] Lord [his] angel | on`

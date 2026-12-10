@@ -9,8 +9,8 @@ The script is undeciphered. The dictionary that makes this possible is
 59% of the words below are theirs as their dictionary gives them, and
 another 23% follow directly from theirs: their signs read in combination,
 or a spelling their own apparatus files as a variant. The rest were read here,
-by their method and from their signs. Their grammar paper is unpublished, so
-nothing here chooses between
+by their method and from their signs. Their grammar paper was published after
+this edition first appeared. Nothing here chooses between
 the senses of a word that has several; the first sense is printed. This is not
 their translation, which has never been published.
 
@@ -80,12 +80,12 @@ prints the chapter its own following text shows.
 ## What this edition is worth, in numbers
 
     words in the manuscript            29997
-    read                               28532 (95.1%)
-    read from one passage, marked *    447 (1.5%)
-    restored, in brackets              981 (3.3%)
+    read                               28536 (95.1%)
+    read from one passage, marked *    445 (1.5%)
+    restored, in brackets              979 (3.3%)
     dark, printed as an ellipsis       37 (0.1%)
 
-    lines with every word read         3574 of 4372 (81.7%)
+    lines with every word read         3575 of 4372 (81.8%)
     lines complete including
       restorations                     4335 of 4372 (99.2%)
 
@@ -97,7 +97,7 @@ including the two that failed.
 
 **Brackets are the measure of what is left to do.** Every time a source text
 enters the corpus, or a formula turns up twice, some of them become plain
-words. There are 981 of them now.
+words. There are 979 of them now.
 
 ---
 
@@ -2605,7 +2605,7 @@ words. There are 981 of them now.
 
 ## 088v — there was a certain rich man, clothed in purple
 
-> Here begins this holy gospel written by holy Luke in the sixth chapter of his writing. At that time Lord Jesus said to his apostles, and the Jewish people, there was a rich [man] one rich man, and the rich man, every […] and purple the rich man wore, and the rich [man] from day to day caroused; and then thus [he] went one Lazarus to the rich man's house; and Lazarus was all over head until toe covered wounds, Lazarus; at that time this rich man to table sat the rich man, husband [fared sumptuously], king, Lord [in purple] various husbands; and then the rich [man] was [there]; this poor man asked
+> Here begins this holy gospel written by holy Luke in the sixth chapter of his writing. At that time Lord Jesus said to his apostles, and the Jewish people, there was a rich [man] one rich man, and the rich man, every […] and purple the rich man wore, and the rich [man] from day to day caroused; and then thus [he] went one Lazarus to the rich man's house; and Lazarus was all over head until toe covered wounds, Lazarus; at that time this rich man to table the rich man sat a man, a lord, a lady, a king, an emperor, lords of every kind; and then the rich [man] was [there]; this poor man asked
 
   1  here_begins this holy_gospel
   2  write holy-Luke inside
@@ -2618,17 +2618,17 @@ words. There are 981 of them now.
   9  rich from day until day carouse and then thus go
  10  one ~Lazarus to-house this-rich and ~Lazarus exist every from
  11  head until toe covered* wound ~Lazarus time this rich
- 12  to table sit-rich man^ husband^ [fared_sumptuously] king-Lord [in_purple]
- 13  various husband^ and then rich exist this poor_man ask
+ 12  to table sit-rich man^ lord lady king-Lord emperor
+ 13  various lord and then rich exist this poor_man ask
 
 ## 089r — the dogs licked his sores, and angels carried him
 
-> alms; and the poor man the alms did not take; the rich [man] [desired] but the poor man he chased out; and then this [one] lay, the poor man, out at the rich man's gate, alone, because the poor man was [full of sores] was [laid]; and then the poor man wanted [what] passed from the crumbs; the dogs on the rich man's table [fell from]; the poor man did not take; and then | have the rich man had many dogs, and the dogs came, this Lazarus and the dogs licked Lazarus […] and Lazarus more was of the dogs have mercy, this Lazarus; in turn from the rich man mercy; believe, Lazarus; lame; have mercy; and then this Lazarus died; the angels went, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus the angels took, and carried Lazarus into the bosom of Abraham. the forefather. And then this rich man saw this miracle, of this Lazarus
+> alms; and the poor man the alms did not take; the rich [man] [desired] but the poor man he chased out; and then this [one] lay, the poor man, out at the rich man's gate, alone, because the poor man was [full of sores] was [laid]; and then the poor man wanted [what] passed from the crumbs on the rich man's table [fell from]; the poor man did not take; and then | have the rich man had many dogs, and the dogs came, this Lazarus and the dogs licked Lazarus […] and Lazarus more was of the dogs have mercy, this Lazarus; in turn from the rich man mercy; believe, Lazarus; lame; have mercy; and then this Lazarus died; the angels went, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus the angels took, and carried Lazarus into the bosom of Abraham. the forefather. And then this rich man saw this miracle, of this Lazarus
 
   1  alms and poor_man alms not_take rich [desired]
   2  but poor_man out chase and then lie this
   3  poor_man out gate to-of-rich exist-+one because exist poor_man [full_of_sores]
-  4  exist [laid] and then want poor_man trespass from crumbs the_dogs*
+  4  exist [laid] and then want poor_man trespass from crumbs crumbs
   5  on-of-rich table^ [fell_from] poor_man not_take and then | have
   6  rich many dog and go-dog this Lazarus ~and
   7  lick-dog of-Lazarus ~wound and Lazarus more
@@ -2640,7 +2640,7 @@ words. There are 981 of them now.
 
 ## 089v — in hell he lifted up his eyes
 
-> who Lazarus did, the angels, the Father, heaven; and then this the rich man died, and this rich man [also] was buried within hell; and then he suffered within hell, this rich man; he saw, the rich man's trespass, and saw Lazarus within the bosom of father Abraham; and this rich man shouted: father Abraham, said the father, Lazarus; because this, let the poor man | of Lazarus, a little finger dip in water, and cool it on the rich man's tongue [cool] flame the soul of the rich man; and from [remember], the body of the rich man. And then father Abraham: | this rich man, son of God the Father, this rich man [had] good [things] [in thy lifetime], as Lazarus was [evil things]; [now] the world; in turn this rich man is rich blind [lifted up his eyes] this rich man, Lazarus took the crumbs that fell the dogs […] the rich man's table; the rich man took [fell from]; the rich man; Lazarus did not take.
+> who Lazarus did, the angels, the Father, heaven; and then this the rich man died, and this rich man [also] was buried within hell; and then he suffered within hell, this rich man; he saw, the rich man's trespass, and saw Lazarus within the bosom of father Abraham; and this rich man shouted: father Abraham, said the father, Lazarus; because this, let the poor man | of Lazarus, a little finger dip in water, and cool it on the rich man's tongue [cool] flame the soul of the rich man; and from [remember], the body of the rich man. And then father Abraham: | this rich man, son of God the Father, this rich man [had] good [things] [in thy lifetime], as Lazarus was [evil things]; [now] the world; in turn this rich man is rich blind [lifted up his eyes] this rich man, Lazarus took the crumbs that fell […] the rich man's table; the rich man took [fell from]; the rich man; Lazarus did not take.
 
   1  who do Lazarus angel father heaven and then this
   2  rich die and this-~rich [also] inside hell bury and then
@@ -2653,22 +2653,22 @@ words. There are 981 of them now.
   9  ~rich son of-God_the_Father this-~rich good [in_thy_lifetime] as
  10  Lazarus exist [evil_things] [now] world in_turn this-~rich exist
  11  rich ~blind [lifted_up_his_eyes] this-~rich grab-Lazarus trespass from crumbs
- 12  the_dogs* [?]-~rich table ~rich grab [fell_from] ~rich Lazarus not_take
+ 12  crumbs [?]-~rich table ~rich grab [fell_from] ~rich Lazarus not_take
 
 ## 090r — a great gulf fixed, and they have Moses and the prophets
 
-> said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, highest, hell on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, go, Lazarus, [great gulf], up [to] the world; the rich man has trespass; these four, of the rich man brethren, because the brethren […] of the rich man, how in this rich man's suffering because these brethren, the man sins, from [repent] then is damned the man, as the rich man, this rich man is damned. Said father Abraham, they have brothers; trespass; this prophet, and preach, in order that this prophet preach hear, somebody, brother, be damned; and a third [time] who shouts, this
+> said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, highest, hell on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, go, Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man brethren, because the brethren […] of the rich man, how in this rich man's suffering because these brethren, the man sins, from [repent] then is damned the man, as the rich man, this rich man is damned. Said father Abraham, they have brothers; up [there] this prophet, and preach, in order that this prophet preach hear, somebody, brother, be damned; and a third [time] who shouts, this
 
   1  say father Abraham grab-Lazarus [send] up world and_said
   2  father Abraham great^ chasm among-~rich-[?] or [pass_over]
   3  this_is netherworld highest hell on-hell who-shout this-[?]
   4  father Abraham and Lazarus [may_come] inside bosom father
   5  Abraham and two who-shout this-~rich our_father Abraham
-  6  go Lazarus [great_gulf] up world have-~rich trespass this-two-two of-rich
+  6  go Lazarus [great_gulf] up world have-~rich up five of-rich
   7  ~brother because ~brother say-Lazarus from-~rich how? inside this-rich suffer
   8  because this ~brother somebody sin from [repent] then be_damned
   9  somebody how?-rich this-rich be_damned say our_father Abraham have
- 10  brother trespass this prophet and preach in_order_that this prophet preach
+ 10  brother up this prophet and preach in_order_that this prophet preach
  11  hear somebody brother be_damned* and three who-shout this
 
 ## 090v — neither will they be persuaded, though one rose from the dead
@@ -3074,12 +3074,12 @@ words. There are 981 of them now.
 
 ## 103v — the lost sheep, a doxology, and the names in one sign
 
-> of the Lord's sheep: I [the] soul, the Lord redeemed; the wolf; the earth this God the Father's soul; the sheep [gather] the Lord took; this God the Father's soul redeem heavenly, until for ever and ever. amen. From every ghost, and from [fared sumptuously] the Lord, from the heavenly, on this the world believe, woman, woman; and [sent] the Lord [his] angel. | On […]-[…]-Mary-Jesus-God-Christ-angel-sheep speaks Saint […], the church father. Holy Anne, this Anne, gave birth: [for ever] [and ever] [for ever] to mercy, the commandment; go, on everyone, the whole world.
+> of the Lord's sheep: I [the] soul, the Lord redeemed; the wolf; the earth this God the Father's soul; the sheep [gather] the Lord took; this God the Father's soul redeem heavenly, until for ever and ever. amen. From every ghost, and from [the lady] the Lord, from the heavenly, on this the world believe, woman, woman; and [sent] the Lord [his] angel. | On […]-[…]-Mary-Jesus-God-Christ-angel-sheep speaks Saint […], the church father. Holy Anne, this Anne, gave birth: [for ever] [and ever] [for ever] to mercy, the commandment; go, on everyone, the whole world.
 
   1  of-Lord sheep I soul redeem-Lord wolf ~earth
   2  this-God_the_Father soul sheep [gather] grab-Lord this-God_the_Father soul
   3  redeem heavenly until for_ever_and_ever =
-  4  amen from every ghost and from [fared_sumptuously] Lord from heavenly* on-this
+  4  amen from every ghost and from [lady] Lord from heavenly* on-this
   5  world believe woman woman and [sent] Lord [his] angel | on
   6  [?]-[?]-Mary-Jesus-God-Christ-angel-sheep
   7  speak Saint_[a_church_father] church_father | holy

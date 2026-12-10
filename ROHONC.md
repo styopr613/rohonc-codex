@@ -255,12 +255,13 @@ the one that had seemed to hedge was measuring the wrong unit.
 ## Is the decipherment real?
 
 Király and Tokai announced a decipherment in 2018, published sample passages,
-and have not published the translation. Király's 2022 paper says why: the
-grammar paper is held up because "decipherment" in this case means the
+and have not published the translation. Király's 2022 paper said why the
+grammar paper was held up: "decipherment" in this case means the
 dictionary and the whole text, and the dictionary is too awkward to typeset.
-It is on the website instead. So it was verified — not by reading the codex,
-which needs the unpublished grammar, but by the checks that come before
-reading.
+It is on the website instead. So it was verified — not by reading the codex
+with their grammar, which was not then published, but by the checks that come
+before reading. Their grammar paper was published after the first edition of
+this reading; see "Their grammar paper, and the passage it translates" below.
 
 **Coverage.** The dictionary holds 885 codes after merging the 65 that carry
 more than one homograph entry, 841 with a gloss. It covers 15.9% of the text's
@@ -525,11 +526,11 @@ Marian prayer and material Király calls "without known parallel", glossed to
 base-form English and matched against one modern translation of the canonical
 gospels. Verbal overlap at the word level is genuinely weak even where the
 localisation is right. What would make extension tractable is the grammar,
-which chooses among a code's senses, and that is the part its authors have not
-published. Whether it exists in finished form is unknown: four papers were
-promised in 2018 and one has appeared, and the 2022 paper describes the grammar
-paper as held up. The dictionary is demonstrably real. A written grammar is a
-separate claim and nothing here bears on it.
+which chooses among a code's senses, and that was the part its authors had not
+published when this was written: four papers were promised in 2018, one had
+appeared, and the 2022 paper described the grammar paper as held up. It was
+published after the first edition of this reading (see below). The dictionary
+is demonstrably real.
 
 What separates the sixth attempt from what Király and Tokai do is not the
 guessing — that part is shared, and unreliable for both. It is that a guess
@@ -700,8 +701,8 @@ the book, still have no reading of any kind.
 
 **Words that are actually translated: 11.5%.** Most codes K&T define carry
 several senses — *away / to*, *angel / Lucifer / Satan*, *believe /
-misunderstand* — and choosing between them needs the grammar, which is the
-paper they have not published. Only 3,456 tokens carry exactly one sense and
+misunderstand* — and choosing between them needs the grammar, which was the
+paper they had not yet published. Only 3,456 tokens carry exactly one sense and
 so need no choice made. The other 19,811, **66.0%** of the book, are located, not translated.
 
 **Lines in which every word has a reading: 20.6%**, up from 2.8%. This is the
@@ -1250,7 +1251,7 @@ composition of the sign for crucified), bread, law, the subject marker, "on
 the third day", Nazareth, "be saved", "believe", "appear", and "blessed" from
 blessed is the womb that bare thee. Rendered into the book with a plus sign so
 they can never be mistaken for Király and Tokai's, they take the share of
-lines where every word is read from 23.8% to **81.7%**.
+lines where every word is read from 23.8% to **81.8%**.
 
 **The book writes the creation twice, line for line.** Folios 121v-123r are
 the same text as 002v-003v, sentence for sentence in the same order: the
@@ -1582,7 +1583,7 @@ one the rendered page uses, halves the query and puts two of six on the right
 passage, but the score still does not separate from its control. Choosing the
 right sense at each occurrence is the missing step. That is the same gap this
 document has named from the beginning, and it needs Király and Tokai's
-grammar, which is unpublished.
+grammar, which was unpublished when this was measured.
 
 **What would prove it instead.** Three things are already doing the work that
 this gate could not. A sign read in one passage has to survive every other
@@ -1756,6 +1757,49 @@ preposition, and Király and Tokai call them prepositions throughout, noting
 of 521 that it sometimes follows its word instead. That is a fact about the
 script's order, not a claim about its language; it is recorded here because
 the strip made it visible.
+
+## Their grammar paper, and the passage it translates
+
+Király and Tokai's "The grammar of the Rohonc Codex" was published in
+*Cryptologia* after the first edition of this reading, and was not used in
+making it. It has been read since. This is what it confirms, what it corrects,
+and what it leaves open.
+
+**What it confirms.** The name of the subject written on the verb in place of
+an ending, the construction this work tested and then applied across the book,
+is their central finding; they call it unattested in any documented natural
+language. The signs written in front of a word as *to* and *on*, 520 and 630
+above, are prepositions in their account as well. Twelve written six-six is in
+their table of numerals.
+
+**The passage.** They print the rich man and Lazarus, 088v-090v, word for
+word. Set beside this edition the story is the same from its heading to its
+close: the sixth chapter of Luke, the purple and the carousing, the wounds from
+head to toe, the dogs with more mercy than the rich man, buried in hell, the
+three cries to Abraham, the chasm, the prophets. Five places here were wrong
+and are corrected.
+
+- 090r:6 has five brothers, as the gospel does, not four. The word is 520 and
+  five strokes; it had been cut as *this-two-two*, and Book One told the reader
+  the codex disagreed with the gospel. It does not.
+- 088v:12-13 is a list of the guests the rich man seats at his table: lord,
+  lady, king, emperor, lords of every kind. Two guesses taken from the verse,
+  *fared sumptuously* and *in purple*, had stood there.
+- 089r:4 and 089v:12: the sign read here as *the dogs* is the second half of
+  their word for crumbs, which the transcription cuts in two. Book One had
+  Abraham speak of "the mercy of your dogs"; no dog is written there.
+- 090r:6 and 090r:10 read *up*, which their dictionary already cites for both
+  lines, not *trespass*.
+- 089v:6 is the *little finger* in the gloss and in their translation. Book One
+  had written the gospel's "tip of his finger" over it, and at 089v:9-12 the
+  gospel's "now he is comforted", which the signs do not have.
+
+**What it leaves open.** It gives no rule for choosing among the senses of a
+sign; it says the interpretation of a sign is confirmed by its context and by
+parallel texts. So the several-senses problem measured above is not closed by
+it. It also describes negation written many different ways, and in places not
+written at all, where the sign for *one* stands for *none*. The rest of this
+edition has not yet been read against that.
 
 ## The null control: can this method read noise?
 

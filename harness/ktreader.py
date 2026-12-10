@@ -62,8 +62,8 @@ The script is undeciphered. The dictionary that makes this possible is
 {ktdirect:.0f}% of the words below are theirs as their dictionary gives them, and
 another {ktfollow:.0f}% follow directly from theirs: their signs read in combination,
 or a spelling their own apparatus files as a variant. The rest were read here,
-by their method and from their signs. Their grammar paper is unpublished, so
-nothing here chooses between
+by their method and from their signs. Their grammar paper was published after
+this edition first appeared. Nothing here chooses between
 the senses of a word that has several; the first sense is printed. This is not
 their translation, which has never been published.
 

@@ -162,7 +162,7 @@ across the whole book.
 
 It is worth being exact about what a percentage of the book means, because
 there are three numbers and they mean very different things. **96.6% of the
-words have *a* reading; 81.7% of the lines have every word read; and 99.2% of
+words have *a* reading; 81.8% of the lines have every word read; and 99.2% of
 the lines are complete once bracketed guesses are counted.** The middle one is
 the one that matters, because a sentence with one unreadable word in it is not
 a sentence you can read. It stood at 2.8% before any of this, at 62.4% on the
@@ -175,8 +175,10 @@ reader's edition having a word in every slot, 3.3% of them guesses.
 
 Even the word figure overstates how much is understood. Only about one word in
 eight has a single meaning with no choice to make; most carry several senses
-each, and the rule for choosing between them is in the grammar paper Király
-and Tokai have not published.
+each, and no rule for choosing between them is published: Király and Tokai's
+grammar paper, which appeared after the first edition of this reading, gives
+none and says the interpretation of a sign is confirmed by its context and by
+parallel texts.
 
 **What moved it from 74.9% to 80.1% was not more reading of lines. It was three
 small instruments that read the dictionary instead.** (A fourth, described
@@ -239,7 +241,7 @@ the ceiling on its evidence unless Király and Tokai's own apparatus happens to
 name it -- and that seam, which looked worked out at six signs, turned out to
 hold about seventy once the three instruments above were pointed at it.
 
-**What the 81.7% is made of.** A percentage without a tier distribution
+**What the 81.8% is made of.** A percentage without a tier distribution
 behind it is a claim, not a result. `ktprov.py` computes this and reads none
 of the prose of the evidence field -- every class is worked out from the sign
 itself against Király and Tokai's dictionary, so a reviewer can rerun it.
@@ -259,8 +261,8 @@ itself against Király and Tokai's dictionary, so a reviewer can rerun it.
 
       A  survives every occurrence, or proved by an identical
          formula, a numeral, or K&T's own citation          492
-      B  survives most occurrences                          183
-      C  one passage, or source-checked                     197
+      B  survives most occurrences                          184
+      C  one passage, or source-checked                     196
       D  a single occurrence, read from one line             52
       G  a guess, never counted as read                     847
 
@@ -294,9 +296,9 @@ apparatus every damaged classical text uses --
     [word]    restored: a guess from the folio's source and its neighbours
     [...]     dark
 
-    read                             28,532    95.1%
-    read from one passage, marked *     447     1.5%
-    restored, in brackets               981     3.3%
+    read                             28,536    95.1%
+    read from one passage, marked *     445     1.5%
+    restored, in brackets               979     3.3%
     dark, printed as an ellipsis         37     0.1%
 
 **37 words are still dark.** Every other word of the manuscript has an English
@@ -460,8 +462,8 @@ Where a hole cannot be read at all, the rendering now carries a fourth class.
 A **tier G** word is a guess: chosen by reading the line, its source passage
 and its neighbours, marked in the text with a degree sign (`°word`), and
 counted separately everywhere. A line containing one is **not** counted as a
-line with every word read. That is why two figures are printed -- **81.7%
-read, 99.2% complete including guesses** -- and the gap between them, 17.5
+line with every word read. That is why two figures are printed -- **81.8%
+read, 99.2% complete including guesses** -- and the gap between them, 17.4
 points, is exactly how much of the book is being guessed at. It is a large
 gap and it is meant to be visible.
 

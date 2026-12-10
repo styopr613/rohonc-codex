@@ -5438,8 +5438,8 @@
   "tier": "A"
  },
  "540ae0670250270690": {
-  "evidence": "088v:12, the same verse: 'clothed in purple and fine linen'.",
-  "gloss": "in_purple",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'in purple' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia, published online 29 September 2026, prints the line 088v:12 word for word (its Figure 19) and reads this word as emperor, joined to their Lord sign and one sign they leave unread, the last of the guests at the rich man's table. Their dictionary's emperor is 520ae0520250 with the spellings 540 and 670 for its first sign; this word begins 540ae0670250 and carries 270, Lord, after it. What was written when the first reading was made: 088v:12, the same verse: 'clothed in purple and fine linen'.",
+  "gloss": "emperor",
   "n": 1,
   "tier": "G"
  },
@@ -7246,10 +7246,10 @@
   "tier": "A"
  },
  "6900709c5574": {
-  "evidence": "The sign ENDS in Király & Tokai's own 574 'cattle; life; living; living being', and 75% of it is covered by read pieces (their 'little' and their distributive infix). At 089r:4 it stands IMMEDIATELY AFTER the word CRUMBS on the folio citing Luke 16:21: 'desiring to be filled with the crumbs that fell from the rich man's table: and no one did give him; moreover THE DOGS came and licked his sores.' The second occurrence, 089v:12, is the same Lazarus story one folio on. NAMED CONFLICT: a different sign is already rendered 'dog' at 150v:3, so either this is the codex writing one word two ways, which it demonstrably does at 055r:10 and 144v, or one of the two is wrong. Recorded rather than hidden.",
-  "gloss": "the_dogs",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'the dogs' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia, published online 29 September 2026, prints 089r:4 and 089v:11-12 word for word (its Figures 20 and 21) and reads this sign as the second half of one word, crumb, whose first half is their 115, 'crumbs (Lk 16, 21)'; at 089v the word is broken over the end of line 11. The transcription used here cuts the word in two, so the tail stood alone and was read from the verse that follows the crumbs. No dog is written at either place, and the conflict with the dog sign at 150v:3 named below is gone. What was written when the first reading was made: The sign ENDS in Király & Tokai's own 574 'cattle; life; living; living being', and 75% of it is covered by read pieces (their 'little' and their distributive infix). At 089r:4 it stands IMMEDIATELY AFTER the word CRUMBS on the folio citing Luke 16:21: 'desiring to be filled with the crumbs that fell from the rich man's table: and no one did give him; moreover THE DOGS came and licked his sores.' The second occurrence, 089v:12, is the same Lazarus story one folio on. NAMED CONFLICT: a different sign is already rendered 'dog' at 150v:3, so either this is the codex writing one word two ways, which it demonstrably does at 055r:10 and 144v, or one of the two is wrong. Recorded rather than hidden.",
+  "gloss": "crumbs",
   "n": 2,
-  "tier": "C"
+  "tier": "B"
  },
  "690890": {
   "evidence": "their lodging, inn entry lists 690890 at 210v09, 011r03, 04, 05, 010v09 and 013r02",
@@ -8340,8 +8340,8 @@
   "tier": "B"
  },
  "805": {
-  "evidence": "088v:12 and 103v:4, and it reads at one of them. 088v cites Luke 16:19, the rich man 'clothed in purple and fine linen, and feasted sumptuously every day', and line 12 reads 'to the table, sitting rich, somebody, Lord, ___, king-Lord, in purple' -- with the purple beside it, so the slot is the feasting. 103v:4 is a doxology, 'amen, from every ghost, and from ___ Lord, from heavenly, on this', and no feast belongs in it. One line reads, one does not.",
-  "gloss": "fared_sumptuously",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'fared sumptuously' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia, published online 29 September 2026, prints the line 088v:12 word for word (its Figure 19) and reads this sign there as lady, in a list of the guests the rich man seats at his table: lords, ladies, kings, emperors. Their dictionary already has the sign one stroke away, 804, as 'wife, lady'. The line is a guest list, not the verse's feasting. At 103v:4 it stands before Lord in a doxology and they print no reading of that line. What was written when the first reading was made: 088v:12 and 103v:4, and it reads at one of them. 088v cites Luke 16:19, the rich man 'clothed in purple and fine linen, and feasted sumptuously every day', and line 12 reads 'to the table, sitting rich, somebody, Lord, ___, king-Lord, in purple' -- with the purple beside it, so the slot is the feasting. 103v:4 is a doxology, 'amen, from every ghost, and from ___ Lord, from heavenly, on this', and no feast belongs in it. One line reads, one does not.",
+  "gloss": "lady",
   "n": 2,
   "tier": "G"
  },

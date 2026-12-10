@@ -72,4 +72,4 @@ git diff --cached --name-status | sed 's/^/    /'
 echo
 git commit -q -m "$msg
 
-Co-Authored-By: Claude Fable 5.1 <noreply@anthropic.com>" && git log --oneline | head -1
+Co-Authored-By: Claude Fable 5.2 <noreply@anthropic.com>" && git log --oneline | head -1

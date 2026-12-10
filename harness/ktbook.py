@@ -362,8 +362,8 @@ thousand five hundred and sixty years from the Ascension, which is 1593.
 
 In 2018 **Levente Zoltán Király** and **Gábor Tokai** published, in
 *Cryptologia*, how they cracked it, with sample passages read. Their
-dictionary, 841 signs read, is published on their website; their grammar has
-not yet appeared in print.
+dictionary, 841 signs read, is published on their website; their grammar was
+published after this edition first appeared.
 The script runs right to left, several hundred signs, mostly logographic, and the
 language is not Hungarian but something the scribe built for the purpose. The
 book is a Christian devotional compilation: the apocryphal Life of Adam and
@@ -783,10 +783,13 @@ Legend, the Roman Missal and the mystery plays can take a folio, read the
 passage it cites, and say whether the rendering is that passage or not. Where
 it is not, the reading is wrong.
 
-**Király and Tokai's unpublished material.** Their grammar paper is not
-published and their translation has never appeared. Either would settle a
-large number of the choices made here, and would very likely overturn some of
-them.
+**Király and Tokai's grammar and translation.** Their grammar paper was
+published after this edition first appeared, and it translates one passage word
+for word, the rich man and Lazarus (088v-090v). That passage has been compared
+with this edition and five readings corrected from it. The rest of the book has
+not been read against the grammar, and their translation has never appeared.
+Either would settle a large number of the choices made here, and would very
+likely overturn some of them.
 
 **A blind rederivation.** The judgment step in this work — a person looking at
 a line and deciding what a sign means — has never been measured by anyone who
@@ -897,8 +900,9 @@ the folios themselves can be read sign by sign."""},
 work of **Levente Zoltán Király** and **Gábor Tokai**. Their decipherment was
 published as "Cracking the code of the Rohonc Codex", *Cryptologia* 42:4
 (2018), 285-315, with Király's later paper on the book's theological character
-(2023); the dictionary itself is published on their website, and their grammar
-has not yet appeared in print. The
+(2023); the dictionary itself is published on their website, and their grammar,
+"The grammar of the Rohonc Codex", *Cryptologia* (2026), was published after
+this edition first appeared. The
 observation that the manuscript's repeated sequences break at the line, on
 which the whole reading rests, is **Ottó Gyurk's**: "Megfejthető-e a
 Rohonci-kódex?", *Élet és Tudomány* 25 (1970), 1923-1928. **Benedek

@@ -2227,7 +2227,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  9  rich from +day until +day carouse and then +thus go
 10  one ~Lazarus to-house this-rich and ~Lazarus exist every from
 11  +head until +toe ?covered wound ~Lazarus time this rich
-12  to +table sit-rich somebody Lord °fared_sumptuously king-Lord °in_purple
+12  to +table sit-rich somebody Lord °lady king-Lord °emperor
 13  various Lord and then rich exist this woman ask
 
 
@@ -2235,7 +2235,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  1  alms and woman alms not_take rich °desired
  2  but woman out chase and then lie this
  3  woman out ~gate to-of-rich exist-+one because exist woman °full_of_sores
- 4  exist °laid and then want woman trespass from crumbs ?the_dogs
+ 4  exist °laid and then want woman trespass from crumbs +crumbs
  5  on-of-rich throne °fell_from woman not_take and then | have
  6  rich many dog and go-dog this +Lazarus ~and
  7  lick-dog of-Lazarus ~wound and Lazarus more
@@ -2258,7 +2258,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  9  ~rich son of-God_the_Father this-~rich good °in_thy_lifetime as
 10  Lazarus exist °evil_things °now world in_turn this-~rich exist
 11  rich ~blind °lifted_up_his_eyes this-~rich grab-Lazarus trespass from crumbs
-12  ?the_dogs [?]-~rich throne ~rich grab °fell_from ~rich Lazarus not_take
+12  +crumbs [?]-~rich throne ~rich grab °fell_from ~rich Lazarus not_take
 
 
 === 090r ===
@@ -2628,7 +2628,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  1  of-Lord from-sheep I soul redeem-Lord wolf ~earth
  2  this-God_the_Father soul sheep °gather grab-Lord this-God_the_Father soul
  3  +redeem +heavenly +until for_ever_and_ever =
- 4  amen from every ghost and from °fared_sumptuously Lord from ?heavenly on-this
+ 4  amen from every ghost and from °lady Lord from ?heavenly on-this
  5  world believe woman woman and °sent Lord °his angel | on
  6  [?]-[?]-Mary-Jesus-God-Christ-angel-sheep
  7  speak +Saint_[a_church_father] church_father | holy
