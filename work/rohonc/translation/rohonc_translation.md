@@ -2274,8 +2274,8 @@ Family stayed twelve years in Egypt.
 **6**  the Lord Jesus, and said: Father of the Lord, God of heaven,
 `Lord-Jesus and_said father of-Lord God heaven.`
 
-**7**  from […] take, Father, from the Lord this suffering; nevertheless
-`from ~grab-father from Lord this suffering in_turn`
+**7**  from […] do not take, Father, from the Lord this suffering; nevertheless
+`from not_take-father from Lord this suffering in_turn`
 
 **8**  <subject marker> if it is pleasing. And the Lord Jesus rose; and the Lord went
 `SUBJ pleasing and rise Lord-Jesus and go-Lord`
@@ -2297,8 +2297,8 @@ Family stayed twelve years in Egypt.
 **1**  And a second time the Lord went to pray, before, and the Lord Jesus knelt, and said:
 `and two go Lord on-°pray-before and kneel Lord-Jesus and_said`
 
-**2**  God the Father of heaven, from […] take, Father, from the Lord this suffering;
-`God_the_Father heaven from ~grab-father from Lord this suffering`
+**2**  God the Father of heaven, from […] do not take, Father, from the Lord this suffering;
+`God_the_Father heaven from not_take-father from Lord this suffering`
 
 **3**  if <subject marker> it is pleasing. And then blood, sweat, through
 `if SUBJ pleasing and then blood sweat through`
@@ -2848,8 +2848,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  Peter, this apostle, he half believes this Jesus.
 `Peter this apostle he-~half-~believe this Jesus`
 
-**5**  Peter said know and denied him,
-`say Peter grab God this-Peter [?]`
+**5**  Peter said, by God, this Peter does not know,
+`say Peter grab God this-Peter not_know`
 
 **6**  and this was the third denial of the Lord Jesus; and at that moment the cock crew.
 `and this +three denial Lord-Jézus and time crow cock`
@@ -3550,8 +3550,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  wine; the apostles took [it to] the high priest; and
 `wine grab apostle high_priest = and`
 
-**5**  the Lord; [somebody] took, but to the Jews [to] drink; in turn the Lord | took
-`Lord grab-+who but Jews-to drink in_turn Lord | grab`
+**5**  the Lord; did not take, but to the Jews [to] drink; in turn the Lord | took
+`Lord not_take but Jews-to drink in_turn Lord | grab`
 
 **6**  the Jews: vinegar, and [hyssop]; and the Lord.
 `Jews vinegar and [hyssop] and Lord`
@@ -3970,8 +3970,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 058v — Adam's soul kneels to the Virgin
 
-**1**  Saint Augustine: within many years, and one soul [counsel]
-`Saint_Augustine inside many-to-year and one soul [counsel]`
+**1**  Saint Augustine: within many years, and not one soul
+`Saint_Augustine inside many-to-year and one soul not`
 
 **2**  went into heaven; but then to the Lord
 `~go inside heaven = but then to-Lord`
@@ -4400,8 +4400,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 009v — Thomas blesses him, and the Good Shepherd begins
 
-**1**  this Thomas, he believed; Thomas remained; he truly
-`this-Thomas he believe-Thomas remain* he righteous`
+**1**  this Thomas, he believed not, Thomas; he truly
+`this-Thomas he believe-Thomas not* he righteous`
 
 **2**  the Son of the living God. And then Thomas was blessing the Lord Jesus Christ.
 `son living God and then Thomas exist bless Lord-Jesus-Christ.`
@@ -5120,8 +5120,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  [but] and somebody [is] not baptized, and is [for] the Lord
 `[-but] and somebody not baptize and exist Lord-to`
 
-**7**  and one be saved but every man
-`believe and one [?] a) each,_every somebody`
+**7**  believes, and one is not saved, but every man
+`believe and one not_be_saved but everybody =`
 
 **8**  is damned [but] [but]; and the man who believes in the Lord
 `be_damned [but] [-but] and somebody exist Lord-to believe`
@@ -5890,8 +5890,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  [at the] sea, into this pit I scoop. Said holy Augustine: | this
 `~sea inside this pit scoop say holy-Augustine | this`
 
-**4**  child, can this child do it? What
-`son-Lord-<suffix_of_divine_name> this can-son-Lord-<suffix_of_divine_name> do, who | this`
+**4**  child, this the child may not do. What
+`son-Lord_God this may_not-son-Lord_God do who | this`
 
 **5**  child, this, [at the] sea, into this pit the child scoops
 `son-Lord_God this ~sea inside this pit scoop-son-Lord_God`
@@ -6145,8 +6145,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  and the body, one
 `and-~body one`
 
-**8**  man is saved, one […] in heaven; in turn
-`somebody +be_saved one [?] inside heaven | in_turn-chapter`
+**8**  man is saved, one does not go into heaven; in turn
+`somebody be_saved one not_go* inside heaven | in_turn-chapter`
 
 **9**  the year is not so; but every man is damned, judged, the man, by Christ. | Holy
 `~year-exist ~but everybody = be_damned judge somebody Christ | holy`
@@ -6364,8 +6364,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **10**  brothers; up [there] this prophet, and preach, in order that this prophet preach
 `brother up this prophet and preach in_order_that this prophet preach`
 
-**11**  hear, somebody, brother, be damned; and a third [time] who shouts, this
-`hear somebody brother be_damned* and three who-shout this`
+**11**  hear, somebody, brother, not damned; and a third [time] who shouts, this
+`hear somebody brother not_damned* and three who-shout this`
 
 > Luke 16:26–29, *between us and you there is a great gulf fixed... I have
 > five brethren... they have Moses and the prophets.* The codex counts the
@@ -6374,8 +6374,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 090v — neither will they be persuaded, though one rose from the dead
 
-**1**  the rich man; our father Abraham, name vanished from; the prophet preaches, believe [fell from]
-`rich our_father Abraham name-°vanished-from prophet preach believe [fell_from]`
+**1**  the rich man; our father Abraham, [they] do not want the prophet, preaching, to believe [fell from]
+`rich our_father Abraham not_want prophet preach believe [fell_from]`
 
 **2**  [neither] good; somebody, Lazarus; believe, brother
 `[neither] good somebody-Lazarus believe-brother`
@@ -6444,8 +6444,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  a second time from his mother goes, Nicodemus, and a second time is born into this world?
 `two from <preposition_of_genitive> mother go-Nicodemus and two be_born-Nicodemus on-this ?world.`
 
-**10**  this, thanks. Said the Lord Jesus: Nicodemus, I speak this, donkey, to
-`this thanks say Lord-Jesus Nicodemus speak* I this-donkey-to`
+**10**  this, thanks. Said the Lord Jesus: Nicodemus, I do not speak this, donkey, to
+`this thanks say Lord-Jesus Nicodemus not_speak-Lord I this-donkey-to`
 
 > John 3:3–4, *except a man be born again, he cannot see the kingdom of God.
 > How can a man be born when he is old? can he enter the second time into his
@@ -6483,8 +6483,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **10**  but the Father's only begotten Son, Jesus, that is, to the Lord, so
 `a) <preposition_of_genitive>-father-<suffix_of_divine_name> only_one son Jézus that_is to-Lord [?]-+one`
 
-**11**  did you love the Father, said Lord Jesus; and [water] and the man, the Lord
-`you love father-<suffix_of_divine_name> say Lord-Jézus and [?] and somebody Lord`
+**11**  did you love the Father, said Lord Jesus; and not, and the man, the Lord
+`you love God_the_Father say Lord-Jesus and not and man^ Lord`
 
 > John 3:5, *except a man be born of water and of the Spirit*, then John
 > 3:16, *God so loved the world, that he gave his only begotten Son*, which
@@ -6713,8 +6713,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  kingdom. And then this rich somebody, the Lord God, [supper] [bade many]
 `kingdom^ and_said this-rich somebody-Lord_God [supper] [bade_many]`
 
-**10**  many, to go, the mouth […]
-`many to-go-mouth | [?]`
+**10**  many do not go […]
+`many not_go | man-[?]-somebody`
 
 **11**  thief, on our rich Lord God's dinner. Here ends this holy gospel.
 `thief on-our-rich-Lord_God dinner here_ends this holy_gospel`
@@ -8321,8 +8321,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  friend; and began […] joy, the apostles, God the Father, learning, the angel.
 `friend and begin-[?] ~joy apostle-God_the_Father-learn-angel`
 
-**4**  from […] the word [music] and [dancing] [asked]; and then was this
-`from-[?] word [music] and [dancing] [asked] and then-~exist this`
+**4**  from […] the word [music] and [dancing] [asked]; and then was not this
+`from-[?] word [music] and [dancing] [asked] and then-not this`
 
 **5**  the firstborn brother [at] home, because [he] was in the field.
 `firstborn brother home because-exist on-field`
@@ -10828,8 +10828,8 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **1**  if the son, girl, is somebody, apostle, on good; is somebody
 `~if son girl exist somebody apostle on-good exist somebody`
 
-**2**  saved; not somebody is damned; somebody, the third
-`be_saved somebody not somebody be_damned somebody third`
+**2**  not saved, somebody; not somebody; is damned, somebody; the third
+`not_be_saved somebody not somebody be_damned somebody third`
 
 **3**  son; and <subject marker> from whosoever this our good deed
 `son and SUBJ from whosoever* this our good_deed =`
@@ -11225,8 +11225,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **6**  God the Father, because the Father, of the daughter of the Lord Jesus Christ, the wealth
 `God_the_Father because the_Father of-daughter-Lord-Jesus-Christ wealth`
 
-**7**  she has; remit, the man, [talent] [asked]; in turn | then
-`have remit man* [talent] [asked] in_turn | then`
+**7**  she has; remit, the man, [talent], asked not; in turn | then
+`have remit man* [talent] not_ask in_turn | then`
 
 **8**  was this, from the world's king; was every [thing] of the world's king, rich | sold
 `exist this-from-world-~king exist every of-+from-world-king ~rich | sell`
@@ -11505,8 +11505,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **8**  And then the Lord Jesus: [thy sins] | say, believe, somebody, love
 `and_said Lord-Jesus [thy_sins] | say-believe-somebody-love`
 
-**9**  hope, man, have mercy, man; there is [forgiven]
-`somebody-hope-somebody-have_mercy-somebody exist [?]`
+**9**  hope, man, have mercy, man; there is not
+`somebody-hope-somebody-have_mercy-somebody exist not`
 
 **10**  a man, or rise, and go, man.
 `have-somebody or +rise ?and go-somebody`
@@ -11521,8 +11521,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  The Jews said [blaspheme] | said: believe, man, love, man,
 `say Jew [blaspheme] | say-believe-somebody-love-somebody`
 
-**2**  hope, man, have mercy, man; there is, therefore, a man,
-`hope-somebody-have_mercy-somebody exist ?therefore have-somebody`
+**2**  hope, man, have mercy, man; there is not; have, man,
+`hope-somebody-have_mercy-somebody exist not* have-somebody`
 
 **3**  said the Lord Jesus rightly; <subject marker> spoke the Jew. And then | the Lord
 `say Lord-Jesus righteous SUBJ speak Jew and_said | Lord`
@@ -11564,8 +11564,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  three dead stand up, resurrect, the Lord Jesus, Nain;
 `three the_dead stand_up resurrect Lord-Jesus Nain`
 
-**5**  [maiden] therefore stand up, resurrect; and three dead to the Lord,
-`[maiden] therefore* stand_up resurrect and three the_dead to-Lord`
+**5**  [maiden] not; stand up, resurrect; and three dead to the Lord,
+`[maiden] not* stand_up resurrect and three the_dead to-Lord`
 
 **6**  the Lord Christ: but rather the daughter, Lazarus, the son, the Father,
 `Lord-Christ but_rather* daughter Lazarus son the_Father`
@@ -12941,8 +12941,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  is damned [but] [but]; and somebody not one woman baptized
 `be_damned [but] [-but] and somebody not one-~woman baptize`
 
-**5**  and not to the Lord; one saved, but
-`and not Lord-to one be_saved but`
+**5**  and not to the Lord; one not saved, but
+`and not Lord-to one not_be_saved but`
 
 **6**  every man is damned. Here ends this holy gospel. The Lord God's
 `each,_every somebody be_damned end this holy-gospel Lord-<divine> <subject>`
@@ -14395,8 +14395,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  the man owes God; this, God, take it.
 `somebody indebted God this God grab-[?]`
 
-**2**  And then the Lord Jesus: is believing […]
-`and_said Lord-Jesus exist ~believe-[?]`
+**2**  And then the Lord Jesus: is not believing […]
+`and_said Lord-Jesus exist not_believe-[?]`
 
 **3**  the emperor, and God; and somebody, from being indebted, pray not
 `~emperor and God and somebody from indebted pray not`
@@ -14471,8 +14471,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  and somebody does not take the head, the Lord, from the emperor, the king,
 `and somebody not_take head Lord from emperor king`
 
-**8**  the world, who [is] indebted; somebody is believing, somebody,
-`world who indebted somebody exist ~believe-somebody`
+**8**  the world, who [is] indebted; somebody is not believing, somebody,
+`world who indebted somebody exist not_believe-somebody`
 
 **9**  every Lord and every emperor and every king, every believer
 `each,_every Lord and each,_every emperor and each,_every king each,_every believe`
@@ -14825,8 +14825,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  [walketh] to the Lord, the place, that is, to the virgin, from the generation, and
 `[walketh] to-Lord place that_is on-virgin-from generation^ and`
 
-**8**  to the word, the generation; and there is, therefore not, the evil
-`on-word generation^ and exist therefore-°not evil`
+**8**  to the word, the generation; and there is, cannot, the evil
+`on-word generation^ and exist cannot evil`
 
 **9**  lodging. And then this evil, this evil
 `lodging-and_said this evil this-evil`
@@ -15394,8 +15394,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  one cup, but rather the Jews, are, the Jews can cup this,
 `one cup °but_rather-Jews exist-Jews can-Jews cup* this`
 
-**8**  they would, the chief, take; and then […] the Lord
-`would_say* head grab and then [?]-Lord`
+**8**  they would, the chief, take; and then the Lord cannot
+`would_say* head grab and then cannot-Lord`
 
 **9**  the lodging find, the Creator Lord, heaven and earth, Lord of every lord,
 `lodging find Creator_Lord heaven and earth Lord every Lord`
@@ -15877,8 +15877,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **6**  [within] in truth believing, the Lord bears the man [shall be saved]
 `[?] inside righteous(ly) believe carry-Lord somebody [?]`
 
-**7**  believeth not; and this, every one, therefore have mercy, man [shall perish]
-`not_believe and this each,_every therefore-have_mercy somebody [?]`
+**7**  believeth not; and this, every one, unmerciful, man [shall perish]
+`not_believe and this every unmerciful somebody [shall_perish]`
 
 **8**  and the man would, Christ, against, leave; the man, God, learn,
 `and somebody want Christ against leave somebody God learn`

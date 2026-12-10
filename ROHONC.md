@@ -1797,9 +1797,24 @@ and are corrected.
 **What it leaves open.** It gives no rule for choosing among the senses of a
 sign; it says the interpretation of a sign is confirmed by its context and by
 parallel texts. So the several-senses problem measured above is not closed by
-it. It also describes negation written many different ways, and in places not
-written at all, where the sign for *one* stands for *none*. The rest of this
-edition has not yet been read against that.
+it.
+
+**Negation.** The paper describes negation written many different ways, and in
+places not written at all, where the sign for *one* stands for *none*. Every
+line their dictionary or the paper cites for a negative was then read against
+this edition. Most already printed the negative. Twenty-six lines did not and
+are corrected, each from the sign on the line. Four of them had turned the
+sense round in Book One: at 058v:1 not one soul went into heaven in all the
+years before the Lord came for them, where Book One had one soul going; in the
+garden, 033v:7 and 034r:2 and 9, the verb is *not take*, the second prayer of
+Matthew 26:42, where Book One had *take* three times; and at 087v:8 the one who
+is not as the little child does not go into heaven; and at 009v:1 Thomas does
+not believe, before he blesses the Lord on the next line. Peter's third denial at
+040r:5 is their *not know*, which had printed as *know*. In Book Two's English
+the formula *one is saved, but everybody is damned* now carries [not] before
+*one*, as Book One has read it throughout. A handful of lines the paper lists
+could not be tied to a sign on the line and are left as they were: 112v:6 and
+8, 091v:9, 059v:7, 036v:8, 077r:1, 179r:7 and 135v:1.
 
 ## The null control: can this method read noise?
 

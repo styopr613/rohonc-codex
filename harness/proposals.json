@@ -537,8 +537,8 @@
   "tier": "G"
  },
  "080540270520": {
-  "evidence": "their know entry (540060520) names this spelling inside the worked example 'my sheep know me and I know my sheep'; no separate line citation",
-  "gloss": "know",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'know' and that was wrong. Király and Tokai's dictionary, under know (540060520), lists this spelling as the negative and cites this line: 080540270520 040r05, not know. It is Peter's third denial. What was written when the first reading was made: their know entry (540060520) names this spelling inside the worked example 'my sheep know me and I know my sheep'; no separate line citation",
+  "gloss": "not_know",
   "n": 1,
   "tier": "B"
  },
@@ -1916,8 +1916,8 @@
   "tier": "D"
  },
  "4a71f2a10003a10060": {
-  "evidence": "The codex builds words on K&T's a10003a10060, which they read as 'human; man; somebody; we'. This sign contains that word whole, with 4a71f2the man-word. It is read as the head noun, 'man', because that is what the part this project can account for says; the rest is NOT accounted for and may be a case ending, a modifier, or a word in its own right, which is why this is tier C and not B. Its occurrence: 087v:8 'somebody +be_saved one <<[x]>> inside heaven in_turn-chapter'",
-  "gloss": "man",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'man' and that was wrong. Király and Tokai's dictionary, under go (4a7), lists 4a71f2 as its negative and cites this line, 087v08; Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia (2026), Figure 13, prints the same form at the same line as go not. The man-word after it is the suffix naming who does not go. What was written when the first reading was made: The codex builds words on K&T's a10003a10060, which they read as 'human; man; somebody; we'. This sign contains that word whole, with 4a71f2the man-word. It is read as the head noun, 'man', because that is what the part this project can account for says; the rest is NOT accounted for and may be a case ending, a modifier, or a word in its own right, which is why this is tier C and not B. Its occurrence: 087v:8 'somebody +be_saved one <<[x]>> inside heaven in_turn-chapter'",
+  "gloss": "not_go",
   "n": 1,
   "tier": "C"
  },
@@ -2606,8 +2606,8 @@
   "tier": "A"
  },
  "520151717": {
-  "evidence": "Found by ktnear.py: one glyph from a sign already read. One glyph from 520151, read in this project as 'remain' on the strength of K&T's 520151990060520969 'be; stay'. Tier C and the chain is worth stating: the base reading is itself tier C, and 520151 also heads K&T's 'priest' and 'sun', so this is the weakest kind of near-match in this batch. Occurrence(s): 009v:1 'this-Thomas this-Lord believe-Thomas <<[x]>> this-Lord righteous(ly)'",
-  "gloss": "remain",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'remain' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia (2026), Figure 13, lists 009v:1 among the places where a sign of its own stands for not. This sign is built of two pieces their dictionary gives as negative: 520151, the negative prefix of 520151520100 not take, and 717, which is in their 717520152 not (005v10). Thomas believes not; the line is his doubt, before he blesses the Lord on the next. What was written when the first reading was made: Found by ktnear.py: one glyph from a sign already read. One glyph from 520151, read in this project as 'remain' on the strength of K&T's 520151990060520969 'be; stay'. Tier C and the chain is worth stating: the base reading is itself tier C, and 520151 also heads K&T's 'priest' and 'sun', so this is the weakest kind of near-match in this batch. Occurrence(s): 009v:1 'this-Thomas this-Lord believe-Thomas <<[x]>> this-Lord righteous(ly)'",
+  "gloss": "not",
   "n": 1,
   "tier": "C"
  },
@@ -3441,8 +3441,8 @@
   "tier": "G"
  },
  "520413520320": {
-  "evidence": "Found by ktinside.py --rev. This sign ends with 520320, which K&T read as 'be damned; damnation', leaving 520413_ unaccounted for -- which is why it is tier C and not B: the rest may be a case ending, a modifier, or a word of its own. It is read as the head sense of the part that IS accounted for. Occurrence(s): 090r:11 'evil somebody brother <<[x]>> and +three who-shout this'",
-  "gloss": "be_damned",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'be damned' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia (2026), print 090r:11 word for word (Figure 22) and read this word as not get damned: if the brothers hear the prophets they are not damned. Their dictionary gives the negatives of 520320 as 531320 and 534320; this is a third spelling with the mark inside it. What was written when the first reading was made: Found by ktinside.py --rev. This sign ends with 520320, which K&T read as 'be damned; damnation', leaving 520413_ unaccounted for -- which is why it is tier C and not B: the rest may be a case ending, a modifier, or a word of its own. It is read as the head sense of the part that IS accounted for. Occurrence(s): 090r:11 'evil somebody brother <<[x]>> and +three who-shout this'",
+  "gloss": "not_damned",
   "n": 1,
   "tier": "C"
  },
@@ -4599,8 +4599,8 @@
   "tier": "B"
  },
  "531": {
-  "evidence": "the stem of 531ae0, read as therefore across all 54 of its occurrences DOWNGRADED FROM C TO D on 2026-09-21 by the declared consequence of gate 4b in ktrederive.py. That gate masked 10% of K&T's dictionary and had a reading committed for 25 masked signs before anything was revealed. The declared bands said that a recovery rate of 15-30% means the judgment step adds little and that passage-read tier C entries should become D. The full sample scored 48%, but the test was INVALID: twelve of the 25 signs were ones whose K&T entry had already been seen in the same working session, and those scored 75% against 23% for the thirteen that had not. A blind test that is not blind measures nothing, so the 48% is discarded and the 23% on the clean subset is the estimate the consequence is applied to. This reading is NOT withdrawn and its evidence is unchanged; what has changed is the confidence label, which now says what it should have said: one line, one passage, no second occurrence to refuse it.",
-  "gloss": "therefore",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'therefore' and that was wrong. It is the regular mark of the negative, written alone. Király and Tokai's dictionary gives the signs that begin with it as negatives (531ae0 is not, 531b7a not believe, 531320 not damned, 531100 not take), and Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia (2026), Figure 13, reads it alone as not at 162r:2 and 162v:5, the only two places it stands. The reading therefore came from 531ae0 when that sign was itself misread; 531ae0 has printed as not since 2026-09-28. What was written when the first reading was made: the stem of 531ae0, read as therefore across all 54 of its occurrences DOWNGRADED FROM C TO D on 2026-09-21 by the declared consequence of gate 4b in ktrederive.py. That gate masked 10% of K&T's dictionary and had a reading committed for 25 masked signs before anything was revealed. The declared bands said that a recovery rate of 15-30% means the judgment step adds little and that passage-read tier C entries should become D. The full sample scored 48%, but the test was INVALID: twelve of the 25 signs were ones whose K&T entry had already been seen in the same working session, and those scored 75% against 23% for the thirteen that had not. A blind test that is not blind measures nothing, so the 48% is discarded and the 23% on the clean subset is the estimate the consequence is applied to. This reading is NOT withdrawn and its evidence is unchanged; what has changed is the confidence label, which now says what it should have said: one line, one passage, no second occurrence to refuse it.",
+  "gloss": "not",
   "n": 2,
   "tier": "D"
  },
@@ -4641,14 +4641,14 @@
   "tier": "A"
  },
  "532": {
-  "evidence": "161v:9, the same verse.",
-  "gloss": "forgiven",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'forgiven' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia (2026), Figure 13, reads the mark at 161v:9 with the word after it as a negative ('do not be afraid', 161v09-10 and 162r02). It is 531, the regular mark of the negative, one stroke away. The verse's 'forgiven' was a guess. What was written when the first reading was made: 161v:9, the same verse.",
+  "gloss": "not",
   "n": 1,
   "tier": "G"
  },
  "532520b76": {
-  "evidence": "157v:7.",
-  "gloss": "asked",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'asked' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia (2026), Figure 13, reads this word at 157v:7 as ask not: 532, the mark of the negative, in front of their 520b76, ask. What was written when the first reading was made: 157v:7.",
+  "gloss": "not_ask",
   "n": 1,
   "tier": "G"
  },
@@ -5924,8 +5924,8 @@
   "tier": "D"
  },
  "5b5": {
-  "evidence": "091v:11, on the folio citing John 3:5, 'unless a man be born again of water and the Holy Ghost'.",
-  "gloss": "water",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'water' and that was wrong. Király and Tokai, \"The grammar of the Rohonc Codex\", Cryptologia (2026), Figure 13, lists 091v:11 as the second stage of the regular negative, between 5b4 (090v03, which their dictionary gives as not) and the later 5b0 and 5b1. The sign is 5b4 with one stroke changed. 'Water' was a guess from John 3:5. What was written when the first reading was made: 091v:11, on the folio citing John 3:5, 'unless a man be born again of water and the Holy Ghost'.",
+  "gloss": "not",
   "n": 1,
   "tier": "G"
  },
@@ -7172,8 +7172,8 @@
   "n_was": 11
  },
  "680ae0877": {
-  "evidence": "K&T's exist entry (670ae0) lists 680ae0 among its variant spellings, citing 072v06, 138v07, 139v06, 140r05, 182v04, 05 and 188r09; 520ae0877 and 670ae0877 are already read as 'be saved'. All three occurrences take it: 072v:7 is Mark 16:16 'he that believeth and is baptized shall be saved', 152r:2 sets it against 'damned', 182v:5 repeats the formula",
-  "gloss": "be_saved",
+  "evidence": "CORRECTED 2026-12-10. This sign was read here as 'be saved' and that was wrong. Király and Tokai's dictionary, under exist (670ae0), lists 680ae0 among the NEGATIVE spellings, citing 072v06, 138v07, 139v06, 140r05, 182v04, 05 and 188r09; it had been taken here for a plain variant. So this word is not + be saved, at all three places: 072v:7 and 182v:5 are the formula 'not one is saved, but everybody is damned', and 152r:2 sets it against 'damned'. What was written when the first reading was made: K&T's exist entry (670ae0) lists 680ae0 among its variant spellings, citing 072v06, 138v07, 139v06, 140r05, 182v04, 05 and 188r09; 520ae0877 and 670ae0877 are already read as 'be saved'. All three occurrences take it: 072v:7 is Mark 16:16 'he that believeth and is baptized shall be saved', 152r:2 sets it against 'damned', 182v:5 repeats the formula",
+  "gloss": "not_be_saved",
   "n": 3,
   "tier": "A"
  },

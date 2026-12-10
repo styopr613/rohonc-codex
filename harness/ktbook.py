@@ -786,8 +786,10 @@ it is not, the reading is wrong.
 **Király and Tokai's grammar and translation.** Their grammar paper was
 published after this edition first appeared, and it translates one passage word
 for word, the rich man and Lazarus (088v-090v). That passage has been compared
-with this edition and five readings corrected from it. The rest of the book has
-not been read against the grammar, and their translation has never appeared.
+with this edition and five readings corrected from it, and the lines their
+dictionary and paper cite for a negative have been read against it and
+corrected. The rest of the book has not been read against the grammar, and
+their translation has never appeared.
 Either would settle a large number of the choices made here, and would very
 likely overturn some of them.
 

@@ -979,7 +979,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  2  +bread °manna because exist virgin-cut_off °sacrament °worship
  3  want Peter °answered say one Jew to
  4  Peter this apostle he-~half-~believe this Jesus
- 5  say Peter grab God this-Peter +know
+ 5  say Peter grab God this-Peter +not_know
  6  and this +three denial Lord-Jesus and time crow cock
  7  and say Peter this +SUBJ out who Peter Master
  8  speak and sad Peter leave and_said Pilate
@@ -1566,7 +1566,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 
 === 009v ===
- 1  this-Thomas he believe-Thomas ?remain he righteous
+ 1  this-Thomas he believe-Thomas ?not he righteous
  2  son living God and then Thomas exist bless Lord-Jesus-Christ.
  3  and +sin Thomas have_mercy and say Lord-Jesus every °my and °God °my from
  4  °that_day on-believe to-Lord-Jesus-Christ every heathen somebody Jew
@@ -1824,7 +1824,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  4  and holy-spirit and exist Lord-to believe
  5  everybody = +be_saved and one be_damned °but
  6  °-but and somebody not baptize and exist Lord-to
- 7  believe and one +be_saved but everybody =
+ 7  believe and one +not_be_saved but everybody =
  8  be_damned °but °-but and somebody exist Lord-to believe
  9  from exist many miracle do every inside of-Lord
 10  +name exist somebody inside of-Lord | and-exist
@@ -2194,7 +2194,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  5  +little son ?to
  6  ~do inside of-Jesus
  7  and-~body one
- 8  somebody +be_saved one ?man inside heaven | in_turn-chapter
+ 8  somebody +be_saved one ?not_go inside heaven | in_turn-chapter
  9  ~year-exist ~but everybody = be_damned judge somebody Christ | holy
 10  Matthew speak °thus this somebody say this +little
 11  son this +little somebody trespass poor_man_of_God = and
@@ -2272,7 +2272,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  8  because this ~brother somebody sin from °repent then be_damned
  9  somebody how?-rich this-rich be_damned say our_father Abraham have
 10  brother trespass this prophet and preach because this prophet preach
-11  evil somebody brother ?be_damned and +three who-shout this
+11  evil somebody brother ?not_damned and +three who-shout this
 
 
 === 090v ===
@@ -2314,7 +2314,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  8  leave who I you preach-Lord say | Lord
  9  Jesus Nicodemus [?]-+one you love father of-Lord God heaven
 10  but of-God_the_Father only son Jesus that_is to-Lord [?]-+one
-11  you love God_the_Father say Lord-Jesus and °water and somebody Lord
+11  you love God_the_Father say Lord-Jesus and °not and somebody Lord
 
 
 === 092r ===
@@ -3850,7 +3850,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 === 152r ===
  1  ~if son girl exist somebody apostle on-good exist somebody
- 2  +be_saved somebody not somebody be_damned somebody +third
+ 2  +not_be_saved somebody not somebody be_damned somebody +third
  3  son and +SUBJ from ?whosoever this our good_deed =
  4  °penance do this somebody can do | on
  5  darkness out on-light go-somebody Lord_God +SUBJ love Lord_God
@@ -3989,7 +3989,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  4  Jesus-Christ this +from-world-king °named this-daughter-Lord-Jesus-Christ-believe
  5  inside +not_believe °the_mother of-daughter-Lord-Jesus-Christ-believe | from
  6  God_the_Father because the_Father of-daughter-Lord-Jesus-Christ wealth
- 7  have remit ?man °talent °asked in_turn | then
+ 7  have remit ?man °talent °not_ask in_turn | then
  8  exist this-from-world-~king exist every of-+from-world-king ~rich | +sold
  9  +from-world-king not exist +to-baptize-son ?how_shall_we | from
 
@@ -4085,13 +4085,13 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  6  son exist have-son +health son and
  7  then-Lord exist °their_faith Lord Jew Lord-Jesus
  8  and_said Lord-Jesus °thy_sins | say-believe-somebody-love
- 9  somebody-hope-somebody-have_mercy-somebody exist °forgiven
+ 9  somebody-hope-somebody-have_mercy-somebody exist °not
 10  have-somebody or +rise ?and go-somebody
 
 
 === 162r ===
  1  say Jew °blaspheme | say-believe-somebody-love-somebody
- 2  hope-somebody-have_mercy-somebody exist ?therefore have-somebody
+ 2  hope-somebody-have_mercy-somebody exist ?not have-somebody
  3  say Lord-Jesus righteous +SUBJ speak Jew and_said | Lord
  4  Jesus grab-[?] of-son | ~ask-love-hope
  5  have_mercy-~year and stretcher
@@ -4106,7 +4106,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  2  one head daughter inside Jerusalem second | die
  3  somebody stand_up resurrect Lord-Jesus +Lazarus inside Jerusalem | in_turn
  4  +three the_dead stand_up resurrect Lord-Jesus Nain
- 5  °maiden ?therefore stand_up resurrect and +three the_dead to-Lord
+ 5  °maiden ?not stand_up resurrect and +three the_dead to-Lord
  6  Lord-Christ ?but_rather daughter +Lazarus son the_Father
  7  of-Lord stand_up resurrect of-Lord hands of-Lord
  8  finger °into miracle do | Lord
@@ -4588,7 +4588,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  2  and son and holy-spirit and exist Lord-to | to
  3  ?believe everybody = +be_saved and one
  4  +be_damned °but °-but and somebody not +one-~woman baptize
- 5  and not Lord-to one +be_saved but
+ 5  and not Lord-to one +not_be_saved but
  6  everybody = be_damned here_ends this holy_gospel Lord_God +SUBJ
  7  love write holy-Luke inside two
  8  chapter of-write time
@@ -5266,7 +5266,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  5  +exorcise inside somebody one unclean
  6  ~spirit and go evil dry place and
  7  °walketh to-Lord place that_is on-virgin-from people and
- 8  on-word people and exist ?therefore-°not evil
+ 8  on-word people and exist ?not-°not evil
  9  +lodging-and_said this evil this-evil
 
 
@@ -5646,7 +5646,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  4  in_turn on and year +SUBJ half
  5  the_father our °heaven from °render somebody and
  6  °within inside righteous +believe carry-Lord somebody °shall_be_saved
- 7  +not_believe and this every ?therefore-have_mercy somebody °shall_perish
+ 7  +not_believe and this every ?not-have_mercy somebody °shall_perish
  8  and somebody want Christ against leave somebody God learn
  9  throne °shall_be_fulfilled want somebody °shall_sit Lord-throne °shall_be_saved righteous
 10  Lord-of

@@ -126,9 +126,9 @@ Peter told Jesus that he would follow him even to death. Jesus answered, “Befo
 
 Saint John says that Jesus performed many other miracles and preached many other things, but they were not written down. Jesus then went out with the twelve apostles. At the brook Kidron, he left the other apostles behind and took Peter, John, and James across the water to a garden on the mountain. In Jerusalem, people were preparing to seize Jesus in that garden. [This was for us, the children of our father Adam, as it was written of the world.] (033r)
 
-Because of human sin, Jesus chose to suffer and did not turn away. His apostles were with him in the garden. Saint John says that Jesus withdrew about a stone’s throw from them, knelt, and prayed to God his Father: “Take this suffering from me, yet let your will be done.” Jesus rose and returned to the apostles, but found them asleep and woke them. Then Jesus went with Peter to the hilltop to look out, because all the people were there. (033v)
+Because of human sin, Jesus chose to suffer and did not turn away. His apostles were with him in the garden. Saint John says that Jesus withdrew about a stone’s throw from them, knelt, and prayed to God his Father: “[If you will] not take this suffering from me, let your will be done.” Jesus rose and returned to the apostles, but found them asleep and woke them. Then Jesus went with Peter to the hilltop to look out, because all the people were there. (033v)
 
-Jesus withdrew a second time, knelt, and prayed to the eternal Father: “Take this suffering from me, yet let your will be done.” He sweated blood as he agonized over what he would suffer. He returned to the apostles, found them asleep, and woke them. At that time Saint Peter [went and sat among the soldiers]. Jesus went away a third time, knelt, and prayed, “Father, take this suffering from me. Yet let your will be done, for your will is fulfilled in me.” (034r)
+Jesus withdrew a second time, knelt, and prayed to the eternal Father: “[If you will] not take this suffering from me, let your will be done.” He sweated blood as he agonized over what he would suffer. He returned to the apostles, found them asleep, and woke them. At that time Saint Peter [went and sat among the soldiers]. Jesus went away a third time, knelt, and prayed, “Father, [if you will] not take this suffering from me, let your will be done, for your will is fulfilled in me.” (034r)
 
 An angel came down from the eternal Father and placed before Jesus the suffering that God had allotted him. Through it the Son, Jesus of Nazareth, would redeem all people. The angel then left him. For an angel did not come to Jesus from the Father on high every night; this one came because the Lord was to bear all his suffering. So it is written, and the saying is true. Jesus returned to the apostles, and they were together again. (034v)
 
@@ -214,7 +214,7 @@ A holy prophet wrote in the sixth chapter of his Old Testament book, and Saint M
 
 Every creature in the world humbled itself, and all creation mourned when Christ was crucified. Jesus suffered on the cross for four hours before the apostles laid him in the tomb. At that hour an angel came from God the Father in heaven and remained in the tomb with Jesus. The Lord went down to hell and destroyed it. The people who had died within one hundred years, and within five [...], had gone there with all the prophets. The Lord [brought out] three souls; the next line says that three souls stayed in hell. (058r)
 
-Saint Augustine the teacher says that over many years one soul went into the eternal land. When the Lord descended to the souls, he [brought out] three of them. He then appeared to the blessed Virgin Mary. Adam’s soul knelt before her, and the maiden prayed and blessed the Virgin. All the souls stood before Mary before entering Paradise with the Lord. The Lord remained with the souls for twenty-five hours, until the sixth hour. (058v)
+Saint Augustine the teacher says that over many years not one soul went into the eternal land. When the Lord descended to the souls, he [brought out] three of them. He then appeared to the blessed Virgin Mary. Adam’s soul knelt before her, and the maiden prayed and blessed the Virgin. All the souls stood before Mary before entering Paradise with the Lord. The Lord remained with the souls for twenty-five hours, until the sixth hour. (058v)
 
 On the third day, Jesus Christ rose from the dead. (059r)
 
@@ -238,7 +238,7 @@ Here begins the holy gospel written by Saint John in the twentieth chapter of hi
 
 Jesus Christ, who had risen from the dead, came among the apostles while the doors were closed. He said, “Peace be with you.” Then he turned to Thomas and said, “Put your finger into my wound. You believe because you have seen. Blessed are those who have not seen and yet believe.” Here ends this holy gospel. Saint Thomas knelt before Jesus and said, “My Lord and my God, have mercy on me, for I sinned against you.” (009r)
 
-Thomas believed that Jesus is truly the Son of the living God and blessed him. Jesus had mercy on Thomas’s sin and said that from [that day] he would show mercy to every pagan and Jew who believed in Jesus Christ. Here ends the apostle’s holy gospel. Blessed be the Lord. Here ends this holy gospel. (009v)
+Thomas had not believed that Jesus is truly the Son of the living God. Then he blessed him. Jesus had mercy on Thomas’s sin and said that from [that day] he would show mercy to every pagan and Jew who believed in Jesus Christ. Here ends the apostle’s holy gospel. Blessed be the Lord. Here ends this holy gospel. (009v)
 
 Saint John writes in the tenth chapter of his book that after supper Jesus spoke to the apostles about himself as the good shepherd and about his sheep. (009v)
 
@@ -330,7 +330,7 @@ The torch signifies the good news brought by the Father’s angel to the blessed
 
 Whoever eats [the body of] the Son of God is saved, and no one [who eats it] is damned. Elijah’s torch signifies the blessed Virgin Mary, for at Christ’s coming the light shone from her. One man died on the cross so that all people might escape death. God can do everything. As the sun, its light, and its warmth are one, so God rules the earth and the highest heaven and can make heaven and earth quake. (087r)
 
-Saint Matthew the apostle writes that a little one received in Jesus’ name is saved and belongs to heaven. Whoever rejects such a child will be judged by Christ and damned. Anyone who sins against a little one sins against a poor man of God, and the next lesson sets that poor man of God beside a man who has [riches]. (087v)
+Saint Matthew the apostle writes that whoever does not [become like] this little child is not saved and does not go into heaven, but is damned, judged by Christ. Anyone who sins against a little one sins against a poor man of God, and the next lesson sets that poor man of God beside a man who has [riches]. (087v)
 
 A rich man sees a blind beggar sitting beside the road and asking for alms in Jesus’ name. If the rich man refuses him, his wealth condemns him forever. It is written that the damned are buried in hell. At death, the soul remains in purification until the day of judgment. After judgment, the condemned soul and body remain in hell forever. (088r)
 
@@ -340,9 +340,9 @@ Lazarus asked the rich man for alms, but the man drove him away. Covered with so
 
 The rich man also died and was buried in hell. Suffering in hell, he looked up and saw Lazarus in Abraham’s bosom. He cried, “Father Abraham, send Lazarus to dip his little finger in water and cool my tongue, for this flame torments my soul.” Abraham answered, “Son, [remember] that you received good things in your lifetime, while Lazarus received evil. You were rich, and of the crumbs that [fell from] your table you gave Lazarus nothing.” (089v)
 
-Abraham said, “A great chasm is fixed between us and you. No one can cross from the netherworld to Abraham’s bosom.” The rich man cried a second time, “Father Abraham, send Lazarus back into the world. I have five brothers. Warn them so that their sins do not bring them into this torment.” Abraham answered, “Your brothers have the prophets, who preach. Let them hear the prophets’ preaching.” The rich man cried out a third time. (090r)
+Abraham said, “A great chasm is fixed between us and you. No one can cross from the netherworld to Abraham’s bosom.” The rich man cried a second time, “Father Abraham, send Lazarus back into the world. I have five brothers. Warn them so that their sins do not bring them into this torment.” Abraham answered, “Your brothers have the prophets, who preach. If they hear the prophets’ preaching they are not damned.” The rich man cried out a third time. (090r)
 
-“Father Abraham, they will believe if the poor man Lazarus rises bodily from the dead.” Abraham answered, “If your brothers will not believe the prophets and their good preaching, they will not believe even if Lazarus rises from the dead.” Here ends this holy gospel. Here begins the holy gospel attributed to Saint John’s second chapter. Nicodemus came to Jesus by night because he feared the Jews. (090v)
+“Father Abraham, they do not want to believe the prophets. They will believe if the poor man Lazarus rises bodily from the dead.” Abraham answered, “If your brothers will not believe the prophets and their good preaching, they will not believe even if Lazarus rises from the dead.” Here ends this holy gospel. Here begins the holy gospel attributed to Saint John’s second chapter. Nicodemus came to Jesus by night because he feared the Jews. (090v)
 
 Nicodemus believed that Jesus was truly the Son of the living God and had come from heaven. Jesus told him, “Unless a person is born again, that person cannot be saved.” Nicodemus asked, “How can this happen? Can a man enter his mother’s womb a second time and be born into the world again?” (091r)
 
