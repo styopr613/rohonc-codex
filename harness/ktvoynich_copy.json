@@ -1,8 +1,7 @@
 {
- "meta": "Explore the Voynich manuscript through interactive charts comparing its words, line breaks and letters with ciphers, generators and the Rohonc Codex.",
- "kicker": "Words under scrutiny",
- "title": "The Voynich manuscript at the margin",
- "dek": "This project ran every published explanation with a working method through one set of measurements. Then it took the sharpest test to another unread book, the Rohonc Codex, which behaves differently.",
+ "meta": "The Voynich Manuscript is an illustrated medieval book in an undeciphered script. This study asks why its writing seems to start fresh on every line.",
+ "title": "The Voynich Manuscript",
+ "dek": "The Voynich Manuscript is a medieval book filled with painted plants, star charts, and pages of writing nobody has convincingly deciphered. The Rohonc Codex long posed a similar puzzle.",
  "game_h": "Pick the scribe’s line",
  "game_t": "Scribe against a rule",
  "game_c": "The rule picks each word from the previous word’s last letter, starts from a small stock of opening words, flourishes the last word and stops when the line is full. Guessing blind scores 5 of 10.",
@@ -12,7 +11,7 @@
  "cliff_h": "The link stops at every margin",
  "keep_t": "What survives a line break",
  "keep_c": "Prose keeps nearly all its link: Italian retains 95.8% and Latin 88.4%. The Voynich retains 1.9% to 4.9% across four transcriptions, while a poem in its own lines also keeps little: this test separates prose from text composed a line at a time.",
- "two_h": "Two unread books, one test",
+ "two_h": "Comparing word pairs across line breaks",
  "cross_t": "Pairs that cross the margin",
  "cross_c": "Compare repeated word pairs across real and shuffled line breaks. With three words on each side, Rohonc repeats 2.06% of these six-word runs inside lines; the Voynich repeats none.",
  "poem_h": "Is it a poem?",
@@ -43,7 +42,7 @@
  "open_c": "Words beginning y make up 17.3% of line openers but 3.2% of mid-line words; d accounts for 18.4% against 7.5%. For ch, the balance reverses: 3.9% against 20.3%.",
  "strip_t": "Stripping words from both ends",
  "strip_c": "Remove two words from each end and no positional pattern remains: the measurement is 0.002 bits, inside the noise. A poem retains a little.",
- "concl_h": "What the measurements can establish",
+ "concl_h": "What the tests found and what remains open",
  "others_h": "Earlier eyes on the patterns",
  "cta_h": "Turn to the Rohonc Codex",
  "game_p": [
@@ -56,8 +55,8 @@
   "At the end of the line, the connection disappears. Inside a line it measures 0.179 bits; across the break it falls to 0.006 bits, no higher than noise. A sentence does not stop at the margin. Ordinary prose carries its links onward, while the Voynich starts afresh on the next line."
  ],
  "two_p": [
-  "Side by side stand two unread books. The Voynich manuscript holds about 240 pages of calfskin from the early 1400s, covered in writing nobody has read. The Rohonc Codex is a paper book of the 1500s, kept in Budapest, in a script found nowhere else. This project asks a concrete question of their lines: when a margin splits a pair of words, does that same pair stand together inside a line elsewhere in the book?",
-  "In the Rohonc, 37.14% of word pairs split by a margin also stand together inside a line, against 18.23% after shuffling the lines. The Voynich gives 6.46% against a shuffled 5.85%. The Rohonc behaves like text that existed before its lines were laid out; the Voynich behaves like text made one line at a time."
+  "Rohonc word pairs reappear together much more often than chance, as they do in continuous text. In Voynich, shuffling the lines barely changes the result, suggesting the text may have been written one line at a time.",
+  "Király and Tokai’s work gave the project a way to read Rohonc. For Voynich, made-up writing is the best fit among the explanations tested."
  ],
  "poem_p": [
   "A line of verse is as long as the metre says. A Voynich line is as long as the page allows, stretching or shrinking with the available space. Drawings interrupt lines that continue on the other side. Paragraphs run out before the margin, but the words still treat each line as a unit."
@@ -78,26 +77,18 @@
   "The words at a line’s edges do different work from those in its middle. Opening words favour particular letters, while the letter m gathers at the far end. Remove words from both edges and the pattern fades. The drawing below marks those positions before the next chart strips them away."
  ],
  "concl_p": [
-  "The Voynich’s predictable letters, linked words and sharp line boundaries set demands that none of the tested ciphers or plain languages meets together. Rules with no message come closest, but these measurements do not establish that the book says nothing."
+  "Made-up writing is the best fit among the explanations tested. Voynich lines stretch or shrink to fit the page, and their endings show no clear rhyme pattern. That weakens the comparison with rhymed, metrical verse. Meaningful, unrhymed writing composed line by line remains possible."
  ],
  "concl_say": [
-  "It is not plain language in a simple cipher: the letters are too predictable.",
-  "It is not running prose: the word link stops at every line break.",
-  "It is not verse written as verse: lines fit the page and do not rhyme.",
-  "The cipher that matches the letters loses the word link.",
-  "Copying does not explain it: the fit is best without copying.",
-  "The closest explanation tested is a rule with no message."
+  "Word patterns nearly vanish at line breaks. Line lengths follow the space on the page, and the rhyme test found chance-level matches.",
+  "The best-fitting rules matched both the unusually predictable letters and the links between neighbouring words."
  ],
  "concl_not": [
-  "These results do not establish that the book says nothing.",
-  "They do not rule out prose with altered first and last words on every line.",
-  "They establish nothing about the pictures, labels, makers or purpose.",
-  "Not one word has been read."
+  "A meaningful text could have been composed one line at a time. Prose with deliberately altered line openings and endings also remains possible."
  ],
  "concl_settle": [
-  "A cipher or language matching both predictable letters and word links, inside lines but not across them.",
-  "Readable text from pages the method was not fitted on.",
-  "Independent reruns of the public code and saved runs."
+  "A proposed reading would need to explain the letter patterns, the links within lines, and why those links fade at the margins.",
+  "The same method would need to yield readable text on pages held back while it was developed."
  ],
  "others_p": [
   "Most of the patterns measured here were first seen by others, listed with their work. This project added one set of measurements for every explanation, traced the cipher’s lost word link to its random disguises rather than its changed word spacing, turned copying down to nothing, and brought in a second unread book for comparison."
@@ -111,18 +102,10 @@
   "Liudmila Rozanova and Alexander Temerev published the word-edge link, its loss in the Naibbe cipher and copying generator, and its absence at line breaks on 17 August 2026, five weeks before this project’s first release on 22 September 2026. This project found their work only in December 2026."
  ],
  "cta_p": [
-  "The second unread book behaves like a text that runs across its margins. This site carries an attempt at reading all of it in English, built on Levente Zoltán Király and Gábor Tokai’s dictionary, not peer reviewed and published to be checked."
+  "The second unread book behaves like a text that runs across its margins. This site carries an attempt at reading all of it in English, built on Levente Zoltán Király and Gábor Tokai’s dictionary, published to be checked."
  ],
  "_by": "openai/gpt-6.1-sol",
  "_read_back": "2026-12-09: two phrases corrected against the fact sheet after reading (rhyme_c: the figures are for lines two apart; wall_p: it is the random choice, not the disguises, that destroys the link).",
- "brief": [
-  "The Rohonc Codex behaves like text laid out after composition, the Voynich like text made one line at a time.",
-  "The Voynich’s letters are far more predictable than any language’s, ruling out plain language in a simple cipher.",
-  "The link between neighbouring words stops at every line break, ruling out running prose.",
-  "Its lines fill the available space and do not rhyme, ruling out verse written as verse.",
-  "The closest fit of everything tested is a rule with no message in it.",
-  "That does not show the book says nothing, and not one word has been read."
- ],
  "_rewritten": [
   {
    "keys": [
@@ -132,5 +115,8 @@
    ],
    "by": "openai/gpt-6.1-sol"
   }
+ ],
+ "overview_p": [
+  "Voynich looks as though it was written one line at a time. Of the explanations tested, the closest match came from methods that make up writing without a message. The manuscript itself remains undeciphered."
  ]
 }
