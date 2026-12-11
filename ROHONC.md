@@ -723,6 +723,11 @@ entry, and the obstacle is that 66.0% of the book consists of words with
 several candidate senses and no published rule for choosing. More dictionary
 work will not fix that. The grammar will.
 
+That last sentence was a prediction, and it was wrong. Their grammar paper was
+published after this edition first appeared, and it gives no rule for choosing
+among a sign's senses; see "Their grammar paper, and the passage it
+translates" below.
+
 Code: `ktcoverage.py`. Saved run: `work/rohonc/ktcoverage.txt`.
 
 ## Can the sense be chosen, and can the grammar be abstracted?
@@ -1628,7 +1633,10 @@ substantially; it moved one point, and that is the third prediction of mine
 on this manuscript the harness has overturned.** The remaining reason is the
 one the script measured on its first run: a code's own senses sit two and a
 half times closer to each other than unrelated senses do, so the words around
-them cannot pull them apart. Choosing senses needs their grammar. The
+them cannot pull them apart. This paragraph went on to say that choosing
+senses needs their grammar. Their grammar paper has since been published and
+gives no rule for it, so that was wrong; the choice rests on context and on
+parallel texts, as their paper says it does for them. The
 rendering keeps showing every sense, and the first-sense page stays a draft.
 
 **Would another language be easier? Measured, and mostly no.** Király and

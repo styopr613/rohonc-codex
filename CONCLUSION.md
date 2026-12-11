@@ -219,7 +219,8 @@ from its context, check whether it is one glyph from a sign already read.** A
 story that fits is not evidence; a near-match to their dictionary is.
 
 So the obstacle has moved rather than gone. It used to be missing vocabulary.
-It is now two things: missing grammar, which is theirs to publish, and 826
+It is now two things: the choice among a sign's several senses, for which
+their grammar paper gives no rule, and 826
 signs that occur exactly once in the manuscript and that their dictionary never
 mentions. A sign that occurs once cannot be checked against a second
 occurrence, which is the whole method, so a reading of one is a guess about a

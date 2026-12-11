@@ -50,7 +50,8 @@ same codes. Restricting to the first sense, which is what the rendered page
 uses, cut the queries roughly in half and put two of six on the right passage,
 but the score still does not separate from control. Choosing the right sense
 per occurrence is the missing step, and this document has said from the start
-that it needs their grammar, which is unpublished.
+that it needs their grammar, which was unpublished when this was run. It has
+been published since and gives no rule for choosing a sense.
 
     python ktproof.py
 """

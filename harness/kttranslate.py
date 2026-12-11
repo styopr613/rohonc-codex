@@ -20,7 +20,8 @@ the transcription.
 
 This is a rendering of their dictionary over their transcription plus one
 construction of ours.  It is not their translation, which is unpublished,
-and it does not choose between senses, which needs their grammar.  Every
+and it does not choose between senses; their grammar paper, published after
+this edition first appeared, gives no rule for that.  Every
 gloss belongs to Kiraly & Tokai and is credited to them.
 
     python kttranslate.py            # writes work/rohonc/translation/*.txt
@@ -401,7 +402,8 @@ Glosses: Kiraly & Tokai's dictionary (rechnitzer-kodex.hu), used by permission
 of its being public and credited to them in full.  Transcription and page
 order: theirs.  Composition of undefined codes into defined ones: this project
 (ktname.py, ktsegment.py).  Nothing here is their translation; that is
-unpublished.  Nothing here chooses between senses; that needs their grammar.
+unpublished.  Nothing here chooses between senses; their grammar paper,
+published after this edition first appeared, gives no rule for that.
 
   word          dictionary word, one sense
   word/word     dictionary word, several senses, their first sense first

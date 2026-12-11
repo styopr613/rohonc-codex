@@ -8,11 +8,11 @@ TEST 7: WITHOUT K&T'S WORDS
     K&T signs tested 617   occurrences 1395
 
     condition     presence   top-1  no anchor  window
-    ours A+B          2.7%    0.4%      89.2%    35.6
+    ours A+B          2.7%    0.4%      89.1%    35.3
     ours A-D          3.9%    0.5%      84.4%    32.4
     K&T + ours       10.8%    1.8%      39.7%    20.0
-    shuffled          0.7%    0.0%   (sd 0.35, 100 shuffles)
+    shuffled          0.7%    0.0%   (sd 0.34, 100 shuffles)
 
-    ours A-D presence 3.9% vs shuffled 0.7%   9.1 sigma
+    ours A-D presence 3.9% vs shuffled 0.7%   9.4 sigma
     ours A-D reaches 36% of what the whole dictionary reaches (10.8%)
     BAR: >= 5 sigma  ->  PASS

@@ -1,7 +1,8 @@
 """Kiraly & Tokai's dictionary, and whether it covers the text it decodes.
 
 Their decipherment has been announced since 2018 and the full translation has
-never appeared. Kiraly's 2022 paper says why: the grammar paper is held up
+never appeared. (Their grammar paper was published after this was written; what
+follows is how things stood then.) Kiraly's 2022 paper says why: the grammar paper is held up
 because "decipherment" in this case means the dictionary and the whole text,
 and the dictionary is too typographically awkward to print. So they put it on
 rechnitzer-kodex.hu instead, in his words "so that our claims about the text
