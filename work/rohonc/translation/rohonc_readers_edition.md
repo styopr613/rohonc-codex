@@ -161,7 +161,7 @@ words. There are 975 of them now.
 
 ## 002v — the Trinity, and the making of Adam
 
-> The Son, the Spirit, created; and the Son said: in the form, in the Lord. he created [a likeness]: man is, all one, to the Father, the Son, the Spirit. Father, Son and Spirit took man, and every living thing [creature] The soul heard. The man saw the living, truly, not many | Father and Son — not many; the Holy Spirit; but this Lord is all, one God. And God said, the angel, to Elijah the prophet. Elijah the prophet, when there were Father, Son and Spirit, going forth […] […] and the brethren, in this world, and […] | to Paradise the Lord God created man of the slime of the earth; and then man was created of the aforesaid slime of the earth, and became a soul, one. he created, breathed on Adam; and he became living, and the Lord God took the man, and the man went into Eden; and all [things] he created before man.
+> The Son, the Spirit, created; and the Son said: in the form, in the Lord. he created [a likeness]: man is, all one, to the Father, the Son, the Spirit. Father, Son and Spirit took man, and every living thing [creature] The soul heard. The man saw the living, truly, not many | Father and Son — not many; the Holy Spirit; but this Lord is all, one God. And God said, the angel, to Elijah the prophet. Elijah the prophet, when there were Father, Son and Spirit, going forth […] […] and the brethren, in this world, and […] | to Paradise the Lord God created man of the slime of the earth; and then man was created of the aforesaid slime of the earth, and became a soul, one. he created, breathed on Adam; and he became living, and the Lord God took the man, and led the man into Eden; and all [things] he created before man.
 
   1  son spirit create and_said son on-of form on-Lord
   2  create [likeness] exist man^ all^ one to-father son
@@ -174,7 +174,7 @@ words. There are 975 of them now.
   9  Paradise Lord_God man^ create slime_(of_the_earth)* and then
  10  man^ ~exist create aforesaid slime_(of_the_earth)* and became* to-soul-+one
  11  create breathe on-Adam and living leave and
- 12  man^ grab Lord_God and man^ go inside
+ 12  man^ grab Lord_God and man^ lead inside
  13  Eden and all^ create before man^
 
 ## 003r — the commandment, and the sleep
@@ -763,7 +763,7 @@ words. There are 975 of them now.
 
 ## 027r — Mary's confession
 
-> the mother, the blessed Virgin Mary. After these confessed the blessed | Virgin Mary. The angel of God said: at that time the Lord was; the Lord God went; the Lord's angel [to] the blessed Virgin Mary; then out, from … to the house of the Virgin Mary; she conceived, and bore; and [on the eighth] … five thousand years and one hundred and sixty years, and five, and, and the moon. at that time the Father of heaven opened, because he saw hidden every world, darkness, the sky. At that time the Father in heaven; and the Lord's angel Gabriel went […] to the blessed Virgin Mary, and these said. Saint Luke writes chapter in his writing; and the man who believes in the Lord, that he is truly the Son of the living God — every man is saved; and one man is damned; and the Lord not believes; and one is saved; but every man
+> the mother, the blessed Virgin Mary. After these confessed the blessed | Virgin Mary. The angel of God said: at that time the Lord was; the Lord God went; the Lord's angel [to] the blessed Virgin Mary; then out, from … to the house of the Virgin Mary; she conceived, and bore; and [on the eighth] … five thousand years and one hundred and sixty years, and five, and, and the moon. at that time the Father of heaven opened, because he saw hidden every world, darkness, the sky. At that time the Father in heaven; and [he] sent the Lord's angel Gabriel […] to the blessed Virgin Mary, and these said. Saint Luke writes chapter in his writing; and the man who believes in the Lord, that he is truly the Son of the living God — every man is saved; and one man is damned; and the Lord not believes; and one is saved; but every man
 
   1  mother happy Virgin_Mary after_these confess happy | virgin
   2  Mary say angel God time exist Lord go Lord_God of-Lord
@@ -772,7 +772,7 @@ words. There are 975 of them now.
   5  and one hundred and six-ten-year and five and and moon.
   6  time open the_Father heaven because see hide every
   7  world darkness sky time open the_Father
-  8  heaven and go of-Lord angel Gabriel inside exist-chapter
+  8  heaven and send of-Lord angel Gabriel inside exist-chapter
   9  blessed Virgin_Mary and these say write holy-Luke
  10  chapter* of-write and somebody to-Lord exist believe
  11  that righteous son living God everybody = be_saved and
@@ -928,14 +928,14 @@ words. There are 975 of them now.
 
 ## 032r — Wednesday, and the silver
 
-> and […] Judas; and he went [to] the Jews' chief in Jerusalem; because the Lord was […]. On Wednesday one of the apostles betrayed him — Judas — because he took for the Lord thirty silver. And the Lord Jesus said: brothers of the Lord, I go to God the Father of the Lord; and I [send] you the Holy Spirit shall come; and you shall […] … that is, I go to death; the Lord dies, because the Jews crucify the Lord; and I on the third day up stand, the Lord. Therefore the Lord asks you: do not, apostles, stumble in the Lord, because the hour comes, the hour of the Lord God the Father [willed] the Lord crucified. And [Peter] said:
+> and […] Judas; and he went [to] the Jews' chief in Jerusalem; because the Lord was […]. On Wednesday one of the apostles betrayed him — Judas — because he took for the Lord thirty silver. And the Lord Jesus said: brothers of the Lord, I go to God the Father of the Lord; and I [send] you send the Holy Spirit; and you shall […] … that is, I go to death; the Lord dies, because the Jews crucify the Lord; and I on the third day up stand, the Lord. Therefore the Lord asks you: do not, apostles, stumble in the Lord, because the hour comes, the hour of the Lord God the Father [willed] the Lord crucified. And [Peter] said:
 
   1  and rise Judas and go Jew
   2  head inside Jerusalem because Lord exist inside Wednesday from apostle
   3  betray Judas because exist to-Lord grab thirty
   4  silver and_said Lord-Jesus brother of-Lord I
   5  go of-Lord God_the_Father and I you
-  6  go holy-spirit and you exist see-two
+  6  send holy-spirit and you exist see-two
   7  judge that_is I go on-die Lord die because
   8  Lord Jew crucified and I on_the_third_day
   9  up stand_up-Lord therefore ask Lord you
@@ -1093,7 +1093,7 @@ words. There are 975 of them now.
 
 ## 037r — bound, and struck
 
-> On the cross … and then … carried the Lord's clothes. the Lord Jesus; and then tie up the hands of the Lord Jesus Christ [bound] all to the Lord, to the year [led] that; and then the Lord. they went to the chief of the Jews [before]; and then the Lord went down from the mountain; and many [people] did the Jews on the Lord Jesus, because the Lord one [struck] in the face [from] the town; the second, to the Lord's house; [and] the third to the Lord [answered] from the suffering. Our mercy, the Lord Jesus! And then through … the Jews, through, over Kidron; and the Jews took the Lord on the bridge; went the Lord Jesus. but the Lord on the bridge fell; and to the Lord [struck] who. Our mercy, the Lord Jesus! because the Lord two [times] went [among] the Jews.
+> On the cross … and then … carried the Lord's clothes. the Lord Jesus; and then tie up the hands of the Lord Jesus Christ [bound] all to the Lord, to the year [led] that; and then the Lord. they went to the chief of the Jews [before]; and then the Lord went down from the mountain; and many [people] did the Jews on the Lord Jesus, because the Lord one [struck] in the face [from] the town; the second, to the Lord's house; [and] the third to the Lord [answered] from the suffering. Our mercy, the Lord Jesus! And then through … the Jews, through, over Kidron; and the Jews took the Lord; on the bridge [they] led the Lord Jesus. but the Lord on the bridge fell; and to the Lord [struck] who. Our mercy, the Lord Jesus! because the Lord two [times] went [among] the Jews.
 
   1  on_the_cross-[?] and then-[?] carry to-Lord clothes.
   2  Lord-Jesus and then tie_up hand Lord-Jesus-Christ
@@ -1104,7 +1104,7 @@ words. There are 975 of them now.
   7  [from] town* second to-Lord to-house [and] third
   8  to-Lord [answered] from suffering our have_mercy Lord-Jesus
   9  and then through [?]-Jews through over Kidron
- 10  and Lord grab-Jews on-bridge go Lord-Jesus.
+ 10  and Lord grab-Jews on-bridge lead Lord-Jesus.
  11  but Lord on-bridge fall and to-Lord [struck] who.
  12  our have_mercy Lord-Jesus because Lord two [times] go Jew
 
@@ -1127,13 +1127,13 @@ words. There are 975 of them now.
 
 ## 038v — the first denial, and Caiaphas's counsel
 
-> of the Jews, this Malchus whose ear was cut off […] Peter [then], this Peter knew not, Peter; and this was from the first denial of the Lord Jesus, because Peter said: I know not the Lord. And […] the Lord Jesus [was brought] to Caiaphas the high priest; and | when the Jews went to the Lord before Caiaphas, and shouted the Jews, this Caiaphas, the Jews: [it is expedient] [he] go; this believe, this heretic Lord; and the Lord is from Galilee; he fed with bread all the people, the Lord, [manna] | in turn the second, the Jews said, said: the Son of God; the third, the Jews said: the king. Caiaphas said: it is written, it is good that one man should die, rather than all the world perish. And then … the Jews, [the nation]. the high priest […] in the house, among the apostles Christ [counsel]
+> of the Jews, this Malchus whose ear was cut off […] Peter [then], this Peter knew not, Peter; and this was from the first denial of the Lord Jesus, because Peter said: I know not the Lord. And […] the Lord Jesus [was brought] to Caiaphas the high priest; and | when the Jews led the Lord before Caiaphas, and shouted the Jews, this Caiaphas, the Jews: [it is expedient] [he] go; this believe, this heretic Lord; and the Lord is from Galilee; he fed with bread all the people, the Lord, [manna] | in turn the second, the Jews said, said: the Son of God; the third, the Jews said: the king. Caiaphas said: it is written, it is good that one man should die, rather than all the world perish. And then … the Jews, [the nation]. the high priest […] in the house, among the apostles Christ [counsel]
 
   1  Jew this Malchus ear cut_off say.
   2  Peter [then] this-Peter not_know-Peter and this from
   3  first denial Lord-Jesus because say Peter not* Lord not_know
   4  and brought* Lord-Jesus to-Caiaphas high_priest and | then
-  5  Jews to-Lord go before Caiaphas and shout
+  5  Jews to-Lord lead before Caiaphas and shout
   6  Jew this-Caiaphas-Jews [expedient] go this believe
   7  this heretic Lord and to-Lord SUBJ from Galilee
   8  feed bread all^ people on-Lord [manna] | in_turn
@@ -1161,18 +1161,18 @@ words. There are 975 of them now.
 
 ## 039v — before Pilate
 
-> And this out, two hours; and the Lord brought | to Pilate; and from the Lord, on three [counts], they accused; and then the Jews said to Pilate: he goes, he, the heretic; and | then many Jews were, [bringing] suffering on the Lord. The Lord went before Pilate, because all the Lord's [accusation] | on the Lord from [spat]; and the Lord's holy face all [buffeted]; and | when the Lord was; the Jews were; [nothing] up [again]; our mercy, the Lord Jesus! And then the Lord was [with] the Jews; went to Pilate. And then the Jews [said to] this Pilate: the Lord goes, he, the heretic; and the Lord from | the apostles was food, bread, [for] all the people, on the Lord [manna] The second, the Jews said: the Son of God. The third, the Jews said:
+> And this out, two hours; and the Lord brought | to Pilate; and from the Lord, on three [counts], they accused; and then the Jews said to Pilate: [we] lead [him], he, the heretic; and | then many Jews were, [bringing] suffering on the Lord. [they] led the Lord before Pilate, because all the Lord's [accusation] | on the Lord from [spat]; and the Lord's holy face all [buffeted]; and | when the Lord was; the Jews were; [nothing] up [again]; our mercy, the Lord Jesus! And then the Lord was [with] the Jews; went to Pilate. And then the Jews [said to] this Pilate: the Lord lead, he, the heretic; and the Lord from | the apostles was food, bread, [for] all the people, on the Lord [manna] The second, the Jews said: the Son of God. The third, the Jews said:
 
   1  and this ~out two hour and Lord brought* | to
   2  Pilate and from Lord on-+three accuse and_said-Jews
-  3  he_said* Pilate go he heretic and | then
+  3  he_said* Pilate lead he heretic and | then
   4  exist Jews many suffering on-Lord do
-  5  go Lord before Pilate because every of-Lord [accusation] | on
+  5  lead Lord before Pilate because every of-Lord [accusation] | on
   6  Lord from [spat] and of-Lord holy-face every [buffeted] and | then
   7  exist Lord exist Jews [nothing] to-up [again] our
   8  have_mercy Lord-Jesus and then Lord exist Jews go
   9  to-Pilate and_said Jew this Pilate Jews Lord
- 10  go he heretic and Lord SUBJ from | apostle-exist
+ 10  lead he heretic and Lord SUBJ from | apostle-exist
  11  exist food bread every people on-Lord [manna]
  12  second say Jews say son God third say Jews
 
@@ -1219,7 +1219,7 @@ words. There are 975 of them now.
 
 ## 041v — sent to Herod, because he is of Galilee
 
-> love [answered]; and then from [them] shouted every [one], four directions, year, to the Lord [accused]; this he brought: he, the heretic this Jesus blasphemeth; and the Lord is out of Galilee, he fed with bread all the people, on the Lord [manna]. And then the Lord was brought; many asked before. Herod the king, because […] the Jews would […] the Lord Herod, crucify! and the Lord, the emperor. Herod, crucify! but [long] shining, see. Herod, the Lord Jesus Christ; and then the Lord brought before Herod the king; and the Jews cried […] Herod, the Jews: the Lord goes, he, the heretic; and the Lord is from Galilee; he fed with bread every
+> love [answered]; and then from [them] shouted every [one], four directions, year, to the Lord [accused]; this he brought: he, the heretic this Jesus blasphemeth; and the Lord is out of Galilee, he fed with bread all the people, on the Lord [manna]. And then the Lord was brought; many asked before. Herod the king, because […] the Jews would […] the Lord Herod, crucify! and the Lord, the emperor. Herod, crucify! but [long] shining, see. Herod, the Lord Jesus Christ; and then the Lord brought before Herod the king; and the Jews cried […] Herod, the Jews lead the Lord, he, the heretic; and the Lord is from Galilee; he fed with bread every
 
   1  love [answered] and then from shout every two-two direction-~year-to
   2  Lord [accused] this brought* he heretic
@@ -1231,7 +1231,7 @@ words. There are 975 of them now.
   8  Herod crucify but [long] shine see.
   9  Herod Lord-Jesus-Christ and then Lord brought* before
  10  Herod king and shout Jew this.
- 11  Herod Jews Lord go he heretic and Lord SUBJ
+ 11  Herod Jews Lord lead he heretic and Lord SUBJ
  12  from Galilee feed bread every
 
 ## 042r — four lines
@@ -1308,7 +1308,7 @@ words. There are 975 of them now.
   8  understand-eat soldier that* [gave] [blows] Lord-Jesus and
   9  [sat] from seat [judgment] Lord-Jesus and then
  10  Lord collapse = and Lord grab Jew
- 11  and Lord go Jew to Pilate inside house
+ 11  and Lord lead Jew to Pilate inside house
 
 ## 045v — twelve legions of angels
 
@@ -1345,19 +1345,19 @@ words. There are 975 of them now.
 
 ## 046v — crucify him, the second time
 
-> [Caesar]; in turn, the angel, Bethlehem town. And the Jews cried: the cross for the Lord, Pilate! the Lord is accursed, this Pilate, if the Jews want the Lord, enemy of the emperor; truly crucify! And Pilate said to the soldiers: go, Lord. into the house. And a second time the Lord did [so], went into the house, and Pilate cried: Behold Jesus Nazareth the King of the Jews! [Caesar] and the angel | Bethlehem town; and they shouted. the Jews: the cross for the Lord, Pilate! the Lord is accursed, this Pilate, if the Jews want the Lord, enemy of the emperor; truly crucify! And Pilate said to the soldiers: go, Lord.
+> [Caesar]; in turn, the angel, Bethlehem town. And the Jews cried: the cross for the Lord, Pilate! the Lord is accursed, this Pilate, if the Jews want the Lord, enemy of the emperor; truly crucify! And Pilate said to the soldiers: lead the Lord into the house. And a second time the Lord did [so], went into the house, and Pilate cried: Behold Jesus Nazareth the King of the Jews! [Caesar] and the angel | Bethlehem town; and they shouted. the Jews: the cross for the Lord, Pilate! the Lord is accursed, this Pilate, if the Jews want the Lord, enemy of the emperor; truly crucify! And Pilate said to the soldiers: lead the Lord
 
   1  [Caesar] in_turn angel Bethlehem town.
   2  and shout Jew on_the_cross Lord Pilate cursed Lord
   3  this-~Pilate if want Lord Jews enemy of-~emperor
-  4  righteous crucify and say Pilate to soldier go Lord
+  4  righteous crucify and say Pilate to soldier lead Lord
   5  inside house and two Lord ~do go on-house
   6  and shout Pilate lo Jesus Nazareth
   7  king Jew [Caesar] in_turn angel | to
   8  Bethlehem town and shout.
   9  Jew on_the_cross Lord Pilate cursed Lord this
  10  Pilate if want Lord Jews enemy of-~emperor
- 11  righteous crucify and say Pilate to soldier go Lord
+ 11  righteous crucify and say Pilate to soldier lead Lord
 
 ## 047r — the third time, and Caesar
 
@@ -1388,7 +1388,7 @@ words. There are 975 of them now.
   7  to Jews release Barabbas in_turn Jesus and
   8  shout Jew release Pilate Barabbas
   9  in_turn Jesus on_the_cross crucify and_said Pilate understand-eat
- 10  soldier go divine_one^ up on-house and then Pilate to
+ 10  soldier lead divine_one^ up on-house and then Pilate to
  11  divine_one^ go [went] up on-house and shout Pilate | from
 
 ## 048r — the Reproaches: O my people, what have I done to thee
@@ -2020,7 +2020,7 @@ words. There are 975 of them now.
 
 ## 068v — of sin, and of righteousness, and of judgment
 
-> Here begins this holy gospel written by holy John, in the sixteenth chapter of his writing. At that time Lord Jesus said to his apostles, at the last dinner: I go, the Lord, to the Lord's God the Father; you learn, do, the heavenly land; that is, I leave to death; the Lord dies; and I go [from] you | [the Paraclete] the day; if I do not die, to you [he] does not go away the Holy Spirit. The Lord dies, and I [send to] you the Holy Spirit goes, and you shall see two judgment: first, of sin; second, of righteousness; third, of judgment.
+> Here begins this holy gospel written by holy John, in the sixteenth chapter of his writing. At that time Lord Jesus said to his apostles, at the last dinner: I go, the Lord, to the Lord's God the Father; you learn, do, the heavenly land; that is, I leave to death; the Lord dies; and I send you | [the Paraclete] the day; if I do not die, to you [he] does not go away the Holy Spirit. The Lord dies, and I [send to] you send the Holy Spirit, and you shall see two judgment: first, of sin; second, of righteousness; third, of judgment.
 
   1  here_begins this holy_gospel
   2  write holy-John inside
@@ -2029,17 +2029,17 @@ words. There are 975 of them now.
   5  apostle of-Lord on-last
   6  dinner I go-Lord of-Lord God_the_Father you learn
   7  do heavenly land that_is I leave*
-  8  on-die Lord die and I you go | [the_Paraclete]
+  8  on-die Lord die and I you send | [the_Paraclete]
   9  day if I does_not die to you go_not_away
  10  holy-spirit Lord die and I you
- 11  go holy-spirit and you exist see-two
+ 11  send holy-spirit and you exist see-two
  12  judge first from sin second from righteous third judge
 
 ## 069r — the Spirit, the tongues, and the signs
 
-> And then this Holy Spirit goes to you, from the Spirit through it you receive humble every good thing, and there are the apostles, new, new tongues say [truly]; you [shall] be many miracles say which the mouth speaks in the Old Testament word, and it lives goes before [all men]; baptize [until] doomsday. because there are many miracles done. Here ends this holy gospel. Here begins this holy gospel written by holy Luke, in the tenth the last chapter of his writing. Said Lord Jesus to his apostles, at the last dinner: I [am] the grapevine; God the Father of the Lord
+> And then to you comes this Holy Spirit, from the Spirit through it you receive humble every good thing, and there are the apostles, new, new tongues say [truly]; you [shall] be many miracles say which the mouth speaks in the Old Testament word, and it lives goes before [all men]; baptize [until] doomsday. because there are many miracles done. Here ends this holy gospel. Here begins this holy gospel written by holy Luke, in the tenth the last chapter of his writing. Said Lord Jesus to his apostles, at the last dinner: I [am] the grapevine; God the Father of the Lord
 
-  1  and then you go this holy-spirit from-spirit
+  1  and then you come this holy-spirit from-spirit
   2  through grab you humble every good and exist
   3  apostle new new language say [truly] you exist many
   4  miracle say which-mouth exist inside Old_Testament word and living exist
@@ -2346,18 +2346,18 @@ words. There are 975 of them now.
 
 ## 080r — the Comforter, and the threefold reproof
 
-> Before the gospel: written by holy John, in the sixteenth chapter of his writing. Already said the Lord Jesus [to] the Lord's disciples at the Last Supper: I goes to his Father. You know that the heavenly land; that is, I leave, to die; the Lord dies, and I go [from] you [to send] the Holy Spirit. | In turn, who, I; if [I] do not die, to you the Holy Spirit does not go away. The Lord dies, and I go [from] you [to send] the Holy Spirit. and you shall see two judgments: the first, of sin; the second, of righteousness; the third, judgment. And then you receive this Holy Spirit; from the Spirit, through him, he takes you.
+> Before the gospel: written by holy John, in the sixteenth chapter of his writing. Already said the Lord Jesus [to] the Lord's disciples at the Last Supper: I goes to his Father. You know that the heavenly land; that is, I leave, to die; the Lord dies, and I send you the Holy Spirit. | In turn, who, I; if [I] do not die, to you the Holy Spirit does not go away. The Lord dies, and I send you the Holy Spirit. and you shall see two judgments: the first, of sin; the second, of righteousness; the third, judgment. And then you comes this Holy Spirit; from the Spirit, through him, he takes you.
 
   1  before gospel write holy-John inside ten-six chapter of-write
   2  already^ say Lord-Jesus teach^ of-Lord at_the_Last_Supper = I
   3  go-Lord of-Lord God_the_Father you learn do
   4  heavenly land that_is I leave* on-die Lord
-  5  die and I you go holy-spirit | in_turn
+  5  die and I you send holy-spirit | in_turn
   6  who I does_not die to you go_not_away holy-spirit
-  7  Lord-die and I you go holy-spirit
+  7  Lord-die and I you send holy-spirit
   8  and you exist see-two judge first from sin
   9  second from righteous third judge and then you
- 10  go this holy-spirit from-spirit through grab you
+ 10  come this holy-spirit from-spirit through grab you
 
 ## 080v — the apostles wait in prayer with Mary
 
@@ -2376,7 +2376,7 @@ words. There are 975 of them now.
 
 ## 081r — the Spirit comes upon them
 
-> holy Peter, the wife, to the apostles: Master, speak to the apostles; the Lord is from the sky goes the Holy Spirit; and Peter […] year, this is. And then the Virgin Mary: then God the Father from the sky the Holy Spirit goes; father Abraham, and Abraham the spirit goes on the eleven, forty years, to the spirit and the apostles, Mary, find, go on this; said, said the Lord Jesus, God the Father of the Lord: I from the sky go, the Lord's brother, the Holy Spirit and the Lord's mother. And then God the Father: how, in what form would he like to go if he goes into God, the Son, the Spirit; the Lord, Father, Son, Holy Spirit not suffer this world on the cross crucified. And then God the Father, | holy
+> holy Peter, the wife, to the apostles: Master, speak to the apostles; the Lord is from the sky goes the Holy Spirit; and Peter […] year, this is. And then the Virgin Mary: then God the Father from the sky the Holy Spirit goes; father Abraham, and Abraham the spirit goes on the eleven, forty years, to the spirit and the apostles, Mary, find, go on this; said, said the Lord Jesus, God the Father of the Lord: I from the sky send the Lord's brothers the Holy Spirit and the Lord's mother. And then God the Father: how, in what form would he like to go if he goes into God, the Son, the Spirit; the Lord, Father, Son, Holy Spirit not suffer this world on the cross crucified. And then God the Father, | holy
 
   1  holy-Peter wife apostle-to Master speak to apostle exist-Lord
   2  from sky go holy-spirit and Peter [?]-~year this
@@ -2384,7 +2384,7 @@ words. There are 975 of them now.
   4  go holy-spirit father Abraham and Abraham
   5  spirit go on-ten-+one-forty_years to spirit
   6  and apostle-Mary find go on-this say say Lord-Jesus God_the_Father of-Lord
-  7  I from sky go of-Lord brother holy-spirit
+  7  I from sky send of-Lord brother holy-spirit
   8  and of-Lord mother and_said God_the_Father how? form would_like^ go
   9  if go inside God-son-spirit-Lord father son holy-spirit
  10  not_suffer this world on_the_cross crucify^ and_said God_the_Father | holy
@@ -3632,13 +3632,13 @@ words. There are 975 of them now.
 
 ## 122r — the Lord God forms Adam and breathes into him
 
-> And out of Paradise the Lord God, the man, created, slime (of the earth) And then the man was, created, aforesaid, [breathed], and became one soul, created; breathed on Adam; and he became living. And the Lord, the Father, the Son took the man. the Spirit; and the man went, the Lord, the Father, the Son, the Spirit, within Paradise; and every creation before the man, created, Lord, Father, Son, Spirit. And then the Lord Jesus said: the Father of the Lord God, heaven, the man, name […] this Adam took all rightly [nor] hunger and thirst [nor] this Adam;
+> And out of Paradise the Lord God, the man, created, slime (of the earth) And then the man was, created, aforesaid, [breathed], and became one soul, created; breathed on Adam; and he became living. And the Lord, the Father, the Son took the man. the Spirit; and the man the Lord, the Father, the Son, the Spirit, led within Paradise; and every creation before the man, created, Lord, Father, Son, Spirit. And then the Lord Jesus said: the Father of the Lord God, heaven, the man, name […] this Adam took all rightly [nor] hunger and thirst [nor] this Adam;
 
   1  and out Paradise Lord_God man^ create slime_(of_the_earth)*
   2  and then man^ exist create aforesaid [breathed] and
   3  became* to-soul-+one create breathe on-Adam and
   4  living leave and man^ take^ Lord-father son.
-  5  spirit and man^ go Lord-father son spirit
+  5  spirit and man^ lead Lord-father son spirit
   6  inside Paradise and every create before man^
   7  create Lord-father son spirit and_said Lord-Jesus say the_father
   8  of-Lord God heaven man^ name-[?] this-Adam
@@ -3729,14 +3729,14 @@ words. There are 975 of them now.
 
 ## 125v — driven out, and the flaming sword
 
-> dieth; and [it] became among Adam and Eve of the Lord, Father, Son, God, Spirit, the Father God, Jesus, the angel, the Virgin Mary, Christ, and the apostles, and the Jews, and the man baptized, and all. [he drove out]; and all the heavenly land, the Lord, and the Lord's creation, all the earth, and hell, and the heavenly land; and there went the Lord God, the angel, the second, the earth, and Eve, flame, the sword, and | earth [were] out; from the Garden of Eden they were cast out.
+> dieth; and [it] became among Adam and Eve of the Lord, Father, Son, God, Spirit, the Father God, Jesus, the angel, the Virgin Mary, Christ, and the apostles, and the Jews, and the man baptized, and all. [he drove out]; and all the heavenly land, the Lord, and the Lord's creation, all the earth, and hell, and the heavenly land; and the Lord God sent an angel, the second, the earth, and Eve, flame, the sword, and | earth [were] out; from the Garden of Eden they were cast out.
 
   1  die and become^ among Adam_and_Eve
   2  of-Lord father son God spirit the_father God Jesus angel
   3  Virgin_Mary Christ and apostle and Jew and man^ ~baptize and every.
   4  [he_drove_out] and every heaven land Lord and Lord-create
   5  every earth and hell and heaven land
-  6  and go Lord_God angel two earth and.
+  6  and send Lord_God angel two earth and.
   7  Eve flame^ sword and | ~earth
   8  slide out on-inside Eden exorcise
 
@@ -6309,13 +6309,13 @@ words. There are 975 of them now.
 
 ## 011r — go into the village, and you shall find an ass
 
-> was the Lord Jesus thirty-three and a half [years]; at that time went | the Lord Jesus went to Bethany, into Jerusalem, and the twelve apostles; and then | the Lord went to the lodging [Bethphage] there was [mount Olivet] prayer, until, because the trespassing way of the people, the lodging; and the trespassing, through the night, the lodging of the Lord Jesus; and then the Lord went, the Lord Jesus, two disciples down Bethany, because trespass, the Jews carried every [over against you] way, the people, one donkey. And then the Lord Jesus: if you [immediately] not, the Jews, take, the Jews, said the learners, two learners, take, the Jews, the learners, two learners, the donkey [tied]; the apostles [a colt] love
+> was the Lord Jesus thirty-three and a half [years]; at that time went | the Lord Jesus went to Bethany, into Jerusalem, and the twelve apostles; and then | the Lord went to the lodging [Bethphage] there was [mount Olivet] prayer, until, because the trespassing way of the people, the lodging; and the trespassing, through the night, the lodging of the Lord Jesus; and then the Lord Jesus sent two disciples down Bethany, because trespass, the Jews carried every [over against you] way, the people, one donkey. And then the Lord Jesus: if you [immediately] not, the Jews, take, the Jews, said the learners, two learners, take, the Jews, the learners, two learners, the donkey [tied]; the apostles [a colt] love
 
   1  exist Lord-Jesus thirty half-three time go | Lord
   2  Jesus on-Bethany inside Jerusalem six-six disciple^ and then | go
   3  Lord on-+lodging [Bethphage] exist [mount_Olivet] pray ~until because
   4  trespass way people lodging and trespass through night
-  5  lodging Lord-Jesus and then-Lord go Lord-Jesus two disciple^ down
+  5  lodging Lord-Jesus and then-Lord send Lord-Jesus two disciple^ down
   6  Bethany because trespass carry-Jews every [over_against_you] way people
   7  one donkey and_said Lord-Jesus if you
   8  [immediately] not-Jews grab-Jews say learn-two-learn

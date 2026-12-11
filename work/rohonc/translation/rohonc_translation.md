@@ -266,8 +266,8 @@ rather than smoothing it, because it is the shape of the page.
 **11**  he created, breathed on Adam; and he became living, and
 `create breathe on-Adam and living leave and`
 
-**12**  the Lord God took the man, and the man went into
-`man^ grab Lord_God and man^ go inside`
+**12**  the Lord God took the man, and led the man into
+`man^ grab Lord_God and man^ lead inside`
 
 **13**  Eden; and all [things] he created before man.
 `Eden and all^ create before man^`
@@ -1772,8 +1772,8 @@ Family stayed twelve years in Egypt.
 **7**  world, darkness, the sky. At that time the Father
 `world darkness sky time open the_Father`
 
-**8**  in heaven; and the Lord's angel Gabriel went […]
-`heaven and go <of>-Lord angel Gabriel inside exist-chapter`
+**8**  in heaven; and [he] sent the Lord's angel Gabriel […]
+`heaven and send of-Lord angel Gabriel inside exist-chapter`
 
 **9**  to the blessed Virgin Mary, and these said. Saint Luke writes
 `blessed Virgin_Mary and these say write holy-Luke`
@@ -2154,8 +2154,8 @@ Family stayed twelve years in Egypt.
 **5**  go to God the Father of the Lord; and I [send] you
 `go of-Lord God_the_Father and I you`
 
-**6**  the Holy Spirit shall come; and you shall […]
-`go holy-spirit and you exist see-two`
+**6**  send the Holy Spirit; and you shall […]
+`send holy-spirit and you exist see-two`
 
 **7**  … that is, I go to death; the Lord dies, because
 `judge that_is I go on-die Lord die because`
@@ -2666,8 +2666,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  And then through … the Jews, through, over Kidron;
 `and then through [?]-Jews through over Kidron`
 
-**10**  and the Jews took the Lord on the bridge; went the Lord Jesus.
-`and Lord grab-Jews on-bridge go Lord-Jesus.`
+**10**  and the Jews took the Lord; on the bridge [they] led the Lord Jesus.
+`and Lord grab-Jews on-bridge lead Lord-Jesus.`
 
 **11**  but the Lord on the bridge fell; and to the Lord [struck] who.
 `but Lord on-bridge fall and to-Lord [struck] who.`
@@ -2727,8 +2727,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  And […] the Lord Jesus [was brought] to Caiaphas the high priest; and | when
 `and [?] Lord-Jézus to-Caiaphas high_priest and | then-exist`
 
-**5**  the Jews went to the Lord before Caiaphas, and shouted
-`Jews to-Lord go before Caiaphas and shout`
+**5**  the Jews led the Lord before Caiaphas, and shouted
+`Jews to-Lord lead before Caiaphas and shout`
 
 **6**  the Jews, this Caiaphas, the Jews: [it is expedient] [he] go; this believe,
 `Jew this-Caiaphas-Jews [expedient] go this believe`
@@ -2804,14 +2804,14 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  Pilate; and from the Lord, on three [counts], they accused; and then the Jews
 `Pilate and from Lord on-+three accuse and_said-Jews`
 
-**3**  said to Pilate: he goes, he, the heretic; and | then
-`he_said* Pilate go he heretic and | then`
+**3**  said to Pilate: [we] lead [him], he, the heretic; and | then
+`he_said* Pilate lead he heretic and | then`
 
 **4**  many Jews were, [bringing] suffering on the Lord.
 `exist Jews many suffering on-Lord do`
 
-**5**  The Lord went before Pilate, because all the Lord's [accusation] | on
-`go Lord before Pilate because every of-Lord [accusation] | on`
+**5**  [they] led the Lord before Pilate, because all the Lord's [accusation] | on
+`lead Lord before Pilate because every of-Lord [accusation] | on`
 
 **6**  the Lord from [spat]; and the Lord's holy face all [buffeted]; and | when
 `Lord from [spat] and of-Lord holy-face every [buffeted] and | then`
@@ -2825,8 +2825,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  to Pilate. And then the Jews [said to] this Pilate: the Lord
 `to-Pilate and_said Jew this Pilate Jews Lord`
 
-**10**  goes, he, the heretic; and the Lord <subject marker> from | the apostles
-`go he heretic and Lord SUBJ from | apostle-exist`
+**10**  lead, he, the heretic; and the Lord <subject marker> from | the apostles
+`lead he heretic and Lord SUBJ from | apostle-exist`
 
 **11**  was food, bread, [for] all the people, on the Lord [manna]
 `exist food bread every people on-Lord [manna]`
@@ -2950,8 +2950,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **10**  Herod the king; and the Jews cried […]
 `Herod king and shout Jew(ish) [?]`
 
-**11**  Herod, the Jews: the Lord goes, he, the heretic; and the Lord <subject marker>
-`Herod Jews Lord go he heretic and Lord SUBJ`
+**11**  Herod, the Jews lead the Lord, he, the heretic; and the Lord <subject marker>
+`Herod Jews Lord lead he heretic and Lord SUBJ`
 
 **12**  is from Galilee; he fed with bread every
 `from Galilee feed bread every`
@@ -3131,7 +3131,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `Lord collapse = and Lord grab Jew`
 
 **11**  and the Jews led the Lord to Pilate, into the house.
-`and Lord go Jew(ish) to Pilate inside house`
+`and Lord lead Jew to Pilate inside house`
 
 > John 19:2–3: the purple robe, the crown of thorns, and Hail, King of the
 > Jews, with the kneeling. The codex keeps the mockery of the kneeling.
@@ -3226,8 +3226,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  this Pilate, if the Jews want the Lord, enemy of the emperor;
 `this-~Pilate if want Lord Jews enemy of-~emperor`
 
-**4**  truly crucify! And Pilate said to the soldiers: go, Lord.
-`righteous crucify and say Pilate to soldier go Lord`
+**4**  truly crucify! And Pilate said to the soldiers: lead the Lord
+`righteous crucify and say Pilate to soldier lead Lord`
 
 **5**  into the house. And a second time the Lord did [so], went into the house,
 `inside house and two Lord ~do go on-house`
@@ -3247,8 +3247,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **10**  Pilate, if the Jews want the Lord, enemy of the emperor;
 `Pilate if want Lord Jews enemy of-~emperor`
 
-**11**  truly crucify! And Pilate said to the soldiers: go, Lord.
-`righteous crucify and say Pilate to soldier go Lord`
+**11**  truly crucify! And Pilate said to the soldiers: lead the Lord
+`righteous crucify and say Pilate to soldier lead Lord`
 
 ## 047r — the third time, and Caesar
 
@@ -3318,7 +3318,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `in_turn Jesus on_the_cross crucify and_said Pilate understand-eat`
 
 **10**  the soldiers led the divine one up to the house; and then Pilate, to
-`soldier go divine_one^ up on-house and then Pilate to`
+`soldier lead divine_one^ up on-house and then Pilate to`
 
 **11**  the divine one went [went] up into the house; and Pilate shouted | from
 `divine_one^ go [went] up on-house and shout Pilate | from`
@@ -4806,8 +4806,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  do, the heavenly land; that is, I leave
 `do heavenly land that_is I leave*`
 
-**8**  to death; the Lord dies; and I go [from] you | [the Paraclete]
-`on-die Lord die and I you go | [the_Paraclete]`
+**8**  to death; the Lord dies; and I send you | [the Paraclete]
+`on-die Lord die and I you send | [the_Paraclete]`
 
 **9**  the day; if I do not die, to you [he] does not go away
 `day if I does_not die to you go_not_away`
@@ -4815,8 +4815,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **10**  the Holy Spirit. The Lord dies, and I [send to] you
 `holy-spirit Lord die and I you`
 
-**11**  the Holy Spirit goes, and you shall see two
-`go holy-spirit and you exist see-two`
+**11**  send the Holy Spirit, and you shall see two
+`send holy-spirit and you exist see-two`
 
 **12**  judgment: first, of sin; second, of righteousness; third, of judgment.
 `judge first from sin second from righteous third judge`
@@ -4830,8 +4830,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 069r — the Spirit, the tongues, and the signs
 
-**1**  And then this Holy Spirit goes to you, from the Spirit
-`and then-exist you go this holy-spirit from-spirit`
+**1**  And then to you comes this Holy Spirit, from the Spirit
+`and then you come this holy-spirit from-spirit`
 
 **2**  through it you receive humble every good thing, and there are
 `through grab you [?] each,_every good and exist`
@@ -5587,14 +5587,14 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  the heavenly land; that is, I leave, to die; the Lord
 `heavenly land that_is I leave* on-die Lord`
 
-**5**  dies, and I go [from] you [to send] the Holy Spirit. | In turn,
-`die and I you go holy-spirit | in_turn`
+**5**  dies, and I send you the Holy Spirit. | In turn,
+`die and I you send holy-spirit | in_turn`
 
 **6**  who, I; if [I] do not die, to you the Holy Spirit does not go away.
 `who I does_not die to you go_not_away holy-spirit`
 
-**7**  The Lord dies, and I go [from] you [to send] the Holy Spirit.
-`Lord-die and I you go holy-spirit`
+**7**  The Lord dies, and I send you the Holy Spirit.
+`Lord-die and I you send holy-spirit`
 
 **8**  and you shall see two judgments: the first, of sin;
 `and you exist see-two judge first from +sin`
@@ -5602,8 +5602,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  the second, of righteousness; the third, judgment. And then you
 `second from righteous third judge and then you`
 
-**10**  receive this Holy Spirit; from the Spirit, through him, he takes you.
-`go this holy-spirit from-spirit through grab you`
+**10**  comes this Holy Spirit; from the Spirit, through him, he takes you.
+`come this holy-spirit from-spirit through grab you`
 
 > John 16:7-13: "if I go not away, the Comforter will not come unto you; but
 > if I depart, I will send him unto you. And when he is come, he will reprove
@@ -5668,8 +5668,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  and the apostles, Mary, find, go on this; said, said the Lord Jesus, God the Father of the Lord:
 `and apostle-Mary find go on-this say say Lord-Jesus God_the_Father of-Lord`
 
-**7**  I from the sky go, the Lord's brother, the Holy Spirit
-`I from sky go of-Lord brother holy-spirit`
+**7**  I from the sky send the Lord's brothers the Holy Spirit
+`I from sky send of-Lord brother holy-spirit`
 
 **8**  and the Lord's mother. And then God the Father: how, in what form would he like to go
 `and of-Lord mother and_said God_the_Father how? form would_like^ go`
@@ -8766,8 +8766,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  he became living. And the Lord, the Father, the Son took the man.
 `living leave and man^ take^ Lord-father son.`
 
-**5**  the Spirit; and the man went, the Lord, the Father, the Son, the Spirit,
-`spirit and man^ go Lord-father son spirit`
+**5**  the Spirit; and the man the Lord, the Father, the Son, the Spirit, led
+`spirit and man^ lead Lord-father son spirit`
 
 **6**  within Paradise; and every creation before the man,
 `inside Paradise and every create before man^`
@@ -9008,8 +9008,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  all the earth, and hell, and the heavenly land;
 `every earth and hell and heaven land`
 
-**6**  and there went the Lord God, the angel, the second, the earth, and
-`and go Lord-<divine> angel two earth and.`
+**6**  and the Lord God sent an angel, the second, the earth, and
+`and send Lord_God angel two earth and.`
 
 **7**  Eve, flame, the sword, and | earth
 `Eve flame^ sword and | ~earth`
@@ -15220,8 +15220,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  the trespassing way of the people, the lodging; and the trespassing, through the night,
 `trespass way people lodging and trespass through night`
 
-**5**  the lodging of the Lord Jesus; and then the Lord went, the Lord Jesus, two disciples down
-`lodging Lord-Jesus and then-Lord go Lord-Jesus two disciple^ down`
+**5**  the lodging of the Lord Jesus; and then the Lord Jesus sent two disciples down
+`lodging Lord-Jesus and then-Lord send Lord-Jesus two disciple^ down`
 
 **6**  Bethany, because trespass, the Jews carried every [over against you] way, the people,
 `Bethany because trespass carry-Jews every [over_against_you] way people`
