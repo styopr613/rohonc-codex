@@ -6250,8 +6250,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 089r — the dogs licked his sores, and angels carried him
 
-**1**  alms; and the poor man the alms did not take; the rich [man] [desired]
-`alms and poor_man alms not_take rich [desired]`
+**1**  alms; and to the poor man alms the rich [man] did not give; [desired]
+`alms and poor_man alms not_give rich [desired]`
 
 **2**  but the poor man he chased out; and then this [one] lay,
 `but poor_man out chase and then lie this`
@@ -6262,23 +6262,23 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  was [laid]; and then the poor man wanted [what] passed from the crumbs
 `exist [laid] and then want poor_man trespass from crumbs crumbs`
 
-**5**  on the rich man's table [fell from]; the poor man did not take; and then | have
-`on-of-rich table^ [fell_from] poor_man not_take and then | have`
+**5**  on the rich man's table [fell from]; to the poor man [he] did not give; and then | have
+`on-of-rich table^ [fell_from] poor_man not_give and then | have`
 
 **6**  the rich man had many dogs, and the dogs came, this Lazarus and
 `rich many dog and go-dog this [?] ~and`
 
-**7**  the dogs licked Lazarus […] and Lazarus more
-`lick-dog <preposition_of_genitive>-Lazarus [?] and Lazarus more`
+**7**  the dogs licked Lazarus' wounds; who, Lazarus, more
+`lick-dog of-Lazarus ~wound who Lazarus more`
 
-**8**  was of the dogs have mercy, this Lazarus; in turn from the rich man
-`exist from dog [?] have_mercy this Lazarus in_turn from-rich`
+**8**  had of mercy from the dogs, this Lazarus, than from the rich man
+`exist from dog have have_mercy this Lazarus than from-rich`
 
 **9**  mercy; believe, Lazarus; lame; have mercy; and then this Lazarus
 `have_mercy believe-Lazarus lame have_mercy and then this Lazarus`
 
-**10**  died; the angels went, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus
-`die go angel heaven glory* most_high the_father God the_Highest* this Lazarus and Lazarus`
+**10**  died; an angel was sent, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus
+`die send angel heaven glory* most_high the_father God the_Highest* this Lazarus and Lazarus`
 
 **11**  the angels took, and carried Lazarus into the bosom of Abraham.
 `grab-angel and Lazarus carry inside bosom Abraham`
@@ -6316,17 +6316,17 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  [remember], the body of the rich man. And then father Abraham: | this
 `[remember] body of-rich and_said father Abraham | this`
 
-**9**  rich man, son of God the Father, this rich man [had] good [things] [in thy lifetime], as
-`~rich son of-God_the_Father this-~rich good [in_thy_lifetime] as`
+**9**  rich man, son of [the] father, this rich man [had] good [things] [in thy lifetime], as
+`~rich son of-father this-~rich good [in_thy_lifetime] as`
 
-**10**  Lazarus was [evil things]; [now] the world; in turn this rich man is
-`Lazarus exist [evil_things] [now] world in_turn this-~rich exist`
+**10**  Lazarus was [evil things]; [now] the world; and this rich man is
+`Lazarus exist [evil_things] [now] world and this-~rich exist`
 
-**11**  rich blind [lifted up his eyes] this rich man, Lazarus took the crumbs that fell
-`rich [?] [?] this-~rich grab-Lazarus trespass from crumbs`
+**11**  rich blind [lifted up his eyes] this rich man, [to] give Lazarus [what] passed from the crumbs
+`rich ~blind [lifted_up_his_eyes] this-~rich give-Lazarus trespass from crumbs`
 
-**12**  […] the rich man's table; the rich man took [fell from]; the rich man; Lazarus did not take.
-`crumbs [?]-~rich table ~rich grab [fell_from] ~rich Lazarus not_take`
+**12**  […] the rich man's table; the rich man [to] give [fell from]; the rich man to Lazarus did not give.
+`crumbs [?]-~rich table ~rich give [fell_from] ~rich Lazarus not_give`
 
 > Luke 16:23–25, *in hell he lift up his eyes... send Lazarus, that he may
 > dip the tip of his finger in water, and cool my tongue... Son, remember
@@ -6340,8 +6340,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  father Abraham: a great chasm between the rich man […] or [pass over]
 `father Abraham great^ chasm among-~rich-[?] or [pass_over]`
 
-**3**  this is the netherworld, highest, hell on hell; who shouts, this […]
-`this_is netherworld highest hell on-hell who-shout this-[?]`
+**3**  this is the netherworld, from the deep of hell, on hell; who shouts, this […]
+`this_is netherworld from-deep hell on-hell who-shout this-[?]`
 
 **4**  father Abraham; and Lazarus [may come] within the bosom of father
 `father Abraham and Lazarus [may_come] inside bosom father`
@@ -6349,20 +6349,20 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  Abraham; and a second time this rich man cried, father Abraham,
 `Abraham and two who-shout this-~rich father-<suffix_of_divine_name> Abraham`
 
-**6**  go, Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man
-`go Lazarus [great_gulf] up world have-~rich up five of-rich`
+**6**  send Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man
+`send Lazarus [great_gulf] up world have-~rich up five of-rich`
 
-**7**  brethren, because the brethren […] of the rich man, how in this rich man's suffering
-`~exist-exist because ~exist-exist [?] from-~rich how? inside this-rich suffer`
+**7**  brethren, so that to the brethren Lazarus may say, about the rich man, how in [here] I, the rich man, suffer
+`~brother so_that ~brother say-Lazarus about-~rich how? inside I-rich suffer`
 
 **8**  because these brethren, the man sins, from [repent] then is damned
 `because this ~exist-exist somebody sin from [?] then-exist be_damned`
 
-**9**  the man, as the rich man, this rich man is damned. Said father Abraham, they have
-`somebody how?-rich this-rich be_damned say father-<suffix_of_divine_name> Abraham have`
+**9**  the man, as the rich man, I, the rich man, am damned. Said father Abraham, they have
+`somebody as-rich I-rich be_damned say our_father Abraham have`
 
-**10**  brothers; up [there] this prophet, and preach, in order that this prophet preach
-`brother up this prophet and preach in_order_that this prophet preach`
+**10**  brothers; up [there] this prophet and teacher, in order that this prophet [and] teacher
+`brother up this prophet and teacher in_order_that this prophet teacher`
 
 **11**  hear, somebody, brother, not damned; and a third [time] who shouts, this
 `hear somebody brother not_damned* and three who-shout this`
@@ -6374,20 +6374,20 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 090v — neither will they be persuaded, though one rose from the dead
 
-**1**  the rich man; our father Abraham, [they] do not want the prophet, preaching, to believe [fell from]
-`rich our_father Abraham not_want prophet preach believe [fell_from]`
+**1**  the rich man; our father Abraham, [they] do not want the prophet [and] teacher to believe [fell from]
+`rich our_father Abraham not_want prophet teacher believe [fell_from]`
 
 **2**  [neither] good; somebody, Lazarus; believe, brother
 `[neither] good somebody-Lazarus believe-brother`
 
-**3**  and the body from the dead stood up, somebody, woman. Said our father Abraham: if not
-`and body from die stand_up-somebody-woman say our_father Abraham if not`
+**3**  who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not
+`who body from die stand_up-somebody-Lazarus say our_father Abraham if not`
 
-**4**  the friend, the prophet, let the brethren believe, and the preaching
-`friend^ prophet believe-brother-somebody and preach`
+**4**  the friend, the prophet, let the brethren believe, and the teacher
+`friend^ prophet believe-brother-somebody and teacher`
 
-**5**  and good from somebody baptized […] not; the brother believes; and the body
-`and good from somebody-baptize-[?] not brother believe and body`
+**5**  and good from somebody, Lazarus, dead, not; the brother believes; and the body
+`and good from somebody-Lazarus-die not brother believe and body`
 
 **6**  rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel.
 `from die stand_up-somebody-Lazarus [?]-this-holy-+day end this holy-gospel`

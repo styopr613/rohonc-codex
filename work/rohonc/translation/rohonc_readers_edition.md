@@ -2623,24 +2623,24 @@ words. There are 975 of them now.
 
 ## 089r — the dogs licked his sores, and angels carried him
 
-> alms; and the poor man the alms did not take; the rich [man] [desired] but the poor man he chased out; and then this [one] lay, the poor man, out at the rich man's gate, alone, because the poor man was [full of sores] was [laid]; and then the poor man wanted [what] passed from the crumbs on the rich man's table [fell from]; the poor man did not take; and then | have the rich man had many dogs, and the dogs came, this Lazarus and the dogs licked Lazarus […] and Lazarus more was of the dogs have mercy, this Lazarus; in turn from the rich man mercy; believe, Lazarus; lame; have mercy; and then this Lazarus died; the angels went, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus the angels took, and carried Lazarus into the bosom of Abraham. the forefather. And then this rich man saw this miracle, of this Lazarus
+> alms; and to the poor man alms the rich [man] did not give; [desired] but the poor man he chased out; and then this [one] lay, the poor man, out at the rich man's gate, alone, because the poor man was [full of sores] was [laid]; and then the poor man wanted [what] passed from the crumbs on the rich man's table [fell from]; to the poor man [he] did not give; and then | have the rich man had many dogs, and the dogs came, this Lazarus and the dogs licked Lazarus' wounds; who, Lazarus, more had of mercy from the dogs, this Lazarus, than from the rich man mercy; believe, Lazarus; lame; have mercy; and then this Lazarus died; an angel was sent, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus the angels took, and carried Lazarus into the bosom of Abraham. the forefather. And then this rich man saw this miracle, of this Lazarus
 
-  1  alms and poor_man alms not_take rich [desired]
+  1  alms and poor_man alms not_give rich [desired]
   2  but poor_man out chase and then lie this
   3  poor_man out gate to-of-rich exist-+one because exist poor_man [full_of_sores]
   4  exist [laid] and then want poor_man trespass from crumbs crumbs
-  5  on-of-rich table^ [fell_from] poor_man not_take and then | have
+  5  on-of-rich table^ [fell_from] poor_man not_give and then | have
   6  rich many dog and go-dog this Lazarus ~and
-  7  lick-dog of-Lazarus ~wound and Lazarus more
-  8  exist from dog have have_mercy this Lazarus in_turn from-rich
+  7  lick-dog of-Lazarus ~wound who Lazarus more
+  8  exist from dog have have_mercy this Lazarus than from-rich
   9  have_mercy believe-Lazarus lame have_mercy and then this Lazarus
- 10  die go angel heaven glory* most_high the_father God the_Highest* this Lazarus and Lazarus
+ 10  die send angel heaven glory* most_high the_father God the_Highest* this Lazarus and Lazarus
  11  grab-angel and Lazarus carry inside bosom Abraham
  12  forefather and then see this miracle this rich from this Lazarus
 
 ## 089v — in hell he lifted up his eyes
 
-> who Lazarus did, the angels, the Father, heaven; and then this the rich man died, and this rich man [also] was buried within hell; and then he suffered within hell, this rich man; he saw, the rich man's trespass, and saw Lazarus within the bosom of father Abraham; and this rich man shouted: father Abraham, said the father, Lazarus; because this, let the poor man | of Lazarus, a little finger dip in water, and cool it on the rich man's tongue [cool] flame the soul of the rich man; and from [remember], the body of the rich man. And then father Abraham: | this rich man, son of God the Father, this rich man [had] good [things] [in thy lifetime], as Lazarus was [evil things]; [now] the world; in turn this rich man is rich blind [lifted up his eyes] this rich man, Lazarus took the crumbs that fell […] the rich man's table; the rich man took [fell from]; the rich man; Lazarus did not take.
+> who Lazarus did, the angels, the Father, heaven; and then this the rich man died, and this rich man [also] was buried within hell; and then he suffered within hell, this rich man; he saw, the rich man's trespass, and saw Lazarus within the bosom of father Abraham; and this rich man shouted: father Abraham, said the father, Lazarus; because this, let the poor man | of Lazarus, a little finger dip in water, and cool it on the rich man's tongue [cool] flame the soul of the rich man; and from [remember], the body of the rich man. And then father Abraham: | this rich man, son of [the] father, this rich man [had] good [things] [in thy lifetime], as Lazarus was [evil things]; [now] the world; and this rich man is rich blind [lifted up his eyes] this rich man, [to] give Lazarus [what] passed from the crumbs […] the rich man's table; the rich man [to] give [fell from]; the rich man to Lazarus did not give.
 
   1  who do Lazarus angel father heaven and then this
   2  rich die and this-~rich [also] inside hell bury and then
@@ -2650,36 +2650,36 @@ words. There are 975 of them now.
   6  Lazarus little finger immerge water and cool
   7  on-of-rich tongue [cool] flame* soul of-rich and from
   8  [remember] body of-rich and_said father Abraham | this
-  9  ~rich son of-God_the_Father this-~rich good [in_thy_lifetime] as
- 10  Lazarus exist [evil_things] [now] world in_turn this-~rich exist
- 11  rich ~blind [lifted_up_his_eyes] this-~rich grab-Lazarus trespass from crumbs
- 12  crumbs [?]-~rich table ~rich grab [fell_from] ~rich Lazarus not_take
+  9  ~rich son of-father this-~rich good [in_thy_lifetime] as
+ 10  Lazarus exist [evil_things] [now] world and this-~rich exist
+ 11  rich ~blind [lifted_up_his_eyes] this-~rich give-Lazarus trespass from crumbs
+ 12  crumbs [?]-~rich table ~rich give [fell_from] ~rich Lazarus not_give
 
 ## 090r — a great gulf fixed, and they have Moses and the prophets
 
-> said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, highest, hell on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, go, Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man brethren, because the brethren […] of the rich man, how in this rich man's suffering because these brethren, the man sins, from [repent] then is damned the man, as the rich man, this rich man is damned. Said father Abraham, they have brothers; up [there] this prophet, and preach, in order that this prophet preach hear, somebody, brother, not damned; and a third [time] who shouts, this
+> said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, from the deep of hell, on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, send Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man brethren, so that to the brethren Lazarus may say, about the rich man, how in [here] I, the rich man, suffer because these brethren, the man sins, from [repent] then is damned the man, as the rich man, I, the rich man, am damned. Said father Abraham, they have brothers; up [there] this prophet and teacher, in order that this prophet [and] teacher hear, somebody, brother, not damned; and a third [time] who shouts, this
 
   1  say father Abraham grab-Lazarus [send] up world and_said
   2  father Abraham great^ chasm among-~rich-[?] or [pass_over]
-  3  this_is netherworld highest hell on-hell who-shout this-[?]
+  3  this_is netherworld from-deep hell on-hell who-shout this-[?]
   4  father Abraham and Lazarus [may_come] inside bosom father
   5  Abraham and two who-shout this-~rich our_father Abraham
-  6  go Lazarus [great_gulf] up world have-~rich up five of-rich
-  7  ~brother because ~brother say-Lazarus from-~rich how? inside this-rich suffer
+  6  send Lazarus [great_gulf] up world have-~rich up five of-rich
+  7  ~brother so_that ~brother say-Lazarus about-~rich how? inside I-rich suffer
   8  because this ~brother somebody sin from [repent] then be_damned
-  9  somebody how?-rich this-rich be_damned say our_father Abraham have
- 10  brother up this prophet and preach in_order_that this prophet preach
+  9  somebody as-rich I-rich be_damned say our_father Abraham have
+ 10  brother up this prophet and teacher in_order_that this prophet teacher
  11  hear somebody brother not_damned* and three who-shout this
 
 ## 090v — neither will they be persuaded, though one rose from the dead
 
-> the rich man; our father Abraham, [they] do not want the prophet, preaching, to believe [fell from] [neither] good; somebody, Lazarus; believe, brother and the body from the dead stood up, somebody, woman. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the preaching and good from somebody baptized […] not; the brother believes; and the body rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
+> the rich man; our father Abraham, [they] do not want the prophet [and] teacher to believe [fell from] [neither] good; somebody, Lazarus; believe, brother who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the teacher and good from somebody, Lazarus, dead, not; the brother believes; and the body rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
 
-  1  rich our_father Abraham not_want prophet preach believe [fell_from]
+  1  rich our_father Abraham not_want prophet teacher believe [fell_from]
   2  [neither] good somebody-Lazarus believe-brother
-  3  and body from die stand_up-somebody-woman say our_father Abraham if not
-  4  friend^ prophet believe-brother-somebody and preach
-  5  and good from somebody-baptize-[?] not brother believe and body
+  3  who body from die stand_up-somebody-Lazarus say our_father Abraham if not
+  4  friend^ prophet believe-brother-somebody and teacher
+  5  and good from somebody-Lazarus-die not brother believe and body
   6  from die stand_up-somebody-Lazarus [?]-this-holy-~year here_ends this holy_gospel
   7  here_begins this holy_gospel write
   8  holy-John inside second^ chapter | of
