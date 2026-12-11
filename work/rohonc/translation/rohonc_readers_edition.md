@@ -960,7 +960,7 @@ words. There are 975 of them now.
 
 ## 033r — over the brook Cedron, into the garden
 
-> And Saint John tells of many miracles and much preaching did the Lord Jesus, the way; but within [it is] not written down. And then the Lord and the twelve apostles […] […] There was a brook Kidron; and of the apostles the rest of the apostles; the third apostle; the Lord gave Peter, and. John, and James, and […] over Kidron; and up into the mount; and […], because there was a garden on this, to the mount beyond Jerusalem town; and then the Lord went on Jerusalem; and into Jerusalem, behold, the Lord […] to the Lord Jesus and his apostles, because [Judas] wanted to give the Lord Jesus in the garden to arrest. as our father Adam [on the tree] [the tree]
+> And Saint John tells of many miracles and much preaching did the Lord Jesus, the way; but within [it is] not written down. And then the Lord and the twelve apostles […] […] There was a brook Kidron; and of the apostles the rest of the apostles; the third apostle; the Lord gave Peter, and. John, and James, and […] over Kidron; and up into the mount; and […], because there was a garden on this, to the mount opposite Jerusalem town; and then the Lord went on Jerusalem; and into Jerusalem, behold, the Lord […] to the Lord Jesus and his apostles, because [Judas] wanted to give the Lord Jesus in the garden to arrest. as our father Adam [on the tree] [the tree]
 
   1  and speak holy-John many miracle and many ~preach
   2  ~do Lord-Jesus ~way but inside write not
@@ -970,19 +970,19 @@ words. There are 975 of them now.
   6  John and James and [?]-[?].
   7  over Kidron and to-up inside to_the_mount
   8  and [?]-+one-[?] because-exist garden on-this to_the_mount
-  9  trespass Jerusalem town and then-+SUBJ go-Lord on-Jerusalem and inside
+  9  opposite Jerusalem town and then-+SUBJ go-Lord on-Jerusalem and inside
  10  Jerusalem lo Lord [?]-Lord-apostle to Lord-Jesus and of-Lord apostle
  11  because want-Lord give^ Lord-Jesus inside-garden arrest
  12  as our father ~Adam [on_the_tree] [tree.]
 
 ## 033v — a stone's cast, and the prayer
 
-> committed sin; this wanted the Lord Jesus, to somebody [on the tree] [tree] suffering, not to; and then from, to the Lord the apostles in the garden; in turn the Lord went to pray, speaks Saint John: the Lord went away from the apostles, [answered], then about a stone's throw pray; his Father; and he knelt down, the Lord Jesus, and said: Father of the Lord, God of heaven, from […] do not take, Father, from the Lord this suffering; nevertheless if it is pleasing. And the Lord Jesus rose; and the Lord went to the apostles, but the apostles were asleep; and the Lord Jesus said: rise and […] woke them; and the Lord Jesus went […] Peter the peak of the mountain, to see this people, because all the people were
+> committed sin; this wanted the Lord Jesus, to somebody [on the tree] [tree] suffering, not to; and then from, to the Lord the apostles in the garden; in turn the Lord went to pray, speaks Saint John: the Lord went away, not far from the apostles, [answered], then about a stone's throw pray; his Father; and he knelt down, the Lord Jesus, and said: Father of the Lord, God of heaven, from […] do not take, Father, from the Lord this suffering; nevertheless if it is pleasing. And the Lord Jesus rose; and the Lord went to the apostles, but the apostles were asleep; and the Lord Jesus said: rise and […] woke them; and the Lord Jesus went […] Peter the peak of the mountain, to see this people, because all the people were
 
   1  commit sin this want Lord-Jesus to-somebody [on_the_tree]
   2  [tree] suffering not-to and then from-to Lord
   3  apostle inside garden in_turn to-Lord go on-~pray speak
-  4  holy-John go_away-Lord trespass from apostle [answered] then
+  4  holy-John go_away-Lord not_far from apostle [answered] then
   5  a_stone's_throw = pray father of-Lord and kneel
   6  Lord-Jesus and_said father of-Lord God heaven.
   7  from not_take-father from Lord this suffering in_turn
@@ -1328,7 +1328,7 @@ words. There are 975 of them now.
 
 ## 046r — Barabbas, and Behold the man
 
-> the Lord die […]; and ye took the Lord captured. And Pilate said to Jesus: this sayest thou, Lord, the Son of God? And one said [Behold], said the Lord Jesus to Pilate; and he let go Barabbas; to Jesus, and they beat the Lord's face. [from] town [outside], all the Lord's holy, nine […] name quaked; and Jesus said […] the soldier, Barabbas, truly the Lord spoke […] they beat him; the church father spoke, it is written that; and [scourged] [again] they beat him. For ever and ever. And so they did to the Lord. Pilate went out of the house, and cried, Pilate: Behold Jesus, Nazareth the King of the Jews!
+> the Lord die […]; and ye took the Lord captured. And Pilate said to Jesus: this sayest thou, Lord, the Son of God? And one said [Behold], said the Lord Jesus to Pilate; and he let go Barabbas; to Jesus, and they beat the Lord's face. [from] town [outside], all the Lord's holy, nine […] name quaked; and Jesus said […] the soldier, Barabbas; I, truly the Lord spoke […] they beat him; the church father spoke, it is written that; and [scourged] [again] they beat him. For ever and ever. And so they did to the Lord. Pilate went out of the house, and cried, Pilate: Behold Jesus, Nazareth the King of the Jews!
 
   1  Lord die cross-die and you grab
   2  Lord capture and say Pilate to-Jesus this
@@ -1336,7 +1336,7 @@ words. There are 975 of them now.
   4  [Behold] say Lord-Jesus to-Pilate and leave
   5  Barabbas to-Jesus and Lord beat face
   6  [from] town* [outside] every of-Lord holy-nine-+name
-  7  quake and say Jesus this soldier Barabbas this righteous
+  7  quake and say Jesus this soldier Barabbas I righteous
   8  speak-Lord to-inside-Lord beat speak church_father
   9  write that* exist and [scourged] [again] beat
  10  for_ever_and_ever = and Lord do
@@ -2181,18 +2181,18 @@ words. There are 975 of them now.
 
 ## 073v — he went on the way, and each time he said the same
 
-> say and Lord Jesus said to his apostles, go, apostles today the mount; I want, the Lord, out truly, and all the world, the Lord's | from God the Father; and passing, the Lord went from the apostles; in turn the apostles to the Lord went, the apostles and then, from seeing, the Lord [said to the] learners, and said, the Lord: peace [be] you and then passing, the Lord went [on] the way; and a second time, from seeing, the Lord [said to the] learners and said, the Lord: peace [be] you; and then passing, the Lord went | on the way; in turn the apostles to the Lord, on Monday, the apostles; and a third time, from seeing, the Lord [said to the] learners and said, the Lord: peace [be] you; and then passing, the Lord went the way; and a fourth time, from seeing, the Lord [said to the] learners, and said, the Lord: peace | you […] and then the Lord passed on the way; and a fifth time seeing, the Lord [said to the] learners, and said, the Lord: I [give] you peace; the eye
+> say and Lord Jesus said to his apostles, go, apostles today the mount; I want, the Lord, out truly, and all the world, the Lord's | from God the Father; and not far [?] the Lord went from the apostles; in turn the apostles to the Lord went, the apostles and then, from seeing, the Lord [said to the] learners, and said, the Lord: peace [be] you and then not far [?] the Lord went [on] the way; and a second time, from seeing, the Lord [said to the] learners and said, the Lord: peace [be] you; and then not far [?] the Lord went | on the way; in turn the apostles to the Lord, on Monday, the apostles; and a third time, from seeing, the Lord [said to the] learners and said, the Lord: peace [be] you; and then not far [?] the Lord went the way; and a fourth time, from seeing, the Lord [said to the] learners, and said, the Lord: peace | you […] and then not far [?] the Lord went on the way; and a fifth time seeing, the Lord [said to the] learners, and said, the Lord: I [give] you peace; the eye
 
   1  say and say Lord-Jesus apostle of-Lord go-apostle today*
   2  mount I want-Lord ~out righteous and all_the_world of-Lord | from
-  3  God_the_Father and trespass go-Lord from apostle in_turn apostle to Lord go apostle
+  3  God_the_Father and not_far? go-Lord from apostle in_turn apostle to Lord go apostle
   4  and then from-see-Lord learn and say-Lord peace you
-  5  and then trespass go-Lord ~way and two from-see-Lord learn
-  6  and say-Lord peace you and then trespass go-Lord | on
+  5  and then not_far? go-Lord ~way and two from-see-Lord learn
+  6  and say-Lord peace you and then not_far? go-Lord | on
   7  ~way in_turn apostle to Lord Monday-apostle and three from-see-Lord learn
-  8  and say-Lord peace you and then trespass go-Lord
+  8  and say-Lord peace you and then not_far? go-Lord
   9  ~way and two-two from-see-Lord learn and say-Lord peace | ~you
- 10  yours and then trespass go-Lord ~way and five | from
+ 10  yours and then not_far? go-Lord ~way and five | from
  11  see-Lord learn and say-Lord I you peace eye
 
 ## 074r — he was received up into glory

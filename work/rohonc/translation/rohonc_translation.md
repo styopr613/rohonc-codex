@@ -2238,8 +2238,8 @@ Family stayed twelve years in Egypt.
 **8**  and […], because there was a garden on this, to the mount
 `and [?]-+one-[?] because-exist garden on-this to_the_mount`
 
-**9**  beyond Jerusalem town; and then <subject marker> the Lord went on Jerusalem; and into
-`trespass Jerusalem town and then-+SUBJ go-Lord on-Jerusalem and inside`
+**9**  opposite Jerusalem town; and then <subject marker> the Lord went on Jerusalem; and into
+`opposite Jerusalem town and then-+SUBJ go-Lord on-Jerusalem and inside`
 
 **10**  Jerusalem, behold, the Lord […] to the Lord Jesus and his apostles,
 `Jerusalem lo Lord [?] to Lord-Jézus and <of>-Lord apostle`
@@ -2265,8 +2265,8 @@ Family stayed twelve years in Egypt.
 **3**  the apostles in the garden; in turn the Lord went to pray, speaks
 `apostle inside garden in_turn to-Lord go on-~pray speak`
 
-**4**  Saint John: the Lord went away from the apostles, [answered], then
-`holy-John go_away-Lord trespass from apostle [answered] then`
+**4**  Saint John: the Lord went away, not far from the apostles, [answered], then
+`holy-John go_away-Lord not_far from apostle [answered] then`
 
 **5**  about a stone's throw pray; his Father; and he knelt down,
 `stone to-throw [?] father <of>-Lord and kneel_(down)`
@@ -3195,8 +3195,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  [from] town [outside], all the Lord's holy, nine […] name
 `[from] town* [outside] every of-Lord holy-nine-+name`
 
-**7**  quaked; and Jesus said […] the soldier, Barabbas, truly
-`quake and say Jézus this soldier Barabbas this righteous(ly)`
+**7**  quaked; and Jesus said […] the soldier, Barabbas; I, truly
+`quake and say Jesus this soldier Barabbas I righteous`
 
 **8**  the Lord spoke […] they beat him; the church father spoke,
 `speak-Lord to-inside-Lord beat speak church_father`
@@ -5188,29 +5188,29 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  the mount; I want, the Lord, out truly, and all the world, the Lord's | from
 `mount I want-Lord ~out righteous and all_the_world of-Lord | from`
 
-**3**  God the Father; and passing, the Lord went from the apostles; in turn the apostles to the Lord went, the apostles
-`God_the_Father and trespass go-Lord from apostle in_turn apostle to Lord go apostle`
+**3**  God the Father; and not far [?] the Lord went from the apostles; in turn the apostles to the Lord went, the apostles
+`God_the_Father and not_far? go-Lord from apostle in_turn apostle to Lord go apostle`
 
 **4**  and then, from seeing, the Lord [said to the] learners, and said, the Lord: peace [be] you
 `and then from-see-Lord learn and say-Lord peace you`
 
-**5**  and then passing, the Lord went [on] the way; and a second time, from seeing, the Lord [said to the] learners
-`and then trespass go-Lord ~way and two from-see-Lord learn`
+**5**  and then not far [?] the Lord went [on] the way; and a second time, from seeing, the Lord [said to the] learners
+`and then not_far? go-Lord ~way and two from-see-Lord learn`
 
-**6**  and said, the Lord: peace [be] you; and then passing, the Lord went | on
-`and say-Lord peace you and then trespass go-Lord | on`
+**6**  and said, the Lord: peace [be] you; and then not far [?] the Lord went | on
+`and say-Lord peace you and then not_far? go-Lord | on`
 
 **7**  the way; in turn the apostles to the Lord, on Monday, the apostles; and a third time, from seeing, the Lord [said to the] learners
 `~way in_turn apostle to Lord Monday-apostle and three from-see-Lord learn`
 
-**8**  and said, the Lord: peace [be] you; and then passing, the Lord went
-`and say-Lord peace you and then trespass go-Lord`
+**8**  and said, the Lord: peace [be] you; and then not far [?] the Lord went
+`and say-Lord peace you and then not_far? go-Lord`
 
 **9**  the way; and a fourth time, from seeing, the Lord [said to the] learners, and said, the Lord: peace | you
 `~way and two-two from-see-Lord learn and say-Lord peace | ~you`
 
-**10**  […] and then the Lord passed on the way; and a fifth time
-`[?] and then-exist trespass go-Lord on-~way and +five | from`
+**10**  […] and then not far [?] the Lord went on the way; and a fifth time
+`yours and then not_far? go-Lord ~way and five | from`
 
 **11**  seeing, the Lord [said to the] learners, and said, the Lord: I [give] you peace; the eye
 `see-Lord learn and say-Lord I you peace eye`
