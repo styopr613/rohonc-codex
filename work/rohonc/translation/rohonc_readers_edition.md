@@ -124,14 +124,14 @@ words. There are 975 of them now.
 
 ## 004r — the cup
 
-> The angel of the Father said, the Father God, the angel said, that Satan hid the cup. above, of the Father, on the throne; and God said, the angel: Satan hid the cup. above the Lord on the throne; and then the cup Lucifer [stole]; the cup was hidden away above And then from Lucifer the angel returned to the Father. And the angel said: Lord, the cup: Satan [stole] the cup, hid it above; and the two went. God the Father; the angel of the Father [spoke] to Lucifer; Lucifer said: because the cup was hidden away. above with the Father, on the throne; and when Lucifer went to God the angel said: God; the angel; the cup was hidden away above the Lord on the throne; and when the cup Lucifer [stole]; the cup was hidden away above; and then from | hidden. The angel returned, the angel, to God the Father, because there was said Lucifer to the Lord: hidden. The Lord God's mother was born, born, to the Lord, to the Lord, this | hidden. The angel: [proud] Satan was on this throne; and God said, the angel, the Lord: The cup of Lucifer [steal] the cup was hidden away above said Lucifer to the Lord: hidden.
+> The angel of the Father said, the Father God, the angel said, that Satan hid the cup. above, of the Father, on the throne; and God said, the angel: Satan hid the cup. above the Lord on the throne; and then the cup Lucifer [stole]; the cup was hidden away above And then from Lucifer the angel returned to the Father. And the angel said: Lord, the cup: Satan [stole] the cup, hid it above; and the two went. God the Father; the angel of the Father said to Satan that Satan hid the cup above with the Father, on the throne; and when Lucifer went to God the angel said: God; the angel; the cup was hidden away above the Lord on the throne; and when the cup Lucifer [stole]; the cup was hidden away above; and then from | hidden. The angel returned, the angel, to God the Father, because there was said Lucifer to the Lord: hidden. The Lord God's mother was born, born, to the Lord, to the Lord, this | hidden. The angel: [proud] Satan was on this throne; and God said, the angel, the Lord: The cup of Lucifer [steal] the cup was hidden away above said Lucifer to the Lord: hidden.
 
   1  angel of-father say the_father God angel say Satan that cup-to hide
   2  above* of-father on throne and_said God angel Satan cup-to hide
   3  above* Lord on throne and then cup ~Satan [steal] cup-to hide above*
   4  and then from Satan return angel to-father
   5  and_said angel Lord cup Satan [steal] cup-to hide above* and two go
-  6  God_the_Father of-father angel to-Satan say Satan because cup-to hide
+  6  God_the_Father of-father angel to-Satan say Satan that cup-to hide
   7  above* on-of-father on throne and then to-Satan go God
   8  angel say God angel cup-to hide above* Lord on throne and then
   9  cup Satan [steal] cup-to hide above* and then from | hide
@@ -1385,7 +1385,7 @@ words. There are 975 of them now.
   4  Pilate this-~Pilate innocent from of-Lord blood and_said
   5  Jew because this exist on-Jews and of-Jews son
   6  and shout Pilate who want | Pilate
-  7  to Jews release Barabbas in_turn Jesus and
+  7  to Jews release Barabbas or Jesus and
   8  shout Jew release Pilate Barabbas
   9  in_turn Jesus on_the_cross crucify and_said Pilate understand-eat
  10  soldier lead divine_one^ up on-house and then Pilate to
@@ -2116,7 +2116,7 @@ words. There are 975 of them now.
 
 ## 071v — a woman when she is in travail hath sorrow
 
-> the Jews out, on hearing; how one had mercy, the apostle believes, every for the Lord's name. And then you they want to chase, the apostles say; this is it: out, who, apostle [by] apostle Master spoke and the Lord, the Jews put to death; and you shall be many sad on the Lord, have; in turn, one, the Jews are joy [shall be turned]; your sorrow is, and ascends until little, how? then one woman, the head, a son is born, remains many sufferings, has; in turn, | then the son is born, and of that comes joy over the son and you sad; in turn the Jews joy want; many sad cast out, and that in the year of judgment; in turn your sorrow, much joy cast out, and that in the year of judgment. Here ends this holy gospel.
+> the Jews out, on hearing; how one had mercy, the apostle believes, every for the Lord's name. And then you they want to chase, the apostles say; this is it: out, who, apostle [by] apostle Master spoke and the Lord, the Jews put to death; and you shall be many sad on the Lord, have; in turn, one, the Jews are joy [shall be turned]; your sorrow is, and ascends until little, how? then one woman, the head, a son is born, remains many sufferings, has; but | then the son is born, and of that comes joy over the son and you sad; in turn the Jews joy want; many sad cast out, and that in the year of judgment; in turn your sorrow, much joy cast out, and that in the year of judgment. Here ends this holy gospel.
 
   1  Jews out on-hear how? one have_mercy-apostle-~believe every
   2  to-of-Lord name and then you
@@ -2125,7 +2125,7 @@ words. There are 975 of them now.
   5  exist many sad on-Lord have in_turn one Jews-exist
   6  joy [shall_be_turned] you sad exist and-ascend ~until
   7  little how? then one woman head
-  8  son be_born remain* many suffering have in_turn | then
+  8  son be_born remain* many suffering have but | then
   9  exist be_born from-~exist on-son joy this-Peter
  10  and ~you sad in_turn-Jews joy want many sad
  11  ~out and that* on-judge-year in_turn you sad many
@@ -2227,9 +2227,9 @@ words. There are 975 of them now.
 
 ## 075r — two men in white apparel
 
-> in turn not fulfilled, two thousand years. And the third said holy Peter: Master, how shall the apostles good news write of the Lord? Lord Jesus said, one year write, apostles, literally; in turn the second, figuratively. And then the gate of heaven before the Lord Jesus; and then the Lord Jesus went into heaven's glory; and the Lord bright from left, because the Lord Jesus would like; then the Lord the apostles glorified, shining on this world; and then the two appeared, two angels, white […] believe. And then the two angels, angel [and] angel: you men of Galilee, how see ye the Lord's joy? Jairus
+> or not fulfilled, two thousand years. And the third said holy Peter: Master, how shall the apostles good news write of the Lord? Lord Jesus said, one year write, apostles, literally; in turn the second, figuratively. And then the gate of heaven before the Lord Jesus; and then the Lord Jesus went into heaven's glory; and the Lord bright from left, because the Lord Jesus would like; then the Lord the apostles glorified, shining on this world; and then the two appeared, two angels, white […] believe. And then the two angels, angel [and] angel: you men of Galilee, how see ye the Lord's joy? Jairus
 
-  1  in_turn not_fulfilled two-to-?thousand-year and three say holy-Peter
+  1  or not_fulfilled two-to-?thousand-year and three say holy-Peter
   2  Master how? apostle gospel Lord write say Lord-Jesus one
   3  year write apostle literal in_turn two metaphoric and then
   4  heaven gate before Lord-Jesus and then
@@ -3817,7 +3817,7 @@ words. There are 975 of them now.
 
 ## 128v — they were terrified, and believed not for joy
 
-> another night; then appeared the Lord's apostles, the gate. And then the Lord Jesus: the commandment | you, chapter [so] he is; and through, the apostles were startled, because the apostles believed as how? a ghost. And then the Lord Jesus had the apostles; the Lord, he; the apostles saw within | is is, chapter, somebody [a spirit], the angel, body. in turn, one ghost; could the apostles, the Lord, because the Lord, who I, I to you, through be thirty days and three, and literally
+> another night; then appeared the Lord's apostles, the gate. And then the Lord Jesus: the commandment | you, chapter [so] he is; and through, the apostles were startled, because the apostles believed as how? a ghost. And then the Lord Jesus had the apostles; the Lord, he; the apostles saw within | is is, chapter, somebody [a spirit], the angel, body. nor one ghost; could the apostles, the Lord, because the Lord, who I, I to you, through be thirty days and three, and literally
 
   1  another* night time appear
   2  apostle of-Lord gate and_said Lord-Jesus commandment | ~you-chapter
@@ -3825,7 +3825,7 @@ words. There are 975 of them now.
   4  believe apostle as how? ghost and_said
   5  Lord-Jesus have-apostle Lord he see-apostle inside | exist
   6  exist-chapter somebody [a_spirit] angel body
-  7  in_turn one ghost can apostle Lord
+  7  nor one ghost can apostle Lord
   8  because* Lord ~who-I I to-you
   9  through stay thirty day and three and literal
 
@@ -5845,9 +5845,9 @@ words. There are 975 of them now.
 
 ## 200r — he let out the vineyard to husbandmen
 
-> said, to the pagan, the priest; and whosoever would be named, in turn went to the pagan; And then the Lord Jesus, rightly, the Jews spoke; and the rest said the Lord Jesus a parable, and said: there was, taken, one rich lord, on lease the Lord's vinedresser, the vinedresser, the Lord's vineyard; and then the vineyard, the Jews, many years carried, the Jews, to the Jews to take, to release the vineyard lease. And then this rich Lord | of the Lord's servants, prophets and angels, the prophets and angels went, this lease from the Jews to ask, the prophets, the angels; and | the prophets, the angels, the lease to the Jews, the Jews took, than
+> said, to the pagan, the priest; and whosoever would be named, but went to the pagan; And then the Lord Jesus, rightly, the Jews spoke; and the rest said the Lord Jesus a parable, and said: there was, taken, one rich lord, on lease the Lord's vinedresser, the vinedresser, the Lord's vineyard; and then the vineyard, the Jews, many years carried, the Jews, to the Jews to take, to release the vineyard lease. And then this rich Lord | of the Lord's servants, prophets and angels, the prophets and angels went, this lease from the Jews to ask, the prophets, the angels; and | the prophets, the angels, the lease to the Jews, the Jews took, than
 
-  1  say-to-+pagan priest* and name-+who-want in_turn go-to-+pagan
+  1  say-to-+pagan priest* and name-+who-want but go-to-+pagan
   2  and_said Lord-Jesus righteous-Jews speak and the_rest^ say Lord-Jesus
   3  parable say exist take^ one rich-Lord on-lease
   4  of-Lord vinedresser vinedresser^ of-Lord vineyard and then

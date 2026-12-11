@@ -156,8 +156,8 @@ rather than smoothing it, because it is the shape of the page.
 **5**  And the angel said: Lord, the cup: Satan [stole] the cup, hid it above; and the two went.
 `and_said angel Lord cup Satan [steal] cup-to hide above* and two go`
 
-**6**  God the Father; the angel of the Father [spoke] to Lucifer; Lucifer said: because the cup was hidden away.
-`father-<divine> <of>-father angel to-hide_oneself-angel say hide_oneself-angel because cup-to hide_oneself`
+**6**  God the Father; the angel of the Father said to Satan that Satan hid the cup
+`God_the_Father of-father angel to-Satan say Satan that cup-to hide`
 
 **7**  above with the Father, on the throne; and when Lucifer went to God
 `[?] on-<of>-father on throne and then-exist to-hide_oneself-angel go God`
@@ -3309,7 +3309,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `and shout Pilate who want | [?]`
 
 **7**  to the Jews, release Barabbas or Jesus? And
-`to Jews release Barabbas in_turn Jesus and`
+`to Jews release Barabbas or Jesus and`
 
 **8**  the Jews cried: release Pilate Barabbas,
 `shout Jew(ish) release [?] Barabbas`
@@ -5042,8 +5042,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  little, how? then one woman, the head,
 `little how? then one woman head`
 
-**8**  a son is born, remains many sufferings, has; in turn, | then
-`son be_born remain* many suffering have in_turn | then`
+**8**  a son is born, remains many sufferings, has; but | then
+`son be_born remain* many suffering have but | then`
 
 **9**  the son is born, and of that comes joy over the son
 `exist be_born from-~exist on-son joy this-Peter`
@@ -5296,8 +5296,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 075r — two men in white apparel
 
-**1**  in turn not fulfilled, two thousand years. And the third said holy Peter:
-`in_turn not_fulfilled two-to-?thousand-year and three say holy-Peter`
+**1**  or not fulfilled, two thousand years. And the third said holy Peter:
+`or not_fulfilled two-to-?thousand-year and three say holy-Peter`
 
 **2**  Master, how shall the apostles good news write of the Lord? Lord Jesus said, one
 `Master how? apostle [?] Lord write say Lord-Jézus one`
@@ -9242,8 +9242,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  is, chapter, somebody [a spirit], the angel, body.
 `exist-chapter somebody [a_spirit] angel body`
 
-**7**  in turn, one ghost; could the apostles, the Lord,
-`in_turn one ghost can apostle Lord`
+**7**  nor one ghost; could the apostles, the Lord,
+`nor one ghost can apostle Lord`
 
 **8**  because the Lord, who I, I to you,
 `because* Lord ~who-I I to-you`
@@ -14114,8 +14114,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 200r — he let out the vineyard to husbandmen
 
-**1**  said, to the pagan, the priest; and whosoever would be named, in turn went to the pagan;
-`say-to-+pagan priest* and name-+who-want in_turn go-to-+pagan`
+**1**  said, to the pagan, the priest; and whosoever would be named, but went to the pagan;
+`say-to-+pagan priest* and name-+who-want but go-to-+pagan`
 
 **2**  And then the Lord Jesus, rightly, the Jews spoke; and the rest said the Lord Jesus
 `and_said Lord-Jesus righteous-Jews speak and the_rest^ say Lord-Jesus`
