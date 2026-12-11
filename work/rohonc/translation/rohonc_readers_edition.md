@@ -179,9 +179,9 @@ words. There are 975 of them now.
 
 ## 003r — the commandment, and the sleep
 
-> And the Lord God said: Adam, I the Lord take this Adam. every truly [nor] hunger, and thirst [nor] upon Adam; and one living [thing] dies. There shall be sin, hunger, thirst, to the girl … [afterward] the Lord took. To Adam, all truly one. the commandment, this yoke upon Adam, by commandment: do not eat. this to the son: the forbidden fruit — thou shalt die if Adam eats. […] Adam would die. And then Adam slept within | Paradise; and then upon this, fill, first, from the hour; and | then the Holy Spirit came within into Paradise, and said: this this the garden and the Lord God took Adam rib, and Eve he created. The angel said to you: mother. And then Adam, from laughter, said this |
+> And the Lord God said: Adam, I the Lord give this Adam every truly [nor] hunger, and thirst [nor] upon Adam; and one living [thing] dies. There shall be sin, hunger, thirst, to the girl … [afterward] the Lord took. To Adam, all truly one. the commandment, this yoke upon Adam, by commandment: do not eat. this to the son: the forbidden fruit — thou shalt die if Adam eats. […] Adam would die. And then Adam slept within | Paradise; and then upon this, fill, first, from the hour; and | then the Holy Spirit came within into Paradise, and said: this this the garden and the Lord God took Adam rib, and Eve he created. The angel said to you: mother. And then Adam, from laughter, said this |
 
-  1  and_said Lord_God Adam I_the_Lord this-Adam grab
+  1  and_said Lord_God Adam I_the_Lord this-Adam give
   2  every righteous [nor] hunger and thirsty [nor] this-Adam and
   3  one living die sin have hunger thirsty girl-to
   4  [afterward] grab-Lord this-Adam every righteous one
@@ -415,7 +415,7 @@ words. There are 975 of them now.
 > And Saint Anne …; of the two of them, all their riches divided in three parts: one division they gave to the people of the temple; a second division to the Lord's way-people; the third division Joachim and his household lived on. And all Joachim's household gave thanks, thanks, to the Lord God; in turn had | Joachim his household, born thirty years; and he prepared the offering. it is the chapter: every one of … creatures; and then, and from Joachim he brought his offering; and at Joachim looked the chief the Jews; and this high priest said [to] Saint Joachim: food, this Joachim, [the temple], who … Joachim goes among the neighbours; the food of the offering, [the temple], one [portion] and Joachim [is] cast out of this temple; and sorrowfully Joachim departed, and went into the field, into the forest, … from the shepherd and from the sheep, the shepherd, and on one mount, one
 
   1  and holy-Anne mouth-~year from-two from_both every of-rich divide on-+three part
-  2  one division grab to_the_people_of_the_temple = second division
+  2  one division give to_the_people_of_the_temple = second division
   3  from-Lord way people third division Joachim-+one-+his_household living.
   4  and every Joachim's_household thanks thanks Lord_God in_turn have | Joachim
   5  his_household ~be_born thirty year and prepare offering
@@ -1925,18 +1925,18 @@ words. There are 975 of them now.
 
 ## 065v — by their fruits ye shall know them
 
-> confess the Lord's name. And then the Lord Jesus, the Lord's apostles: verily verily I speak to you. And then the Lord Jesus: do not pick figs from thistles, but on the fig; and | do not pick food, grapes from the thornbush, but on the grapevine, because who [is] a good tree takes this good fruit; | in turn if dying, the evil tree takes this bad fruit. Because a good tree can take bad fruit, but every good fruit it takes; if a bad tree can take good fruit, but every bad fruit it takes. And then the Lord Jesus: many people were shouting | on the judgment the Lord's year, to the Lord; this man's trespass; this the Lord preached, and Lord Jesus said
+> confess the Lord's name. And then the Lord Jesus, the Lord's apostles: verily verily I speak to you. And then the Lord Jesus: do not pick figs from thistles, but on the fig; and | do not pick food, grapes from the thornbush, but on the grapevine, because who [is] a good tree gives this good fruit; | in turn if dying, the evil tree gives this bad fruit. Because a good tree can[not] give bad fruit, but every good fruit it gives; if a bad tree can[not] give good fruit, but every bad fruit it gives. And then the Lord Jesus: many people were shouting | on the judgment the Lord's year, to the Lord; this man's trespass; this the Lord preached, and Lord Jesus said
 
   1  Lord name confess and_said Lord-Jesus apostle of-Lord
   2  verily verily I you speak and_said
   3  Lord-Jesus pick_not fig on-thistle ~but on-fig and | pick_not
   4  food grape thornbush* ~but on-grapevine
-  5  because who good tree this good_fruit grab | in_turn
-  6  ~if die-evil tree this bad_fruit grab
-  7  because good tree can bad_fruit grab ~but
-  8  every good_fruit grab ~if bad tree
-  9  can good_fruit grab ~but every bad_fruit
- 10  grab and_said Lord-Jesus many people exist shout | on-judge
+  5  because who good tree this good_fruit give | in_turn
+  6  ~if die-evil tree this bad_fruit give
+  7  because good tree can bad_fruit give ~but
+  8  every good_fruit give ~if bad tree
+  9  can good_fruit give ~but every bad_fruit
+ 10  give and_said Lord-Jesus many people exist shout | on-judge
  11  year Lord to-Lord this man^ trespass this Lord preach and say Lord-Jesus
 
 ## 066r — the weeping and gnashing of teeth
@@ -2490,13 +2490,13 @@ words. There are 975 of them now.
 
 ## 085r — one commandment broken is all of them broken
 
-> and among you, through transgressing one commandment of God; to the commandment, all; somebody [in one point] takes before face thanks to the Lord, because if a man one transgresses; how then all commandments transgresses somebody? | because it is the Lord's; he received it from his angel, in the Old Testament word, father Abraham […] ten and one commandment [guilty of all] this, more than these, go and be saved among men; the Lord of the Jews, Jesus, apostle to the gentiles, most high serpent the Son of the living God Lord Jesus Christ; and to the man from face and to the man the soul upon the cross […] and for the man his blood was shed, and the man the Lord redeemed from hell fire; [stay] somebody, many; stay the ten commandments; believe truly, Christian, one God
+> and among you, through transgressing one commandment of God; to the commandment, all; somebody [in one point] takes before face thanks to the Lord, because if a man one transgresses; how then all commandments transgresses somebody? | because it is the Lord God [who] gave it, by his angel, in the Old Testament word, father Abraham […] ten and one commandment [guilty of all] this, more than these, go and be saved among men; the Lord of the Jews, Jesus, apostle to the gentiles, most high serpent the Son of the living God Lord Jesus Christ; and to the man from face and to the man the soul upon the cross […] and for the man his blood was shed, and the man the Lord redeemed from hell fire; [stay] somebody, many; stay the ten commandments; believe truly, Christian, one God
 
   1  and among you through transgress one
   2  commandment God to-commandment all^ somebody-+SUBJ [in_one_point] grab before
   3  face to-Lord thanks Lord_God because and somebody one
   4  transgress how? then all^ commandment ~transgress somebody | because
-  5  SUBJ exist Lord_God grab on-angel of-Lord inside Old_Testament
+  5  SUBJ exist Lord_God give on-angel of-Lord inside Old_Testament
   6  word father Abraham seventy and one-[?] commandment
   7  [guilty_of_all] this more_than_these* go be_saved among somebody divine_one^
   8  Jew Jesus apostle-pagan above-high serpent son living God
@@ -3632,7 +3632,7 @@ words. There are 975 of them now.
 
 ## 122r — the Lord God forms Adam and breathes into him
 
-> And out of Paradise the Lord God, the man, created, slime (of the earth) And then the man was, created, aforesaid, [breathed], and became one soul, created; breathed on Adam; and he became living. And the Lord, the Father, the Son took the man. the Spirit; and the man the Lord, the Father, the Son, the Spirit, led within Paradise; and every creation before the man, created, Lord, Father, Son, Spirit. And then the Lord Jesus said: the Father of the Lord God, heaven, the man, name […] this Adam took all rightly [nor] hunger and thirst [nor] this Adam;
+> And out of Paradise the Lord God, the man, created, slime (of the earth) And then the man was, created, aforesaid, [breathed], and became one soul, created; breathed on Adam; and he became living. And the Lord, the Father, the Son took the man. the Spirit; and the man the Lord, the Father, the Son, the Spirit, led within Paradise; and every creation before the man, created, Lord, Father, Son, Spirit. And then the Lord Jesus said: the Father of the Lord God, heaven, the man, name […] this Adam give all rightly [nor] hunger and thirst [nor] this Adam;
 
   1  and out Paradise Lord_God man^ create slime_(of_the_earth)*
   2  and then man^ exist create aforesaid [breathed] and
@@ -3642,14 +3642,14 @@ words. There are 975 of them now.
   6  inside Paradise and every create before man^
   7  create Lord-father son spirit and_said Lord-Jesus say the_father
   8  of-Lord God heaven man^ name-[?] this-Adam
-  9  take^ every righteous [nor] hunger and thirsty [nor] this-Adam
+  9  give every righteous [nor] hunger and thirsty [nor] this-Adam
 
 ## 122v — the commandment, the sleep, and the rib
 
-> and one living [thing] dies, sins, has hunger, thirsty, to the girl. [afterward] the Lord took, this Adam, all rightly one: the commandment, this yoke, this Adam, command: do not eat this [fruit] of the son, the forbidden fruit; thou shalt die. If Adam is eating, in that place, and died. And then Adam slept, into Paradise; and then the first table, from the hour; and then went the Holy Spirit within Paradise. And then this this, the garden; and the Lord God took from Adam a rib; and Eve created. And then the Lord Jesus: you, mother. And then Adam
+> and one living [thing] dies, sins, has hunger, thirsty, to the girl. [afterward] the Lord gave this Adam, all rightly, one the commandment, this yoke, this Adam, command: do not eat this [fruit] of the son, the forbidden fruit; thou shalt die. If Adam is eating, in that place, and died. And then Adam slept, into Paradise; and then the first table, from the hour; and then went the Holy Spirit within Paradise. And then this this, the garden; and the Lord God took from Adam a rib; and Eve created. And then the Lord Jesus: you, mother. And then Adam
 
   1  and one living-die-sin have hunger thirsty girl-to.
-  2  [afterward] grab Lord this Adam every righteous one
+  2  [afterward] give Lord this Adam every righteous one
   3  commandment this yoke this Adam command = do_not eat
   4  this to-~son forbidden_fruit thou_shalt_die* ~if Adam exist eat
   5  on-place die and then Adam sleep inside into_Paradise
@@ -3674,13 +3674,13 @@ words. There are 975 of them now.
 
 ## 123v — she took of the fruit, and their eyes were opened
 
-> this; in turn the fruit is; Eve, one; Adam eats. Eve is, Adam; they knew evil and good, how to the Lord God it is known. And then she plucked, the serpent, this [beguiled], this serpent; and then Eve took, in turn Eve, the fruit; Adam took [it]; and then were opened in the place: Adam naked; Eve saw Adam; and then Eve [and] Adam were ashamed. And then the Lord Jesus: and this, on dying, sin, hiding, did. Satan; the Lord, Father, Son, the Spirit of God, of the Lord, somebody, the Father
+> this; in turn the fruit is; Eve, one; Adam eats. Eve is, Adam; they knew evil and good, how to the Lord God it is known. And then she plucked, the serpent, this [beguiled], this serpent; and then Eve took, in turn Eve gave the fruit [to] Adam; and then were opened in the place: Adam naked; Eve saw Adam; and then Eve [and] Adam were ashamed. And then the Lord Jesus: and this, on dying, sin, hiding, did. Satan; the Lord, Father, Son, the Spirit of God, of the Lord, somebody, the Father
 
   1  this in_turn fruit SUBJ exist Eve one Adam eat
   2  exist Eve Adam know evil and good | how?
   3  to Lord-God know and then pluck serpent this
   4  [beguiled] this serpent and then grab Eve
-  5  in_turn Eve fruit grab Adam and then
+  5  in_turn Eve fruit give Adam and then
   6  were_opened* on-place Adam naked see Eve
   7  Adam and then Eve Adam be_ashamed
   8  and_said Lord-Jesus and this on-die ~sin-hide do
@@ -5488,7 +5488,7 @@ words. There are 975 of them now.
 
 ## 187v — Pharaoh in the midst of the sea
 
-> The time Pharaoh the king went into the Red Sea, the king, Pharaoh's army; and then the king went | into the middle of the Red Sea; the time God's angel said: Moses, hold out this rod over the Red Sea; and then he held it out; the time the Red Sea closed in upon Pharaoh the king; and then went Moses and Aaron [stretched out]; after these the Lord God, on the Sunday [stretched out] from the people, who was the Lord's, going | upon [from heaven] the earth; the Lord God took the heavenly manna from heaven, land; and this manna, this bread
+> The time Pharaoh the king went into the Red Sea, the king, Pharaoh's army; and then the king went | into the middle of the Red Sea; the time God's angel said: Moses, hold out this rod over the Red Sea; and then he held it out; the time the Red Sea closed in upon Pharaoh the king; and then went Moses and Aaron [stretched out]; after these the Lord God, on the Sunday [stretched out] from the people, who was the Lord's, going | upon [from heaven] [to] the earth the Lord God gave the heavenly manna from heaven, land; and this manna, this bread
 
   1  time Pharaoh king inside the_Red_Sea go-king
   2  of-Pharaoh an_army and then go-king | on
@@ -5497,7 +5497,7 @@ words. There are 975 of them now.
   5  the_Red_Sea shut_in Pharaoh king and then to-go
   6  Moses and Aaron [stretched_out] after_these Lord_God
   7  inside Sunday [stretched_out] from people who exist-Lord on-go-Lord | on
-  8  [from_heaven] earth grab Lord_God heavenly manna
+  8  [from_heaven] earth give Lord_God heavenly manna
   9  from_heaven* land and this manna this SUBJ bread
 
 ## 188r — the manna and the bread of this day
@@ -5772,13 +5772,13 @@ words. There are 975 of them now.
 
 ## 197v — take up his cross and follow me
 
-> people; and the apostles, somebody, the Jews: [who] want to go to the Lord | deny the man, our all the world; and take our cross on our shoulder; and go, somebody, to the Lord. And then the Lord Jesus: who [is] this man, profit, and this world | rich [for what] then this man takes our soul | to riches [for what]. And then the Lord Jesus: good this man releases | of the man's soul; damned, but saved, because many a man; and the man is [in exchange] [for his soul] [shall render] saved, every the man damned [according to] [his works]; the man is judged, the Jews
+> people; and the apostles, somebody, the Jews: [who] want to go to the Lord | deny the man, our all the world; and take our cross on our shoulder; and go, somebody, to the Lord. And then the Lord Jesus: who [is] this man, profit, and this world | rich [for what] then this man gives our soul | to riches [for what]. And then the Lord Jesus: good this man releases | of the man's soul; damned, but saved, because many a man; and the man is [in exchange] [for his soul] [shall render] saved, every the man damned [according to] [his works]; the man is judged, the Jews
 
   1  people and apostle-somebody-Jew want to Lord go | deny
   2  man^ our all_the_world and grab our
   3  ~cross on-our shoulder and go-somebody to
   4  Lord and_said Lord-Jesus who this man^ profit and this world | rich
-  5  [for_what] then this man^ SUBJ grab our soul | to-rich
+  5  [for_what] then this man^ SUBJ give our soul | to-rich
   6  [for_what] and_said Lord-Jesus good SUBJ this man^ release* | of
   7  man^ soul be_damned ~but be_saved because many man^
   8  and man^ exist [in_exchange] [for_his_soul] [shall_render] be_saved-somebody every
@@ -6042,17 +6042,17 @@ words. There are 975 of them now.
 
 ## 207r — the half of my goods I give to the poor
 
-> the Son of God, in turn, with one sinner, from one an extorter, one extorts; and [he] stood up | name, Jerusalem, Zacchaeus. And then Zacchaeus: Master, this Zacchaeus takes the half, unrighteously of Zacchaeus's riches, God, the poor in spirit, undeservedly; in turn [he] stood up, one among you, in turn, chapter, Jerusalem [half my goods] | take, Zacchaeus, one denarius; on extorting, want, chapter, Jerusalem, the man, to every [one] four take. And the Lord Jesus saw, as
+> the Son of God, in turn, with one sinner, from one an extorter, one extorts; and [he] stood up | name, Jerusalem, Zacchaeus. And then Zacchaeus: Master, this Zacchaeus gives the half, unrighteously of Zacchaeus's riches, God, the poor in spirit, undeservedly; in turn [he] stood up, one among you, in turn, chapter, Jerusalem [half my goods] | take, Zacchaeus, one denarius; on extorting, want, chapter, Jerusalem, the man, to every [one] four gives. And the Lord Jesus saw, as
 
   1  son God in_turn one sinner^ from-one
   2  extorter* one extort and stand^ up | name-Jerusalem
   3  Zacchaeus and_said Zacchaeus
-  4  Master this-Zacchaeus half grab
+  4  Master this-Zacchaeus half give
   5  unrighteously of-Zacchaeus ~rich God
   6  poor_in_spirit = undeservedly in_turn stand^ up one
   7  among you in_turn-chapter-Jerusalem [half_my_goods] | grab
   8  Zacchaeus one denarius on-extort want-chapter-Jerusalem man^
-  9  to-every two-two grab and see Lord-Jesus as
+  9  to-every two-two give and see Lord-Jesus as
 
 ## 207v — this day is salvation come to this house
 
@@ -6084,14 +6084,14 @@ words. There are 975 of them now.
 
 ## 208v — the first three commandments
 
-> […] the commandment of God, who is; taken within the word of the Old Testament, | from father Abraham. The first commandment of God: believe, man, truly, baptize; one God; somebody saved, many | not sufferings; ours heaven land. The rest commandment is taken within the word of the Old Testament, the father Abraham: God's name in vain not take. The third commandment is taken within the word of the Old Testament, the father Abraham: shall somebody truly baptize, holy Sunday and feast, holy this somebody, from the mother, the temple; let a man hear the preaching, of […]
+> […] the commandment of God, which is given within the word of the Old Testament, | from father Abraham. The first commandment of God: believe, man, truly, baptize; one God; somebody saved, many | not sufferings; ours heaven land. The rest commandment is given within the word of the Old Testament, the father Abraham: God's name in vain not take. The third commandment is given within the word of the Old Testament, the father Abraham: shall somebody truly baptize, holy Sunday and feast, holy this somebody, from the mother, the temple; let a man hear the preaching, of […]
 
-  1  SUBJ-[?] commandment God who exist take^ inside Old_Testament word | from
+  1  SUBJ-[?] commandment God who exist give inside Old_Testament word | from
   2  father Abraham first God commandment believe somebody righteous
   3  baptize one God be_saved somebody many | not
   4  suffering our SUBJ heaven land the_rest^ commandment
-  5  exist take^ inside Old_Testament word the_father Abraham God
-  6  name in_vain not_take three commandment exist take^
+  5  exist give inside Old_Testament word the_father Abraham God
+  6  name in_vain not_take three commandment exist give
   7  inside Old_Testament word the_father Abraham shall somebody
   8  righteous baptize holy-~Sunday and feast holy-this-somebody from*
   9  mother temple preach hear-somebody of-[?].

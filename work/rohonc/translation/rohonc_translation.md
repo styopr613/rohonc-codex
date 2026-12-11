@@ -277,8 +277,8 @@ rather than smoothing it, because it is the shape of the page.
 
 ## 003r — the commandment, and the sleep
 
-**1**  And the Lord God said: Adam, I the Lord take this Adam.
-`and_said Lord_God Adam I_the_Lord this-Adam grab`
+**1**  And the Lord God said: Adam, I the Lord give this Adam
+`and_said Lord_God Adam I_the_Lord this-Adam give`
 
 **2**  every truly [nor] hunger, and thirst [nor] upon Adam; and
 `each,_every righteous(ly) [?] be_hungry and thirsty [?] this-Adam and`
@@ -868,7 +868,7 @@ and it matches.
 `and holy-Anne mouth-~year from-two from_both every of-rich divide on-+three part`
 
 **2**  one division they gave to the people of the temple; a second division
-`one division grab to_the_people_of_the_temple = second division`
+`one division give to_the_people_of_the_temple = second division`
 
 **3**  to the Lord's way-people; the third division Joachim and his household lived on.
 `from-Lord way people third division Joachim-+one-+his_household living.`
@@ -4568,23 +4568,23 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  food, grapes from the thornbush, but on the grapevine,
 `food grape thornbush* ~but on-grapevine`
 
-**5**  because who [is] a good tree takes this good fruit; | in turn
-`because who good tree this good_fruit grab | in_turn`
+**5**  because who [is] a good tree gives this good fruit; | in turn
+`because who good tree this good_fruit give | in_turn`
 
-**6**  if dying, the evil tree takes this bad fruit.
-`~if die-evil tree this bad_fruit grab`
+**6**  if dying, the evil tree gives this bad fruit.
+`~if die-evil tree this bad_fruit give`
 
-**7**  Because a good tree can take bad fruit, but
-`because good tree can bad_fruit grab ~but`
+**7**  Because a good tree can[not] give bad fruit, but
+`because good tree can bad_fruit give ~but`
 
-**8**  every good fruit it takes; if a bad tree
-`every good_fruit grab ~if bad tree`
+**8**  every good fruit it gives; if a bad tree
+`every good_fruit give ~if bad tree`
 
-**9**  can take good fruit, but every bad fruit
-`can good_fruit grab ~but every bad_fruit`
+**9**  can[not] give good fruit, but every bad fruit
+`can good_fruit give ~but every bad_fruit`
 
-**10**  it takes. And then the Lord Jesus: many people were shouting | on the judgment
-`grab and_said Lord-Jesus many people exist shout | on-judge`
+**10**  it gives. And then the Lord Jesus: many people were shouting | on the judgment
+`give and_said Lord-Jesus many people exist shout | on-judge`
 
 **11**  the Lord's year, to the Lord; this man's trespass; this the Lord preached, and Lord Jesus said
 `year Lord to-Lord this somebody trespass this Lord preach and say Lord-Jézus`
@@ -5940,8 +5940,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  transgresses; how then all commandments transgresses somebody? | because
 `transgress how? then all^ commandment ~transgress somebody | because`
 
-**5**  it is the Lord's; he received it from his angel, in the Old
-`+<subject_marker> exist Lord-<suffix_of_divine_name> grab on-angel <preposition_of_genitive>-Lord inside <pertaining_to_the_Old_Testament>`
+**5**  it is the Lord God [who] gave it, by his angel, in the Old
+`SUBJ exist Lord_God give on-angel of-Lord inside Old_Testament`
 
 **6**  Testament word, father Abraham […] ten and one commandment
 `word father Abraham [?]-ten and +one-[?] commandment`
@@ -8778,8 +8778,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  of the Lord God, heaven, the man, name […] this Adam
 `of-Lord God heaven man^ name-[?] this-Adam`
 
-**9**  took all rightly [nor] hunger and thirst [nor] this Adam;
-`grab each,_every righteous(ly) [?] be_hungry and thirsty [?] this-Adam`
+**9**  give all rightly [nor] hunger and thirst [nor] this Adam;
+`give every righteous [nor] hunger and thirsty [nor] this-Adam`
 
 > Genesis 2:7, "the LORD God formed man ... and breathed into his nostrils
 > the breath of life; and man became a living soul", then Genesis 2:15, "the
@@ -8795,8 +8795,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  and one living [thing] dies, sins, has hunger, thirsty, to the girl.
 `and one living-die-sin have hunger thirsty girl-to.`
 
-**2**  [afterward] the Lord took, this Adam, all rightly one:
-`[?] grab Lord this Adam each,_every righteous(ly) one`
+**2**  [afterward] the Lord gave this Adam, all rightly, one
+`[afterward] give Lord this Adam every righteous one`
 
 **3**  the commandment, this yoke, this Adam, command: do not eat
 `commandment this yoke this Adam command = do_not eat`
@@ -8872,8 +8872,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  [beguiled], this serpent; and then Eve took,
 `[beguiled] this serpent and then grab Eve`
 
-**5**  in turn Eve, the fruit; Adam took [it]; and then
-`in_turn Eve fruit grab Adam and then`
+**5**  in turn Eve gave the fruit [to] Adam; and then
+`in_turn Eve fruit give Adam and then`
 
 **6**  were opened in the place: Adam naked; Eve saw
 `were_opened* on-place Adam naked see Eve`
@@ -13285,8 +13285,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  on the Sunday [stretched out] from the people, who was the Lord's, going | upon
 `inside Sunday [stretched_out] from people who exist-Lord on-go-Lord | on`
 
-**8**  [from heaven] the earth; the Lord God took the heavenly manna
-`[?] earth grab Lord-<divine> heavenly manna`
+**8**  [from heaven] [to] the earth the Lord God gave the heavenly manna
+`[from_heaven] earth give Lord_God heavenly manna`
 
 **9**  from heaven, land; and this manna, this <subject marker> bread
 `from_heaven* land and this manna this SUBJ bread`
@@ -13954,8 +13954,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  the Lord. And then the Lord Jesus: who [is] this man, profit, and this world | rich
 `Lord and_said Lord-Jesus who this man^ profit and this world | rich`
 
-**5**  [for what] then this man <subject marker> takes our soul | to riches
-`[for_what] then this man^ SUBJ grab our soul | to-rich`
+**5**  [for what] then this man <subject marker> gives our soul | to riches
+`[for_what] then this man^ SUBJ give our soul | to-rich`
 
 **6**  [for what]. And then the Lord Jesus: good <subject marker> this man releases | of
 `[for_what] and_said Lord-Jesus good SUBJ this man^ release* | of`
@@ -14594,8 +14594,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **3**  Zacchaeus. And then Zacchaeus:
 `Zacchaeus and_said Zacchaeus`
 
-**4**  Master, this Zacchaeus takes the half,
-`Master this-Zacchaeus half grab`
+**4**  Master, this Zacchaeus gives the half,
+`Master this-Zacchaeus half give`
 
 **5**  unrighteously of Zacchaeus's riches, God,
 `unrighteously of-Zacchaeus ~rich God`
@@ -14609,8 +14609,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **8**  Zacchaeus, one denarius; on extorting, want, chapter, Jerusalem, the man,
 `Zacchaeus one denarius on-extort want-chapter-Jerusalem man^`
 
-**9**  to every [one] four take. And the Lord Jesus saw, as
-`to-every two-two grab and see Lord-Jesus as`
+**9**  to every [one] four gives. And the Lord Jesus saw, as
+`to-every two-two give and see Lord-Jesus as`
 
 > Luke 19:8, Douay: *Behold, Lord, the half of my goods I give to the poor;
 > and if I have wronged any man of any thing, I restore him fourfold.* The
@@ -14685,8 +14685,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 208v — the first three commandments
 
-**1**  <subject marker> […] the commandment of God, who is; taken within the word of the Old Testament, | from
-`SUBJ-[?] commandment God who exist take^ inside Old_Testament word | from`
+**1**  <subject marker> […] the commandment of God, which is given within the word of the Old Testament, | from
+`SUBJ-[?] commandment God who exist give inside Old_Testament word | from`
 
 **2**  father Abraham. The first commandment of God: believe, man, truly,
 `father Abraham first God commandment believe somebody righteous(ly)`
@@ -14697,11 +14697,11 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  sufferings; ours <subject marker> heaven land. The rest commandment
 `suffering our SUBJ heaven land the_rest^ commandment`
 
-**5**  is taken within the word of the Old Testament, the father Abraham: God's
-`exist take^ inside Old_Testament word the_father Abraham God`
+**5**  is given within the word of the Old Testament, the father Abraham: God's
+`exist give inside Old_Testament word the_father Abraham God`
 
-**6**  name in vain not take. The third commandment is taken
-`name in_vain not_take three commandment exist take^`
+**6**  name in vain not take. The third commandment is given
+`name in_vain not_take three commandment exist give`
 
 **7**  within the word of the Old Testament, the father Abraham: shall somebody
 `inside Old_Testament word the_father Abraham shall somebody`
