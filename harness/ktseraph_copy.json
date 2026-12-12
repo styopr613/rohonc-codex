@@ -1,0 +1,95 @@
+{
+ "meta": "Compare the Codex Seraphinianus, Voynich manuscript and Rohonc Codex through doubled words, line breaks and links between letters.",
+ "title": "Codex Seraphinianus beside the Voynich and Rohonc",
+ "dek": "An invented book serves as a yardstick for two books in scripts nobody could read. On two tests, the Rohonc stands with real prose, the Voynich with the invented book.",
+ "three_h": "Three books side by side",
+ "anchor_h": "An invented book becomes a yardstick",
+ "twice_h": "The same word twice running",
+ "twice_t": "Doubled words against chance",
+ "twice_c": "The gold line marks chance: left of it, doubled words are held down; right of it, they pile up. Notice the Rohonc with Italian and Latin on the left, and the Voynich with the Seraphinianus on the right.",
+ "ex_t": "A doubled word in each",
+ "ex_c": "The marked words show a repeat in each book; the Seraphinianus line is a few words of Marco Ponzi's machine reading in his letter code.",
+ "cross_h": "Phrases across the line break",
+ "cross_t": "Word pairs across the margin",
+ "cross_c": "The dark bar shows the count as written; the grey bar shows the count with the lines shuffled. For runs of three words on each side, the Rohonc still crosses the break; the Voynich and Seraphinianus both reach zero.",
+ "map_h": "Two tests on one chart",
+ "map_t": "Where the books stand",
+ "map_c": "Across measures doubled words against chance; up measures split pairs found whole against the shuffled rate. Tap a dot to inspect its counts and its place in the two groups.",
+ "pen_h": "Where the pen behaves differently",
+ "keep_t": "Letter links across a line break",
+ "keep_c": "The share surviving the break is 1.9% for the Voynich, 7.2% for a poem in its poet's lines, 37.8% for the Seraphinianus and 97.8% for Italian prose. The Seraphinianus fell between the two preset marks, so the first run gave no verdict.",
+ "local_t": "Does line order make a difference",
+ "local_c": "The check added afterwards shuffled lines within each text block; a drop of three or more units of noise counted as yes. The drops were Voynich 0.0, Seraphinianus 6.6 and damaged Italian 11.9.",
+ "fail_h": "The test that failed",
+ "fail_t": "A check below its mark",
+ "fail_c": "Damaged Italian needed to reach 1.25 times the shuffled count. It reached 1.22, so the test failed its own check.",
+ "concl_h": "What the counts establish",
+ "others_h": "The work beside these counts",
+ "cta_h": "Read the Rohonc in full",
+ "three_p": [
+  "The Voynich manuscript is an illustrated book on calfskin, kept at Yale, that nobody has read. The Rohonc Codex is a small paper book in Budapest, written in a script found nowhere else. The Codex Seraphinianus is an illustrated encyclopedia of an imaginary world, and the only one of these books with a living maker, Luigi Serafini, who says its writing carries no meaning."
+ ],
+ "anchor_p": [
+  "Put invented writing at one end of a yardstick and Italian and Latin prose at the other. The tests place the Rohonc and Voynich between those ends by counting how their words behave. The Seraphinianus text comes from a machine reading with 18% of its letters wrong. Every test therefore also ran on Italian prose with the same share of its letters deliberately damaged."
+ ],
+ "twice_p": [
+  "Languages hold doubled words down: the same word almost never follows itself. This count checks neighbouring words within each line, then compares the result with shuffled words. The Rohonc has doubled words at 0.37 times chance, on the prose side. The Seraphinianus piles them up at 2.67 times chance, and the Voynich at 2.9 times chance."
+ ],
+ "cross_p": [
+  "Take the last word of a line and the first word of the next. The test looks for that same pair standing together inside a line elsewhere, then counts again with the lines shuffled. In the Rohonc, the written order makes a clear difference, as it does in prose. In the Voynich and Seraphinianus, phrases do not run on across the margin."
+ ],
+ "map_p": [
+  "Each book now becomes a dot, placed by its doubled words and its phrases across line breaks. The dots form two groups. The Rohonc stands with prose, including the deliberately damaged Italian. The Voynich stands with the Seraphinianus: both pile up doubled words, and neither carries phrases over the end of a line."
+ ],
+ "pen_p": [
+  "A smaller link separates the two books that sit together on the chart. In both, the last letter of a word helps predict the first letter of the next. At the Voynich's line endings, that link stops. The Seraphinianus keeps part of it across the margin, and shuffling its lines weakens the link."
+ ],
+ "fail_p": [
+  "A third test turned from line endings to word order. It counted repeated neighbouring pairs of different words, then compared them with pairs after the words on each page were shuffled. Before judging the books, it had to pass its own check on damaged Italian. It missed that mark and is reported here as a failure, giving no verdict."
+ ],
+ "concl_p": [
+  "On the two tests that worked, the Rohonc stands with prose, while the Voynich stands with the Seraphinianus on doubled words and on phrases stopping at line endings. The letter link separates those last two books, and none of these counts reads a script or establishes what its writing says."
+ ],
+ "concl_say": [
+  "On both tests that worked, the Rohonc stands with Italian and Latin prose, apart from the invented book.",
+  "The Voynich stands with the Seraphinianus on doubled words; neither carries a phrase over a line ending.",
+  "The Seraphinianus is not the Voynich's twin: its letter link crosses the line break, and the Voynich's does not."
+ ],
+ "concl_not": [
+  "The tests do not prove that the Rohonc is a language. They show behaviour, not what it says; the reading is separate work.",
+  "The tests do not establish that the Voynich carries no message. One invented book is one example, not a verdict on its contents.",
+  "The tests do not establish that the Seraphinianus is empty. Its maker says the writing carries no meaning; these counts do not decide that."
+ ],
+ "concl_settle": [
+  "A Seraphinianus transcription checked by hand.",
+  "More books known to be invented, measured the same way.",
+  "An independent rerun of these counts."
+ ],
+ "others_p": [
+  "Marco Ponzi made the machine reading in 2023; Jackson Wagner tested the Seraphinianus for meaning and found its doubled words in 2026. Fabio Furini also compares the Voynich and Seraphinianus against Latin and Italian in 2026. None examines the Rohonc: this page adds that book beside them, along with the line-break tests."
+ ],
+ "notes": [
+  "The Seraphinianus machine reading has 18% of its letters wrong; Ponzi reports that about one word in four is exactly right. Damaged Italian passed both reported tests: 0.08 times chance for doubled words, and 10.2% against 6.0% for split pairs.",
+  "The Rohonc doubled-word test uses Király and Tokai's word divisions, part of their decipherment; the line-break test does not depend on them. In an anonymous transcription of 2014 with no word divisions, runs of four signs crossing a line break occur inside lines 36.39% of the time, against 19.96% with lines shuffled.",
+  "The Seraphinianus is one invented book by one hand. Another invented text could behave differently.",
+  "The Voynich and Rohonc line-break figures come from the same saved run used on this site's Voynich page.",
+  "Labels, titles and captions are excluded from all three texts. Only running text was counted.",
+  "The Seraphinianus is in copyright. This page shows a few lines of its script, for comment, and none of its pictures. The example line contains a few words of Ponzi's reading."
+ ],
+ "cta_p": [
+  "The small paper book that behaved like prose is the one this site sets out to read in full, through an attempt at a complete English translation. Built on the dictionary of Levente Zoltán Király and Gábor Tokai, that reading is separate from these counts and is published to be checked."
+ ],
+ "_by": "openai/gpt-6.1-sol",
+ "_fixed": [
+  {
+   "key": "local_c",
+   "what": "-0.0 written as 0.0",
+   "by": "hand, 2026-12-12"
+  },
+  {
+   "key": "notes[5]",
+   "what": "the page now shows a few lines of the script (owner's choice), so the note says so",
+   "by": "hand, 2026-12-12"
+  }
+ ]
+}

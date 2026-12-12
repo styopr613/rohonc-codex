@@ -102,12 +102,16 @@
  "reading_limits": "The reading edition is not the evidence. The gloss printed in full at the back is the evidence. Where the two disagree the gloss is right. A reader who wants the evidence should go there.",
  "sources_cites": [
   "The dictionary is from Király and Tokai's website, and their method from their 2018 paper.",
+  "Five readings were corrected from the word-for-word translation in Levente Zoltán Király and Gábor Tokai's paper.",
   "The explanation of why their site exists is from Király's 2022 paper.",
   "The idea the orientation test rests on is from Ottó Gyürk.",
   "The standing survey of the manuscript is from Benedek Láng's book.",
   "The open transcription is from its anonymous 2014 author.",
   "The Szeged folk tellings one endnote cites are from Kálmány's 1893 collection and Bálint's survey of it.",
-  "The page scans are from the Library of the Hungarian Academy of Sciences."
+  "The known invented book is Serafini's Codex Seraphinianus.",
+  "The text of the Codex Seraphinianus that was counted is Marco Ponzi's machine reading.",
+  "The finding of repeated back-to-back words is from Jackson Wagner's study.",
+  "The notebook comparing the Voynich and Seraphinianus is from Fabio Furini."
  ],
  "_by": "deepseek/deepseek-v3.2",
  "_sheet_words": 2809,

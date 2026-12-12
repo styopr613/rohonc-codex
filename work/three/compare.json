@@ -1,0 +1,356 @@
+{
+ "_about": {
+  "seed": 20261213,
+  "shuffles": 30
+ },
+ "cross": {
+  "italian": {
+   "id": "prose_clean",
+   "label": "Italian prose on the Codex's layout",
+   "n2": {
+    "chance": 15.65,
+    "n": 6559,
+    "obs": 33.95,
+    "z": 42.1
+   },
+   "n4": {
+    "chance": 0.11,
+    "n": 6461,
+    "obs": 0.6,
+    "z": 15.1
+   },
+   "n6": {
+    "chance": 0.0,
+    "n": 6216,
+    "obs": 0.02,
+    "z": 4.2
+   }
+  },
+  "italian_noisy": {
+   "id": "prose_noisy",
+   "label": "The same prose with 18% of its letters damaged",
+   "n2": {
+    "chance": 6.0,
+    "n": 6559,
+    "obs": 10.2,
+    "z": 16.6
+   },
+   "n4": {
+    "chance": 0.0,
+    "n": 6461,
+    "obs": 0.02,
+    "z": 4.2
+   },
+   "n6": {
+    "chance": 0.0,
+    "n": 6216,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  "italian_on_voynich_layout": {
+   "id": "natlang_italian",
+   "label": "Italian prose",
+   "n2": {
+    "chance": 9.64,
+    "headroom": 17.3,
+    "n": 1652,
+    "obs": 25.24,
+    "z": 23.0
+   },
+   "n4": {
+    "chance": 0.03,
+    "headroom": 0.1,
+    "n": 1633,
+    "obs": 0.12,
+    "z": 2.9
+   },
+   "n6": {
+    "chance": 0.04,
+    "headroom": 0.1,
+    "n": 1591,
+    "obs": 0.13,
+    "z": 2.1
+   }
+  },
+  "latin_on_voynich_layout": {
+   "id": "natlang_latin",
+   "label": "Latin prose",
+   "n2": {
+    "chance": 5.68,
+    "headroom": 7.1,
+    "n": 1652,
+    "obs": 12.41,
+    "z": 16.4
+   },
+   "n4": {
+    "chance": 0.09,
+    "headroom": 0.3,
+    "n": 1602,
+    "obs": 0.44,
+    "z": 5.0
+   },
+   "n6": {
+    "chance": 0.06,
+    "headroom": 0.2,
+    "n": 1466,
+    "obs": 0.27,
+    "z": 2.6
+   }
+  },
+  "rohonc": {
+   "id": "rohonc",
+   "label": "The Rohonc Codex (Király and Tokai's words)",
+   "n2": {
+    "chance": 18.23,
+    "headroom": 23.1,
+    "n": 3931,
+    "obs": 37.14,
+    "z": 39.3
+   },
+   "n4": {
+    "chance": 0.87,
+    "headroom": 7.0,
+    "n": 3907,
+    "obs": 7.78,
+    "z": 39.5
+   },
+   "n6": {
+    "chance": 0.24,
+    "headroom": 1.8,
+    "n": 3783,
+    "obs": 2.06,
+    "z": 37.3
+   }
+  },
+  "seraph": {
+   "id": "seraph",
+   "label": "The Codex Seraphinianus (Ponzi's machine reading)",
+   "n2": {
+    "chance": 3.21,
+    "n": 6559,
+    "obs": 3.34,
+    "z": 0.5
+   },
+   "n4": {
+    "chance": 0.0,
+    "n": 6461,
+    "obs": 0.0,
+    "z": -0.2
+   },
+   "n6": {
+    "chance": 0.0,
+    "n": 6216,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  "voynich": {
+   "id": "voynich",
+   "label": "The Voynich manuscript (EVA)",
+   "n2": {
+    "chance": 5.85,
+    "headroom": 0.6,
+    "n": 3345,
+    "obs": 6.46,
+    "z": 2.1
+   },
+   "n4": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 3322,
+    "obs": 0.0,
+    "z": 0.0
+   },
+   "n6": {
+    "chance": 0.0,
+    "headroom": 0.0,
+    "n": 3262,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  }
+ },
+ "examples": {
+  "seraph": {
+   "at": 0,
+   "line": [
+    "RieOd",
+    "RieOd",
+    "ReeeLBn",
+    "ReeeBrgn",
+    "ReeeL",
+    "EleeiLBOiin"
+   ],
+   "page": 1
+  },
+  "voynich": {
+   "at": 7,
+   "line": [
+    "qoky",
+    "cholaiin",
+    "shol",
+    "sheky",
+    "daiin",
+    "cthey",
+    "keol",
+    "saiin",
+    "saiin"
+   ],
+   "page": 3
+  }
+ },
+ "facts": {
+  "italian": {
+   "lines": 7747,
+   "once_pct": 61.4,
+   "pages": 303,
+   "types": 8251,
+   "words": 44707
+  },
+  "italian_noisy": {
+   "lines": 7747,
+   "once_pct": 85.7,
+   "pages": 303,
+   "types": 19591,
+   "words": 44707
+  },
+  "latin": {
+   "lines": 4372,
+   "once_pct": 69.3,
+   "pages": 441,
+   "types": 8563,
+   "words": 29997
+  },
+  "rohonc": {
+   "lines": 4372,
+   "once_pct": 62.0,
+   "pages": 441,
+   "types": 5010,
+   "words": 29997
+  },
+  "seraph": {
+   "lines": 7747,
+   "once_pct": 82.3,
+   "pages": 303,
+   "types": 19662,
+   "words": 44707
+  },
+  "voynich": {
+   "lines": 4118,
+   "once_pct": 68.0,
+   "pages": 206,
+   "types": 7142,
+   "words": 34491
+  }
+ },
+ "labels": {
+  "italian": "Italian prose",
+  "italian_noisy": "Italian prose, 18% of letters damaged",
+  "latin": "Latin prose",
+  "rohonc": "The Rohonc Codex (Király and Tokai's words)",
+  "seraph": "The Codex Seraphinianus (Ponzi's machine reading)",
+  "voynich": "The Voynich manuscript (Takahashi)"
+ },
+ "order": {
+  "italian": {
+   "obs": 34.4,
+   "ratio": 1.55,
+   "shuffled": 22.15,
+   "z": 59.5
+  },
+  "italian_noisy": {
+   "obs": 10.73,
+   "ratio": 1.22,
+   "shuffled": 8.8,
+   "z": 13.3
+  },
+  "latin": {
+   "obs": 22.04,
+   "ratio": 1.66,
+   "shuffled": 13.29,
+   "z": 48.8
+  },
+  "rohonc": {
+   "obs": 50.34,
+   "ratio": 1.74,
+   "shuffled": 28.95,
+   "z": 73.2
+  },
+  "seraph": {
+   "obs": 9.1,
+   "ratio": 1.28,
+   "shuffled": 7.13,
+   "z": 14.7
+  },
+  "voynich": {
+   "obs": 22.11,
+   "ratio": 1.37,
+   "shuffled": 16.11,
+   "z": 22.6
+  }
+ },
+ "twice": {
+  "italian": {
+   "chance": 0.649,
+   "obs": 0.027,
+   "pairs": 36960,
+   "ratio": 0.04,
+   "same": 10,
+   "z": -14.4
+  },
+  "italian_noisy": {
+   "chance": 0.362,
+   "obs": 0.03,
+   "pairs": 36960,
+   "ratio": 0.08,
+   "same": 11,
+   "z": -10.8
+  },
+  "latin": {
+   "chance": 0.649,
+   "obs": 0.039,
+   "pairs": 25625,
+   "ratio": 0.06,
+   "same": 10,
+   "z": -11.3
+  },
+  "rohonc": {
+   "chance": 0.866,
+   "obs": 0.316,
+   "pairs": 25625,
+   "ratio": 0.37,
+   "same": 81,
+   "z": -9.2
+  },
+  "seraph": {
+   "chance": 0.393,
+   "obs": 1.05,
+   "pairs": 36960,
+   "ratio": 2.67,
+   "same": 388,
+   "z": 26.7
+  },
+  "voynich": {
+   "chance": 0.331,
+   "obs": 0.961,
+   "pairs": 30373,
+   "ratio": 2.9,
+   "same": 292,
+   "z": 16.8
+  }
+ },
+ "verdict": {
+  "cross_rohonc": "CARRIES OVER",
+  "cross_seraph": "STARTS FRESH",
+  "cross_voynich": "NOT CALLED",
+  "order_rohonc": "NOT USABLE",
+  "order_seraph": "NOT USABLE",
+  "order_usable": false,
+  "order_voynich": "NOT USABLE",
+  "twice_rohonc": "HELD DOWN",
+  "twice_seraph": "PILED UP",
+  "twice_usable": true,
+  "twice_voynich": "PILED UP"
+ }
+}

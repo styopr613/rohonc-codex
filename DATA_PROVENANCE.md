@@ -351,7 +351,7 @@ check:
 - Levente Zoltán Király and Gábor Tokai, "Cracking the code of the Rohonc
   Codex", *Cryptologia* 42:4 (2018), 285-315.
 - Levente Zoltán Király and Gábor Tokai, "The grammar of the Rohonc Codex",
-  *Cryptologia* (2026), doi:10.1080/01611194.2026.2693467. Published after the
+  *Cryptologia* (2026), [doi:10.1080/01611194.2026.2693467](https://doi.org/10.1080/01611194.2026.2693467). Published after the
   first edition of this reading. It translates 088v-090v word for word; that
   passage was compared with this edition and five readings corrected from it.
 - Levente Zoltán Király, "A Rohonci kódex teológiai karaktere", in *Hagyomány,
@@ -364,6 +364,16 @@ check:
 - The anonymous author of the 2014 open transcription.
 - Lajos Kálmány (1893) and Sándor Bálint (1978/79), for the Szeged folk
   tellings one endnote cites.
+- Luigi Serafini, *Codex Seraphinianus*, Franco Maria Ricci, Milan, 1981.
+- Marco Ponzi, "Neural-Network transliteration of the Codex Seraphinianus"
+  (2023), with the transliteration file at
+  [github.com/marcoponzi/codex_seraphinianus_ocr](https://github.com/marcoponzi/codex_seraphinianus_ocr).
+- Jackson Wagner, ["The Book That Indexes Itself"](https://jacksonw.xyz/posts/the-book-that-indexes-itself/)
+  (2026), with its programs at
+  [github.com/jackson-wxyz/codex-seraphinianus-analysis](https://github.com/jackson-wxyz/codex-seraphinianus-analysis).
+- Fabio Furini, ["Beyond the Signs"](https://fabiofurini.github.io/voynich-seraphinianus-lab/)
+  (2026), an open research notebook on the Voynich manuscript and the Codex
+  Seraphinianus.
 
 ## 4. `data/ref/rohonc/` — the wider reference corpus, 2026-09-20
 
@@ -527,3 +537,34 @@ Commons."
 The verse control on that page is Dante's *Commedia* in the Italian text
 already listed among the reference corpora (`data/ref/dante_it.txt`), read
 here line by line as verse instead of as running words.
+
+## 11. The Codex Seraphinianus on the site — 2026-12-12
+
+The site's Seraphinianus page, and two charts on its Voynich page, count the
+running text of Luigi Serafini's *Codex Seraphinianus* (1981). The book is in
+copyright and its author is alive.
+
+- **The text counted** is Marco Ponzi's machine reading of the page scans,
+  `CS_OCR_TRANSLITERATION.txt` from
+  github.com/marcoponzi/codex_seraphinianus_ocr, fetched 2026-12-12, sha256
+  `a0df6dc711b5ead2bc44c06b1ae850de65443a55248f2dbdfe08bbc6e452c5a6`. His
+  repository carries no licence, so the file is kept in
+  `data/ref/seraphinianus/` and is **not in this repository**. Only counts made
+  from it are published (`work/seraphinianus/page.json`,
+  `work/three/compare.json`), and one line of six words of it is shown on the
+  page as an example, credited to him. By his own figures 18% of the letters in
+  his validation sample were misread; the programs that use the file
+  (`harness/ktseraph.py`, `harness/ktthree.py`) run a damaged-prose control for
+  that reason.
+- **The picture** on the page is one small block of the handwriting, 660 by
+  824 pixels, cut from page n5 of the archive.org scan `codexrotated` (the scan
+  Ponzi read). The owner chose on 2026-12-12 to show a few lines of the script
+  for comment, with the credit "© Luigi Serafini 1981", and none of the book's
+  pictures. The file (`data/ref/seraphinianus/script_crop.jpg`) is not in this
+  repository; without it the page falls back to a typeset card.
+- **Serafini's own words** on the page are quoted from Ponzi's article, which
+  gives them as translated from a 2022 interview by Fabio Pariante. The
+  interview itself was not read.
+- **Read, not fetched:** Jackson Wagner's write-up and repository, and Fabio
+  Furini's notebook. What the page says each found was read at its source on
+  2026-12-12.

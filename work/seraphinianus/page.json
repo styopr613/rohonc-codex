@@ -1,0 +1,320 @@
+{
+ "_about": {
+  "noise": 0.18,
+  "seed": 20261212,
+  "source": "Marco Ponzi, CS_OCR_TRANSLITERATION.txt, 2023"
+ },
+ "alike": {
+  "across_z": 1.1,
+  "within_z": 5.1
+ },
+ "cross": [
+  {
+   "id": "seraph",
+   "label": "The Codex Seraphinianus (Ponzi's machine reading)",
+   "n2": {
+    "chance": 3.21,
+    "n": 6559,
+    "obs": 3.34,
+    "z": 0.5
+   },
+   "n4": {
+    "chance": 0.0,
+    "n": 6461,
+    "obs": 0.0,
+    "z": -0.2
+   },
+   "n6": {
+    "chance": 0.0,
+    "n": 6216,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  },
+  {
+   "id": "prose_clean",
+   "label": "Italian prose on the Codex's layout",
+   "n2": {
+    "chance": 15.65,
+    "n": 6559,
+    "obs": 33.95,
+    "z": 42.1
+   },
+   "n4": {
+    "chance": 0.11,
+    "n": 6461,
+    "obs": 0.6,
+    "z": 15.1
+   },
+   "n6": {
+    "chance": 0.0,
+    "n": 6216,
+    "obs": 0.02,
+    "z": 4.2
+   }
+  },
+  {
+   "id": "prose_noisy",
+   "label": "The same prose with 18% of its letters damaged",
+   "n2": {
+    "chance": 6.0,
+    "n": 6559,
+    "obs": 10.2,
+    "z": 16.6
+   },
+   "n4": {
+    "chance": 0.0,
+    "n": 6461,
+    "obs": 0.02,
+    "z": 4.2
+   },
+   "n6": {
+    "chance": 0.0,
+    "n": 6216,
+    "obs": 0.0,
+    "z": 0.0
+   }
+  }
+ ],
+ "edge": [
+  {
+   "across": 0.0638,
+   "id": "seraph",
+   "keeps": 37.8,
+   "label": "The Codex Seraphinianus (Ponzi's machine reading)",
+   "n_across": 6559,
+   "n_within": 36960,
+   "sd": 0.0034,
+   "within": 0.1686,
+   "within_z": 215.4,
+   "z": 19.0
+  },
+  {
+   "across": 0.0993,
+   "id": "prose_clean",
+   "keeps": 97.8,
+   "label": "Italian prose on the Codex's layout",
+   "n_across": 6559,
+   "n_within": 36960,
+   "sd": 0.0028,
+   "within": 0.1015,
+   "within_z": 176.3,
+   "z": 35.8
+  },
+  {
+   "across": 0.0417,
+   "id": "prose_noisy",
+   "keeps": 118.8,
+   "label": "The same prose with 18% of its letters damaged",
+   "n_across": 6559,
+   "n_within": 36960,
+   "sd": 0.0033,
+   "within": 0.0351,
+   "within_z": 50.0,
+   "z": 12.7
+  }
+ ],
+ "edge_local": [
+  {
+   "id": "seraph",
+   "label": "The Codex Seraphinianus (Ponzi's machine reading)",
+   "n": 6559,
+   "obs": 0.1272,
+   "sd": 0.0041,
+   "shuffled": 0.1,
+   "z": 6.6
+  },
+  {
+   "id": "prose_clean",
+   "label": "Italian prose on the Codex's layout",
+   "n": 6559,
+   "obs": 0.1446,
+   "sd": 0.0033,
+   "shuffled": 0.0484,
+   "z": 29.5
+  },
+  {
+   "id": "prose_noisy",
+   "label": "The same prose with 18% of its letters damaged",
+   "n": 6559,
+   "obs": 0.1071,
+   "sd": 0.0034,
+   "shuffled": 0.066,
+   "z": 11.9
+  },
+  {
+   "id": "voynich",
+   "label": "The Voynich manuscript (Takahashi)",
+   "n": 3339,
+   "obs": 0.0362,
+   "sd": 0.0035,
+   "shuffled": 0.0364,
+   "z": -0.0
+  }
+ ],
+ "facts": {
+  "prose_clean": {
+   "areas": 1188,
+   "letters": 35,
+   "lines": 7747,
+   "mean_word_len": 4.11,
+   "pages": 303,
+   "types": 8251,
+   "words": 44707,
+   "words_per_line_median": 5
+  },
+  "prose_noisy": {
+   "areas": 1188,
+   "letters": 35,
+   "lines": 7747,
+   "mean_word_len": 4.11,
+   "pages": 303,
+   "types": 19727,
+   "words": 44707,
+   "words_per_line_median": 5
+  },
+  "seraph": {
+   "areas": 1188,
+   "letters": 34,
+   "lines": 7747,
+   "mean_word_len": 7.99,
+   "pages": 303,
+   "types": 19662,
+   "words": 44707,
+   "words_per_line_median": 5
+  }
+ },
+ "headline": {
+  "h1": 3.72,
+  "h2": 1.69,
+  "mi": 0.047,
+  "ttr": 0.44,
+  "wordlen": 7.99
+ },
+ "layout": {
+  "cv": 6.3,
+  "last_line_median": 0.88,
+  "last_line_n": 922,
+  "last_line_short_pct": 29,
+  "neighbour_r": 0.22
+ },
+ "pen": [
+  {
+   "across": 0.0513,
+   "id": "seraph",
+   "keeps": 30.4,
+   "label": "The Codex Seraphinianus (Ponzi's machine reading)",
+   "n_across": 6559,
+   "sd": 0.0079,
+   "within": 0.1686,
+   "within_z": 292.2,
+   "z": 6.5
+  },
+  {
+   "across": 0.2269,
+   "id": "prose_clean",
+   "keeps": 223.2,
+   "label": "Italian prose on the Codex's layout",
+   "n_across": 6559,
+   "sd": 0.0056,
+   "within": 0.1017,
+   "within_z": 295.1,
+   "z": 40.6
+  },
+  {
+   "across": 0.0767,
+   "id": "prose_noisy",
+   "keeps": 217.7,
+   "label": "The same prose with 18% of its letters damaged",
+   "n_across": 6559,
+   "sd": 0.0081,
+   "within": 0.0352,
+   "within_z": 60.7,
+   "z": 9.5
+  }
+ ],
+ "rhyme": {
+  "end": [
+   {
+    "chance": 14.8,
+    "lag": 1,
+    "obs": 15.2,
+    "z": 1.3
+   },
+   {
+    "chance": 15.0,
+    "lag": 2,
+    "obs": 15.8,
+    "z": 2.0
+   },
+   {
+    "chance": 15.0,
+    "lag": 3,
+    "obs": 15.5,
+    "z": 1.5
+   },
+   {
+    "chance": 15.1,
+    "lag": 4,
+    "obs": 14.9,
+    "z": -0.4
+   }
+  ],
+  "start": [
+   {
+    "chance": 10.7,
+    "lag": 1,
+    "obs": 11.6,
+    "z": 2.8
+   },
+   {
+    "chance": 10.8,
+    "lag": 2,
+    "obs": 11.6,
+    "z": 2.4
+   },
+   {
+    "chance": 10.8,
+    "lag": 3,
+    "obs": 12.0,
+    "z": 3.9
+   },
+   {
+    "chance": 10.9,
+    "lag": 4,
+    "obs": 10.8,
+    "z": -0.4
+   }
+  ]
+ },
+ "strip": [
+  {
+   "drop": 0,
+   "value": 0.0253,
+   "z": 46.6
+  },
+  {
+   "drop": 1,
+   "value": 0.0002,
+   "z": 0.2
+  },
+  {
+   "drop": 2,
+   "value": -0.0014,
+   "z": -0.5
+  },
+  {
+   "drop": 3,
+   "value": -0.0059,
+   "z": -1.1
+  }
+ ],
+ "verdict": {
+  "cross": "STARTS FRESH",
+  "cross_usable": true,
+  "edge": "NOT CALLED",
+  "edge_local": "ORDER MATTERS",
+  "edge_local_usable": true,
+  "edge_usable": true
+ }
+}

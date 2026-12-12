@@ -1,0 +1,1172 @@
+{
+ "_about": {
+  "judges": [
+   "deepseek/deepseek-v3.2",
+   "openai/gpt-6.1-sol"
+  ],
+  "lines": 54,
+  "ours": "rohonc_translation.md at git tag v1.0.0",
+  "theirs": "Király and Tokai, The grammar of the Rohonc Codex, Cryptologia (2026), doi:10.1080/01611194.2026.2693467, pp. 35-41"
+ },
+ "lines": {
+  "deepseek": {
+   "DIFFERS": 1,
+   "MATCH": 13,
+   "PARTIAL": 40
+  },
+  "final": {
+   "DIFFERS": 4,
+   "MATCH": 11,
+   "PARTIAL": 39
+  },
+  "n": 54,
+  "openai": {
+   "DIFFERS": 4,
+   "MATCH": 20,
+   "PARTIAL": 30
+  },
+  "rows": [
+   {
+    "line": "088v01",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "Here begins this holy gospel",
+    "page": "35"
+   },
+   {
+    "line": "088v02",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "written by holy Luke in",
+    "page": "35"
+   },
+   {
+    "line": "088v03",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "the sixth chapter of his writing.",
+    "page": "35"
+   },
+   {
+    "line": "088v04",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "At that time Lord Jesus said",
+    "page": "35"
+   },
+   {
+    "line": "088v05",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "to his apostles, and the Jewish",
+    "page": "35"
+   },
+   {
+    "line": "088v06",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "people, there was a rich man,",
+    "page": "35"
+   },
+   {
+    "line": "088v07",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "one rich man,",
+    "page": "35"
+   },
+   {
+    "line": "088v08",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "and the rich man, every […] and purple the rich man wore, and",
+    "page": "35"
+   },
+   {
+    "line": "088v09",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "the rich man from day to day made merry; and then that way came",
+    "page": "35"
+   },
+   {
+    "line": "088v10",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "one Lazarus to the rich man's house; and Lazarus was all over",
+    "page": "35"
+   },
+   {
+    "line": "088v11",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "head until toe covered wounds, Lazarus; at that time this rich man",
+    "page": "35"
+   },
+   {
+    "line": "088v12",
+    "mark": "DIFFERS",
+    "marks": {
+     "deepseek": "DIFFERS",
+     "openai": "DIFFERS"
+    },
+    "ours": "to table the rich man sat, the man, the Lord [fared sumptuously] the Lord king [in purple]",
+    "page": "35"
+   },
+   {
+    "line": "088v13",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "this and that, the Lord; and then the rich man, this poor man asked",
+    "page": "35"
+   },
+   {
+    "line": "089r01",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "alms; and the poor man, alms take the rich man [desired]",
+    "page": "35"
+   },
+   {
+    "line": "089r02",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "but the poor man he drove out; and then this poor man lay",
+    "page": "35"
+   },
+   {
+    "line": "089r03",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "outside the gate of the rich man, alone, because the poor man was [full of sores]",
+    "page": "35"
+   },
+   {
+    "line": "089r04",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "was [laid]; and then the poor man desired the crumbs that fell the dogs",
+    "page": "35"
+   },
+   {
+    "line": "089r05",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "from the rich man's table […] the poor man […]; and then",
+    "page": "35"
+   },
+   {
+    "line": "089r06",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "the rich man had many dogs, and the dogs came, this Lazarus and",
+    "page": "35-36"
+   },
+   {
+    "line": "089r07",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "the dogs licked Lazarus […] and Lazarus more",
+    "page": "36"
+   },
+   {
+    "line": "089r08",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "was of the dogs have mercy, this Lazarus; in turn from the rich man",
+    "page": "36"
+   },
+   {
+    "line": "089r09",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "mercy […] lame mercy; and then this Lazarus",
+    "page": "36-37"
+   },
+   {
+    "line": "089r10",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "died, went with angels to heaven, to glory, literally, from God the Father the Most High this Lazarus, and Lazarus",
+    "page": "37"
+   },
+   {
+    "line": "089r11",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "PARTIAL"
+    },
+    "ours": "the angels took, and carried Lazarus into the bosom of Abraham",
+    "page": "37"
+   },
+   {
+    "line": "089r12",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "the forefather. And then this rich man saw this miracle, of this Lazarus",
+    "page": "37"
+   },
+   {
+    "line": "089v01",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "who Lazarus did, the angels, the Father, heaven; and then this",
+    "page": "37"
+   },
+   {
+    "line": "089v02",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "rich man died, and this rich man [also] in the evil was buried; and then",
+    "page": "37"
+   },
+   {
+    "line": "089v03",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "he suffered in the evil, this rich man; he looked up and saw Lazarus",
+    "page": "37"
+   },
+   {
+    "line": "089v04",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "in the bosom of father Abraham, and this rich man cried",
+    "page": "37"
+   },
+   {
+    "line": "089v05",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "father Abraham, said the father, Lazarus, because this […] the poor man, of",
+    "page": "37"
+   },
+   {
+    "line": "089v06",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "Lazarus, a little finger dip in water, and cool it",
+    "page": "37"
+   },
+   {
+    "line": "089v07",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "on the rich man's tongue [cool] flame the soul of the rich man; and from",
+    "page": "37"
+   },
+   {
+    "line": "089v08",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "[…] for ever, of the rich man. And then father Abraham: this",
+    "page": "37"
+   },
+   {
+    "line": "089v09",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "rich man, son of the Father, this rich man had good things [in thy lifetime] he is",
+    "page": "37"
+   },
+   {
+    "line": "089v10",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "Lazarus was [evil things] [now] the people; in turn this rich man was",
+    "page": "37"
+   },
+   {
+    "line": "089v11",
+    "mark": "DIFFERS",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "DIFFERS"
+    },
+    "ours": "rich blind [lifted up his eyes] this rich man, Lazarus took the crumbs that fell",
+    "page": "37-38"
+   },
+   {
+    "line": "089v12",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "the dogs the rich man's table; the rich man took [fell from] the rich man, Lazarus take",
+    "page": "38"
+   },
+   {
+    "line": "090r01",
+    "mark": "DIFFERS",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "DIFFERS"
+    },
+    "ours": "said father Abraham, take Lazarus [send] opposite the people. And then",
+    "page": "38"
+   },
+   {
+    "line": "090r02",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "father Abraham: a great chasm between the rich man […] or […]",
+    "page": "38"
+   },
+   {
+    "line": "090r03",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "this is the netherworld, most high, evil upon evil; who cries, this […]",
+    "page": "38"
+   },
+   {
+    "line": "090r04",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "father Abraham; and Lazarus [may come] in the bosom of father",
+    "page": "38"
+   },
+   {
+    "line": "090r05",
+    "mark": "MATCH",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "MATCH"
+    },
+    "ours": "Abraham; and a second time this rich man cried, father Abraham,",
+    "page": "38"
+   },
+   {
+    "line": "090r06",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "send Lazarus [great gulf] opposite world the rich man has, the trespass, these two, of the rich man",
+    "page": "38"
+   },
+   {
+    "line": "090r07",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "brethren, because the brethren […] of the rich man, how in this rich man's suffering",
+    "page": "38"
+   },
+   {
+    "line": "090r08",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "because these brethren, the man sins, from [repent] then is damned",
+    "page": "38"
+   },
+   {
+    "line": "090r09",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "the man, as the rich man, this rich man is damned. Said father Abraham, they have",
+    "page": "38-39"
+   },
+   {
+    "line": "090r10",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "the brethren, the trespass, this prophet, and preaching, because this prophet preaches",
+    "page": "39"
+   },
+   {
+    "line": "090r11",
+    "mark": "DIFFERS",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "DIFFERS"
+    },
+    "ours": "evil; the man, the brethren be damned and a third time he cried, this",
+    "page": "39"
+   },
+   {
+    "line": "090v01",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "the rich man; father Abraham […] the prophet preaches, believe [fell from]",
+    "page": "40"
+   },
+   {
+    "line": "090v02",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "[neither] good, the man Lazarus, believing",
+    "page": "40"
+   },
+   {
+    "line": "090v03",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "MATCH"
+    },
+    "ours": "and the body rose from the dead, the poor man. Said father Abraham, in turn who cannot",
+    "page": "40-41"
+   },
+   {
+    "line": "090v04",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "MATCH",
+     "openai": "PARTIAL"
+    },
+    "ours": "the brethren, the prophet, let the brethren believe, and the preaching",
+    "page": "41"
+   },
+   {
+    "line": "090v05",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "and good, from the man […] […] the brethren believe; and the body",
+    "page": "41"
+   },
+   {
+    "line": "090v06",
+    "mark": "PARTIAL",
+    "marks": {
+     "deepseek": "PARTIAL",
+     "openai": "PARTIAL"
+    },
+    "ours": "rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel.",
+    "page": "41"
+   }
+  ]
+ },
+ "s1": {
+  "judges": {
+   "deepseek/deepseek-v3.2": {
+    "picked": "theirs",
+    "sure": 95
+   },
+   "openai/gpt-6.1-sol": {
+    "picked": "theirs",
+    "sure": 100
+   }
+  },
+  "order_shown": [
+   "kafka",
+   "theirs",
+   "prodigal",
+   "josephus",
+   "odyssey"
+  ],
+  "verdict": "PASS"
+ },
+ "s2": {
+  "controls": {
+   "kafka": {
+    "found_pct": 0.0,
+    "n": 57,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 0,
+    "whole": 0,
+    "whole_pct": 0.0
+   },
+   "odyssey": {
+    "found_pct": 1.8,
+    "n": 57,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 1,
+    "whole": 0,
+    "whole_pct": 0.0
+   },
+   "prodigal": {
+    "found_pct": 0.0,
+    "n": 57,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 0,
+    "whole": 0,
+    "whole_pct": 0.0
+   },
+   "prodigal_events_in_ours": {
+    "found_pct": 0.0,
+    "n": 59,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 0,
+    "whole": 0,
+    "whole_pct": 0.0
+   }
+  },
+  "events": 57,
+  "list": [
+   {
+    "at": "088v02",
+    "deepseek": "WHOLE",
+    "event": "Saint Luke writes in his sixth chapter",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v04",
+    "deepseek": "WHOLE",
+    "event": "The Lord Jesus speaks to disciples and Jewish people",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v08",
+    "deepseek": "PART",
+    "event": "There was a rich man in fine linen and purple",
+    "openai": "PART"
+   },
+   {
+    "at": "088v09",
+    "deepseek": "WHOLE",
+    "event": "He caroused from day to day",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v10",
+    "deepseek": "WHOLE",
+    "event": "A certain Lazarus went to the rich man's house",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v10",
+    "deepseek": "WHOLE",
+    "event": "Lazarus was covered with wounds from head to toe",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v12",
+    "deepseek": "PART",
+    "event": "The rich man seated lords, ladies, kings, emperors at his table",
+    "openai": "PART"
+   },
+   {
+    "at": "088v13",
+    "deepseek": "PART",
+    "event": "Lazarus begged the rich man for alms",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r01",
+    "deepseek": "PART",
+    "event": "The rich man did not give alms",
+    "openai": "PART"
+   },
+   {
+    "at": "089r02",
+    "deepseek": "PART",
+    "event": "Lazarus was chased out",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r02",
+    "deepseek": "PART",
+    "event": "Lazarus lay outside the rich man's door",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r04",
+    "deepseek": "PART",
+    "event": "Lazarus wanted crumbs from the rich man's table",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r05",
+    "deepseek": "PART",
+    "event": "He was not given crumbs",
+    "openai": "PART"
+   },
+   {
+    "at": "089r06",
+    "deepseek": "WHOLE",
+    "event": "The rich man had many dogs",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r06",
+    "deepseek": "WHOLE",
+    "event": "The dogs came to Lazarus",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r07",
+    "deepseek": "PART",
+    "event": "The dogs licked Lazarus' wounds",
+    "openai": "PART"
+   },
+   {
+    "at": "089r07",
+    "deepseek": "PART",
+    "event": "Lazarus got more mercy from dogs than from the rich man",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r09",
+    "deepseek": "NO",
+    "event": "Lazarus still believed in mercy",
+    "openai": "PART"
+   },
+   {
+    "at": "089r10",
+    "deepseek": "WHOLE",
+    "event": "Lazarus died",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r10",
+    "deepseek": "PART",
+    "event": "God sent an angel to Lazarus",
+    "openai": "PART"
+   },
+   {
+    "at": "089r11",
+    "deepseek": "PART",
+    "event": "The angel took Lazarus",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r11",
+    "deepseek": "PART",
+    "event": "The angel carried Lazarus to Abraham's bosom",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r12",
+    "deepseek": "PART",
+    "event": "The rich man saw the angel's miracle for Lazarus",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v02",
+    "deepseek": "WHOLE",
+    "event": "The rich man died",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v02",
+    "deepseek": "PART",
+    "event": "The rich man was buried in hell",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v03",
+    "deepseek": "PART",
+    "event": "The rich man suffered in hell",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v03",
+    "deepseek": "PART",
+    "event": "The rich man looked up",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v03",
+    "deepseek": "PART",
+    "event": "The rich man saw Lazarus in Abraham's bosom",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v04",
+    "deepseek": "PART",
+    "event": "The rich man cried to Father Abraham",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v05",
+    "deepseek": "PART",
+    "event": "The rich man asked Abraham to tell Lazarus to wet a finger",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v06",
+    "deepseek": "PART",
+    "event": "The rich man asked for Lazarus to put water on his tongue",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v09",
+    "deepseek": "PART",
+    "event": "Abraham called the rich man 'my son'",
+    "openai": "PART"
+   },
+   {
+    "at": "089v09",
+    "deepseek": "PART",
+    "event": "Abraham said the rich man received good in the upper world",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v10",
+    "deepseek": "PART",
+    "event": "Abraham said Lazarus suffered in the upper world",
+    "openai": "PART"
+   },
+   {
+    "at": "089v11",
+    "deepseek": "PART",
+    "event": "Abraham said the rich man was rich enough to give crumbs",
+    "openai": "PART"
+   },
+   {
+    "at": "089v12",
+    "deepseek": "PART",
+    "event": "Abraham said the rich man did not give crumbs",
+    "openai": "PART"
+   },
+   {
+    "at": "090r01",
+    "deepseek": "PART",
+    "event": "Abraham said Lazarus takes contrary to the upper world",
+    "openai": "PART"
+   },
+   {
+    "at": "090r02",
+    "deepseek": "PART",
+    "event": "Abraham said there is a great abyss between them",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090r03",
+    "deepseek": "PART",
+    "event": "Abraham asked if the netherworld would come up from hell",
+    "openai": "PART"
+   },
+   {
+    "at": "090r03",
+    "deepseek": "PART",
+    "event": "The rich man cried from hell to Abraham",
+    "openai": "PART"
+   },
+   {
+    "at": "090r04",
+    "deepseek": "PART",
+    "event": "Lazarus was happy in Abraham's bosom",
+    "openai": "PART"
+   },
+   {
+    "at": "090r05",
+    "deepseek": "PART",
+    "event": "The rich man cried a second time",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090r06",
+    "deepseek": "PART",
+    "event": "The rich man asked Abraham to send Lazarus to the upper world",
+    "openai": "PART"
+   },
+   {
+    "at": "090r06",
+    "deepseek": "PART",
+    "event": "The rich man said he has five brothers up there",
+    "openai": "PART"
+   },
+   {
+    "at": "090r06",
+    "deepseek": "PART",
+    "event": "The rich man wanted Lazarus to speak to his brothers",
+    "openai": "PART"
+   },
+   {
+    "at": "090r07",
+    "deepseek": "PART",
+    "event": "The rich man wanted Lazarus to tell of his suffering",
+    "openai": "PART"
+   },
+   {
+    "at": "090r08",
+    "deepseek": "PART",
+    "event": "The rich man said his brothers are sinners",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090r08",
+    "deepseek": "PART",
+    "event": "The rich man said his brothers will get damned",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090r09",
+    "deepseek": "PART",
+    "event": "Abraham said the brothers have prophets and teachers",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090r10",
+    "deepseek": "PART",
+    "event": "Abraham said if brothers listen they won't get damned",
+    "openai": "PART"
+   },
+   {
+    "at": "090r11",
+    "deepseek": "PART",
+    "event": "The rich man cried a third time",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090v01",
+    "deepseek": "PART",
+    "event": "The rich man said his brothers don't believe prophets",
+    "openai": "PART"
+   },
+   {
+    "at": "090v02",
+    "deepseek": "PART",
+    "event": "The rich man said they would better believe Lazarus",
+    "openai": "PART"
+   },
+   {
+    "at": "090v02",
+    "deepseek": "PART",
+    "event": "The rich man said they would believe Lazarus rising bodily",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090v03",
+    "deepseek": "PART",
+    "event": "Abraham said if they don't believe prophets they won't believe Lazarus",
+    "openai": "PART"
+   },
+   {
+    "at": "090v05",
+    "deepseek": "PART",
+    "event": "Abraham said they won't believe a dead Lazarus rising bodily",
+    "openai": "PART"
+   },
+   {
+    "at": "090v06",
+    "deepseek": "WHOLE",
+    "event": "The Holy Gospel ends",
+    "openai": "WHOLE"
+   }
+  ],
+  "ours": {
+   "deepseek/deepseek-v3.2": {
+    "found_pct": 98.2,
+    "n": 57,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 46,
+    "whole": 10,
+    "whole_pct": 17.5
+   },
+   "openai/gpt-6.1-sol": {
+    "found_pct": 100.0,
+    "n": 57,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 24,
+    "whole": 33,
+    "whole_pct": 57.9
+   }
+  },
+  "verdict": "NOT SHOWN"
+ },
+ "s3": {
+  "details": 25,
+  "list": [
+   {
+    "at": "088v01",
+    "deepseek": "WHOLE",
+    "detail": "The passage identifies itself as a Holy Gospel written by Saint Luke in his sixth chapter.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v04",
+    "deepseek": "WHOLE",
+    "detail": "Jesus addresses his disciples and the Jewish people.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v09",
+    "deepseek": "WHOLE",
+    "detail": "The rich man carouses daily.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v09",
+    "deepseek": "PART",
+    "detail": "Lazarus walks to the rich man's house rather than being laid at his gate.",
+    "openai": "PART"
+   },
+   {
+    "at": "088v10",
+    "deepseek": "WHOLE",
+    "detail": "Lazarus has wounds from head to toe.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "088v12",
+    "deepseek": "PART",
+    "detail": "The rich man hosts lords, ladies, kings, and emperors at his table.",
+    "openai": "PART"
+   },
+   {
+    "at": "088v13",
+    "deepseek": "PART",
+    "detail": "Lazarus begs the rich man for alms, receives none, and is chased out.",
+    "openai": "PART"
+   },
+   {
+    "at": "089r04",
+    "deepseek": "PART",
+    "detail": "Lazarus is explicitly denied the crumbs he desires.",
+    "openai": "PART"
+   },
+   {
+    "at": "089r06",
+    "deepseek": "WHOLE",
+    "detail": "The dogs belong to the rich man, who has many of them.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r07",
+    "deepseek": "PART",
+    "detail": "The dogs show Lazarus more mercy than the rich man does.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089r09",
+    "deepseek": "NO",
+    "detail": "Lazarus continues to believe in mercy.",
+    "openai": "PART"
+   },
+   {
+    "at": "089r10",
+    "deepseek": "PART",
+    "detail": "God the Father sends a single angel from high heaven to carry Lazarus, rather than multiple angels carrying him.",
+    "openai": "PART"
+   },
+   {
+    "at": "089r12",
+    "deepseek": "PART",
+    "detail": "The rich man witnesses the angel's treatment of Lazarus before dying.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v02",
+    "deepseek": "PART",
+    "detail": "The rich man is buried in hell rather than being buried and subsequently described in hell.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v06",
+    "deepseek": "PART",
+    "detail": "The rich man requests Lazarus's little finger rather than the tip of his finger.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "089v09",
+    "deepseek": "PART",
+    "detail": "Abraham explicitly reproaches the rich man for withholding crumbs he could afford to give Lazarus.",
+    "openai": "PART"
+   },
+   {
+    "at": "090r01",
+    "deepseek": "NO",
+    "detail": "Abraham says, 'He takes contrary to the upper world.'",
+    "openai": "PART"
+   },
+   {
+    "at": "090r02",
+    "deepseek": "NO",
+    "detail": "Abraham asks whether the netherworld would come up from the depth of hell.",
+    "openai": "PART"
+   },
+   {
+    "at": "090r06",
+    "deepseek": "PART",
+    "detail": "The rich man asks Lazarus to tell his brothers specifically how he suffers.",
+    "openai": "PART"
+   },
+   {
+    "at": "090r08",
+    "deepseek": "PART",
+    "detail": "The rich man explicitly calls his brothers sinners who will be damned as he was.",
+    "openai": "WHOLE"
+   },
+   {
+    "at": "090r10",
+    "deepseek": "PART",
+    "detail": "Abraham names prophets and teachers rather than Moses and the prophets.",
+    "openai": "PART"
+   },
+   {
+    "at": "090r10",
+    "deepseek": "PART",
+    "detail": "Abraham explicitly says listening to the prophets and teachers prevents damnation.",
+    "openai": "PART"
+   },
+   {
+    "at": "090v01",
+    "deepseek": "PART",
+    "detail": "The rich man says his brothers do not want to believe the prophets and teachers.",
+    "openai": "PART"
+   },
+   {
+    "at": "090v02",
+    "deepseek": "PART",
+    "detail": "The rich man says his brothers would believe a bodily resurrected Lazarus rather than saying they would repent.",
+    "openai": "PART"
+   },
+   {
+    "at": "090v04",
+    "deepseek": "PART",
+    "detail": "Abraham's final reply specifically describes a bodily resurrected Lazarus rather than an unspecified person rising from the dead.",
+    "openai": "WHOLE"
+   }
+  ],
+  "ours": {
+   "deepseek/deepseek-v3.2": {
+    "found_pct": 88.0,
+    "n": 25,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 17,
+    "whole": 5,
+    "whole_pct": 20.0
+   },
+   "openai/gpt-6.1-sol": {
+    "found_pct": 100.0,
+    "n": 25,
+    "out_of_order": 0,
+    "out_of_order_pct": 0.0,
+    "part": 14,
+    "whole": 11,
+    "whole_pct": 44.0
+   }
+  }
+ }
+}

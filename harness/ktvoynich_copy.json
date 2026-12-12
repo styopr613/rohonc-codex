@@ -10,10 +10,10 @@
  "grid_c": "Each square shows how much more or less often than chance a word ending meets a word opening. Switch to “across a line break” and the grid empties.",
  "cliff_h": "The link stops at every margin",
  "keep_t": "What survives a line break",
- "keep_c": "Prose keeps nearly all its link: Italian retains 95.8% and Latin 88.4%. The Voynich retains 1.9% to 4.9% across four transcriptions, while a poem in its own lines also keeps little: this test separates prose from text composed a line at a time.",
+ "keep_c": "Prose keeps nearly all its word-edge link across a line break; the Voynich keeps only a few per cent across four transcriptions. A poem in its own lines keeps little too, so this test separates running prose from text composed a line at a time. The invented script of the Codex Seraphinianus keeps far more than the Voynich: 37.8%.",
  "two_h": "Comparing word pairs across line breaks",
  "cross_t": "Pairs that cross the margin",
- "cross_c": "Compare repeated word pairs across real and shuffled line breaks. With three words on each side, Rohonc repeats 2.06% of these six-word runs inside lines; the Voynich repeats none.",
+ "cross_c": "No six-word run spanning a Voynich line break also appears inside a line; in the Rohonc Codex, 2.06% do. The chart also includes the Codex Seraphinianus, a book known to be invented: 3.34% of its split word pairs recur inside lines, against 3.21% after shuffling.",
  "poem_h": "Is it a poem?",
  "pages_t": "Line length page by page",
  "pages_c": "Average Voynich line length ranges from 27 to 71 characters across pages. Dante’s lines stay between 30 and 39.",
@@ -112,6 +112,13 @@
     "two_h",
     "two_p",
     "brief"
+   ],
+   "by": "openai/gpt-6.1-sol"
+  },
+  {
+   "keys": [
+    "cross_c",
+    "keep_c"
    ],
    "by": "openai/gpt-6.1-sol"
   }
