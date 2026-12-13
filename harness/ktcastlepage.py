@@ -57,14 +57,14 @@ CSS = r"""
 .prose .ca-hero h1{font-size:clamp(32px,4.8vw,58px);line-height:1.05;margin:0 0 14px;max-width:940px;text-wrap:balance}
 .ca-hero h1::before{content:"";display:block;width:56px;height:5px;background:#feda4a;margin:0 0 22px}
 .ca-hero .dek{font-size:clamp(19px,1.9vw,22.5px);line-height:1.42;margin:0 0 26px;max-width:780px}
-.ca-fig{margin:30px 0 12px}
-.ca-fig img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:3px;background:#15110c}
-.ca-fig figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:7px}
+.ca-fig{margin:30px auto 14px;max-width:860px;padding:12px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08);box-sizing:border-box}
+.ca-fig img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:3px;background:#15110c}
+.ca-fig figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
 .ca-fig .cr{font-style:italic}
 .prose .ca-fig .cr a{color:inherit}
-.ca-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px;align-items:start}
-.ca-duo figure{margin:0}
-.ca-duo img{display:block;width:100%;height:420px;object-fit:cover;object-position:center;border-radius:3px;background:#15110c}
+.ca-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px;align-items:start;max-width:860px;margin-left:auto;margin-right:auto}
+.ca-duo figure{margin:0;padding:12px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.ca-duo img{display:block;width:100%;height:320px;object-fit:cover;object-position:center;border-radius:3px;background:#15110c}
 .ca-duo figcaption{font-size:14px;line-height:1.4;color:var(--soft);margin-top:7px}
 .ca-duo figcaption b{display:block;font-family:Cinzel,serif;font-weight:400;letter-spacing:.06em;font-size:13px;color:var(--rub);text-transform:uppercase;margin-bottom:2px}
 
