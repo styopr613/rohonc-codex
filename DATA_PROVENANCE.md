@@ -626,6 +626,12 @@ The castle's ground plan is József Könyöki's drawing of 1883 (public domain),
 caption strip cropped off. The paragraph on the castle's rooms (stucco ceilings and ceiling
 paintings in the south and east wings, the chapel, Carlo della Torre, Filiberto Lucchese) follows
 the German and English Wikipedia articles on Schloss Rechnitz, which cite *Dehio Burgenland* (1976),
-p. 249. No photograph of the interior has been found; the castle burned in 1945 and was pulled down.
+p. 249. Two photographs of the interior, the castle chapel and a stucco ceiling, are shown from
+Dagobert Frey, *Das Burgenland, seine Bauten und Kunstschätze* (Vienna: Anton Schroll, 1929),
+plates 141 and 142, pp. 70-71, photographs by the Österreichische Bundeslichtbildstelle; public
+domain (Austrian simple photographs are protected 50 years from publication; published 1929, so
+also public domain in the US). Cropped and turned upright from the
+[Internet Archive scan](https://archive.org/details/dasburgenlandsei0000dago/page/70/).
+The castle burned in 1945 and was pulled down.
 Resized for the web only. Copies are in `data/ref/rechnitz/img/` (gitignored).
 

@@ -48,6 +48,10 @@ def _ps(v, cls=""):
 
 
 PLAN = ("konyoki1883_plan.jpg", "castle-plan-1883.jpg")   # József Könyöki's plan, 1883, public domain; scan via varak.hu
+# Two photographs of the castle's interior, Österreichische Bundeslichtbildstelle, printed in Dagobert Frey,
+# Das Burgenland, seine Bauten und Kunstschätze (Vienna, 1929), plates 141 and 142, p. 70-71; public domain.
+FREY = [("frey1929_chapel.jpg", "chapel-1929.jpg"), ("frey1929_stucco.jpg", "stucco-1929.jpg")]
+FREY_URL = "https://archive.org/details/dasburgenlandsei0000dago/page/70/"
 
 
 def images():
@@ -55,6 +59,7 @@ def images():
     out = [(os.path.join(KZ, a), b) for a, b, _ in KZ_FILES if os.path.isfile(os.path.join(KZ, a))]
     if os.path.isfile(os.path.join(KZ, PLAN[0])):
         out.append((os.path.join(KZ, PLAN[0]), PLAN[1]))
+    out += [(os.path.join(KZ, x), y) for x, y in FREY if os.path.isfile(os.path.join(KZ, x))]
     return out
 
 
@@ -65,6 +70,7 @@ CSS = r"""
 .ca-hero .dek{font-size:clamp(19px,1.9vw,22.5px);line-height:1.42;margin:0 0 26px;max-width:780px}
 .ca-fig{margin:30px auto 14px;max-width:860px;padding:12px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08);box-sizing:border-box}
 .ca-fig img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:3px;background:#15110c}
+.ca-duo.inside img{height:460px;object-position:center}.vy .ca-credit,.prose .ca-credit{max-width:860px;margin:8px auto 0;text-align:center;font-size:13px;color:var(--soft)}
 .ca-fig.plan{max-width:660px}.ca-fig.plan img{max-height:none;object-fit:contain;background:#fff}
 .ca-fig figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
 .ca-fig .cr{font-style:italic}
@@ -110,7 +116,14 @@ def page(kz_base="/rohonc/img/castle"):
         + band(f"{kz_base}/{PLAN[1]}?v={V}",
                "Hand-drawn ground plan of the castle: wings around a large trapezoid courtyard with a well in its centre, and a scale bar",
                "The castle&rsquo;s ground plan, drawn by József Könyöki in 1883: the wings around the great courtyard, the well at its centre.",
-               'Drawing, public domain; scan from <a href="https://varak.hu/latnivalo/index/45-Rohonc-Batthyany-varkastely/" rel="noopener">varak.hu</a>.', cls="plan"))
+               'Drawing, public domain; scan from <a href="https://varak.hu/latnivalo/index/45-Rohonc-Batthyany-varkastely/" rel="noopener">varak.hu</a>.', cls="plan")
+        + '<div class="ca-duo inside">'
+        f'<figure><img src="{kz_base}/{FREY[0][1]}?v={V}" alt="The castle chapel in 1929: a stucco barrel vault, an altar between two arched windows, statues and pews" loading="lazy">'
+        '<figcaption><b>The chapel</b>The castle chapel in 1929, its stucco thought to be the work of Filiberto Lucchese.</figcaption></figure>'
+        f'<figure><img src="{kz_base}/{FREY[1][1]}?v={V}" alt="Close view of a baroque stucco ceiling with shell and leaf ornament around painted panels" loading="lazy">'
+        '<figcaption><b>A ceiling</b>Stucco on one of the castle&rsquo;s ceilings, 1929.</figcaption></figure></div>'
+        f'<p class="vy-cap ca-credit">Both photographs: Österreichische Bundeslichtbildstelle, in Dagobert Frey, <em>Das Burgenland, seine Bauten und Kunstschätze</em> (Vienna, 1929), plates 141 and 142; public domain. '
+        f'<a href="{FREY_URL}" rel="noopener">Scan, Internet Archive</a>.</p>')
 
     paper = '<a href="https://doi.org/10.1080/01611194.2026.2711207"><em>Cryptologia</em> (2026)</a>'
     scribe = card(2, "scribe") + (
