@@ -606,3 +606,19 @@ word-for-word translations of the four pages in Figures 6 to 9. They were read
 on 13 December 2026 to check this edition's readings at the places in the
 codex named by the paper. That check changed no reading. The places: 059v-061r and
 190v (Emmaus, Luke and Cleopas), 018v (Elizabeth), 161r (the four bearers), 013r (the unnamed prophet).
+
+## 13. The Castle at Rohonc page — 2026-12-13
+
+The page `castle.html` (built by `harness/ktcastlepage.py`, words in `harness/ktcastle_copy.json`,
+written by GPT from notes checked by hand) draws on: Láng, Bobory, Király and Tokai (2026), above,
+for the letter of 1571; Claudia Kuretsidis-Haider, Winfried R. Garscha and Siegfried Sanwald, in
+*Verfolgung und Ahndung*, Documentation Centre of Austrian Resistance, Yearbook 2021, pp. 28-33,
+for the massacre of 24-25 March 1945 and the trials; kreuzstadl.net (Verein RE.F.U.G.I.U.S.) for the
+trials; and the Wikipedia articles on Schloss Rechnitz and Rechnitz for the castle's history.
+
+Two photographs of the Kreuzstadl memorial are shown, both by Haeferl, Wikimedia Commons,
+CC BY-SA 4.0, credited and linked on the page:
+[Rechnitz - Kreuzstadl - 2.jpg](https://commons.wikimedia.org/wiki/File:Rechnitz_-_Kreuzstadl_-_2.jpg) and
+[Rechnitz - Kreuzstadl - 7.jpg](https://commons.wikimedia.org/wiki/File:Rechnitz_-_Kreuzstadl_-_7.jpg).
+Resized for the web only. Copies are in `data/ref/rechnitz/img/` (gitignored).
+

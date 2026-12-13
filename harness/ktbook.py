@@ -354,7 +354,7 @@ def _intro_all():
     v = ktverify.accounting()
     return """The Rohonc Codex is a sixteenth-century manuscript written in an obscure script that has baffled scholars for centuries. The book is 224 leaves, or about 450 pages long, and came to the Library of the Hungarian Academy of Sciences in Budapest in 1838. It was donated along with the library of Count Gusztáv Batthyány, from his estate at Rohonc -- now Rechnitz, Austria. The estate gave the book its name though it did not give anyone the means to read it.
 
-The pictures offered an apparent way in. There were crucifixions and gospel scenes. But the script ran from right to left, and its several hundred signs did not behave like the letters of a familiar alphabet. Most stood for whole words. Even the language beneath them was not Hungarian. The scribe appears to have invented it.
+The pictures offered a way in. There were crucifixions and gospel scenes. But the script ran from right to left, and its several hundred signs did not behave like the letters of a familiar alphabet. Most stood for whole words. Even the language beneath them was not Hungarian. The scribe appears to have invented it.
 
 For 180 years nobody could read the book. There was no shortage of attempts. One reader found Sumerian in it. Another took it for a chronicle of the Vlachs. Another read it as Hindi written in Brahmi script. None of these readings matched the pictures.
 
