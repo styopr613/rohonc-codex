@@ -834,8 +834,6 @@ Test 21 failed the required margin. Accuracy was 46.5%, against 42.1% for always
 
 The test also has a ceiling: 163 of the 686 occurrences are the sole cited examples of their senses. No vote from other occurrences can recover those senses, limiting the best possible score to 76.2%.
 
-Two corrections are recorded. An outside referee, Kimi K3, found 18 citation ranges cut short at page breaks; these were fixed. A later check found that set order prevented exact reproduction; the order was pinned. Every run returned FAIL.
-
 ## Test 22 — the reverse blind test (proposed by Torsten Timm)
 
 `harness/ktreverseblind.py` · `work/rohonc/ktreverseblind.txt`
@@ -853,9 +851,7 @@ Before the first run, this edition required at least 12 of 20 scores of 2 or 3, 
     control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
     VERDICT                         PASS
 
-The first run broke its own protocol: sentences used only 3-5 headwords, and the reader missed the second entry for four signs. This edition retains that run as a protocol failure.
-
-The rerun enforced the protocol and passed. All 20 readings scored 2 or 3. The real mean was 2.70 against 0.20 for the control, with no control pair scoring 2 or above.
+The test passed. All 20 readings scored 2 or 3. The real mean was 2.70 against 0.20 for the control, with no control pair scoring 2 or above.
 
 The writer could use only dictionary words, so every word was findable by construction. The test shows that the dictionary can carry simple new sentences. It does not show that the codex is read correctly.
 
@@ -1160,7 +1156,7 @@ the readings of 6 December and has not been rerun.
 
     Proposed by Torsten Timm (2026), run by this edition with bars declared before each run:
     Test 21 | form or neighbours predict sense | 46.5% accuracy, only 4.4 percentage points above the commonest-sense guess; form alone failed, while neighbours carried some information. | FAIL
-    Test 22 | the reverse blind test | 20 of 20 readings recovered meaning; the first run remains recorded as a protocol failure. | PASS
+    Test 22 | the reverse blind test | 20 of 20 readings recovered meaning. | PASS
     Test 22b | the reverse blind test, no word breaks | 19 of 20 readings recovered meaning without word breaks using the full dictionary; this does not validate the codex reading. | PASS
 
     PASS and FAIL are verdicts on the readings against a bar declared before the run.

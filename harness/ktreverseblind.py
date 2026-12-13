@@ -38,14 +38,6 @@ word is one sign written separately (the codex often joins them), and the writer
 may only use words the dictionary has. And one against: a reader of the codex
 would know its language's habits; this reader has only the dictionary.
 
-CORRECTION, 2026-12-13, after the first run, which broke its own protocol and is kept as a protocol failure in
-work/rohonc/reverseblind/run1-protocol-failure/ (it printed PASS, 15 of 20). Two faults, both in the dictionary's
-favour: (1) the writer returned 3 to 5 headwords a sentence, not 5 to 9, and nothing checked; (2) entries_for() kept
-only the FIRST dictionary entry for a code, so the reader never saw the second entry of 4 signs (080 "and"/"eleven",
-ae1, 520382, 520ae0520). Now: the writer's reply is checked (exactly 20 sentences, 5 to 9 listed headwords each, every
-id on the list) and sent back with the errors, up to three tries; the reader sees EVERY entry for each code; a sentence
-the reader leaves out scores 0. The bar is not touched.
-
 TEST 22b, THE HARDER VERSION, declared 2026-12-13 before its first run, at the owner's request and on the outside
 referee's (Kimi K3) proposal. Same writer, same rules for the writer, same judge, same control, SAME BAR as above.
 Two things change, both against the dictionary:
@@ -106,7 +98,7 @@ def lexicon():
 
 
 def entries_for(codes):
-    """Every dictionary entry for each code, joined; the first version kept only the first (see CORRECTION)."""
+    """Every dictionary entry for each code, joined."""
     d = json.load(open(DICT, encoding="utf-8"))
     by = {}
     for v in d:

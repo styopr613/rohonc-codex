@@ -388,7 +388,7 @@ This edition was built to be validated, tested, and -- if possible -- broken. Ev
 
 The edition has two parts. Book One is the translation in continuous English, made against the books the codex draws on. Each paragraph names the folios from which it comes, so that its English can be traced back to a specific place in the manuscript. Book Two is the evidence. It proceeds folio by folio, line by line, and sign by sign. Where the two disagree, Book Two is right.
 
-The book, tests and related materials are available at [oona13.com/rohonc](https://oona13.com/rohonc/), with each translated folio displayed alongside the corresponding page of the original manuscript. The code and tests are available at [github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
+The book, tests and related materials are available at [rohonc.org](https://rohonc.org/), with each translated folio displayed alongside the corresponding page of the original manuscript. The code and tests are available at [github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
 
 ## How to read the marks
 
@@ -864,7 +864,7 @@ The idea of the world's last two thousand years is old: Melanchthon printed
 it in 1532.
 
 Finds after this printing are added to the same page on the book's site,
-[oona13.com/rohonc/finds.html](https://oona13.com/rohonc/finds.html), where
+[rohonc.org/finds.html](https://rohonc.org/finds.html), where
 the folios themselves can be read sign by sign."""},
         {"type": "appendix", "pos": 6, "title": "References for the endnotes",
          "text": note_references()},

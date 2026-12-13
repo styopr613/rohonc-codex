@@ -97,7 +97,7 @@ plate that does not name its source.
 
 ## Reading it
 
-The whole edition is free to read at https://oona13.com/rohonc/ and as an EPUB
+The whole edition is free to read at https://rohonc.org/ and as an EPUB
 in [`book/`](book). No edition is on sale. What the licence does and does not
 restrict is the next section.
 

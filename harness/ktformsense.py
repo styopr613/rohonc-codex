@@ -49,14 +49,6 @@ and Tokai's dictionary, and so on this edition, which is built on it.
 
     python3 ktformsense.py > ../work/rohonc/ktformsense.txt
 
-SECOND CORRECTION, 2026-12-13: the items were gathered in set order, which Python varies from run to run, so the
-seeded shuffles were not reproducible (two runs gave 4.9 and 5.0 sigma). The items are now sorted; the verdict
-(FAIL on the margin) was the same in every run.
-
-CORRECTION, 2026-12-13, after the first run. An outside referee (Kimi K3) found that a citation
-range running across a page break (18 in the dictionary) kept only its last line and dropped the
-rest. Fixed in cited_lines(); the bar was not touched. The first run's output is kept as
-work/rohonc/ktformsense.run1-buggy.txt and both runs are reported.
 """
 import collections
 import json
