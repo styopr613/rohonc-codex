@@ -122,9 +122,9 @@ words. There are 971 of them now.
  14  Satan who do Satan then
  15  day sit on throne the_father God go the_father God
 
-## 004r — the cup
+## 004r — the throne
 
-> The angel of the Father said, the Father God, the angel said, that Satan hid the cup. above, of the Father, on the throne; and God said, the angel: Satan hid the cup. above the Lord on the throne; and then the cup Lucifer [stole]; the cup was hidden away above And then from Lucifer the angel returned to the Father. And the angel said: Lord, the cup: Satan [stole] the cup, hid it above; and the two went. God the Father; the angel of the Father said to Satan that Satan hid the cup above with the Father, on the throne; and when Lucifer went to God the angel said: God; the angel; the cup was hidden away above the Lord on the throne; and when the cup Lucifer [stole]; the cup was hidden away above; and then from | hidden. The angel returned, the angel, to God the Father, because there was said Lucifer to the Lord: hidden. The Lord God's mother was born, born, to the Lord, to the Lord, this | hidden. The angel: [proud] Satan was on this throne; and God said, the angel, the Lord: The cup of Lucifer [steal] the cup was hidden away above said Lucifer to the Lord: hidden.
+> The angel of the Father said, the Father God, the angel said, that Lucifer [will not] get off the Father's throne; and God said to the angel: Lucifer [will not] get off the Lord's throne; and then … Lucifer … [will not] get off And then the angel returned from Lucifer to the Father. And the angel said, the Lord: … Lucifer … [will not] get off; and the two went. God the Father; the angel of the Father said to Lucifer that Lucifer [should] get off the Father's throne; and then God went to Lucifer. The angel said, God's angel: [Lucifer will not] get off the Lord's throne; and then … Lucifer … [will not] get off; and then from … | hidden. The angel returned, the angel, to God the Father, because there was said Lucifer to the Lord: hidden. The Lord God's mother was born, born, to the Lord, to the Lord, this | hidden. The angel: [proud] Lucifer [sat] on this throne; and God said, the angel, the Lord: … Lucifer … [will not] get off. Said Lucifer to the Lord: hidden.
 
   1  angel of-father say the_father God angel say Satan that get_off =
   2  above* of-father on throne and_said God angel Satan get_off =
@@ -213,7 +213,7 @@ words. There are 971 of them now.
 
 ## 001r — good and evil, shame, and back to Elijah
 
-> evil and good, as the Lord God knows. And then they plucked, the serpent, this fruit, this serpent; and | then the day Eve took; in turn Eve took the fruit. Adam. And then were opened immediately; Adam naked. Eve saw Adam; and then Eve [and] Adam was ashamed. And [chapter] six: the angel of God said to Elijah […] Elijah; and this [deadly sin] did Lucifer, the Father of heaven, whom Satan should bow down to | Father God from heaven, and the brethren, hell; and seven said the angel of God to Elijah the prophet: Elijah, the Lord God departed from heaven, land, within Eden, saying
+> evil and good, as the Lord God knows. And then plucked the serpent, this fruit, this serpent; and | then the day Eve took; in turn Eve took the fruit. Adam. And then were opened immediately; Adam naked. Eve saw Adam; and then Eve [and] Adam was ashamed. And [chapter] six: the angel of God said to Elijah […] Elijah; and this [deadly sin] did Lucifer, the Father of heaven, whom Satan should bow down to | Father God from heaven, and the brethren, hell; and seven said the angel of God to Elijah the prophet: Elijah, the Lord God departed from heaven, land, within Eden, saying
 
   1  evil and good as Lord-God know and then pluck
   2  serpent this fruit this serpent and | then

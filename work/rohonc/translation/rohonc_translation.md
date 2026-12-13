@@ -136,37 +136,41 @@ every creature into the ark.
 > their sign for angel, Satan, Lucifer. It is the code this project spent ten
 > failed attempts trying to guess as a single word.
 
-## 004r — the cup
+## 004r — the throne
 
 A formula repeats six times in thirteen lines. I have kept the repetition
-rather than smoothing it, because it is the shape of the page.
+rather than smoothing it, because it is the shape of the page. Printings
+before 13 December 2026 read the formula as Lucifer hiding and stealing a
+cup; that was wrong. The pair of signs is Király and Tokai's "(?)get off"
+(Cryptologia 2026, Figure 13), the negation unmarked: Lucifer will not get
+off God's throne.
 
-**1**  The angel of the Father said, the Father God, the angel said, that Satan hid the cup.
-`angel of-father say the_father God angel say Satan that cup-to hide`
+**1**  The angel of the Father said, the Father God, the angel said, that Lucifer [will not] get off
+`angel of-father say the_father God angel say Satan that get_off =`
 
-**2**  above, of the Father, on the throne; and God said, the angel: Satan hid the cup.
-`above* of-father on throne and_said God angel Satan cup-to hide`
+**2**  the Father's throne; and God said to the angel: Lucifer [will not] get off
+`above* of-father on throne and_said God angel Satan get_off =`
 
-**3**  above the Lord on the throne; and then the cup Lucifer [stole]; the cup was hidden away above
-`above* Lord on throne and then cup ~Satan [steal] cup-to hide above*`
+**3**  the Lord's throne; and then … Lucifer … [will not] get off
+`above* Lord on throne and then cup ~Satan [...] get_off = above*`
 
-**4**  And then from Lucifer the angel returned to the Father.
+**4**  And then the angel returned from Lucifer to the Father.
 `and then from Satan return angel to-father`
 
-**5**  And the angel said: Lord, the cup: Satan [stole] the cup, hid it above; and the two went.
-`and_said angel Lord cup Satan [steal] cup-to hide above* and two go`
+**5**  And the angel said, the Lord: … Lucifer … [will not] get off; and the two went.
+`and_said angel Lord cup Satan [...] get_off = above* and two go`
 
-**6**  God the Father; the angel of the Father said to Satan that Satan hid the cup
-`God_the_Father of-father angel to-Satan say Satan that cup-to hide`
+**6**  God the Father; the angel of the Father said to Lucifer that Lucifer [should] get off
+`God_the_Father of-father angel to-Satan say Satan that get_off =`
 
-**7**  above with the Father, on the throne; and when Lucifer went to God
-`[?] on-<of>-father on throne and then-exist to-hide_oneself-angel go God`
+**7**  the Father's throne; and then God went to Lucifer.
+`above* on-of-father on throne and then to-Satan go God`
 
-**8**  the angel said: God; the angel; the cup was hidden away above the Lord on the throne; and when
-`angel say God angel cup-to hide_oneself [?] Lord on throne and then-exist`
+**8**  The angel said, God's angel: [Lucifer will not] get off the Lord's throne; and then
+`angel say God angel get_off = above* Lord on throne and then`
 
-**9**  the cup Lucifer [stole]; the cup was hidden away above; and then from | hidden.
-`cup Satan [steal] cup-to hide above* and then from | hide`
+**9**  … Lucifer … [will not] get off; and then from … | hidden.
+`cup Satan [...] get_off = above* and then from | hide`
 
 **10**  The angel returned, the angel, to God the Father, because there was
 `angel return angel to-father God because-exist`
@@ -174,11 +178,11 @@ rather than smoothing it, because it is the shape of the page.
 **11**  said Lucifer to the Lord: hidden. The Lord God's mother was born, born, to the Lord, to the Lord, this | hidden.
 `say Satan to-Lord hide Lord_God mother ~be_born be_born* to-Lord to-Lord this | hide`
 
-**12**  The angel: [proud] Satan was on this throne; and God said, the angel, the Lord:
+**12**  The angel: [proud] Lucifer [sat] on this throne; and God said, the angel, the Lord:
 `angel [proud] Satan this on throne and_said God angel Lord`
 
-**13**  The cup of Lucifer [steal] the cup was hidden away above said Lucifer to the Lord: hidden.
-`cup hide_oneself-angel [?] cup-to hide_oneself [?] say hide_oneself-angel to-Lord hide_oneself`
+**13**  … Lucifer … [will not] get off. Said Lucifer to the Lord: hidden.
+`cup Satan [...] get_off = above* say Satan to-Lord hide`
 
 ## 002r — Michael, the command to bow, and Lucifer's fall
 
@@ -358,7 +362,7 @@ rather than smoothing it, because it is the shape of the page.
 
 ## 001r — good and evil, shame, and back to Elijah
 
-**1**  evil and good, as the Lord God knows. And then they plucked,
+**1**  evil and good, as the Lord God knows. And then plucked
 `evil and good as Lord-God know and then pluck`
 
 **2**  the serpent, this fruit, this serpent; and | then
