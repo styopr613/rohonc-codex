@@ -1,0 +1,31 @@
+Test 22 -- the reverse blind test (Timm 2026, test 1)
+sentences                       20
+real pairs scoring 2 or 3       15 of 20   (bar: at least 12)
+mean score, real pairs          2.05
+mean score, control pairs       0.05   margin +2.00   (bar: at least +1.00)
+control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
+VERDICT                         PASS
+
+Each sentence: original | reading | real score | control score
+  I buy salt and oil today. | buy salt and oil today | 3 | 0
+  We lease the barn for a year. | lease barn year | 2 | 0
+  The manager can explain the tax. | steward can explain tax | 2 | 0
+  We need a new garden gate. | need speak in new tongues garden open | 1 | 0
+  Rain can cool the dry ground. | rain can cool dry ground | 3 | 0
+  We see the moon through a cloud. | see moon through cloud | 3 | 0
+  The sky is black before rain. | sky black or white brother rain | 1 | 0
+  My brother and sister arrive today. | brother and sister arrive today | 2 | 0
+  My daughter can now write her name. | daughter can write name | 2 | 0
+  We prepare dinner for our neighbor. | prepare offering dinner neighbor | 2 | 0
+  I wash the spoon and cup. | wash spoon and cup | 3 | 0
+  We eat fish with bread today. | eat fish bread today | 2 | 1
+  I put vinegar on the table. | put vinegar on table | 2 | 0
+  We carry hay to the barn. | carry hay to barn | 3 | 0
+  The gardener and I plough land. | gardener and plough land | 1 | 0
+  We go through town before dinner. | go through town brother dinner | 1 | 0
+  The traveller can stay at our house. | traveller can stay at house | 2 | 0
+  We rest by the stone bridge. | rest stone bridge | 2 | 0
+  My son and I build a shed. | son and build pour | 1 | 0
+  I cannot find the barn key. | can not find barn key | 3 | 0
+
+cost $0.1121

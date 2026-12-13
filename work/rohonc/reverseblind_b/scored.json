@@ -1,0 +1,586 @@
+[
+ {
+  "english": "The woman will buy bread and salt today.",
+  "words": [
+   "woman",
+   "will",
+   "buy",
+   "bread",
+   "and",
+   "salt",
+   "today"
+  ],
+  "signs": [
+   "060131060131",
+   "5209a3520",
+   "650a10ae0",
+   "520ae00a20a2270ae0",
+   "080",
+   "0604f07e1690",
+   "540363"
+  ],
+  "reading": "The woman wants to buy bread and salt today.",
+  "real": {
+   "score": 2,
+   "why": "The woman, items, and day match, but 'will buy' (planned future act) is changed to 'wants to buy' (desire)."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original: washing utensils becomes buying food."
+  },
+  "control_against": 7
+ },
+ {
+  "english": "The black cloud will cover the sun today.",
+  "words": [
+   "black",
+   "cloud",
+   "will",
+   "cover",
+   "sun",
+   "today"
+  ],
+  "signs": [
+   "5203f4",
+   "520060040050040",
+   "5209a3520",
+   "520811",
+   "5201515201c2270540",
+   "540363"
+  ],
+  "reading": "The black cloud will cover the sun today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the frame words “will” and “today” match; the people, action, and overall meaning are entirely different."
+  },
+  "control_against": 18
+ },
+ {
+  "english": "My father and brother will build a barn.",
+  "words": [
+   "father",
+   "and",
+   "brother",
+   "will",
+   "build",
+   "barn"
+  ],
+  "signs": [
+   "9d3",
+   "080",
+   "520ae0520ae0",
+   "5209a3520",
+   "246",
+   "5201a1520957"
+  ],
+  "reading": "Father and brother want to build a barn.",
+  "real": {
+   "score": 2,
+   "why": "The people and barn-building are right, but 'will' (future action) is wrongly read as 'want to' (desire)."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 4
+ },
+ {
+  "english": "My mother will prepare fish for dinner today.",
+  "words": [
+   "mother",
+   "will",
+   "prepare",
+   "fish",
+   "dinner",
+   "today"
+  ],
+  "signs": [
+   "a7b",
+   "5209a3520",
+   "520382",
+   "540441962",
+   "ad5",
+   "540363"
+  ],
+  "reading": "Mother wants to prepare fish for dinner today.",
+  "real": {
+   "score": 2,
+   "why": "Same dinner plan is recovered, but 'will prepare' is wrongly read as mere desire."
+  },
+  "control": {
+   "score": 0,
+   "why": "Only the word 'today' overlaps; the people, actions, and objects are entirely different."
+  },
+  "control_against": 9
+ },
+ {
+  "english": "The traveller can rest at the village today.",
+  "words": [
+   "traveller",
+   "can",
+   "rest",
+   "at",
+   "village",
+   "today"
+  ],
+  "signs": [
+   "5200100607b4",
+   "520343",
+   "2709d8",
+   "901",
+   "653",
+   "540363"
+  ],
+  "reading": "The traveller can rest at the village today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only 'today' matches; the subject, action, and objects are entirely different."
+  },
+  "control_against": 1
+ },
+ {
+  "english": "The gardener will water the garden before dinner.",
+  "words": [
+   "gardener",
+   "will",
+   "water",
+   "garden",
+   "before",
+   "dinner"
+  ],
+  "signs": [
+   "550ae0",
+   "5209a3520",
+   "520060050040",
+   "7a0233ae0",
+   "520ae0520",
+   "ad5"
+  ],
+  "reading": "The gardener wants to water the garden before dinner.",
+  "real": {
+   "score": 2,
+   "why": "Same gardener, action, garden, and timing, but 'wants to' changes certainty of watering into mere desire."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the shared phrase “before dinner” matches; the people, action, and overall meaning are different."
+  },
+  "control_against": 15
+ },
+ {
+  "english": "My sister will wash the cup and spoon.",
+  "words": [
+   "sister",
+   "will",
+   "wash",
+   "cup",
+   "and",
+   "spoon"
+  ],
+  "signs": [
+   "b33670ae0b20",
+   "5209a3520",
+   "1522c08c1",
+   "990060",
+   "080",
+   "575"
+  ],
+  "reading": "Sister wants to wash the cup and spoon.",
+  "real": {
+   "score": 2,
+   "why": "The sister washing the cup and spoon is recovered, but 'will' (future action) is changed to 'wants to' (desire) and 'my' is dropped."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original sentence."
+  },
+  "control_against": 20
+ },
+ {
+  "english": "The manager can lease the field this year.",
+  "words": [
+   "manager",
+   "can",
+   "lease",
+   "field",
+   "this",
+   "year"
+  ],
+  "signs": [
+   "670592",
+   "520343",
+   "2c09a9520b7b290",
+   "210060",
+   "569",
+   "ae1"
+  ],
+  "reading": "The steward can lease the field this year.",
+  "real": {
+   "score": 2,
+   "why": "The sentence is otherwise identical, but steward is not the same role as manager."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 16
+ },
+ {
+  "english": "My neighbor will buy oil and vinegar today.",
+  "words": [
+   "neighbor",
+   "will",
+   "buy",
+   "oil",
+   "and",
+   "vinegar",
+   "today"
+  ],
+  "signs": [
+   "717ae0",
+   "5209a3520",
+   "650a10ae0",
+   "6704f6670",
+   "080",
+   "0607a22b2520",
+   "540363"
+  ],
+  "reading": "The neighbor wants to buy oil and vinegar today.",
+  "real": {
+   "score": 2,
+   "why": "The neighbor, oil, vinegar, and today match, but 'wants to' is desire rather than 'will buy,' and 'the' loses 'my.'"
+  },
+  "control": {
+   "score": 0,
+   "why": "Only “today” overlaps; the reading is about shopping, not a cloud covering the sun."
+  },
+  "control_against": 2
+ },
+ {
+  "english": "The dog can sleep inside the barn today.",
+  "words": [
+   "dog",
+   "can",
+   "sleep",
+   "inside",
+   "barn",
+   "today"
+  ],
+  "signs": [
+   "540237a10670",
+   "520343",
+   "520851",
+   "7b4",
+   "5201a1520957",
+   "540363"
+  ],
+  "reading": "The dog can sleep in the barn today.",
+  "real": {
+   "score": 3,
+   "why": "Only 'inside' vs 'in' differs, and the meaning is the same."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only function words like “can” and “today” match; the subject, place, and overall meaning are different."
+  },
+  "control_against": 5
+ },
+ {
+  "english": "We can carry hay to the farm together.",
+  "words": [
+   "can",
+   "carry",
+   "hay",
+   "to",
+   "farm",
+   "together"
+  ],
+  "signs": [
+   "520343",
+   "520310",
+   "520ae0635ae0a30",
+   "520",
+   "5400607b4",
+   "a10511"
+  ],
+  "reading": "We can carry hay to the farmer together.",
+  "real": {
+   "score": 2,
+   "why": "The shared action is intact, but 'farm' vs 'farmer' changes the destination from a place to a person."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only a few function words match; the action, objects, and overall meaning are different."
+  },
+  "control_against": 19
+ },
+ {
+  "english": "The rain will cool the dry earth today.",
+  "words": [
+   "rain",
+   "will",
+   "cool",
+   "arid, dry",
+   "earth",
+   "today"
+  ],
+  "signs": [
+   "563",
+   "5209a3520",
+   "416635",
+   "0a2520424520",
+   "540060540060540ae0",
+   "540363"
+  ],
+  "reading": "Rain will cool the dry earth today.",
+  "real": {
+   "score": 3,
+   "why": "Dropping the article does not change the meaning."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 8
+ },
+ {
+  "english": "My daughter can put bread on the table.",
+  "words": [
+   "daughter",
+   "can",
+   "put",
+   "bread",
+   "on",
+   "table"
+  ],
+  "signs": [
+   "5205a0",
+   "520343",
+   "914",
+   "520ae00a20a2270ae0",
+   "630",
+   "772"
+  ],
+  "reading": "The daughter can put the bread on the table.",
+  "real": {
+   "score": 2,
+   "why": "The core claim is kept, but 'my' becomes 'the' and the bread is made specific."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 3
+ },
+ {
+  "english": "The innkeeper will offer food and lodging today.",
+  "words": [
+   "innkeeper",
+   "will",
+   "offer",
+   "food",
+   "and",
+   "lodging",
+   "today"
+  ],
+  "signs": [
+   "6708c1152670ae0",
+   "5209a3520",
+   "5203f02c1",
+   "5202c1",
+   "080",
+   "6708c1",
+   "540363"
+  ],
+  "reading": "The innkeeper wants to offer food and lodging today.",
+  "real": {
+   "score": 2,
+   "why": "The reading keeps the innkeeper, food, lodging, and today, but changes a future offer into a mere desire to offer."
+  },
+  "control": {
+   "score": 0,
+   "why": "Only “today” overlaps; the reading describes an innkeeper’s offer, not rain cooling dry earth."
+  },
+  "control_against": 12
+ },
+ {
+  "english": "We can go to town before dinner today.",
+  "words": [
+   "can",
+   "go",
+   "to",
+   "town",
+   "before",
+   "dinner",
+   "today"
+  ],
+  "signs": [
+   "520343",
+   "4a7",
+   "520",
+   "5201807a0",
+   "520ae0520",
+   "ad5",
+   "540363"
+  ],
+  "reading": "We can go to the town before dinner today.",
+  "real": {
+   "score": 3,
+   "why": "The only change is adding “the,” which does not alter the meaning."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the words 'We can' match; the actions, destinations, and details are entirely different."
+  },
+  "control_against": 11
+ },
+ {
+  "english": "My son will help the gardener today.",
+  "words": [
+   "son",
+   "will",
+   "help",
+   "gardener",
+   "today"
+  ],
+  "signs": [
+   "060060371",
+   "5209a3520",
+   "1e3520060",
+   "550ae0",
+   "540363"
+  ],
+  "reading": "The boy wants to help the gardener today.",
+  "real": {
+   "score": 1,
+   "why": "Shared words about helping the gardener today, but “my son will” becomes “the boy wants,” so the person and the action’s meaning change."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only “today” matches; the people, action, and offer are entirely different."
+  },
+  "control_against": 14
+ },
+ {
+  "english": "The woman can measure barley with a cup.",
+  "words": [
+   "woman",
+   "can",
+   "measure",
+   "barley",
+   "cup"
+  ],
+  "signs": [
+   "060131060131",
+   "520343",
+   "245a10",
+   "520b44962",
+   "990060"
+  ],
+  "reading": "The woman can measure the barley with a cup.",
+  "real": {
+   "score": 3,
+   "why": "The only difference is an added 'the', which does not change the meaning."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no content words or meaning with the original."
+  },
+  "control_against": 6
+ },
+ {
+  "english": "My brother will tie the rope today.",
+  "words": [
+   "brother",
+   "will",
+   "tie (up)",
+   "rope",
+   "today"
+  ],
+  "signs": [
+   "520ae0520ae0",
+   "5209a3520",
+   "670500520780",
+   "520020520520286520",
+   "540363"
+  ],
+  "reading": "The brother wants to tie the rope today.",
+  "real": {
+   "score": 2,
+   "why": "Brother, tying the rope, and today match, but 'wants to' changes 'will' from a planned act to a desire."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 13
+ },
+ {
+  "english": "We can eat fish and bread together today.",
+  "words": [
+   "can",
+   "eat",
+   "fish",
+   "and",
+   "bread",
+   "together",
+   "today"
+  ],
+  "signs": [
+   "520343",
+   "a10850520",
+   "540441962",
+   "080",
+   "520ae00a20a2270ae0",
+   "a10511",
+   "540363"
+  ],
+  "reading": "We can eat fish and bread together today.",
+  "real": {
+   "score": 3,
+   "why": "The reading is identical to the original, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no meaningful content with the original sentence."
+  },
+  "control_against": 17
+ },
+ {
+  "english": "My wife will write to her friend today.",
+  "words": [
+   "wife",
+   "will",
+   "write",
+   "to",
+   "friend",
+   "today"
+  ],
+  "signs": [
+   "5409a6540994",
+   "5209a3520",
+   "845",
+   "520",
+   "520444962",
+   "540363"
+  ],
+  "reading": "The wife wants to write to a friend today.",
+  "real": {
+   "score": 2,
+   "why": "It keeps the wife writing to a friend today, but changes certainty to desire and loses whose specific friend."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the frame words “The” and “today” match; the subject, action, and overall meaning are different."
+  },
+  "control_against": 10
+ }
+]

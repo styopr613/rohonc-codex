@@ -1,0 +1,556 @@
+[
+ {
+  "english": "Buy good bread and salt today.",
+  "words": [
+   "buy",
+   "good",
+   "bread",
+   "and",
+   "salt",
+   "today"
+  ],
+  "signs": [
+   "650a10ae0",
+   "0604f0",
+   "520ae00a20a2270ae0",
+   "080",
+   "0604f07e1690",
+   "540363"
+  ],
+  "reading": "Buy good bread and salt today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading is about buying bread and salt and shares none of the original meaning."
+  },
+  "control_against": 7
+ },
+ {
+  "english": "Put the clean spoon on the table.",
+  "words": [
+   "put",
+   "clean",
+   "spoon",
+   "on",
+   "table"
+  ],
+  "signs": [
+   "914",
+   "350",
+   "575",
+   "630",
+   "772"
+  ],
+  "reading": "Put clean spoon on table.",
+  "real": {
+   "score": 3,
+   "why": "Articles are dropped, but the instruction and meaning are unchanged."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 18
+ },
+ {
+  "english": "Wash the grape and fig with water.",
+  "words": [
+   "wash",
+   "grape",
+   "and",
+   "fig",
+   "water"
+  ],
+  "signs": [
+   "1522c08c1",
+   "4c90604f04a4",
+   "080",
+   "552520ae0",
+   "520060050040"
+  ],
+  "reading": "Wash grape and fig water.",
+  "real": {
+   "score": 2,
+   "why": "All key words remain, but dropping “with” makes water’s role ambiguous."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 4
+ },
+ {
+  "english": "Prepare fish with salt and oil today.",
+  "words": [
+   "prepare",
+   "fish",
+   "salt",
+   "and",
+   "oil",
+   "today"
+  ],
+  "signs": [
+   "520382",
+   "540441962",
+   "0604f07e1690",
+   "080",
+   "6704f6670",
+   "540363"
+  ],
+  "reading": "Prepare fish salt and oil today.",
+  "real": {
+   "score": 3,
+   "why": "Dropping 'with' does not change the instruction to prepare fish using salt and oil today."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading is about preparing fish, salt, and oil, which shares no meaning with helping a brother carry a basket."
+  },
+  "control_against": 9
+ },
+ {
+  "english": "Carry the bread and wine home.",
+  "words": [
+   "carry",
+   "bread",
+   "and",
+   "wine",
+   "home"
+  ],
+  "signs": [
+   "520310",
+   "520ae00a20a2270ae0",
+   "080",
+   "520ae0650",
+   "56b"
+  ],
+  "reading": "Bring bread and wine home.",
+  "real": {
+   "score": 3,
+   "why": "Bring and carry both mean transporting the bread and wine home; missing articles do not change the meaning."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only bread matches; buy/salt/today become bring/wine/home, so the meaning is lost."
+  },
+  "control_against": 1
+ },
+ {
+  "english": "The sky is black with rain today.",
+  "words": [
+   "sky",
+   "black",
+   "rain",
+   "today",
+   "this"
+  ],
+  "signs": [
+   "5200601f4",
+   "5203f4",
+   "563",
+   "540363",
+   "569"
+  ],
+  "reading": "Sky black rain today this.",
+  "real": {
+   "score": 2,
+   "why": "The key words convey a dark, rainy sky today, but broken grammar and the extra word “this” leave the meaning imperfect."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 15
+ },
+ {
+  "english": "The sun will shine over the field.",
+  "words": [
+   "sun",
+   "will",
+   "shine",
+   "over",
+   "field"
+  ],
+  "signs": [
+   "5201515201c2270540",
+   "5209a3520",
+   "5201c1",
+   "902",
+   "210060"
+  ],
+  "reading": "Sun will shine over field.",
+  "real": {
+   "score": 3,
+   "why": "Articles are dropped, but the statement’s meaning is unchanged."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 20
+ },
+ {
+  "english": "Stay home until the rain begins.",
+  "words": [
+   "stay",
+   "home",
+   "until",
+   "rain",
+   "begins"
+  ],
+  "signs": [
+   "520151990060520969",
+   "56b",
+   "520347",
+   "563",
+   "060ae0a10ae0"
+  ],
+  "reading": "Stay home until rain begins.",
+  "real": {
+   "score": 3,
+   "why": "Dropping 'the' does not change the instruction to stay home until rain starts."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading is about staying home until rain, which shares no meaning with a traveller arriving before dinner."
+  },
+  "control_against": 16
+ },
+ {
+  "english": "Help your younger brother carry the basket.",
+  "words": [
+   "help",
+   "younger",
+   "brother",
+   "carry",
+   "basket"
+  ],
+  "signs": [
+   "1e3520060",
+   "550b38",
+   "520ae0520ae0",
+   "520310",
+   "774520"
+  ],
+  "reading": "Help younger brother carry basket.",
+  "real": {
+   "score": 3,
+   "why": "It keeps the same request, only dropping minor function words."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 2
+ },
+ {
+  "english": "Ask your sister to prepare dinner today.",
+  "words": [
+   "ask (for)",
+   "sister",
+   "to",
+   "prepare",
+   "dinner",
+   "today"
+  ],
+  "signs": [
+   "520b76",
+   "b33670ae0b20",
+   "520",
+   "520382",
+   "ad5",
+   "540363"
+  ],
+  "reading": "Ask sister to prepare dinner today.",
+  "real": {
+   "score": 3,
+   "why": "Only the possessive 'your' is dropped; the request is unchanged."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 5
+ },
+ {
+  "english": "Your mother and father can rest.",
+  "words": [
+   "mother",
+   "and",
+   "father",
+   "can",
+   "rest"
+  ],
+  "signs": [
+   "a7b",
+   "080",
+   "9d3",
+   "520343",
+   "2709d8"
+  ],
+  "reading": "Mother and father can rest.",
+  "real": {
+   "score": 2,
+   "why": "The core idea is intact, but dropping \"your\" loses whose parents are meant."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 19
+ },
+ {
+  "english": "The girl and her brother laugh together.",
+  "words": [
+   "girl",
+   "and",
+   "brother",
+   "laugh",
+   "together"
+  ],
+  "signs": [
+   "602",
+   "080",
+   "520ae0520ae0",
+   "a10520842",
+   "a10511"
+  ],
+  "reading": "Girl and brother laugh together.",
+  "real": {
+   "score": 3,
+   "why": "It drops the article and possessive but still states that the girl and her brother laugh together."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 8
+ },
+ {
+  "english": "Help the gardener carry water today.",
+  "words": [
+   "help",
+   "gardener",
+   "carry",
+   "water",
+   "today"
+  ],
+  "signs": [
+   "1e3520060",
+   "550ae0",
+   "520310",
+   "520060050040",
+   "540363"
+  ],
+  "reading": "Help gardener bring water today.",
+  "real": {
+   "score": 3,
+   "why": "It preserves the request to help the gardener move water today; only the article and a near-synonym differ."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the word “water” matches; the action and objects are entirely different."
+  },
+  "control_against": 3
+ },
+ {
+  "english": "The manager will order more oil today.",
+  "words": [
+   "manager",
+   "will",
+   "order",
+   "more",
+   "oil",
+   "today"
+  ],
+  "signs": [
+   "670592",
+   "5209a3520",
+   "6ca",
+   "b93207",
+   "6704f6670",
+   "540363"
+  ],
+  "reading": "Manager want order more oil today.",
+  "real": {
+   "score": 2,
+   "why": "It keeps the manager ordering more oil today, but 'want' replaces the definite future 'will'."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original sentence."
+  },
+  "control_against": 12
+ },
+ {
+  "english": "Measure the rope and cut off half.",
+  "words": [
+   "measure",
+   "rope",
+   "and",
+   "cut off",
+   "half"
+  ],
+  "signs": [
+   "245a10",
+   "520020520520286520",
+   "080",
+   "152520",
+   "5201320011f2"
+  ],
+  "reading": "Measure rope and cut off half.",
+  "real": {
+   "score": 3,
+   "why": "Dropping 'the' does not change the instruction to measure the rope and cut off half."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 11
+ },
+ {
+  "english": "The traveller will arrive before dinner today.",
+  "words": [
+   "traveller",
+   "will",
+   "arrive",
+   "before",
+   "dinner",
+   "today"
+  ],
+  "signs": [
+   "5200100607b4",
+   "5209a3520",
+   "693",
+   "520ae0520",
+   "ad5",
+   "540363"
+  ],
+  "reading": "Traveller will arrive before dinner today.",
+  "real": {
+   "score": 3,
+   "why": "Only the article is dropped; the arrival-before-dinner meaning is unchanged."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only 'will' and 'today' match; the people and actions are entirely different."
+  },
+  "control_against": 14
+ },
+ {
+  "english": "Go through the village and over the bridge.",
+  "words": [
+   "go",
+   "through",
+   "village",
+   "and",
+   "over",
+   "bridge"
+  ],
+  "signs": [
+   "4a7",
+   "5202d2",
+   "653",
+   "080",
+   "902",
+   "623"
+  ],
+  "reading": "Go through village and over bridge.",
+  "real": {
+   "score": 3,
+   "why": "Only the articles are dropped; the instruction is unchanged."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading is an unrelated instruction and shares none of the original sentence's meaning."
+  },
+  "control_against": 6
+ },
+ {
+  "english": "Your friend can stay at the innkeeper's house.",
+  "words": [
+   "friend",
+   "can",
+   "stay",
+   "at",
+   "innkeeper",
+   "house"
+  ],
+  "signs": [
+   "520444962",
+   "520343",
+   "520151990060520969",
+   "901",
+   "6708c1152670ae0",
+   "b51"
+  ],
+  "reading": "Friend can stay at innkeeper house.",
+  "real": {
+   "score": 2,
+   "why": "The core idea is kept, but 'your' and the possessive are lost."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 13
+ },
+ {
+  "english": "The dog will chase the mouse out.",
+  "words": [
+   "dog",
+   "will",
+   "chase",
+   "mouse",
+   "out(ward)"
+  ],
+  "signs": [
+   "540237a10670",
+   "5209a3520",
+   "6704e2540",
+   "520392",
+   "770"
+  ],
+  "reading": "Dog will chase mouse out.",
+  "real": {
+   "score": 3,
+   "why": "Dropping the articles does not change the meaning."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 17
+ },
+ {
+  "english": "Keep the barn clean and dry today.",
+  "words": [
+   "barn",
+   "clean",
+   "and",
+   "arid, dry",
+   "today"
+  ],
+  "signs": [
+   "5201a1520957",
+   "350",
+   "080",
+   "0a2520424520",
+   "540363"
+  ],
+  "reading": "Barn clean and dry today.",
+  "real": {
+   "score": 2,
+   "why": "The core idea of a clean, dry barn today is kept, but the imperative 'keep' is missing."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only “today” matches; the rest is unrelated to asking a sister to prepare dinner."
+  },
+  "control_against": 10
+ }
+]

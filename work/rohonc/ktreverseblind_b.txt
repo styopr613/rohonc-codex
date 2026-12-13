@@ -1,0 +1,31 @@
+Test 22b -- the reverse blind test, harder: unbroken glyph stream, whole dictionary
+sentences                       20
+real pairs scoring 2 or 3       19 of 20   (bar: at least 12)
+mean score, real pairs          2.30
+mean score, control pairs       0.40   margin +1.90   (bar: at least +1.00)
+control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
+VERDICT                         PASS
+
+Each sentence: original | reading | real score | control score
+  The woman will buy bread and salt today. | The woman wants to buy bread and salt today. | 2 | 0
+  The black cloud will cover the sun today. | The black cloud will cover the sun today. | 3 | 1
+  My father and brother will build a barn. | Father and brother want to build a barn. | 2 | 0
+  My mother will prepare fish for dinner today. | Mother wants to prepare fish for dinner today. | 2 | 0
+  The traveller can rest at the village today. | The traveller can rest at the village today. | 3 | 1
+  The gardener will water the garden before dinner. | The gardener wants to water the garden before dinner. | 2 | 1
+  My sister will wash the cup and spoon. | Sister wants to wash the cup and spoon. | 2 | 0
+  The manager can lease the field this year. | The steward can lease the field this year. | 2 | 0
+  My neighbor will buy oil and vinegar today. | The neighbor wants to buy oil and vinegar today. | 2 | 0
+  The dog can sleep inside the barn today. | The dog can sleep in the barn today. | 3 | 1
+  We can carry hay to the farm together. | We can carry hay to the farmer together. | 2 | 1
+  The rain will cool the dry earth today. | Rain will cool the dry earth today. | 3 | 0
+  My daughter can put bread on the table. | The daughter can put the bread on the table. | 2 | 0
+  The innkeeper will offer food and lodging today. | The innkeeper wants to offer food and lodging today. | 2 | 0
+  We can go to town before dinner today. | We can go to the town before dinner today. | 3 | 1
+  My son will help the gardener today. | The boy wants to help the gardener today. | 1 | 1
+  The woman can measure barley with a cup. | The woman can measure the barley with a cup. | 3 | 0
+  My brother will tie the rope today. | The brother wants to tie the rope today. | 2 | 0
+  We can eat fish and bread together today. | We can eat fish and bread together today. | 3 | 0
+  My wife will write to her friend today. | The wife wants to write to a friend today. | 2 | 1
+
+cost $0.3920 (writer and reader from the saved run)

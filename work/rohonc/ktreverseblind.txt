@@ -1,0 +1,31 @@
+Test 22 -- the reverse blind test (Timm 2026, test 1)
+sentences                       20
+real pairs scoring 2 or 3       20 of 20   (bar: at least 12)
+mean score, real pairs          2.70
+mean score, control pairs       0.20   margin +2.50   (bar: at least +1.00)
+control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
+VERDICT                         PASS
+
+Each sentence: original | reading | real score | control score
+  Buy good bread and salt today. | Buy good bread and salt today. | 3 | 0
+  Put the clean spoon on the table. | Put clean spoon on table. | 3 | 0
+  Wash the grape and fig with water. | Wash grape and fig water. | 2 | 0
+  Prepare fish with salt and oil today. | Prepare fish salt and oil today. | 3 | 0
+  Carry the bread and wine home. | Bring bread and wine home. | 3 | 1
+  The sky is black with rain today. | Sky black rain today this. | 2 | 0
+  The sun will shine over the field. | Sun will shine over field. | 3 | 0
+  Stay home until the rain begins. | Stay home until rain begins. | 3 | 0
+  Help your younger brother carry the basket. | Help younger brother carry basket. | 3 | 0
+  Ask your sister to prepare dinner today. | Ask sister to prepare dinner today. | 3 | 0
+  Your mother and father can rest. | Mother and father can rest. | 2 | 0
+  The girl and her brother laugh together. | Girl and brother laugh together. | 3 | 0
+  Help the gardener carry water today. | Help gardener bring water today. | 3 | 1
+  The manager will order more oil today. | Manager want order more oil today. | 2 | 0
+  Measure the rope and cut off half. | Measure rope and cut off half. | 3 | 0
+  The traveller will arrive before dinner today. | Traveller will arrive before dinner today. | 3 | 1
+  Go through the village and over the bridge. | Go through village and over bridge. | 3 | 0
+  Your friend can stay at the innkeeper's house. | Friend can stay at innkeeper house. | 2 | 0
+  The dog will chase the mouse out. | Dog will chase mouse out. | 3 | 0
+  Keep the barn clean and dry today. | Barn clean and dry today. | 2 | 1
+
+cost $0.1683

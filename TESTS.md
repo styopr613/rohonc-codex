@@ -810,6 +810,80 @@ it line by line. In September Book One had the ransom the wrong way round,
 the daughter ransomed and not the son, and the judges found the tale all
 the same.
 
+## Test 21 — does the sign, or the signs beside it, say which meaning a line uses? (proposed by Torsten Timm)
+
+`harness/ktformsense.py` · `work/rohonc/ktformsense.txt`
+
+Test 21 asks whether a sign's written form or its neighbours predict which sense it has in a line, before any translation is consulted. It is Torsten Timm's test 2, proposed in section 12 of A Scribe Who Would Not Write on Request: The Porhócs Letter of 1571 and the Testability of the Proposed Rohonc Codex Grammar (2026, self-published) as a test of Király and Tokai's decipherment.
+
+The test used 113 dictionary entries with line citations for their senses, giving 686 labelled occurrences. For each occurrence, the others sharing its exact form, preceding sign or following sign voted on its sense. The control shuffled senses within each entry 1,000 times. Before the first run, this edition set three requirements: 5 sigma above the shuffles, 10 percentage points above the commonest-sense guess, and 30% coverage. Timm did not set these thresholds or see the runs.
+
+    entries used                 113
+    items (labelled occurrences) 686
+    items scored                 630   coverage 91.8%   (bar: 30%)
+    predictor accuracy           46.5%
+    majority baseline, same items 42.1%   margin +4.4 points   (bar: +10)
+    shuffled control             38.8% +/- 1.53   (1000 shuffles, seed 2113)
+    sigma over control           5.0   (bar: 5)
+    VERDICT                      FAIL
+    ceiling: 163 of 686 items are the only cited example of their sense, so no leave-one-out guess
+             can get them; the best possible accuracy on all items is 76.2%, for predictor and baseline alike
+    
+
+Test 21 failed the required margin. Accuracy was 46.5%, against 42.1% for always choosing the commonest sense: a gain of 4.4 percentage points, despite reaching 5.0 sigma above the shuffles. Form alone scored 40.5%, below the commonest-sense guess. The written variants carried no information about sense in this test, supporting Timm's point. Neighbours alone scored about 66-68% on about 200 occurrences each, against baselines of 50-55%, so context carried some information.
+
+The test also has a ceiling: 163 of the 686 occurrences are the sole cited examples of their senses. No vote from other occurrences can recover those senses, limiting the best possible score to 76.2%.
+
+Two corrections are recorded. An outside referee, Kimi K3, found 18 citation ranges cut short at page breaks; these were fixed. A later check found that set order prevented exact reproduction; the order was pinned. Every run returned FAIL.
+
+## Test 22 — the reverse blind test (proposed by Torsten Timm)
+
+`harness/ktreverseblind.py` · `work/rohonc/ktreverseblind.txt`
+
+Test 22 asks whether the dictionary can carry a message nobody has seen. It is Torsten Timm's test 1, the reverse blind test, proposed in section 12 of his 2026 self-published study as a test of Király and Tokai's decipherment.
+
+Three outside models had separate roles. GPT wrote 20 everyday, non-biblical sentences using 5-9 dictionary headwords each. A program converted them into signs. Gemini read them using only the signs and dictionary entries, and Grok scored the recovered meaning from 0 to 3. For the control, each reading was judged against a different sentence.
+
+Before the first run, this edition required at least 12 of 20 scores of 2 or 3, a real mean at least 1.0 above the control, and no more than two control pairs scoring 2 or above. Timm did not set these thresholds or see the runs.
+
+    sentences                       20
+    real pairs scoring 2 or 3       20 of 20   (bar: at least 12)
+    mean score, real pairs          2.70
+    mean score, control pairs       0.20   margin +2.50   (bar: at least +1.00)
+    control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
+    VERDICT                         PASS
+
+The first run broke its own protocol: sentences used only 3-5 headwords, and the reader missed the second entry for four signs. This edition retains that run as a protocol failure.
+
+The rerun enforced the protocol and passed. All 20 readings scored 2 or 3. The real mean was 2.70 against 0.20 for the control, with no control pair scoring 2 or above.
+
+The writer could use only dictionary words, so every word was findable by construction. The test shows that the dictionary can carry simple new sentences. It does not show that the codex is read correctly.
+
+## Test 22b — the reverse blind test, harder: no word breaks, the whole dictionary
+
+`harness/ktreverseblind.py` · `work/rohonc/ktreverseblind_b.txt`
+
+Test 22b makes Timm's reverse blind test harder. Each sentence appears as one unbroken glyph stream, without word breaks, and the reader receives the whole dictionary of 884 signs rather than selected entries.
+
+This edition declared the harder test before it ran, at the referee's suggestion.
+
+    sentences                       20
+    real pairs scoring 2 or 3       19 of 20   (bar: at least 12)
+    mean score, real pairs          2.30
+    mean score, control pairs       0.40   margin +1.90   (bar: at least +1.00)
+    control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
+    VERDICT                         PASS
+
+Test 22b passed. Nineteen of 20 readings scored 2 or 3. The real mean was 2.30 against 0.40 for the control, with no control pair scoring 2 or above.
+
+The result shows that the dictionary can carry simple new sentences even without word breaks and with the full dictionary supplied. Every word remained findable by construction. Misses fell on signs with two senses, including "will"/"want" and "son"/"boy". The result does not show that the codex is read correctly.
+
+## Timm's tests 3 and 4 — the Emmaus alignment and a frozen dictionary
+
+Torsten Timm's test 4 calls for a frozen dictionary supported by dated copies. Király and Tokai's online dictionary fetched on 13 December 2026 is byte-for-byte identical to the copy this edition took on 20 September 2026. It contains no entry from the four pages of 1571 read in their 2026 paper. This edition keeps the dated copies Timm requested.
+
+Timm's test 3, a sign-by-sign alignment of the Emmaus text at 059v with the new page, has not run because the new page exists only as an image in Király and Tokai's font and must first be transcribed.
+
 ## Every run regenerated — 2026-09-22
 
 Before publication every deterministic test was rerun from scratch and
@@ -1083,6 +1157,11 @@ the readings of 6 December and has not been rerun.
     Test 18 | two blind models, reader and judge | K&T's known words transfer to another chapter 46.5% against 33.3% chance, p 0.015, short of the declared 0.01; the reader lands on the project's word 12.7% of the time and on K&T's 14.1% | NO VERDICT
     Test 19 | readings Király and Tokai turned out to have read themselves | 51 signs scored against their entries, found after the readings were made: 15 share a stem, 29.4%, against 0.52 of 51 shuffled, 20.4 sigma; 11 agree once four reversed senses are taken out; tiers A and B 23.1%, C and D 36.0%; no bar, the pairs were seen first | reported, not a verdict
     Test 20 | a source found from the reading, judged blind | two outside models, shown the story of 154v–158v as published on 22 September and twenty tales of the Gesta Romanorum, each name tale 5 in 5 of 5 trials, and in 0 of 5 on control pages; chance is 1 in 20 | PASS
+
+    Proposed by Torsten Timm (2026), run by this edition with bars declared before each run:
+    Test 21 | form or neighbours predict sense | 46.5% accuracy, only 4.4 percentage points above the commonest-sense guess; form alone failed, while neighbours carried some information. | FAIL
+    Test 22 | the reverse blind test | 20 of 20 readings recovered meaning; the first run remains recorded as a protocol failure. | PASS
+    Test 22b | the reverse blind test, no word breaks | 19 of 20 readings recovered meaning without word breaks using the full dictionary; this does not validate the codex reading. | PASS
 
     PASS and FAIL are verdicts on the readings against a bar declared before the run.
     NO VERDICT means the instrument failed its own check on Király and Tokai's words,
