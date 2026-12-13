@@ -63,13 +63,16 @@ source: 223v:9–10; *Martyrologium Romanum*, 25 December
 
 ## anchor: «thousand year, five hundred, and six ten year»
 
-Király and Tokai date the manuscript to 1593 by their own route. The count on
-this line runs from the departure to the Father, named on line 1 of the same
+Király and Tokai read this line as 1593 by their own route. Their 2026 paper
+with Láng and Bobory (*Cryptologia*, doi:10.1080/01611194.2026.2711207) no
+longer takes it as the date of the whole book: a letter of 1571 encloses pages
+in the same script, and on their comparison the codex was written at least to
+folio 65, probably 161, by then. The count on this line runs from the departure to the Father, named on line 1 of the same
 folio, not from the Nativity; 33 plus 1560 is 1593. The addition is this
 edition's, not the manuscript's. Counted from the same point, the two
 thousand years that 222r:2-4 sets before the judgment end in 2033; the note
 on the question at 223v gives that count.
-source: 223v:1–2, 222r:2–4; Király and Tokai, *Cryptologia* 42:4 (2018)
+source: 223v:1–2, 222r:2–4; Király and Tokai, *Cryptologia* 42:4 (2018); Láng, Bobory, Király and Tokai, *Cryptologia* (2026)
 
 ## anchor: «six hundred» and «six ten» and «six»
 

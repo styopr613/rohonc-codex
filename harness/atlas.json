@@ -715,13 +715,22 @@
    "source": "en.wikipedia.org/wiki/Rohonc_Codex: 'Study of the paper on which the codex is written shows that it is most probably a Venetian paper made in the 1530s.' Read 2026-09-23."
   },
   {
+   "year": 1571,
+   "date": "1571",
+   "lane": "book",
+   "label": "A letter from Torony",
+   "star": true,
+   "desc": "On 28 June 1571 Farkas Porhócs, steward of the Batthyány estate at Torony near Rohonc, writes to Count Boldizsár Batthyány and encloses four pages in the codex's script by a scribe, a deák, who will not come to court for fear of mockery. On Láng, Bobory, Király and Tokai's comparison the codex was written at least to folio 65, probably 161, by then, and it most likely reached the Batthyány library this way. The scribe is not named.",
+   "source": "Láng, Bobory, Király and Tokai, 'New evidence on the Rohonc Codex', Cryptologia (2026), doi:10.1080/01611194.2026.2711207; the letter is MNL OL P 1314 no. 38149."
+  },
+  {
    "year": 1593,
    "date": "1593",
    "lane": "book",
-   "label": "The proposed reading gives 1593",
+   "label": "Last leaves (proposed)",
    "star": true,
-   "desc": "On Király and Tokai's reading, one of the last leaves counts one thousand five hundred and sixty years from the Ascension, giving 1593. That summer the Long Turkish War began. Where in Hungary the codex was written, and by whom, is not known.",
-   "source": "The book, introduction and the endnote on 223v; Király and Tokai 2018; en.wikipedia.org/wiki/Long_Turkish_War (1593-1606)."
+   "desc": "On Király and Tokai's reading, one of the last leaves counts one thousand five hundred and sixty years from the Ascension, giving 1593. That summer the Long Turkish War began. A letter of 1571 shows the scribe at work two decades earlier, so 1593 is probably when the writing ended, or when the last leaves were added.",
+   "source": "The book, introduction and the endnote on 223v; Király and Tokai 2018; en.wikipedia.org/wiki/Long_Turkish_War (1593-1606). Láng, Bobory, Király and Tokai, Cryptologia (2026), doi:10.1080/01611194.2026.2711207."
   },
   {
    "year": 1743,
@@ -851,7 +860,7 @@
    "lane": "read",
    "label": "Király and Tokai read it",
    "star": true,
-   "desc": "Cracking the code of the Rohonc Codex, in Cryptologia: a code system rather than a cipher, 841 dictionary codes glossed in this edition's merged data, the proposed date 1593, and the content a Catholic reader of its time. The dictionary this edition stands on.",
+   "desc": "Cracking the code of the Rohonc Codex, in Cryptologia: a code system rather than a cipher, 841 dictionary codes glossed in this edition's merged data, a date of 1593 read on a last leaf, and the content a Catholic reader of its time. The dictionary this edition stands on.",
    "source": "Király and Tokai, Cryptologia 42:4 (2018), 285-315; en.wikipedia.org/wiki/Rohonc_Codex."
   },
   {
@@ -1111,7 +1120,7 @@
    "date": "1570",
    "kind": "had",
    "line": "the liturgy",
-   "desc": "A Catholic reader of 1593 is at least as much missal and breviary as it is scripture.",
+   "desc": "A Catholic reader of the later sixteenth century is at least as much missal and breviary as it is scripture.",
    "source": "The corpus appendix; DATA_PROVENANCE.md section 6; Vatican Library, Missale Romanum ex decreto sacrosancti Concilii Tridentini restitutum (1570).",
    "short": "Roman Missal"
   },

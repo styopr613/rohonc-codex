@@ -354,6 +354,10 @@ check:
   *Cryptologia* (2026), [doi:10.1080/01611194.2026.2693467](https://doi.org/10.1080/01611194.2026.2693467). Published after the
   first edition of this reading. It translates 088v-090v word for word; that
   passage was compared with this edition and five readings corrected from it.
+- Benedek Láng, Dóra Bobory, Levente Zoltán Király and Gábor Tokai, "New
+  evidence on the Rohonc Codex: authorship, provenance, and script continuity",
+  *Cryptologia* (2026), [doi:10.1080/01611194.2026.2711207](https://doi.org/10.1080/01611194.2026.2711207).
+  The 1571 letter, its four enclosed pages, and the earlier dating of the codex.
 - Levente Zoltán Király, "A Rohonci kódex teológiai karaktere", in *Hagyomány,
   Identitás, Történelem 2022*, KRE HTK, Budapest 2023, 363-376.
 - Ottó Gyürk, "Megfejthető-e a Rohonci-kódex?", *Élet és Tudomány* 25
@@ -404,7 +408,7 @@ names, rather than the four canonical gospels alone. 1,746,498 words.
   why the codex writes him with Király & Tokai's *Adam* sign.
 - **The Roman Missal, English, 1865** and **The Complete Office of Holy
   Week, 1875** — archive.org scans, public domain. Added 2026-09-20 for the
-  liturgy: a 1593 Catholic reader is at least as much missal and breviary as
+  liturgy: a Catholic reader of the later sixteenth century is at least as much missal and breviary as
   it is scripture, and the Reproaches of Good Friday that folio 048v tells
   live there and in no Bible. Both are Google scans of two-column books, so
   the Latin and English columns interleave and the OCR invents words; any
@@ -568,3 +572,32 @@ copyright and its author is alive.
 - **Read, not fetched:** Jackson Wagner's write-up and repository, and Fabio
   Furini's notebook. What the page says each found was read at its source on
   2026-12-12.
+
+## 12. The 1571 letter, on the site and in the book — 2026-12-13
+
+Láng, Bobory, Király and Tokai, *Cryptologia* (2026), doi:10.1080/01611194.2026.2711207,
+is open access under CC BY-NC-ND 4.0: it may be shared, unaltered and credited, for
+non-commercial use, and nothing may be built on it. The publisher refuses this server,
+so the owner downloaded the PDF and put it in `~/rohonc/`. Its text is in
+`data/ref/rohonc1571/` (gitignored), with the images taken out of it and a mirror of a
+public archival-data project that indexes the same letter (second-hand; not relied on).
+
+What is used, and how:
+
+- **Two of its photographs on the site's front page**, as printed and uncropped: Figure 5
+  (the letter, MNL OL P 1314 no. 38149, p. 1) and Figure 1 (enclosed page 3, the road
+  to Emmaus). Resized for the web only. Each carries the archive reference, the paper,
+  the figure number and the licence.
+- **One passage of their English translation of the letter**, quoted word for word with
+  one marked omission, and attributed.
+- **Facts stated in our own words**: the date and place of the letter, who wrote it to
+  whom, what the four pages contain on their reading, their conclusion that the codex
+  was written at least to folio 65, probably 161, by 1571, and that the forgery
+  hypothesis is ruled out. The book's introduction and the note on 223v say this.
+
+Not used: their transliterations and interlinear translations of the four pages
+(Figures 6-9) are not reproduced anywhere. They were read, on 2026-12-13, to check
+this edition's readings at the places the paper names (059v-061r Emmaus, 061r and
+190v Cleopas, 018v Elizabeth, 161r the four bearers, 013r the unnamed prophet). No
+reading was changed by that check.
+

@@ -357,8 +357,18 @@ and about 450 pages, written in a script that occurs in no other document. It ca
 Library of the Hungarian Academy of Sciences in Budapest in 1838, with the
 library of Count Gusztáv Batthyány from his estate at Rohonc, now Rechnitz in
 Austria, which is where its name comes from. From that day until 2018 nobody
-could read it. It dates itself: on one of its last leaves it counts one
-thousand five hundred and sixty years from the Ascension, which is 1593.
+could read it. One of its last leaves counts one thousand five hundred and
+sixty years from the Ascension, which is 1593.
+
+That is not the date of the whole book. In 2026 Benedek Láng, Dóra Bobory,
+Király and Tokai published a letter of 28 June 1571, found in the Batthyány
+archive. It was written at Torony, a Batthyány estate near Rohonc, by the
+steward Farkas Porhócs to Count Boldizsár Batthyány, and it encloses two small
+leaves in the codex's script, written by a scribe who would not come to the
+count's court for fear the other scribes would mock him. Comparing those four
+pages with the codex, they conclude that the codex was written at least as far
+as folio 65, and probably 161, by 1571. The scribe was still writing, or added
+the last leaves, about twenty years later.
 
 In 2018 **Levente Zoltán Király** and **Gábor Tokai** published, in
 *Cryptologia*, how they cracked it, with sample passages read. Their
@@ -812,7 +822,8 @@ Salvatoris tradition, and it is anti-Jewish polemic of a kind that ran through
 Passion preaching all over Europe.
 
 Both are printed as the manuscript has them. An edition that cut them would be
-a worse witness to what a Catholic in Hungary in 1593 was actually reading."""},
+a worse witness to what a Catholic in Hungary in the later sixteenth century was
+actually reading."""},
         {"type": "appendix", "pos": 4, "title": "The corpus",
          "text": corpus_appendix()},
         {"type": "appendix", "pos": 5, "title": "What the sources turned up",
@@ -881,7 +892,7 @@ Latin books say fourteen and give no age at the birth. The story is the
 one told in the Latin sermon books. Where the two ages came from is not
 known.
 
-**The end of the world.** The book dates itself: 5,199 years from the
+**The end of the world.** The last leaf dates itself: 5,199 years from the
 creation to Christ's birth, and 1,560 years since the Ascension. With
 Christ's thirty-three years, that gives 1593.
 

@@ -96,7 +96,7 @@ def glyph_row(sg, items, x, y, h, color=INK, gap=14, size=13):
 # ---------------------------------------------------------------- plate 1
 def plate_hungary(d):
     m = M.MapPlate(HU_BBOX, W=1000, H=780, pad_top=92, name="hu",
-                   title="Hungary in 1593, on the proposed reading",
+                   title="Hungary in 1593, the year its last leaves give",
                    subtitle="A kingdom in three parts, and the town the book is named for in its Habsburg west. Borders approximate.")
     m.draw_land(tol=0.015)
     m.draw_lakes()
@@ -128,7 +128,7 @@ def plate_hungary(d):
     m.label(17.5, 45.75, "Drava", italic=True, size=14, color="#5f8791", anchor="middle")
     m.label(17.75, 46.75, "Balaton", italic=True, size=13, color="#5f8791", anchor="middle")
     m.label(13.0, 44.4, "Adriatic Sea", italic=True, size=17, color=SEA, anchor="middle")
-    m.raw(ev_open("The proposed reading: 1593", "1593", "On Király and Tokai's reading, one of the codex's last leaves counts one thousand five hundred and sixty years from the Ascension, giving 1593. That summer the Long Turkish War began between the Habsburgs and the Ottomans, and it ran until 1606. Rohonc lay about a hundred kilometres from the frontier at Kanizsa."))
+    m.raw(ev_open("The proposed reading: 1593", "1593", "On Király and Tokai's reading, one of the codex's last leaves counts one thousand five hundred and sixty years from the Ascension, giving 1593. A letter of 1571 shows much of the book was written by then. That summer the Long Turkish War began between the Habsburgs and the Ottomans, and it ran until 1606. Rohonc lay about a hundred kilometres from the frontier at Kanizsa."))
     m.callout(630, 100, 350, "1593", [
         "On Király and Tokai's reading, a last leaf",
         "counts 1,560 years from the Ascension: 1593.",
@@ -356,7 +356,7 @@ def plate_sources_timeline(d):
         if yr % 250 == 0 or yr % 100 == 0:
             p.append(f'<text x="{xs(yr):.0f}" y="{AX + 22}" text-anchor="middle" font-size="12.5" fill="{SOFT}">{yr if yr else "AD 1"}</text>')
     texts = sorted([t for t in d["texts"] if t["year"] <= 1600], key=lambda t: t["year"])
-    codex = {"short": "THE CODEX", "date": "proposed: 1593", "year": 1593, "kind": "codex", "name": "The codex", "line": "", "desc": "On Király and Tokai's reading, one of the codex's last leaves gives 1593. Everything on this plate that is gold was in its compiler's reach in Latin or in Hungarian by then."}
+    codex = {"short": "THE CODEX", "date": "last leaves: 1593", "year": 1593, "kind": "codex", "name": "The codex", "line": "", "desc": "On Király and Tokai's reading, one of the codex's last leaves gives 1593; a letter of 1571 shows much of the book was written by then. Everything on this plate that is gold was in its compiler's reach in Latin or in Hungarian by 1593; the Martyrology of 1584 bears only on the last leaf."}
     above = [t for i, t in enumerate(texts) if i % 2 == 0]
     below = [t for i, t in enumerate(texts) if i % 2 == 1] + [codex]
     col = lambda t: TERRA if t["kind"] == "codex" else GOLD if t["kind"] == "had" else SEA
@@ -368,7 +368,7 @@ def plate_sources_timeline(d):
     ky = H - 22
     p.append(f'<circle cx="40" cy="{ky}" r="5" fill="{GOLD}"/><text x="52" y="{ky + 5}" font-size="14" fill="{SOFT}">what the compiler had</text>')
     p.append(f'<circle cx="250" cy="{ky}" r="5" fill="{SEA}"/><text x="262" y="{ky + 5}" font-size="14" fill="{SOFT}">what this edition read it against</text>')
-    p.append(f'{_star(520, ky, 9, TERRA)}<text x="536" y="{ky + 5}" font-size="14" fill="{SOFT}">the codex, proposed date 1593</text>')
+    p.append(f'{_star(520, ky, 9, TERRA)}<text x="536" y="{ky + 5}" font-size="14" fill="{SOFT}">the codex, the date its last leaves give</text>')
     p.append('</svg>')
     return "\n".join(p)
 
@@ -394,7 +394,7 @@ def plate_codex_timeline(d):
         p.append(f'<line x1="{xm(yr):.0f}" y1="{Y_MAC - 5}" x2="{xm(yr):.0f}" y2="{Y_MAC + 5}" stroke="{SEA}" stroke-width="1.2"/>')
         if yr % 100 == 0:
             p.append(f'<text x="{xm(yr):.0f}" y="{Y_MAC + 24}" text-anchor="middle" font-size="13" fill="{SOFT}">{yr}</text>')
-    p.append(f'<text x="{XL}" y="{Y_MAC - 150}" font-size="12.5" letter-spacing="1.8" fill="{SOFT}">THE BOOK</text>')
+    p.append(f'<text x="{XL}" y="{Y_MAC - 192}" font-size="12.5" letter-spacing="1.8" fill="{SOFT}">THE BOOK</text>')
     p.append(f'<text x="{XL}" y="{Y_MAC + 175}" font-size="12.5" letter-spacing="1.8" fill="{SOFT}">THE READERS</text>')
     evs = d["events"]
     col = lambda e: GOLD if e["lane"] == "book" else SEA
@@ -421,7 +421,7 @@ def plate_codex_timeline(d):
 
 # ---------------------------------------------------------------- build
 PLATES = [
-    ("hungary-1593", "Hungary in 1593", "The kingdom in three parts at the date proposed by Király and Tokai, with Rohonc in its Habsburg west."),
+    ("hungary-1593", "Hungary in 1593", "The kingdom in three parts in the year the codex's last leaves give, with Rohonc in its Habsburg west."),
     ("tongues", "Tongues and faiths", "Seven mapped vernaculars, six confessions and three regional scripts around one town, and a book in a script of its own."),
     ("sources-map", "Where the stories came from", "The securely locatable books used by the codex and this edition, flowing to Rohonc."),
     ("sources-timeline", "When the stories were written", "Sixteen centuries of texts, ending at the proposed date read in the codex."),
