@@ -834,11 +834,11 @@ Test 21 failed both the required margin and the required sigma. Accuracy was 44.
 
 The test also has a ceiling: 180 of the 686 occurrences sit on the only cited line for their sense. No vote from other lines can recover those senses, limiting the best possible score to 73.8%.
 
-## Test 21b — Timm's test 2 on his own set of signs (proposed by Torsten Timm)
+## Test 21b — Timm's test 2 on the signs his criteria select (proposed by Torsten Timm)
 
 `harness/ktformsense.py --timm` · `work/rohonc/ktformsense_b.txt`
 
-Test 21b is Torsten Timm's test 2, exactly as he worded it. Timm names a narrower set than Test 21: signs whose senses differ in category, person, direction or polarity. His examples are somebody/we/man, go/come/send/lead and gate/open/close. Of Test 21's 113 entries, 78 fit. They were marked from the English of each entry's senses, by the AI coding assistant (Claude) that wrote the code, before any 21b score existed. The list is fixed in the code. The predictor, control and bar are the same as in Test 21. Timm did not set the bar or see the run.
+Test 21b runs Torsten Timm's test 2 on the signs his criteria select. Timm names a narrower set than Test 21: signs whose senses differ in category, person, direction or polarity. His examples are somebody/we/man, go/come/send/lead and gate/open/close. Of Test 21's 113 entries, 78 fit. They were marked from the English of each entry's senses, by the AI coding assistant (Claude) that wrote the code, before any 21b score existed. The list is fixed in the code. The predictor, control and bar are the same as in Test 21. Timm did not set the bar or see the run.
 
     entries used                 78
     items (labelled occurrences) 546
@@ -851,7 +851,9 @@ Test 21b is Torsten Timm's test 2, exactly as he worded it. Timm names a narrowe
     ceiling: 127 of 546 items are the only cited line for their sense, so no leave-one-line-out guess
              can get them; the best possible accuracy on all items is 76.7%, for predictor and baseline alike
 
-Test 21b failed on margin and sigma. It scored 43.4%, against 38.2% for the commonest-sense guess. The margin was +5.2 points, below the +10-point bar. It reached 3.1 sigma, below the bar of 5. Form alone scored 35.9%, below the guess. Neighbours alone scored about 66%, against 46–48%. On the signs Timm named, form did not predict sense. Neighbours carried some information. This is the same finding as Test 21, on his exact set.
+Test 21b failed on margin and sigma. It scored 43.4%, against 38.2% for the commonest-sense guess. The margin was +5.2 points, below the +10-point bar. It reached 3.1 sigma, below the bar of 5. Form alone scored 35.9%, below the guess. Neighbours alone scored about 66%, against 46–48%. On the signs Timm named, form did not predict sense. Neighbours carried some information. This is the same finding as Test 21.
+
+The 78 entries were selected using Timm's criteria. They are not his exact set. His three named examples have too little evidence to judge alone. For somebody/we/man, Király and Tokai cite no line meaning somebody or we, only that person/he and man. That contrast cannot be tested. For go/come/send/lead, there are 12 cited uses. The predictor got 4 of 11 right, against 3 for guessing. For gate/open/close, only five uses get a prediction, all meaning gate. The overall 21b result stands. Nothing can be concluded about these three contrasts on their own.
 
 ## Test 22 — the reverse blind test (proposed by Torsten Timm)
 
@@ -893,9 +895,24 @@ Test 22b passed. Nineteen of 20 readings scored 2 or 3. The real mean was 2.30 a
 
 The result shows that the dictionary can carry simple new sentences even without word breaks and with the full dictionary supplied. Every word remained findable by construction. Misses fell on signs with two senses, including "will"/"want" and "son"/"boy". The result does not show that the codex is read correctly.
 
+## Test 22c — the reverse blind test with the published grammar (proposed by Torsten Timm)
+
+`harness/ktreverseblind_c.py` · `work/rohonc/ktreverseblind_c.txt`
+
+Test 22c follows Timm's test 1 as he worded it: sentences composed “using only the published glossary and grammar”. Tests 22 and 22b used only the glossary: one sign per English word, in English order, without grammar. Test 22c adds Király and Tokai's published grammar (Cryptologia 2026) for both writer and reader. The writer, GPT, received the grammar text, Test 22's headword list and the dictionary's grammar-marking entries. It composed 20 everyday, non-biblical sentences directly in the system and named the rules used. Words could join several signs, such as a verb with a personal suffix. The program rejected any sentence without grammar carried in its signs. The reader, Gemini, received only the coded sentences, their dictionary entries and the same grammar. Grok judged the readings. The judge, control and pass bar were unchanged from Test 22. Neither writer nor reader had the grammar's sign pictures as text. Timm did not set the bar or see the run.
+
+    sentences                       20
+    real pairs scoring 2 or 3       19 of 20   (bar: at least 12)
+    mean score, real pairs          2.65
+    mean score, control pairs       0.35   margin +2.30   (bar: at least +1.00)
+    control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
+    VERDICT                         PASS
+
+PASS. Nineteen of 20 readings scored 2 or 3. The real mean was 2.65, against 0.35 for the control. No control pair scored 2 or above. Every sentence used subject-verb-object order and repeated the subject as a personal suffix on the verb. Of 89 words, 25 joined more than one sign. The sentences were simpler than Test 22's: mostly four to six words in one pattern. Errors included son read as boy, daughter as girl, and “will buy” read as “buys”. One sentence lost its destination: “to the village” became “from the house”. The result shows that the published grammar and glossary together can carry simple new sentences to a blind reader. It does not show that the codex is read correctly.
+
 ## Timm's tests 3 and 4 — the Emmaus alignment and a frozen dictionary
 
-Torsten Timm's test 4 calls for a frozen dictionary supported by dated copies. Király and Tokai's online dictionary fetched on 13 December 2026 is byte-for-byte identical to the copy this edition took on 20 September 2026. It contains no entry from the four pages of 1571 read in their 2026 paper. This edition keeps the dated copies Timm requested.
+Timm's test 4 asks for dated dictionary versions so readers can trace meanings added as new material is read. This edition keeps a dated copy each time it fetches the dictionary. The copy fetched on 13 December 2026 is byte-for-byte identical to the copy from 20 September 2026. It has no entry from the four 1571 pages. The dictionary did not change over that interval. This does not yet show how it changes as new pages are read.
 
 Timm's test 3, a sign-by-sign alignment of the Emmaus text at 059v with the new page, has not run because the new page exists only as an image in Király and Tokai's font and must first be transcribed.
 
@@ -1178,6 +1195,7 @@ the readings of 6 December and has not been rerun.
     Test 21b | Test 21 on the signs Timm named | 43.4% accuracy, only 5.2 percentage points above the commonest-sense guess, 3.1 sigma; form alone failed. | FAIL
     Test 22 | the reverse blind test | 20 of 20 readings recovered meaning. | PASS
     Test 22b | the reverse blind test, no word breaks | 19 of 20 readings recovered meaning without word breaks using the full dictionary; this does not validate the codex reading. | PASS
+    Test 22c | the reverse blind test with the published grammar | 19 of 20 readings recovered meaning from sentences written with Király and Tokai's grammar and glossary; this does not validate the codex reading. | PASS
 
     PASS and FAIL are verdicts on the readings against a bar declared before the run.
     NO VERDICT means the instrument failed its own check on Király and Tokai's words,

@@ -1,0 +1,31 @@
+Test 22c -- the reverse blind test with the published grammar as well as the glossary (Timm 2026, test 1)
+sentences                       20
+real pairs scoring 2 or 3       19 of 20   (bar: at least 12)
+mean score, real pairs          2.65
+mean score, control pairs       0.35   margin +2.30   (bar: at least +1.00)
+control pairs scoring 2 or 3    0 of 20   (bar: at most 2)
+VERDICT                         PASS
+
+Each sentence: original | reading | real score | control score
+  The woman buys bread today. | The woman buys bread today. | 3 | 0
+  The man sells fish at the gate. | The man sells fish at the gate. | 3 | 0
+  The father carries water to the house. | The father brings water to the house. | 3 | 0
+  The mother prepares dinner today. | The mother prepares dinner today. | 3 | 0
+  The son eats bread at the table. | The boy eats bread at the table. | 2 | 1
+  The daughter drinks water at home. | The girl drinks water at home. | 2 | 0
+  The brother ploughs land at the farm. | The brother ploughs land at the farm. | 3 | 0
+  The sister harvests barley today. | The sister harvests barley today. | 3 | 1
+  The gardener pours water onto the garden. | The gardener pours water on the garden. | 3 | 0
+  The farm hand builds a shed today. | The farm hand builds a house today. | 2 | 0
+  The traveller goes to the village today. | The traveller goes from the house today. | 1 | 1
+  The friend arrives at the house today. | The friend arrives at the house today. | 3 | 1
+  The neighbor stays at home today. | The neighbor stays at home today. | 3 | 0
+  The donkey carries barley to the farm. | The donkey carries barley to the farmer. | 2 | 0
+  The cloud covers the sun today. | The cloud covers the sun today. | 3 | 1
+  The sun shines over the village today. | The sun shines over the village today. | 3 | 0
+  The sky is black today. | The sky is black today. | 3 | 0
+  Rain is good for the field today. | Rain is good for the field today. | 3 | 0
+  The woman will buy salt today. | The woman buys salt today. | 2 | 1
+  This bread is not good today. | This bread is not good today. | 3 | 1
+
+cost $0.5795

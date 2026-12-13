@@ -1,0 +1,824 @@
+[
+ {
+  "english": "The woman buys bread today.",
+  "words": [
+   [
+    "woman"
+   ],
+   [
+    "buy",
+    "woman"
+   ],
+   [
+    "bread"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns"
+  ],
+  "signs": [
+   "060131060131",
+   "650a10ae0060131060131",
+   "520ae00a20a2270ae0",
+   "540363"
+  ],
+  "reading": "The woman buys bread today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 7
+ },
+ {
+  "english": "The man sells fish at the gate.",
+  "words": [
+   [
+    "man"
+   ],
+   [
+    "vend",
+    "man"
+   ],
+   [
+    "fish"
+   ],
+   [
+    "at"
+   ],
+   [
+    "gate"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "5200605207a3",
+   "a108f05207a0ae05200605207a3",
+   "540441962",
+   "901",
+   "0600a2ab0"
+  ],
+  "reading": "The man sells fish at the gate.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 18
+ },
+ {
+  "english": "The father carries water to the house.",
+  "words": [
+   [
+    "father"
+   ],
+   [
+    "carry",
+    "father"
+   ],
+   [
+    "water"
+   ],
+   [
+    "(grammar) [var. <520>; <540> 172r04, 203r05] prep (postfix: 032v03, 08",
+    "house"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "9d3",
+   "5203109d3",
+   "520060050040",
+   "521b51"
+  ],
+  "reading": "The father brings water to the house.",
+  "real": {
+   "score": 3,
+   "why": "Brings and carries both mean the father transports water to the house."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading names a different person, action, and object, so none of the original meaning is recovered."
+  },
+  "control_against": 4
+ },
+ {
+  "english": "The mother prepares dinner today.",
+  "words": [
+   [
+    "mother"
+   ],
+   [
+    "prepare",
+    "mother"
+   ],
+   [
+    "dinner"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns"
+  ],
+  "signs": [
+   "a7b",
+   "520382a7b",
+   "ad5",
+   "540363"
+  ],
+  "reading": "The mother prepares dinner today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 9
+ },
+ {
+  "english": "The son eats bread at the table.",
+  "words": [
+   [
+    "son"
+   ],
+   [
+    "eat",
+    "son"
+   ],
+   [
+    "bread"
+   ],
+   [
+    "at"
+   ],
+   [
+    "table"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "060060371",
+   "a10850520060060371",
+   "520ae00a20a2270ae0",
+   "901",
+   "772"
+  ],
+  "reading": "The boy eats bread at the table.",
+  "real": {
+   "score": 2,
+   "why": "The action and setting match, but 'son' is replaced by 'boy,' losing the kinship relation."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only “bread” matches; the actor, action, and setting are different, so the meaning is not recovered."
+  },
+  "control_against": 1
+ },
+ {
+  "english": "The daughter drinks water at home.",
+  "words": [
+   [
+    "daughter"
+   ],
+   [
+    "drink",
+    "daughter"
+   ],
+   [
+    "water"
+   ],
+   [
+    "at"
+   ],
+   [
+    "home"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "5205a0",
+   "5206225205205a0",
+   "520060050040",
+   "901",
+   "56b"
+  ],
+  "reading": "The girl drinks water at home.",
+  "real": {
+   "score": 2,
+   "why": "The action and setting match, but 'girl' loses the specific parent-child meaning of 'daughter'."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 15
+ },
+ {
+  "english": "The brother ploughs land at the farm.",
+  "words": [
+   [
+    "brother"
+   ],
+   [
+    "plough land",
+    "brother"
+   ],
+   [
+    "at"
+   ],
+   [
+    "farm"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "520ae0520ae0",
+   "4d2520ae0520ae0",
+   "901",
+   "5400607b4"
+  ],
+  "reading": "The brother ploughs land at the farm.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 20
+ },
+ {
+  "english": "The sister harvests barley today.",
+  "words": [
+   [
+    "sister"
+   ],
+   [
+    "harvest",
+    "sister"
+   ],
+   [
+    "barley"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns"
+  ],
+  "signs": [
+   "b33670ae0b20",
+   "70cb33670ae0b20",
+   "520b44962",
+   "540363"
+  ],
+  "reading": "The sister harvests barley today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only “the” and “today” match; the event and subject are entirely different."
+  },
+  "control_against": 16
+ },
+ {
+  "english": "The gardener pours water onto the garden.",
+  "words": [
+   [
+    "gardener"
+   ],
+   [
+    "pour",
+    "gardener"
+   ],
+   [
+    "water"
+   ],
+   [
+    "on",
+    "garden"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "550ae0",
+   "633838ae1550ae0",
+   "520060050040",
+   "6307a0233ae0"
+  ],
+  "reading": "The gardener pours water on the garden.",
+  "real": {
+   "score": 3,
+   "why": "Only 'onto' vs 'on' differs; the meaning is the same."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 2
+ },
+ {
+  "english": "The farm hand builds a shed today.",
+  "words": [
+   [
+    "farm hand"
+   ],
+   [
+    "build",
+    "farm hand"
+   ],
+   [
+    "shed"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns"
+  ],
+  "signs": [
+   "5dc7f0",
+   "2465dc7f0",
+   "77a",
+   "540363"
+  ],
+  "reading": "The farm hand builds a house today.",
+  "real": {
+   "score": 2,
+   "why": "The sentence is the same except shed is misread as house, so the main action is kept with one wrong object."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares only the article 'the' and otherwise describes a completely different person, action, object, and time."
+  },
+  "control_against": 5
+ },
+ {
+  "english": "The traveller goes to the village today.",
+  "words": [
+   [
+    "traveller"
+   ],
+   [
+    "go",
+    "traveller"
+   ],
+   [
+    "(grammar) [var. <520>; <540> 172r04, 203r05] prep (postfix: 032v03, 08",
+    "village"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "5200100607b4",
+   "4a75200100607b4",
+   "521653",
+   "540363"
+  ],
+  "reading": "The traveller goes from the house today.",
+  "real": {
+   "score": 1,
+   "why": "Subject, verb, and time match, but direction and place are wrong, so the journey's meaning is not recovered."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only 'the' and 'today' match; the subject, action, and object are entirely different."
+  },
+  "control_against": 19
+ },
+ {
+  "english": "The friend arrives at the house today.",
+  "words": [
+   [
+    "friend"
+   ],
+   [
+    "arrive",
+    "friend"
+   ],
+   [
+    "at"
+   ],
+   [
+    "house"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "520444962",
+   "693520444962",
+   "901",
+   "b51",
+   "540363"
+  ],
+  "reading": "The friend arrives at the house today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the frame (someone does something today) matches; the person and action are entirely different."
+  },
+  "control_against": 8
+ },
+ {
+  "english": "The neighbor stays at home today.",
+  "words": [
+   [
+    "neighbor"
+   ],
+   [
+    "stay",
+    "neighbor"
+   ],
+   [
+    "at"
+   ],
+   [
+    "home"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "717ae0",
+   "520151990060520969717ae0",
+   "901",
+   "56b",
+   "540363"
+  ],
+  "reading": "The neighbor stays at home today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no meaningful content with the original sentence."
+  },
+  "control_against": 3
+ },
+ {
+  "english": "The donkey carries barley to the farm.",
+  "words": [
+   [
+    "donkey"
+   ],
+   [
+    "carry",
+    "donkey"
+   ],
+   [
+    "barley"
+   ],
+   [
+    "(grammar) [var. <520>; <540> 172r04, 203r05] prep (postfix: 032v03, 08",
+    "farm"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "060520ae0",
+   "520310060520ae0",
+   "520b44962",
+   "5215400607b4"
+  ],
+  "reading": "The donkey carries barley to the farmer.",
+  "real": {
+   "score": 2,
+   "why": "The donkey still carries barley, but the destination changes from the farm to the farmer."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 12
+ },
+ {
+  "english": "The cloud covers the sun today.",
+  "words": [
+   [
+    "cloud"
+   ],
+   [
+    "cover",
+    "cloud"
+   ],
+   [
+    "sun"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns"
+  ],
+  "signs": [
+   "520060040050040",
+   "520811520060040050040",
+   "5201515201c2270540",
+   "540363"
+  ],
+  "reading": "The cloud covers the sun today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the frame words “The” and “today” match; the event and participants are entirely different."
+  },
+  "control_against": 11
+ },
+ {
+  "english": "The sun shines over the village today.",
+  "words": [
+   [
+    "sun"
+   ],
+   [
+    "shine",
+    "sun"
+   ],
+   [
+    "over"
+   ],
+   [
+    "village"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Personal suffixes on verbs and pronouns",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "5201515201c2270540",
+   "5201c15201515201c2270540",
+   "902",
+   "653",
+   "540363"
+  ],
+  "reading": "The sun shines over the village today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 14
+ },
+ {
+  "english": "The sky is black today.",
+  "words": [
+   [
+    "sky"
+   ],
+   [
+    "exist",
+    "sky"
+   ],
+   [
+    "black"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Verbs",
+   "Personal suffixes on verbs and pronouns",
+   "Adjectives"
+  ],
+  "signs": [
+   "5200601f4",
+   "670ae05200601f4",
+   "5203f4",
+   "540363"
+  ],
+  "reading": "The sky is black today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly."
+  },
+  "control": {
+   "score": 0,
+   "why": "The reading shares no words or meaning with the original."
+  },
+  "control_against": 6
+ },
+ {
+  "english": "Rain is good for the field today.",
+  "words": [
+   [
+    "rain"
+   ],
+   [
+    "exist",
+    "rain"
+   ],
+   [
+    "good"
+   ],
+   [
+    "(grammar) [var. <520>; <540> 172r04, 203r05] prep (postfix: 032v03, 08",
+    "field"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Verbs",
+   "Personal suffixes on verbs and pronouns",
+   "Adjectives",
+   "Other adverbs and prepositions"
+  ],
+  "signs": [
+   "563",
+   "670ae0563",
+   "0604f0",
+   "521210060",
+   "540363"
+  ],
+  "reading": "Rain is good for the field today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 0,
+   "why": "Only the word 'today' overlaps; the subjects and actions are entirely different."
+  },
+  "control_against": 13
+ },
+ {
+  "english": "The woman will buy salt today.",
+  "words": [
+   [
+    "woman"
+   ],
+   [
+    "exist",
+    "woman"
+   ],
+   [
+    "buy"
+   ],
+   [
+    "salt"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Subject, verb, object",
+   "Verbs",
+   "Personal suffixes on verbs and pronouns"
+  ],
+  "signs": [
+   "060131060131",
+   "670ae0060131060131",
+   "650a10ae0",
+   "0604f07e1690",
+   "540363"
+  ],
+  "reading": "The woman buys salt today.",
+  "real": {
+   "score": 2,
+   "why": "The buyer, item, and day match, but future 'will buy' is read as present 'buys'."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the frame words “The” and “today” match; the subject and action are entirely different."
+  },
+  "control_against": 17
+ },
+ {
+  "english": "This bread is not good today.",
+  "words": [
+   [
+    "this"
+   ],
+   [
+    "bread"
+   ],
+   [
+    "is not",
+    "bread"
+   ],
+   [
+    "good"
+   ],
+   [
+    "today"
+   ]
+  ],
+  "rules": [
+   "Pronouns and articles",
+   "Subject, verb, object",
+   "Verbs",
+   "Personal suffixes on verbs and pronouns",
+   "Negation",
+   "Adjectives"
+  ],
+  "signs": [
+   "569",
+   "520ae00a20a2270ae0",
+   "5e6520ae00a20a2270ae0",
+   "0604f0",
+   "540363"
+  ],
+  "reading": "This bread is not good today.",
+  "real": {
+   "score": 3,
+   "why": "The reading matches the original sentence exactly, so the meaning is fully recovered."
+  },
+  "control": {
+   "score": 1,
+   "why": "Only the word “today” matches; the rest is unrelated."
+  },
+  "control_against": 10
+ }
+]
