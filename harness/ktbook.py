@@ -352,81 +352,43 @@ def _intro_all():
     # ktverify imports this module, so it is imported here and not at the top.
     import ktverify
     v = ktverify.accounting()
-    return """The Rohonc Codex is a small paper book of the sixteenth century, 224 leaves
-and about 450 pages, written in a script that occurs in no other document. It came to the
-Library of the Hungarian Academy of Sciences in Budapest in 1838, with the
-library of Count Gusztáv Batthyány from his estate at Rohonc, now Rechnitz in
-Austria, which is where its name comes from. From that day until 2018 nobody
-could read it. One of its last leaves counts one thousand five hundred and
-sixty years from the Ascension, which is 1593.
+    return """The Rohonc Codex is a sixteenth-century manuscript written in an obscure script that has baffled scholars for centuries. It is a small paper book, 224 leaves and about 450 pages long. It came to the Library of the Hungarian Academy of Sciences in Budapest in 1838, with the library of Count Gusztáv Batthyány, from his estate at Rohonc, now Rechnitz, Austria. The estate gave the book its name. It did not give anyone the means to read it.
 
-This is not the date of the whole book. Benedek Láng, Dóra Bobory, Levente
-Zoltán Király and Gábor Tokai published a letter on 14 October 2026. Farkas
-Porhócs, steward at Torony, wrote it there to Count Boldizsár Batthyány on
-28 June 1571. Two small leaves in the codex's script lie folded inside it.
-Porhócs reports that the scribe would not come to the count. The authors
-conclude that by 1571 the codex had been written at least as far as folio 65,
-and probably as far as folio 161. Thus 1593 dates the last leaves, not the
-whole book: writing proceeded slowly, or the last leaves were added later.
+The pictures offered an apparent way in. There were crucifixions and gospel scenes. Whatever the writing said, the pictures were plainly Christian. But the script ran from right to left, and its several hundred signs did not behave like the letters of a familiar alphabet. Most stood for whole words. Even the language beneath them was not Hungarian. The scribe appears to have invented it.
 
-In 2018 **Levente Zoltán Király** and **Gábor Tokai** published, in
-*Cryptologia*, how they cracked it, with sample passages read. Their
-dictionary, 841 signs read, is published on their website; their grammar was
-published after this edition first appeared.
-The script runs right to left, several hundred signs, mostly logographic, and the
-language is not Hungarian but something the scribe built for the purpose. The
-book is a Christian devotional compilation: the apocryphal Life of Adam and
-Eve running straight into the legend of the Rood, the story of Joachim and
-Anne, a Passion the codex itself says it takes from Matthew and John, sermons
-and parables for the gospels of the year, the Exaltation of the Cross, the Acts
-of the Apostles, and at the very end a few pages of one man's diary. The
-opening leaves are framed as a revelation: an angel of God speaks, and the
-prophet Elijah is the one addressed.
+For 180 years nobody could read the book. There was no shortage of attempts. One reader found Sumerian in it. Another took it for a chronicle of the Vlachs. Another read it as Hindi written in Brahmi script. None of these readings matched the pictures.
 
-**Most of what you can read here rests on their work.** """ + WORDING + """ Their own translation of the codex is
-unpublished, and this is not it. Nothing here should be attributed to them
-beyond the foundation it was built on. What has not existed before is the
-whole manuscript, end to end, in a modern language, with every word marked
-for how well it is known, and that is what this edition attempts.
+There was also a simpler way to account for the failure. In 1866, the scholar Károly Szabó called the codex a forgery. That judgment held for a century and a half. A book that could not be read might be a book that had never said anything at all.
 
-**It was made with AI.** Four signs in ten had no meaning in
-the dictionary. Anthropic's Claude proposed readings for the remaining signs,
-using Király and Tokai's dictionary as a foundation. Different
-models assembled the gloss and composed the translation. Every
-figure in this book comes from a program that can be rerun, and where any of
-this went wrong it is written down with the number it went wrong by.
+The successful approach began with two Hungarians working separately. **Gábor Tokai**, an art historian, started with the pictures. **Levente Zoltán Király** started with the structure of the text. In 2018, Király and Tokai published their solution in the journal *Cryptologia*. They also made a dictionary of 841 signs available online.
 
-**One test, in particular, uses a source outside the project -- and offers substantial validation.** Everything in this book is read from Király and
-Tokai's transcription, so no test of this project's could catch an error in it.
-An anonymous transcription of the codex published in 2014 -- a different
-person, a different glyph alphabet, no word division, four years earlier --
-agrees with it on 91.1% of the glyphs that can be compared, against 12.9% for
-the same rows paired at random, and on 83.8% of the words this edition reads.
-The two are taken to share no common root but the book. That
-independence is inferred from what the two documents are, not established: the
-2014 author is anonymous and what they worked from cannot be audited. It is
-the weight-bearing assumption of this check and it is stated as an assumption.
+What emerged was not a chronicle of an unknown people or a text in an ancient language misplaced in a Hungarian library. It was a Catholic devotional book: stories, prayers, and sermons, some familiar, some traditional, and some found nowhere else. It opens as a revelation. An angel of God speaks, and the prophet Elijah listens. It ends, after all its sacred material, with a few pages of one man's diary.
 
-**What this is, and is not.** This is an attempt, published to be checked. As of now, the tests, for what they are, find it
-internally consistent. Tests and all programs and documents can be found in
-the repository at
-[github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
-The book's own site is [oona13.com/rohonc](https://oona13.com/rohonc/): the
-whole reading free to read there, every folio beside its page of the
-manuscript with each sign and what it is read as, the dictionary, the tests,
-the sources, and a page of what the sources turned up. What is added after
-this printing goes there first.
+Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counted from the Ascension, the start the book itself uses, two thousand years ends in 2033. In 2018, Király and Tokai took 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a count, his steward, and a scribe who was afraid to come when summoned.
 
-**The book is in two parts.** Book Two is the gloss: the manuscript folio by
-folio and line by line, each sign rendered by Király and Tokai's dictionary
-or by a reading of this project, every word marked for how well it is known.
-That is the evidence. Book One is the translation: a reading of the gloss
-into continuous English, made against the books the codex is compiled from --
-the Vulgate its compiler had (quoted here in the Douay-Rheims English), the
-Life of Adam and Eve, the Golden Legend,
-the apocryphal gospels, Barlaam and Ioasaph, the Roman Missal and the Office
-of Holy Week, Josephus. Every paragraph of it names the folios it renders and
-links to them in Book Two. Where the two disagree, Book Two is right.
+The letter had survived in the Batthyány family archive. Before the war, an archivist had filed the pages enclosed in it as "Glagolitic," an old Slavic script. Under that description, they had remained unnoticed. The historian Béla Hanák recognized their importance. In 2026, Benedek Láng, Dóra Bobory, Király and Tokai published the letter and its enclosure.
+
+It was written on 28 June 1571 by Farkas Porhócs, steward at Torony, a Batthyány estate near Rohonc. Porhócs was writing to his lord, Count Boldizsár Batthyány. The count wanted a certain scribe sent to him. The scribe would not go.
+
+His objections survive through the steward's report. He feared that the count would make him write a letter he would not know how to write. He said that the other scribes there would not leave him in peace. He also said that he was ill. One half of his body was hot as fire, the other cold as ice. He did offer terms. He would come, and he would bring "the books," if the count came down to Torony himself. He also required the preacher's word that the count would not have him harmed.
+
+Folded inside the letter were two small leaves, four pages in all. They were a sample of the scribe's hand, written in the script of the Rohonc Codex. They were the wrong size to have been torn from the codex. This was a separate piece of writing by the same scribe, and it remains the only other place where the script has ever been found. The book in Budapest was no longer alone.
+
+The four pages also supplied a test that had not been available in 2018. Király and Tokai's dictionary could be applied to writing outside the codex. It read the enclosure as four passages from the Gospel of Luke.
+
+The date on that letter settled something else. The script was in use by 1571. The old charge of forgery was finished. It also forced a more careful account of the codex's own date. Comparing the four enclosed pages with the manuscript, the four scholars concluded that by 1571 the codex had already been written at least as far as folio 65, and probably as far as folio 161. The calculation that gave 1593 could no longer date the whole book.
+
+Two possibilities remained. The scribe may have worked on it slowly, over more than twenty years. Or he may have added the last leaves later. In either case, 1593 dates those last leaves only. The scribe's name is still not known. After so many attempts to make the book speak, the archive supplies the voice of its scribe, at one remove, asking not to be harmed.
+
+This edition is the first complete reading of the Rohonc Codex in a modern language. It presents the whole book in English, including passages whose readings remain uncertain. It is built on Király and Tokai's dictionary and grammar. Most of what can be read rests on their work. Their own translation has never been published. This is not that translation. The readings presented here are this edition's to answer for, not theirs.
+
+Király and Tokai's dictionary left four signs in ten without a meaning. Those signs were read here with AI. Anthropic's Claude proposed the readings, and other models assembled the word-for-word version and wrote the translation. Every word is therefore marked to show how sure its reading is.
+
+This edition was built to be checked. Every figure comes from a program that anyone can run again. The tests that failed are printed beside the tests that passed. One check comes from outside the work of Király and Tokai. An anonymous transcription published in 2014, four years before their paper, agrees with their transcription on 91.1% of the signs that can be compared. When the same lines are paired at random, the agreement is 12.9%. This is evidence about the transcription of the signs, not proof of every meaning assigned to them. It also has a condition: the agreement counts as independent support only if the two transcriptions were made independently. That independence cannot be proven.
+
+The edition has two parts. Book One is the translation in continuous English, made against the books the codex draws on. Each paragraph names the folios from which it comes, so that its English can be traced back to a specific place in the manuscript. Book Two is the evidence. It proceeds folio by folio, line by line, and sign by sign. Where the two disagree, Book Two is right.
+
+The edition is free at [oona13.com/rohonc](https://oona13.com/rohonc/), with every folio beside its page of the manuscript. The programs and tests are available at [github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
 
 ## How to read the marks
 

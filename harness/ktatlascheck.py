@@ -33,7 +33,7 @@ import corpus
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(corpus.ROOT, "work", "rohonc", "atlas")
 FAITHS = {"Catholic", "Lutheran", "Calvinist", "Unitarian", "Orthodox", "Islam"}
-BOOK_YEARS = {"1571": r"28 June 1571", "1593": r"which is 1593", "1838": r"in 1838", "2014": r"published in 2014",
+BOOK_YEARS = {"1571": r"28 June 1571", "1593": r"gives 1593", "1838": r"in 1838", "2014": r"published in 2014",
               "2018": r"In 2018"}
 
 
