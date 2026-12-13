@@ -55,7 +55,7 @@ and Tokai's dictionary, and so on this edition, which is built on it.
 TEST 21b, Timm's set exactly. Timm's test 2 names a narrower set than Test 21
 uses: "signs with senses differing in category, person, direction or polarity".
 Test 21b runs the same predictor, control and bar on that set only. Each of the
-113 entries was marked by hand from the English of its scored senses alone, on
+113 entries was marked (by Claude, the coding assistant) from the English of its scored senses alone, on
 2026-12-13, before any 21b score existed (TIMM_SET below, by entry index in
 build() order): IN if two scored senses differ in part of speech or grammatical
 function (gate/open), in grammatical person (somebody/we/man), in direction or
@@ -85,7 +85,7 @@ POLAR_WORDS = ("go", "come", "send", "carry", "lead", "open", "close", "give", "
                "up", "down", "in", "out", "from", "to", "not", "no ")
 
 # Test 21b: entries (index in build() order) whose scored senses differ in category, person,
-# direction or polarity, marked by hand from their English before any 21b run. 78 of 113.
+# direction or polarity, marked by Claude from their English before any 21b run. 78 of 113.
 TIMM_OUT = {3, 4, 9, 11, 12, 16, 18, 24, 27, 28, 30, 31, 32, 41, 42, 45, 46, 52, 58, 59, 63, 65, 66, 68,
             75, 83, 85, 86, 87, 88, 90, 95, 102, 104, 107}
 TIMM = "--timm" in sys.argv

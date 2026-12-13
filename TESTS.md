@@ -838,7 +838,7 @@ The test also has a ceiling: 180 of the 686 occurrences sit on the only cited li
 
 `harness/ktformsense.py --timm` · `work/rohonc/ktformsense_b.txt`
 
-Test 21b is Torsten Timm's test 2, exactly as he worded it. Timm names a narrower set than Test 21: signs whose senses differ in category, person, direction or polarity. His examples are somebody/we/man, go/come/send/lead and gate/open/close. Of Test 21's 113 entries, 78 fit. They were marked by hand from the English of each entry's senses before any 21b score existed. The list is fixed in the code. The predictor, control and bar are the same as in Test 21. Timm did not set the bar or see the run.
+Test 21b is Torsten Timm's test 2, exactly as he worded it. Timm names a narrower set than Test 21: signs whose senses differ in category, person, direction or polarity. His examples are somebody/we/man, go/come/send/lead and gate/open/close. Of Test 21's 113 entries, 78 fit. They were marked from the English of each entry's senses, by the AI coding assistant (Claude) that wrote the code, before any 21b score existed. The list is fixed in the code. The predictor, control and bar are the same as in Test 21. Timm did not set the bar or see the run.
 
     entries used                 78
     items (labelled occurrences) 546
