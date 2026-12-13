@@ -162,7 +162,7 @@ across the whole book.
 
 It is worth being exact about what a percentage of the book means, because
 there are three numbers and they mean very different things. **96.6% of the
-words have *a* reading; 81.8% of the lines have every word read; and 99.1% of
+words have *a* reading; 81.9% of the lines have every word read; and 99.1% of
 the lines are complete once bracketed guesses are counted.** The middle one is
 the one that matters, because a sentence with one unreadable word in it is not
 a sentence you can read. It stood at 2.8% before any of this, at 62.4% on the
@@ -242,7 +242,7 @@ the ceiling on its evidence unless Király and Tokai's own apparatus happens to
 name it -- and that seam, which looked worked out at six signs, turned out to
 hold about seventy once the three instruments above were pointed at it.
 
-**What the 81.8% is made of.** A percentage without a tier distribution
+**What the 81.9% is made of.** A percentage without a tier distribution
 behind it is a claim, not a result. `ktprov.py` computes this and reads none
 of the prose of the evidence field -- every class is worked out from the sign
 itself against Király and Tokai's dictionary, so a reviewer can rerun it.
@@ -297,9 +297,9 @@ apparatus every damaged classical text uses --
     [word]    restored: a guess from the folio's source and its neighbours
     [...]     dark
 
-    read                             28,541    95.1%
-    read from one passage, marked *     444     1.5%
-    restored, in brackets               971     3.2%
+    read                             28,544    95.2%
+    read from one passage, marked *     443     1.5%
+    restored, in brackets               969     3.2%
     dark, printed as an ellipsis         41     0.1%
 
 **41 words are still dark.** Every other word of the manuscript has an English
@@ -463,8 +463,8 @@ Where a hole cannot be read at all, the rendering now carries a fourth class.
 A **tier G** word is a guess: chosen by reading the line, its source passage
 and its neighbours, marked in the text with a degree sign (`°word`), and
 counted separately everywhere. A line containing one is **not** counted as a
-line with every word read. That is why two figures are printed -- **81.8%
-read, 99.1% complete including guesses** -- and the gap between them, 17.3
+line with every word read. That is why two figures are printed -- **81.9%
+read, 99.1% complete including guesses** -- and the gap between them, 17.2
 points, is exactly how much of the book is being guessed at. It is a large
 gap and it is meant to be visible.
 

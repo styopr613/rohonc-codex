@@ -196,7 +196,7 @@
   "051v01 991ae0": "than",
   "051v02 6e6": "thirst",
   "051v05 5206e3": "drink",
-  "051v05 520100850": "not_take",
+  "051v05 520100850": "give_not",
   "052r01 27d": "give up the ghost",
   "052v01 52027d": "give up the ghost",
   "052v02 569ac03b7": "rent",
@@ -842,5 +842,11 @@
   "071v08 812": "but",
   "200r01 812": "but",
   "128v07 812": "nor",
-  "004r06 4a6": "that"
+  "004r06 4a6": "that",
+  "036v08 5207a3": "not",
+  "112v06 5d12e2": "not",
+  "112v08 5dc7a7": "not",
+  "179r07 9e3520b7a": "not_believe",
+  "025r05 5201f2": "I",
+  "018r05 5ee5ee060060060ae1": "fifteen"
 }

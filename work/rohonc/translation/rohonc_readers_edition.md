@@ -80,12 +80,12 @@ prints the chapter its own following text shows.
 ## What this edition is worth, in numbers
 
     words in the manuscript            29997
-    read                               28541 (95.1%)
-    read from one passage, marked *    444 (1.5%)
-    restored, in brackets              971 (3.2%)
+    read                               28544 (95.2%)
+    read from one passage, marked *    443 (1.5%)
+    restored, in brackets              969 (3.2%)
     dark, printed as an ellipsis       41 (0.1%)
 
-    lines with every word read         3578 of 4372 (81.8%)
+    lines with every word read         3579 of 4372 (81.9%)
     lines complete including
       restorations                     4331 of 4372 (99.1%)
 
@@ -97,7 +97,7 @@ including the two that failed.
 
 **Brackets are the measure of what is left to do.** Every time a source text
 enters the corpus, or a formula turns up twice, some of them become plain
-words. There are 971 of them now.
+words. There are 969 of them now.
 
 ---
 
@@ -472,7 +472,7 @@ words. There are 971 of them now.
   2  and then Mary exist inside three from begin go-hide-this inside temple
   3  [?]-+one and say [?]-+one this-Mary want virgin-carry | of
   4  Mary create for_ever_and_ever = amen and then Mary
-  5  exist six-six feast and [?]-+three and time open
+  5  exist six-six feast and fifteen and time open
   6  the_Father heaven because see hide every world darkness sky.
   7  and time open the_Father heaven and go.
   8  of-Lord angel Gabriel inside temple blessed the_Virgin_Mary*
@@ -706,7 +706,7 @@ words. There are 971 of them now.
   2  Lord-Jesus inside thirty year time go Lord-Jesus inside | exist
   3  [afterward] town and then go inside Capharnaum time
   4  then kneel one man^ before Lord-Jesus
-  5  and_said Lord mouth man^ have one son and inside-+SUBJ
+  5  and_said Lord I man^ have one son and inside-+SUBJ
   6  devil = [cast_out] man^ son of disciple^ to-hide-to son can
   7  heal that* ask heal this Lord our son say
   8  Lord-Jesus have_mercy gain [lunatic] son can from-~year healthy_man^
@@ -1084,7 +1084,7 @@ words. There are 971 of them now.
   5  struck* somebody-+SUBJ die and give^ Lord-Jesus this ear
   6  and ear-+SUBJ put on-place and healing ear
   7  leave and from Lord-Jesus on-pagan miracle ~do
-  8  and and Jews inside Lord believe but of-Lord clothes | on
+  8  and not Jews inside Lord believe but of-Lord clothes | on
   9  Lord take_off and escape one Jew
  10  to-Lord believe Lord-Jesus and from [fear] to-Lord [fled] Lord-Jesus
  11  every Jews [forsook] to Jew go and then-[?] from little
@@ -1491,7 +1491,7 @@ words. There are 971 of them now.
   2  I pierce to-cross and_said Lord-Jesus thirst Lord and | of
   3  Lord apostle then buy grape sweet and
   4  wine grab apostle high_priest = and
-  5  Lord not_take but Jews-to drink in_turn Lord | grab
+  5  Lord give_not but Jews-to drink in_turn Lord | grab
   6  Jews vinegar and [hyssop] and Lord
   7  wine grab Jews on-one sponge and
   8  then-Lord sponge face wipe_off-Jews and wine
@@ -3358,9 +3358,9 @@ words. There are 971 of them now.
   3  [was_sick] health out called fifth weep write
   4  speak on_Good_Friday = then Christ crucified because to-°high-Lord
   5  [not_only] somebody die-Lord not_only weep eye Lord-Jesus but highest sad
-  6  sad to people [groaned] inside-Lord [troubled] believe because foresee | Lord
+  6  sad to people [groaned] inside-Lord not believe because foresee | Lord
   7  Jesus then-+SUBJ Jews people go every scattered because-exist
-  8  Jews [looked_up] heaven Jerusalem end this apostle holy-gospel
+  8  Jews not heaven Jerusalem end this apostle holy-gospel
   9  because on-judge-year [?]-angel divide angel evil
  10  how? one sheep [wept] one [?]-Jews
 
@@ -4696,7 +4696,7 @@ words. There are 971 of them now.
   3  one hundred pig and then meet^
   4  Lord-Jesus shore sea among one
   5  mount two somebody-spirit inside two man^ exist | six
-  6  hundred and six_hundred* and six-ten and six devil = and how?
+  6  hundred and six_thousand* and six-ten and six devil = and how?
   7  two man^ create find-two-somebody this create two man^
   8  aforesaid [tombs] in_turn [possessed] exist two man^ to-grab | Lord
 
@@ -5259,7 +5259,7 @@ words. There are 971 of them now.
   4  Moses righteous because-exist Old_Testament word from
   5  leper-Jews among priest Jew out exorcise
   6  and then from nine people somebody believe from priest
-  7  Jew in_turn ten somebody faith* but return
+  7  Jew in_turn ten somebody not_believe but return
   8  back against Lord-Jesus and bow leper
   9  before of-Lord foot and then-Lord sister
 

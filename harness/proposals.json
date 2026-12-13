@@ -6117,8 +6117,8 @@
   "tier": "A"
  },
  "5ee990990990969": {
-  "evidence": "Found by ktcover.py. It begins with K&T's 5ee 'six'. 159r:6: 'hundred, and [x], and sixty, and six, the evil, evil, and how?' The folio is the two men with devils, Matthew 8:28-34, and the codex numbers the devils six hundred and sixty and six -- the number is spelled out across the line with the codex's own numerals and K&T's 'hundred' and 'six' on either side of this sign.",
-  "gloss": "six_hundred",
+  "evidence": "Found by ktcover.py. It begins with K&T's 5ee 'six'. 159r:6: 'hundred, and [x], and sixty, and six, the evil, evil, and how?' The folio is the two men with devils, Matthew 8:28-34, and the codex numbers the devils six hundred and sixty and six -- the number is spelled out across the line with the codex's own numerals and K&T's 'hundred' and 'six' on either side of this sign. Corrected 2026-12-13: Király and Tokai's index of numbers (Cryptologia 2026, Figure 5) reads this sign as six thousand (6,666 at 159r05-06, thousands and hundreds in reversed order, p. 10); the gloss was 'six hundred'.",
+  "gloss": "six_thousand",
   "n": 1,
   "tier": "C"
  },
