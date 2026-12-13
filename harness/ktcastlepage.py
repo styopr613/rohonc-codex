@@ -57,14 +57,18 @@ CSS = r"""
 .prose .ca-hero h1{font-size:clamp(32px,4.8vw,58px);line-height:1.05;margin:0 0 14px;max-width:940px;text-wrap:balance}
 .ca-hero h1::before{content:"";display:block;width:56px;height:5px;background:#feda4a;margin:0 0 22px}
 .ca-hero .dek{font-size:clamp(19px,1.9vw,22.5px);line-height:1.42;margin:0 0 26px;max-width:780px}
-.ca-duo{display:grid;grid-template-columns:1.5fr .75fr;gap:16px;margin:26px 0 8px;align-items:start}
+.ca-fig{margin:26px 0 10px;max-width:760px}
+.ca-fig img{display:block;width:100%;height:auto;max-height:380px;object-fit:cover;border-radius:3px;background:#15110c}
+.ca-fig figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:7px}
+.ca-fig .cr{font-style:italic}
+.prose .ca-fig .cr a{color:inherit}
+.ca-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px;align-items:start;max-width:760px}
 .ca-duo figure{margin:0}
-.ca-duo img{display:block;width:100%;height:auto;border-radius:3px;background:#15110c}
+.ca-duo img{display:block;width:100%;height:280px;object-fit:cover;object-position:center;border-radius:3px;background:#15110c}
 .ca-duo figcaption{font-size:14px;line-height:1.4;color:var(--soft);margin-top:7px}
 .ca-duo figcaption b{display:block;font-family:Cinzel,serif;font-weight:400;letter-spacing:.06em;font-size:13px;color:var(--rub);text-transform:uppercase;margin-bottom:2px}
 .ca-card p{max-width:760px}
-.prose .vy-band figcaption small a{color:#d8ceb8;background:none;border:0;text-decoration:underline;text-decoration-color:rgba(216,206,184,.5)}
-@media(max-width:700px){.ca-duo{grid-template-columns:1fr}}
+@media(max-width:700px){.ca-duo{grid-template-columns:1fr}.ca-duo img{height:auto;max-height:320px}.ca-fig img{max-height:260px}}
 """
 
 
@@ -77,8 +81,10 @@ def page(kz_base="/rohonc/img/castle"):
                 f'{_ps(C[key], "lede")}</section>')
 
     def band(src, alt, cap, credit, crop=True):
-        return (f'<figure class="vy-band{" crop" if crop else ""}"><img src="{src}" alt="{html.escape(alt)}" loading="lazy">'
-                f'<figcaption>{cap}<small>{credit}</small></figcaption></figure>')
+        # 2026-12-13: the full-width bands were too big to look at; a picture now sits in the text column,
+        # no taller than 380px, with its caption underneath instead of laid over it.
+        return (f'<figure class="ca-fig"><img src="{src}" alt="{html.escape(alt)}" loading="lazy">'
+                f'<figcaption>{cap} <span class="cr">{credit}</span></figcaption></figure>')
 
     hero = (f'<header class="ca-hero"><h1>{_e(TITLE)}</h1><p class="dek">{_e(C["dek"])}</p>'
             + band("/rohonc/img/origin/castle.webp",
