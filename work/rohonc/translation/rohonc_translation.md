@@ -7783,8 +7783,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  learns, the Lord; I take you, the Lord; and from the man goes
 `learn-Lord I you grab-Lord and from man^ go`
 
-**4**  into the Lord's God the Father's house | is joy ever
-`inside of-Lord God_the_Father house | exist joy ever`
+**4**  into the Lord's God the Father's house; there is joy ever
+`inside of-Lord God_the_Father house there exist joy ever`
 
 **5**  ever, amen. In turn, then, out, the building, to cut off, the man
 `ever amen in_turn then out building to-cut_off man^`
@@ -11455,8 +11455,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  and then […] carried one ill before
 `and then-[?] carry one ill before`
 
-**5**  the Lord Jesus, within | a man, four men, at the head.
-`Lord-Jesus inside | man^ two-two man head.`
+**5**  the Lord Jesus, in a stretcher; a man, four men, at the head.
+`Lord-Jesus inside stretcher man^ two-two man head.`
 
 **6**  Among them: faith, love, hope, forgiveness; and | they could not
 `among believe love hope forgive^ and | can`
@@ -13860,8 +13860,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  <subject marker> this little son, one [is] not saved.
 `SUBJ this little son one not be_saved`
 
-**8**  The time the Jews brought one | before | the Lord
-`time carry Jew(ish) one | before | Lord`
+**8**  The time the Jews brought one tax before | the Lord
+`time carry Jew(ish) one tax before | Lord`
 
 **9**  Jesus, from this emperor, to whom, and he was a pagan.
 `Jézus from* this emperor to-+who-to and exist pagan.`
@@ -13874,8 +13874,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 196v — the keys, and whatsoever thou shalt bind
 
-**1**  Because he heard from every man, upon one | before; this was:
-`because hear from each,_every somebody on-one | before this exist`
+**1**  Because he heard from every man, upon one denarius before; this was:
+`because hear from each,_every somebody on-one denarius before this exist`
 
 **2**  the Lord Jesus gave the key of salvation [to] holy Peter; said | the Lord
 `give^ Lord-Jesus key be_saved holy-Peter say | Lord`

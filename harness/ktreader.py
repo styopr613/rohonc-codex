@@ -45,6 +45,7 @@ import kttranslate as T
 import ktsensefit as SF
 import ktfolio as FO
 import ktglossfix as GF
+import ktplace as PL
 
 OUT = os.path.join(os.path.dirname(corpus.DATA), "work", "rohonc",
                    "translation", "rohonc_readers_edition.md")
@@ -200,7 +201,12 @@ def main(argv):
             out = []
             inphrase = []
             cited = []
-            for run in ln:
+            # their word for the placeholder sign, where their dictionary
+            # gives one for this line (ktplace.py); printed, never counted
+            place = PL.at(p.page, i)
+            if place and place[0] == 0:
+                out.append(place[1])
+            for ri, run in enumerate(ln, 1):
                 plen = {}
                 ps = T.phrase_slots(run, plen)
                 for j, t in enumerate(run):
@@ -250,7 +256,7 @@ def main(argv):
                         else:
                             out.append(w.lstrip("+?"))
                         n["read"] += 1
-                out.append("|")
+                out.append(place[1] if place and place[0] == ri else "|")
             if out and out[-1] == "|":
                 out.pop()
             s = " ".join(out)
@@ -299,6 +305,9 @@ def main(argv):
     if dead:
         raise SystemExit("ktreader: glossfix.json rows that stand on no line: "
                          + ", ".join(dead))
+    if PL.unused():
+        raise SystemExit("ktreader: ktplace.json rows that stand on no line: "
+                         + ", ".join(PL.unused()))
     print(f"wrote {OUT}")
     print(f"  {len(pages)} folios, {w} words")
     print(f"  read {n['read']} ({n['read']/w*100:.1f}%), "

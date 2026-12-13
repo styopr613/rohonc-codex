@@ -592,7 +592,7 @@ The herdsmen saw what happened, were terrified, and fled home to report what Jes
 
 Jesus returned to his own town and entered a house. Word spread that he was there, and people brought a paralytic to him. The town was called Capharnaum. Jesus took three apostles with him: Peter, Paul, and John. (160v)
 
-Lord Christ was about to perform a miracle, and every miracle of the Lord should be proclaimed. While he preached in Capharnaum, four bearers carried a paralytic to him. Among them were faith, love, hope, and forgiveness. Unable to pass through the crowd, they climbed onto the temple, broke through it, and prepared to lower the man through. (161r)
+Lord Christ was about to perform a miracle, and every miracle of the Lord should be proclaimed. While he preached in Capharnaum, four bearers carried a paralytic to him on a stretcher. Among them were faith, love, hope, and forgiveness. Unable to pass through the crowd, they climbed onto the temple, broke through it, and prepared to lower the man through. (161r)
 
 The four bearers lowered the man by a rope before Lord Jesus Christ. Jesus saw their asking, love, hope, and forgiveness and had compassion on the man. He said, “Son, through asking, love, hope, and forgiveness you shall be healed. Your sins are [forgiven]. Rise and go.” (161v)
 

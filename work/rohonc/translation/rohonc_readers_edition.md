@@ -3228,12 +3228,12 @@ words. There are 975 of them now.
 
 ## 108v — the candle and the bushel, and the Father's house
 
-> and love the Lord [candle]; somebody, and loves the Lord, the man; and believes in the Lord, and from the man receives; of you, of the Lord, in teaching [which] learns, the Lord; I take you, the Lord; and from the man goes into the Lord's God the Father's house | is joy ever ever, amen. In turn, then, out, the building, to cut off, the man is the town from […]. And then the Lord Jesus: then a man the lamp, light, a man, to this [before men], light, who [is] the lamp on a candlestick put; a man doth, a man, to the pit, year; but a lamp on a candlestick somebody puts, who releases the lamp; every people see who [is] within the house; and you
+> and love the Lord [candle]; somebody, and loves the Lord, the man; and believes in the Lord, and from the man receives; of you, of the Lord, in teaching [which] learns, the Lord; I take you, the Lord; and from the man goes into the Lord's God the Father's house; there is joy ever ever, amen. In turn, then, out, the building, to cut off, the man is the town from […]. And then the Lord Jesus: then a man the lamp, light, a man, to this [before men], light, who [is] the lamp on a candlestick put; a man doth, a man, to the pit, year; but a lamp on a candlestick somebody puts, who releases the lamp; every people see who [is] within the house; and you
 
   1  and love-Lord [candle] somebody-and love-Lord man^ and believe inside-Lord and from
   2  man^ grab from you of-Lord on-learn [which]
   3  learn-Lord I you grab-Lord and from man^ go
-  4  inside of-Lord God_the_Father house | exist joy ever
+  4  inside of-Lord God_the_Father house there exist joy ever
   5  ever amen in_turn then out building to-cut_off man^
   6  exist town from-[?] and_said Lord-Jesus then man^
   7  lamp light man^ to this [before_men] light who lamp
@@ -4744,13 +4744,13 @@ words. There are 975 of them now.
 
 ## 161r — the paralytic, and the four who carried him
 
-> John; because then the Lord Christ would do a miracle, and every miracle the Lord had to confess; and then | he preached, the Lord, in Capharnaum; and many people followed the Lord, and then […] carried one ill before the Lord Jesus, within | a man, four men, at the head. Among them: faith, love, hope, forgiveness; and | they could not the four bearers within, but rather up on the temple they went, the four bearers; and the temple through pierced, the four bearers, to up
+> John; because then the Lord Christ would do a miracle, and every miracle the Lord had to confess; and then | he preached, the Lord, in Capharnaum; and many people followed the Lord, and then […] carried one ill before the Lord Jesus, in a stretcher; a man, four men, at the head. Among them: faith, love, hope, forgiveness; and | they could not the four bearers within, but rather up on the temple they went, the four bearers; and the temple through pierced, the four bearers, to up
 
   1  John because then Lord Christ miracle do want
   2  Lord-to every miracle confess have and then | preach
   3  Lord inside Capharnaum and follow to-Lord many people
   4  and then-[?] carry one ill before
-  5  Lord-Jesus inside | man^ two-two man head.
+  5  Lord-Jesus inside stretcher man^ two-two man head.
   6  among believe love hope forgive^ and | can
   7  the_four_bearers inside °but_rather-up on-temple
   8  go the_four_bearers and temple
@@ -5730,7 +5730,7 @@ words. There are 975 of them now.
 
 ## 196r — except you become as little children
 
-> kingdom? because the disciples recognized as the Lord crucified; and on the third day stood up from the dead; and the Lord to these apostles, to judge who is to the Lord, he, on Holy, within heaven; and the Lord Jesus called one little son, and the son the Lord Jesus set upon the head, the Lord's hands. And then the Lord Jesus: who [is] not this humble | how this little son, one [is] not saved. The time the Jews brought one | before | the Lord Jesus, from this emperor, to whom, and he was a pagan.
+> kingdom? because the disciples recognized as the Lord crucified; and on the third day stood up from the dead; and the Lord to these apostles, to judge who is to the Lord, he, on Holy, within heaven; and the Lord Jesus called one little son, and the son the Lord Jesus set upon the head, the Lord's hands. And then the Lord Jesus: who [is] not this humble | how this little son, one [is] not saved. The time the Jews brought one tax before | the Lord Jesus, from this emperor, to whom, and he was a pagan.
 
   1  kingdom^ because recognize disciple^ as Lord crucified and
   2  on_the_third_day from die stand_up and Lord to-this disciple^ judge
@@ -5739,14 +5739,14 @@ words. There are 975 of them now.
   5  and son SUBJ put_on Lord-Jesus on-head.
   6  of-Lord hands and_said Lord-Jesus who-not this humble | how?
   7  SUBJ this little son one not be_saved
-  8  time carry Jew one | before | Lord
+  8  time carry Jew one tax before | Lord
   9  Jesus from* this emperor to-+who-to and exist pagan.
 
 ## 196v — the keys, and whatsoever thou shalt bind
 
-> Because he heard from every man, upon one | before; this was: the Lord Jesus gave the key of salvation [to] holy Peter; said | the Lord Jesus: who[m] this Peter binds on this world, from the man is bound, and from heaven's kingdom; in turn who[m] this Peter absolves on this world, from the man is absolved, and from heaven's kingdom. And then the Lord Jesus: he who [is] on Holy, the Lord, you from the Lord, every [one] a servant. And then the Lord Jesus: who [does] not this apostle, from this little son, does
+> Because he heard from every man, upon one denarius before; this was: the Lord Jesus gave the key of salvation [to] holy Peter; said | the Lord Jesus: who[m] this Peter binds on this world, from the man is bound, and from heaven's kingdom; in turn who[m] this Peter absolves on this world, from the man is absolved, and from heaven's kingdom. And then the Lord Jesus: he who [is] on Holy, the Lord, you from the Lord, every [one] a servant. And then the Lord Jesus: who [does] not this apostle, from this little son, does
 
-  1  because hear from everybody = on-one | before this exist
+  1  because hear from everybody = on-one denarius before this exist
   2  give^ Lord-Jesus key be_saved holy-Peter say | Lord
   3  Jesus who this-Peter bind on-this world from
   4  man^ exist bind and from_heaven* kingdom^
