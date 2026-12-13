@@ -721,6 +721,8 @@ Before Christ came, the prophets, forefathers, and holy fathers awaited him in t
 
 The Lord sits at the Father's right hand and will return to judge the living and the dead. Before ascending, he blessed the whole wide world. Here begins a holy gospel attributed to Saint Matthew, in a chapter the manuscript numbers four. The apostles asked Jesus who would be greatest in the eternal kingdom. Jesus placed a little child among them and said, “Whoever humbles himself like this child will be saved and become great in heaven.” (195v–196r)
 
+Then the Jews brought a tax before the Lord Jesus, from the emperor, who was a pagan, and a denarius was set before him. (196r–196v)
+
 Jesus gave Saint Peter the keys of salvation and said, “Whatever you loose in this world will be loosed in the eternal kingdom, and whatever you bind here will be bound there.” He added that everyone who receives an apostle or a little child in the Lord's name receives the Lord and will be saved. (196v–197r)
 
 Jesus taught his apostles not to despise the [little ones], for their angels always see the face of the Lord's Father. It is not the Father's will that one of them should be lost. Here ends this holy gospel. Another holy gospel attributed to Saint Matthew begins with Jesus speaking to his apostles and the Jewish people. (197r)
