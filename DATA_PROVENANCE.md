@@ -575,29 +575,29 @@ copyright and its author is alive.
 
 ## 12. The 1571 letter, on the site and in the book — 2026-12-13
 
-Láng, Bobory, Király and Tokai, *Cryptologia* (2026), doi:10.1080/01611194.2026.2711207,
-is open access under CC BY-NC-ND 4.0: it may be shared, unaltered and credited, for
-non-commercial use, and nothing may be built on it. The publisher refuses this server,
-so the owner downloaded the PDF and put it in `~/rohonc/`. Its text is in
-`data/ref/rohonc1571/` (gitignored), with the images taken out of it and a mirror of a
-public archival-data project that indexes the same letter (second-hand; not relied on).
+Láng, Bobory, Király and Tokai's paper, "New evidence on the Rohonc Codex:
+authorship, provenance, and script continuity"
+([doi:10.1080/01611194.2026.2711207](https://doi.org/10.1080/01611194.2026.2711207)),
+appeared in *Cryptologia* on 14 October 2026 under CC BY-NC-ND 4.0. The licence allows
+unaltered sharing with credit for non-commercial use; nothing may be built on
+it. The publisher's website refuses this project's server, so the owner
+downloaded the PDF by hand. It remains outside the public repository.
+Its text and images are in `data/ref/rohonc1571/` (gitignored).
 
-What is used, and how:
+What is used:
 
-- **Two of its photographs on the site's front page**, as printed and uncropped: Figure 5
-  (the letter, MNL OL P 1314 no. 38149, p. 1) and Figure 1 (enclosed page 3, the road
-  to Emmaus). Resized for the web only. Each carries the archive reference, the paper,
-  the figure number and the licence.
-- **One passage of their English translation of the letter**, quoted word for word with
-  one marked omission, and attributed.
-- **Facts stated in our own words**: the date and place of the letter, who wrote it to
-  whom, what the four pages contain on their reading, their conclusion that the codex
-  was written at least to folio 65, probably 161, by 1571, and that the forgery
-  hypothesis is ruled out. The book's introduction and the note on 223v say this.
+- The front page shows Figure 5 (the letter, page 1) and Figure 1 (the
+  enclosed Emmaus page, archive page 3), as printed and uncropped, resized
+  only for the web. Each carries the archive reference, the paper, the figure
+  number and the licence.
+- One passage of the authors' English translation of the letter is quoted word
+  for word, with one marked omission and attribution to the authors.
+- This project restates facts in its own words: the letter's date, place,
+  writer and addressee; the contents of the four pages; the dating conclusion;
+  and the ruling out of the forgery charge.
 
-Not used: their transliterations and interlinear translations of the four pages
-(Figures 6-9) are not reproduced anywhere. They were read, on 2026-12-13, to check
-this edition's readings at the places the paper names (059v-061r Emmaus, 061r and
-190v Cleopas, 018v Elizabeth, 161r the four bearers, 013r the unnamed prophet). No
-reading was changed by that check.
-
+This project does not reproduce the authors' sign-by-sign transliterations or
+word-for-word translations of the four pages in Figures 6 to 9. They were read
+on 13 December 2026 to check this edition's readings at the places in the
+codex named by the paper. That check changed no reading. The places: 059v-061r and
+190v (Emmaus, Luke and Cleopas), 018v (Elizabeth), 161r (the four bearers), 013r (the unnamed prophet).

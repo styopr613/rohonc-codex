@@ -360,15 +360,14 @@ Austria, which is where its name comes from. From that day until 2018 nobody
 could read it. One of its last leaves counts one thousand five hundred and
 sixty years from the Ascension, which is 1593.
 
-That is not the date of the whole book. In 2026 Benedek Láng, Dóra Bobory,
-Király and Tokai published a letter of 28 June 1571, found in the Batthyány
-archive. It was written at Torony, a Batthyány estate near Rohonc, by the
-steward Farkas Porhócs to Count Boldizsár Batthyány, and it encloses two small
-leaves in the codex's script, written by a scribe who would not come to the
-count's court for fear the other scribes would mock him. Comparing those four
-pages with the codex, they conclude that the codex was written at least as far
-as folio 65, and probably 161, by 1571. The scribe was still writing, or added
-the last leaves, about twenty years later.
+This is not the date of the whole book. Benedek Láng, Dóra Bobory, Levente
+Zoltán Király and Gábor Tokai published a letter on 14 October 2026. Farkas
+Porhócs, steward at Torony, wrote it there to Count Boldizsár Batthyány on
+28 June 1571. Two small leaves in the codex's script lie folded inside it.
+Porhócs reports that the scribe would not come to the count. The authors
+conclude that by 1571 the codex had been written at least as far as folio 65,
+and probably as far as folio 161. Thus 1593 dates the last leaves, not the
+whole book: writing proceeded slowly, or the last leaves were added later.
 
 In 2018 **Levente Zoltán Király** and **Gábor Tokai** published, in
 *Cryptologia*, how they cracked it, with sample passages read. Their

@@ -1,0 +1,36 @@
+{
+ "book_intro": "This is not the date of the whole book. Benedek Láng, Dóra Bobory, Levente Zoltán Király and Gábor Tokai published a letter on 14 October 2026. Farkas Porhócs, steward at Torony, wrote it there to Count Boldizsár Batthyány on 28 June 1571. Two small leaves in the codex's script lie folded inside it. Porhócs reports that the scribe would not come to the count. The authors conclude that by 1571 the codex had been written at least as far as folio 65, and probably as far as folio 161. Thus 1593 dates the last leaves, not the whole book: writing proceeded slowly, or the last leaves were added later.",
+ "note_223v": "Király and Tokai read this line as 1593. Their 2026 paper with Láng and Bobory no longer takes it as the date of the whole book: comparing the pages enclosed in a letter of 28 June 1571 with the codex, the authors conclude that the codex was written at least as far as folio 65, and probably folio 161, by then.",
+ "home_arrive": "The book probably came there around 1571; the letter shown below is the evidence.",
+ "home_p1": "Benedek Láng, Dóra Bobory, Levente Zoltán Király and Gábor Tokai published a letter on 14 October 2026. Béla Hanák found it. Farkas Porhócs, steward at Torony, wrote it there to Count Boldizsár Batthyány on 28 June 1571. Two small leaves, four pages in the codex's script, are folded inside. They lay unnoticed because archivist Béla Iványi had described them as Glagolitic, an old Slavic script. The authors translate the steward's account of the scribe's refusal to come to the count:",
+ "home_p2": "The four pages are not leaves from the codex. They differ in size and match no gap in it, but use the same script. Király and Tokai read four passages from the Gospel of Luke: the rich fool, the road to Emmaus, Mary's visit to Elizabeth with the Magnificat, and the opening of a reading from Luke chapter 7. This edition's reading names Luke and Cleopas on the Emmaus road at 061r and 190v. The forgery charge made in 1866 is ruled out. By 1571 the codex had been written at least as far as folio 65, and probably as far as folio 161. It probably reached the Batthyány library around 1571 through this exchange. The scribe's name is still unknown.",
+ "home_date": "On Király and Tokai's reading, the last leaves count 1,560 years since the Ascension; adding Christ's thirty-three years gives 1593. With the letter showing the scribe at work in 1571, 1593 now dates the last leaves, not the whole book.",
+ "cap_leaf": "The enclosed page with the Emmaus story. Király and Tokai read the caption on its drawing as \"the Lord, Luke, Cleopas\".",
+ "cap_letter": "Farkas Porhócs's letter to Count Boldizsár Batthyány, written at Torony on 28 June 1571, with the pages folded inside.",
+ "atlas_1571": "On 14 October 2026, Benedek Láng, Dóra Bobory, Levente Zoltán Király and Gábor Tokai published a letter from Farkas Porhócs to Count Boldizsár Batthyány, written at Torony on 28 June 1571. Two small leaves, four pages in the codex's script, lie folded inside it. The authors conclude that the codex had reached at least folio 65, and probably folio 161, by 1571.",
+ "atlas_1593": "On Király and Tokai's reading, folio 223v counts 1,560 years from the Ascension. Adding Christ's thirty-three years gives 1593, once taken as the date of the whole book. The letter of 1571 places the scribe at work earlier, so 1593 dates the last leaves: writing proceeded slowly, or those leaves were added later.",
+ "src_note": "This edition uses two photographs, a passage from the authors' translation, and facts about the letter, the enclosed pages, the codex's dating and the forgery charge from the 2026 paper.",
+ "prov_intro": "The authors' paper, New evidence on the Rohonc Codex: authorship, provenance, and script continuity, appeared in Cryptologia on 14 October 2026 under CC BY-NC-ND 4.0. The licence allows unaltered sharing with credit for non-commercial use; nothing may be built on it. The publisher's website refuses this project's server, so the owner downloaded the PDF by hand. It remains outside the public repository.",
+ "prov_not": "This project does not reproduce the authors' sign-by-sign transliterations or word-for-word translations of the four pages in Figures 6 to 9. They were read on 13 December 2026 to check this edition's readings at the places in the codex named by the paper. That check changed no reading.",
+ "prov_used": [
+  "The front page shows Figure 5 (the letter, page 1) and Figure 1 (the enclosed Emmaus page, archive page 3), as printed and uncropped, resized only for the web. Each carries the archive reference, the paper, the figure number and the licence.",
+  "One passage of the authors' English translation of the letter is quoted word for word, with one marked omission and attribution to the authors.",
+  "This project restates facts in its own words: the letter's date, place, writer and addressee; the contents of the four pages; the dating conclusion; and the ruling out of the forgery charge."
+ ],
+ "_by": "openai/gpt-6.1-sol",
+ "_rewritten": [
+  {
+   "keys": [
+    "note_223v",
+    "home_arrive"
+   ],
+   "by": "openai/gpt-6.1-sol"
+  }
+ ],
+ "_hand": [
+  {
+   "key": "note_223v",
+   "why": "the note had not said which letter; 'the letter's pages ... by 1571' became 'the pages enclosed in a letter of 28 June 1571 ... by then'"
+  }
+ ]
+}
