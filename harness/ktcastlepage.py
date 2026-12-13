@@ -53,9 +53,6 @@ def images():
 
 
 CSS = r"""
-.ca-page{max-width:780px;margin:0 auto}
-.ca-page .ca-card p,.ca-page .ca-fig,.ca-page .ca-duo,.ca-page .ca-hero .dek{max-width:none}
-.ca-page .vy-cta{max-width:none}
 .ca-hero{padding:46px 0 4px}
 .prose .ca-hero h1{font-size:clamp(32px,4.8vw,58px);line-height:1.05;margin:0 0 14px;max-width:940px;text-wrap:balance}
 .ca-hero h1::before{content:"";display:block;width:56px;height:5px;background:#feda4a;margin:0 0 22px}
@@ -144,7 +141,7 @@ def page(kz_base="/rohonc/img/castle"):
            '<p>The codex left Rohonc in 1838. It can be read here in full, every folio beside its page of the manuscript.</p>'
            '<a class="go" href="/rohonc/read.html">Read the Rohonc Codex</a><a class="go alt" href="/rohonc/">Overview</a></section>')
 
-    body = '<div class="vy ca-page">' + hero + castle + scribe + library + war + massacre + end + sources + cta + "</div>"
+    body = '<div class="vy">' + hero + castle + scribe + library + war + massacre + end + sources + cta + "</div>"
     head = f"<style>{VP.CSS}{CSS}</style>"
     return body, head, TITLE, META
 
