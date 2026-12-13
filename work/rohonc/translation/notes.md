@@ -444,36 +444,20 @@ Baptist the reviver of the Sons of the Prophets, the company of Elijah and
 Elisha.
 source: 024r, 116v:8, 189r:6, 195r; Douay-Rheims Matthew 3:13, Mark 1:9, 3 Kings 18; Catholic Encyclopedia, "The Carmelite Order"
 
-## anchor: «from the Lord God, from the mother, and from the Lord» (004r)
+## anchor: «Lucifer [would not] get off the Father's throne» (004r)
 
-The signs at this point of the line, 004r:11, read *Lord God, mother, be
-born*, and the same three signs open 002r, where this edition renders them
-"The mother of the Lord God was born." Király and Tokai's entries for *mother*
-and for *be born* each give 004r:11 as their example. The sign for *cup* does
-not stand on this line; it stands on lines 1, 3, 5, 9 and 13 of the folio.
-Reading the line as part of the hiding is this edition's, not theirs.
-source: K&T entries for the signs glossed "mother" and "be born"; 004r:11, 002r:1
+Király and Tokai’s 2026 grammar paper, Figure 13, prints 004r01–04 sign-by-sign as unmarked negation: the Father’s angel says Lucifer [does not] leave the Father’s throne, then returns to the Father. No negation sign appears; brackets mark refusal supplied by the story. Their “(?)get off” pair occurs only on 004r, eight times. Earlier versions here read “cup” and “hide,” describing a hidden, stolen cup. Their “cup or jar” entry cites 030v, 095v, 133v, 063r and 010v, never 004r. At 002r:1–2, the same story has Lucifer seat himself on the Lord’s throne.
+source: Király and Tokai, “The grammar of the Rohonc Codex,” Cryptologia (2026), Figure 13; K&T entry for “cup or jar”; 004r:1–13; 002r:1–2; ktexpr.json; proposals.json _withdrawn_747540
 
-## anchor: «when Lucifer hid it» (004r)
+## anchor: «Lucifer spoke to the Lord, and the mother of the Lord God was born» (004r)
 
-The sign Király and Tokai gloss "cup or jar" stands four times on this folio
-and three times elsewhere: the cup of wine and water at the supper (030v:7,
-095v:1) and Elijah's cup of water (133v:4). None of the sources this edition
-reads has Lucifer take a cup. The nearest are these. In the Romanian carols of
-Judas plundering paradise, Judas enters while the keeper sleeps and takes
-"ulcicuța cea de vin", the little jug of wine, and "scaunul de-mpărăție", the
-throne, and a servant runs to tell God; the carols were written down in the
-nineteenth and twentieth centuries. In the Slavonic tale of Michael and
-Satanael, from Bulgaria in the eleventh or twelfth century, Satanael sets up a
-throne of his own and steals the robe, the wreath and the sceptre made for
-God; God sends Gabriel, who is afraid and will not go, and then Michael, who
-goes down and wins them back. In both tellings the wrong done is theft from
-heaven, and both come from the lands south and east of Hungary. On this folio
-the angel returns to the Father at lines 4 and 10. The Grail cut from a stone of Lucifer's crown is not medieval:
-the Wartburgkrieg, about 1250, has only the stone, and the cup was added by
-Albert Schulz in 1832. The word in brackets, steal, is this edition's, tier G,
-read from this folio alone.
-source: K&T entry for the sign glossed "cup or jar"; 004r:3, 5, 9, 13; 030v:7, 095v:1, 133v:4; Romanian colinde "Iuda și prădarea raiului"; Slavonic "Struggle of Michael and Satanael"; Wartburgkrieg; proposals.json 747540, tier G
+At 004r:11 the signs read “Lord God,” “mother,” “be born”; the same three signs open 002r, rendered there “The mother of the Lord God was born.” Király and Tokai’s entries for “mother” and “be born” each cite 004r:11 as an example. Their 2018 paper lists 004r13–002r02 as a close parallel of 004r11–12, recording the repetition of this passage across those folio locations.
+source: K&T entries for “mother” and “be born”; 004r:11; 002r:1; Király and Tokai, Cryptologia 42:4 (2018), page order
+
+## anchor: «When the first hour was fulfilled» (003r)
+
+The Paradise story names three hours: first, 003r:8, Adam sleeps; second, 001v:1, God enters Paradise; third, 007v:3, after expulsion. Its opening sign varies Király and Tokai’s “fill, fulfil,” including elapsed or completed time: their entry lists 540 (003r08), 771 (001v01), and 772 (007v03). Their 2018 paper identifies 121r09–126r04 as a copy of 002r12–007v03; its hours occur at 122v:6, 124r:4, and 126r:3. Earlier versions here read the copy’s sign as “table” and its hours as three “teachings.” In Paradiso 26.139–142, Adam places his Eden stay from the first hour to the hour after the sixth.
+source: K&T entry 770 (2), “fill (in), fulfill”; 003r:8; 001v:1; 007v:3; 122v:6; 124r:4; 126r:3; Király and Tokai, Cryptologia 42:4 (2018); Dante, Paradiso 26.139–142
 
 ## anchor: «The mother of the Lord God was born» (002r)
 

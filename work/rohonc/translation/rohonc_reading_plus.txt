@@ -50,19 +50,19 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 
 === 004r ===
- 1  angel of-father say the_father God angel say Satan because cup-to hide
- 2  ?above of-father on throne and_said God angel Satan cup-to hide
- 3  ?above Lord on throne and then cup ~Satan °steal cup-to hide ?above
+ 1  angel of-father say the_father God angel say Satan because get_off =
+ 2  ?above of-father on throne and_said God angel Satan get_off =
+ 3  ?above Lord on throne and then cup ~Satan [?] get_off = ?above
  4  and then from Satan return angel to-father
- 5  and_said angel Lord cup Satan °steal cup-to hide ?above and two go
- 6  God_the_Father of-father angel to-Satan say Satan because cup-to hide
+ 5  and_said angel Lord cup Satan [?] get_off = ?above and two go
+ 6  God_the_Father of-father angel to-Satan say Satan because get_off =
  7  ?above on-of-father on throne and then to-Satan go God
- 8  angel say God angel cup-to hide ?above Lord on throne and then
- 9  cup Satan °steal cup-to hide ?above and then from | hide
+ 8  angel say God angel get_off = ?above Lord on throne and then
+ 9  cup Satan [?] get_off = ?above and then from | hide
 10  angel return angel to-father God because-exist
 11  say Satan to-Lord hide Lord_God mother ~be_born ?be_born to-Lord to-Lord this | hide
 12  angel °proud Satan this on throne and_said God angel Lord
-13  cup Satan °steal cup-to hide ?above say Satan to-Lord hide
+13  cup Satan [?] get_off = ?above say Satan to-Lord hide
 
 
 === 002r ===

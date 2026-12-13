@@ -64,8 +64,8 @@ in the verse the folio cites, which is the only part of this that can be
 checked from inside the book. Read a bracket as a suggestion by an editor who
 knows the source and does not know the word.
 
-**37 words are still dark.** Every other word of the manuscript has an
-English word against it. That is not the same as every word being read: 3.3%
+**41 words are still dark.** Every other word of the manuscript has an
+English word against it. That is not the same as every word being read: 3.2%
 of them are in brackets, and the brackets are the weakest thing in this
 edition. The weakest of the weak are the last two leaves, 224r and 224v, which
 are the worst-preserved in the book and cite no source; their brackets are
@@ -82,12 +82,12 @@ prints the chapter its own following text shows.
     words in the manuscript            29997
     read                               28541 (95.1%)
     read from one passage, marked *    444 (1.5%)
-    restored, in brackets              975 (3.3%)
-    dark, printed as an ellipsis       37 (0.1%)
+    restored, in brackets              971 (3.2%)
+    dark, printed as an ellipsis       41 (0.1%)
 
     lines with every word read         3578 of 4372 (81.8%)
     lines complete including
-      restorations                     4335 of 4372 (99.2%)
+      restorations                     4331 of 4372 (99.1%)
 
 The evidence for every single word is in `harness/proposals.json`, one entry
 per sign, with its tier and the argument in full. `harness/ktprov.py` prints
@@ -97,7 +97,7 @@ including the two that failed.
 
 **Brackets are the measure of what is left to do.** Every time a source text
 enters the corpus, or a formula turns up twice, some of them become plain
-words. There are 975 of them now.
+words. There are 971 of them now.
 
 ---
 
@@ -126,19 +126,19 @@ words. There are 975 of them now.
 
 > The angel of the Father said, the Father God, the angel said, that Satan hid the cup. above, of the Father, on the throne; and God said, the angel: Satan hid the cup. above the Lord on the throne; and then the cup Lucifer [stole]; the cup was hidden away above And then from Lucifer the angel returned to the Father. And the angel said: Lord, the cup: Satan [stole] the cup, hid it above; and the two went. God the Father; the angel of the Father said to Satan that Satan hid the cup above with the Father, on the throne; and when Lucifer went to God the angel said: God; the angel; the cup was hidden away above the Lord on the throne; and when the cup Lucifer [stole]; the cup was hidden away above; and then from | hidden. The angel returned, the angel, to God the Father, because there was said Lucifer to the Lord: hidden. The Lord God's mother was born, born, to the Lord, to the Lord, this | hidden. The angel: [proud] Satan was on this throne; and God said, the angel, the Lord: The cup of Lucifer [steal] the cup was hidden away above said Lucifer to the Lord: hidden.
 
-  1  angel of-father say the_father God angel say Satan that cup-to hide
-  2  above* of-father on throne and_said God angel Satan cup-to hide
-  3  above* Lord on throne and then cup ~Satan [steal] cup-to hide above*
+  1  angel of-father say the_father God angel say Satan that get_off =
+  2  above* of-father on throne and_said God angel Satan get_off =
+  3  above* Lord on throne and then cup ~Satan [...] get_off = above*
   4  and then from Satan return angel to-father
-  5  and_said angel Lord cup Satan [steal] cup-to hide above* and two go
-  6  God_the_Father of-father angel to-Satan say Satan that cup-to hide
+  5  and_said angel Lord cup Satan [...] get_off = above* and two go
+  6  God_the_Father of-father angel to-Satan say Satan that get_off =
   7  above* on-of-father on throne and then to-Satan go God
-  8  angel say God angel cup-to hide above* Lord on throne and then
-  9  cup Satan [steal] cup-to hide above* and then from | hide
+  8  angel say God angel get_off = above* Lord on throne and then
+  9  cup Satan [...] get_off = above* and then from | hide
  10  angel return angel to-father God because-exist
  11  say Satan to-Lord hide Lord_God mother ~be_born be_born* to-Lord to-Lord this | hide
  12  angel [proud] Satan this on throne and_said God angel Lord
- 13  cup Satan [steal] cup-to hide above* say Satan to-Lord hide
+ 13  cup Satan [...] get_off = above* say Satan to-Lord hide
 
 ## 002r — Michael, the command to bow, and Lucifer's fall
 

@@ -584,7 +584,7 @@ def main():
     check("ROHONC: the Reproaches and Longinus are named",
           "Improperia" in flat and "Longinus" in flat and "Golden Legend" in flat)
     check("ROHONC: METHOD.md and the readings are stated",
-          "METHOD.md" in flat and "1771 signs are read" in flat
+          "METHOD.md" in flat and "1770 signs are read" in flat
           and "23.8% to **81.8%**" in flat)
 
     check("ROHONC: E034 is punctuation, measured",
@@ -724,7 +724,7 @@ def main():
           "96.6% of the" in conf and "81.8% of the lines" in conf
           and "826" in conf and "83.5%" in conf
           and "no route past the mid-eighties" in conf
-          and "99.2% complete including guesses" in conf
+          and "99.1% complete including guesses" in conf
           and "2.1% -- mean the same thing" in conf
           and "370 signs covering 577 words" in conf
           and "Three hundred and fifteen of the 441 written pages" in conf)

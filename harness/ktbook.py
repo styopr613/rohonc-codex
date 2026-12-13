@@ -792,24 +792,15 @@ actually reading."""},
 saying on their own. Each is a reading of the facts, not a fact about the
 manuscript, and each says what is not known. The sources are in the endnotes.
 
-**The hidden cup has neighbours.** On folio 004r, Lucifer and a hidden cup appear
-again and again.
+**Lucifer on God's throne has neighbours.** Other stories describe Lucifer's lost seat, Satanael's own throne, and Judas taking a throne from paradise.
 
-That the cup is stolen hangs on a single guessed sign, so the theft itself is
-not shown. It cannot be told whether Lucifer is hiding the cup, or hiding himself
-by means of it.
+On folio 004r, an angel goes back and forth between God the Father and Lucifer, who will not leave God's throne. This is Király and Tokai's reading in their 2026 grammar paper. No sign of negation marks the refusal; it comes from the story. At 002r, Lucifer sets himself on the Lord's throne. Earlier versions of this edition read a hidden, stolen cup on 004r. That misreading is withdrawn.
 
-No known source places a cup at the fall of Lucifer and the rebel angels, and a
-search of the forty-seven codices in the Old Hungarian Corpus turned up none at
-the fall either. But stories about the devil
-stealing holy things were told nearby. In a Bulgarian tale, Satanael steals the
-robe, wreath and sceptre made for God. In Romanian carols, Judas steals the
-little jug of wine from paradise.
+The Hungarian Virginia codex, copied in 1515, describes a seat in heaven: “This seat was the sublime angel Lucifer's, which he lost through his pride.” Blessed Francis now sits in it.
 
-The Grail is no help. A thirteenth-century German poem has a stone fall from
-Lucifer's crown, but the cup was added to that story in 1832, by the scholar
-Albert Schulz, who wrote as San Marte. Whether the author knew any of these
-stories is not known.
+In a Bulgarian tale of Michael and Satanael from the eleventh or twelfth century, Satanael sets up his own throne. God sends Gabriel, who is afraid and will not go. Michael then goes down and wins back what was taken.
+
+In Romanian carols recorded in the nineteenth and twentieth centuries, Judas takes the throne of the kingdom from paradise, with the little jug of wine. A servant runs to tell God. Whether the codex's author knew any of these stories is not known.
 
 **Adam healed by the branch has a Hungarian relative.** In the Golden Legend,
 Seth comes back with the branch and finds Adam dead.

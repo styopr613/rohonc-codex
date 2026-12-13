@@ -7783,12 +7783,6 @@
   "n": 1,
   "tier": "G"
  },
- "747540": {
-  "evidence": "A GUESS. One formula four times on 004r: 'the cup, Lucifer, [x], the cup was hidden away, above'. The folio is the taking of the cup from before the throne -- the opening of the book, with the angel, the Father, the throne and Lucifer, and the cup hidden away six times in thirteen lines. The slot wants the act by which the cup leaves the throne, and 'steal' is free in both translations. Tagged as a guess because the folio cites no chapter and verse and the story is not in any text this project has in its corpus, so there is nothing to test it against; what the four lines prove is only that the codex writes one word there four times.",
-  "gloss": "steal",
-  "n": 4,
-  "tier": "G"
- },
  "748": {
   "evidence": "their field, wilderness entry lists this spelling at 096v01 and 178r03",
   "gloss": "field",
@@ -10855,5 +10849,11 @@
   "gloss": "neither",
   "n": 1,
   "tier": "G"
+ },
+ "_withdrawn_747540": {
+  "evidence": "WITHDRAWN 2026-12-13: Király and Tokai's own worked reading of 004r01-04 (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 13) reads the folio as Lucifer refusing to get off God's throne, and leaves this sign unread ('?'). The cup this guess served was this edition's misreading: the pair it was read from is their '(?)get off' (ktexpr.json), and their entry for 'cup or jar' cites only 030v, 095v, 133v, 063r and 010v. Former reading 'steal', tier G. Former evidence: A GUESS. One formula four times on 004r: 'the cup, Lucifer, [x], the cup was hidden away, above'. The folio is the taking of the cup from before the throne -- the opening of the book, with the angel, the Father, the throne and Lucifer, and the cup hidden away six times in thirteen lines. The slot wants the act by which the cup leaves the throne, and 'steal' is free in both translations. Tagged as a guess because the folio cites no chapter and verse and the story is not in any text this project has in its corpus, so there is nothing to test it against; what the four lines prove is only that the codex writes one word there four times.",
+  "gloss": "_withdrawn_",
+  "n": 4,
+  "tier": "withdrawn"
  }
 }

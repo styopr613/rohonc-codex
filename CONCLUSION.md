@@ -162,7 +162,7 @@ across the whole book.
 
 It is worth being exact about what a percentage of the book means, because
 there are three numbers and they mean very different things. **96.6% of the
-words have *a* reading; 81.8% of the lines have every word read; and 99.2% of
+words have *a* reading; 81.8% of the lines have every word read; and 99.1% of
 the lines are complete once bracketed guesses are counted.** The middle one is
 the one that matters, because a sentence with one unreadable word in it is not
 a sentence you can read. It stood at 2.8% before any of this, at 62.4% on the
@@ -255,17 +255,17 @@ itself against Király and Tokai's dictionary, so a reviewer can rerun it.
       this project, anchored on a reading
         of its own                                316    1.1%
       this project, read from a passage         1,343    4.5%
-      a tagged guess, bracketed, never counted    978    3.3%
-      no reading at all                            51    0.2%
+      a tagged guess, bracketed, never counted    974    3.2%
+      no reading at all                            55    0.2%
 
-    THIS PROJECT'S 1,771 ENTRIES, BY TIER
+    THIS PROJECT'S 1,770 ENTRIES, BY TIER
 
       A  survives every occurrence, or proved by an identical
          formula, a numeral, or K&T's own citation          492
       B  survives most occurrences                          184
       C  one passage, or source-checked                     196
       D  a single occurrence, read from one line             52
-      G  a guess, never counted as read                     847
+      G  a guess, never counted as read                     846
 
     THE 924 READINGS THAT ARE NOT GUESSES, BY WHERE THEY CAME FROM
 
@@ -281,7 +281,7 @@ published work** -- they were got from Király and Tokai's own entries by
 decomposition, by containment or by a single-glyph match, so the word is
 theirs and only the placement is ours. The 313 read from a passage are the
 ones that stand or fall on this project's evidence alone, and they are the
-ones a reviewer should go at first. The 847 tier G entries are not readings
+ones a reviewer should go at first. The 846 tier G entries are not readings
 at all and are excluded from every figure above except their own line.
 
 **Two documents, because they have different jobs.** The deposit is strict:
@@ -299,12 +299,12 @@ apparatus every damaged classical text uses --
 
     read                             28,541    95.1%
     read from one passage, marked *     444     1.5%
-    restored, in brackets               975     3.3%
-    dark, printed as an ellipsis         37     0.1%
+    restored, in brackets               971     3.2%
+    dark, printed as an ellipsis         41     0.1%
 
-**37 words are still dark.** Every other word of the manuscript has an English
+**41 words are still dark.** Every other word of the manuscript has an English
 word against it. That is emphatically not the same as every word being read:
-3.3% are brackets and the brackets are the weakest thing in the edition. They
+3.2% are brackets and the brackets are the weakest thing in the edition. They
 were printed because a reader asked for the book completed rather than left in
 holes, and because a bracket that is visible on the page can be stripped out
 by anyone who wants only what is established.
@@ -464,7 +464,7 @@ A **tier G** word is a guess: chosen by reading the line, its source passage
 and its neighbours, marked in the text with a degree sign (`°word`), and
 counted separately everywhere. A line containing one is **not** counted as a
 line with every word read. That is why two figures are printed -- **81.8%
-read, 99.2% complete including guesses** -- and the gap between them, 17.4
+read, 99.1% complete including guesses** -- and the gap between them, 17.3
 points, is exactly how much of the book is being guessed at. It is a large
 gap and it is meant to be visible.
 

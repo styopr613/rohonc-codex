@@ -16,8 +16,8 @@ lines                            4372
 
 WITH THIS PROJECT'S PROPOSED READINGS (tiers A and B), marked +word
   proposed here                  3529   11.8%
-  GUESSED here (tier G)           978    3.3%
-  no reading                       51    0.2%
+  GUESSED here (tier G)           974    3.2%
+  no reading                       55    0.2%
   lines with every word read     3564   81.5%
-  lines complete incl. guesses   4326   98.9%
+  lines complete incl. guesses   4322   98.9%
 wrote /home/ubuntu/voynich/work/rohonc/translation/rohonc_reading_plus.txt
