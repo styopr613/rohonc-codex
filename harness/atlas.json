@@ -708,11 +708,11 @@
  "events": [
   {
    "year": 1535,
-   "date": "1530s",
+   "date": "1530–1600",
    "lane": "book",
    "label": "The paper is made",
-   "desc": "The paper the codex is written on is reported to be Venetian, made in the 1530s. The watermark study is cited at second hand and this edition has not seen it.",
-   "source": "en.wikipedia.org/wiki/Rohonc_Codex: 'Study of the paper on which the codex is written shows that it is most probably a Venetian paper made in the 1530s.' Read 2026-09-23."
+   "desc": "The codex is written on northern Italian paper. Its watermark, a star and an anchor, was used across northern Italy, and in Salzburg, between 1530 and 1600. An older identification as Venetian paper of the 1530s is narrower than the watermark allows.",
+   "source": "Benedek Láng, The Rohonc Code (Penn State University Press, 2021), ch. 3, 'The Codex as an Object': the star and anchor 'used throughout northern Italy (and even in Salzburg) between 1530 and 1600'. Láng, Bobory, Király and Tokai, Cryptologia (2026): 'a Northern Italian watermark, supports a 16th-century dating'. Read 2026-12-13."
   },
   {
    "year": 1571,

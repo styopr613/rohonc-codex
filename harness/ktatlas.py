@@ -120,7 +120,7 @@ def plate_hungary(d):
     m.city(*P("Kassa"), "Kassa", dx=11)
     m.city(*P("Zagreb"), "Zagreb", dx=-11, anchor="end")
     m.city(*P("Sisak"), "Sisak", note="battle, June 1593", dx=11, dy=10)
-    m.city(*P("Venice"), "Venice", note="the paper, 1530s", dx=11, dy=-4)
+    m.city(*P("Venice"), "Venice", note="the paper: northern Italy, 1530–1600", dx=11, dy=-4)
     m.star(*P("Rohonc"), "ROHONC", note=["Batthyany estate", "the codex's home until 1838"], dx=-18, dy=-34, anchor="end")
     # the river names, set along the water
     m.label(18.85, 46.2, "Danube", italic=True, size=15, color="#5f8791", anchor="middle")
