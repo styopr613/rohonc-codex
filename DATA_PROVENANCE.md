@@ -635,3 +635,19 @@ also public domain in the US). Cropped and turned upright from the
 The castle burned in 1945 and was pulled down.
 Resized for the web only. Copies are in `data/ref/rechnitz/img/` (gitignored).
 
+
+## 14. Three stories on the home page — 2026-12-13
+
+The section "Nobody could read it" carries three short stories from Benedek Láng, *The Rohonc
+Code: Tracing a Historical Riddle* (Penn State University Press, 2021): the forgery charge against
+Samuel Literati Nemes, Joe Nickell's examination of the codex, and Mahesh Kumar Singh's Hindi
+reading as published in *Turán* (2004). Text written by GPT from checked notes, edited by the owner.
+The Jack the Ripper diary's claim to be James Maybrick's confession follows the English Wikipedia
+article on James Maybrick.
+
+Pictures: Károly Szabó, engraving by Károly Rusz, 1864, public domain (Wikimedia Commons,
+File:Szabó Károly.jpg); Joe Nickell at the 14th European Skeptics Congress, Budapest, 2010, by
+Cryotank, CC BY 3.0 (File:Joe Nickell European Skeptics Congress Budapest.png); the Lumbini pillar
+inscription, by Photo Dharma, CC BY 2.0 (File:Lumbini inscription (complete).jpg). The picture of
+Literati's shop with its mammoth-skeleton sign is NOT historical: it was made with an AI image
+generator (Gemini image model, via OpenRouter) and is labelled on the page as a representation.
