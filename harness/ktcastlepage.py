@@ -57,17 +57,17 @@ CSS = r"""
 .prose .ca-hero h1{font-size:clamp(32px,4.8vw,58px);line-height:1.05;margin:0 0 14px;max-width:940px;text-wrap:balance}
 .ca-hero h1::before{content:"";display:block;width:56px;height:5px;background:#feda4a;margin:0 0 22px}
 .ca-hero .dek{font-size:clamp(19px,1.9vw,22.5px);line-height:1.42;margin:0 0 26px;max-width:780px}
-.ca-fig{margin:26px 0 10px;max-width:760px}
-.ca-fig img{display:block;width:100%;height:auto;max-height:380px;object-fit:cover;border-radius:3px;background:#15110c}
+.ca-fig{margin:30px 0 12px}
+.ca-fig img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover;border-radius:3px;background:#15110c}
 .ca-fig figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:7px}
 .ca-fig .cr{font-style:italic}
 .prose .ca-fig .cr a{color:inherit}
-.ca-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px;align-items:start;max-width:760px}
+.ca-duo{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:26px 0 8px;align-items:start}
 .ca-duo figure{margin:0}
-.ca-duo img{display:block;width:100%;height:280px;object-fit:cover;object-position:center;border-radius:3px;background:#15110c}
+.ca-duo img{display:block;width:100%;height:420px;object-fit:cover;object-position:center;border-radius:3px;background:#15110c}
 .ca-duo figcaption{font-size:14px;line-height:1.4;color:var(--soft);margin-top:7px}
 .ca-duo figcaption b{display:block;font-family:Cinzel,serif;font-weight:400;letter-spacing:.06em;font-size:13px;color:var(--rub);text-transform:uppercase;margin-bottom:2px}
-.ca-card p{max-width:760px}
+
 @media(max-width:700px){.ca-duo{grid-template-columns:1fr}.ca-duo img{height:auto;max-height:320px}.ca-fig img{max-height:260px}}
 """
 
