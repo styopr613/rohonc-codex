@@ -50,6 +50,19 @@ recoverable from the signs, which is Timm's claim. Either way it bears on Királ
 and Tokai's dictionary, and so on this edition, which is built on it.
 
     python3 ktformsense.py > ../work/rohonc/ktformsense.txt
+    python3 ktformsense.py --timm > ../work/rohonc/ktformsense_b.txt     # Test 21b
+
+TEST 21b, Timm's set exactly. Timm's test 2 names a narrower set than Test 21
+uses: "signs with senses differing in category, person, direction or polarity".
+Test 21b runs the same predictor, control and bar on that set only. Each of the
+113 entries was marked by hand from the English of its scored senses alone, on
+2026-12-13, before any 21b score existed (TIMM_SET below, by entry index in
+build() order): IN if two scored senses differ in part of speech or grammatical
+function (gate/open), in grammatical person (somebody/we/man), in direction or
+causation (go/come/send/lead, die/kill, learn/teach), or are opposites
+(height/depth); OUT if they differ only in shade, referent or register (son/boy,
+moon/month, temple/church), or a sense is marked unknown. The cruder POLAR word
+list above had already been reported under Test 21; it is not reused.
 
 """
 import collections
@@ -70,6 +83,12 @@ DICT = os.path.join(corpus.DATA, "rohonc", "kt", "dict_en.json")
 # Entries whose senses differ in direction or polarity, by their English, fixed before the first run.
 POLAR_WORDS = ("go", "come", "send", "carry", "lead", "open", "close", "give", "take", "receive", "bind", "loose",
                "up", "down", "in", "out", "from", "to", "not", "no ")
+
+# Test 21b: entries (index in build() order) whose scored senses differ in category, person,
+# direction or polarity, marked by hand from their English before any 21b run. 78 of 113.
+TIMM_OUT = {3, 4, 9, 11, 12, 16, 18, 24, 27, 28, 30, 31, 32, 41, 42, 45, 46, 52, 58, 59, 63, 65, 66, 68,
+            75, 83, 85, 86, 87, 88, 90, 95, 102, 104, 107}
+TIMM = "--timm" in sys.argv
 
 CITE = re.compile(r"\b(\d{3}[rv])(\d{2})(?:\s*[–-]\s*(?:(\d{3}[rv]))?(\d{2}))?")
 MARK = re.compile(r"(?:(?<=\s)|^)((?:[IVX]+\.)|(?:[a-h]\)))\s")
@@ -197,6 +216,9 @@ def score(entries, feats=("form", "left", "right"), labels=None):
 
 def main():
     entries = build()
+    assert len(entries) == 113, "the entry list moved; TIMM_OUT indexes are no longer valid"
+    if TIMM:
+        entries = [e for k, e in enumerate(entries) if k not in TIMM_OUT]
     hit, base, n, tot = score(entries)
     acc, bacc, cov = hit / n * 100, base / n * 100, n / tot * 100
     rng = random.Random(SEED)
@@ -214,7 +236,8 @@ def main():
         ctl.append(h / nn * 100)
     mu, sd = statistics.mean(ctl), statistics.pstdev(ctl)
     sig = (acc - mu) / sd if sd else float("inf")
-    print("Test 21 -- does the sign, or the signs beside it, say which meaning a line uses? (Timm 2026, test 2)")
+    print("Test 21b -- Timm's set only: senses differing in category, person, direction or polarity (Timm 2026, test 2)"
+          if TIMM else "Test 21 -- does the sign, or the signs beside it, say which meaning a line uses? (Timm 2026, test 2)")
     print(f"entries used                 {len(entries)}")
     print(f"items (labelled occurrences) {tot}")
     print(f"items scored                 {n}   coverage {cov:.1f}%   (bar: 30%)")

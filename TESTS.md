@@ -834,6 +834,25 @@ Test 21 failed both the required margin and the required sigma. Accuracy was 44.
 
 The test also has a ceiling: 180 of the 686 occurrences sit on the only cited line for their sense. No vote from other lines can recover those senses, limiting the best possible score to 73.8%.
 
+## Test 21b — Timm's test 2 on his own set of signs (proposed by Torsten Timm)
+
+`harness/ktformsense.py --timm` · `work/rohonc/ktformsense_b.txt`
+
+Test 21b is Torsten Timm's test 2, exactly as he worded it. Timm names a narrower set than Test 21: signs whose senses differ in category, person, direction or polarity. His examples are somebody/we/man, go/come/send/lead and gate/open/close. Of Test 21's 113 entries, 78 fit. They were marked by hand from the English of each entry's senses before any 21b score existed. The list is fixed in the code. The predictor, control and bar are the same as in Test 21. Timm did not set the bar or see the run.
+
+    entries used                 78
+    items (labelled occurrences) 546
+    items scored                 500   coverage 91.6%   (bar: 30%)
+    predictor accuracy           43.4%
+    majority baseline, same items 38.2%   margin +5.2 points   (bar: +10)
+    shuffled control             37.4% +/- 1.95   (1000 shuffles, seed 2113)
+    sigma over control           3.1   (bar: 5)
+    VERDICT                      FAIL
+    ceiling: 127 of 546 items are the only cited line for their sense, so no leave-one-line-out guess
+             can get them; the best possible accuracy on all items is 76.7%, for predictor and baseline alike
+
+Test 21b failed on margin and sigma. It scored 43.4%, against 38.2% for the commonest-sense guess. The margin was +5.2 points, below the +10-point bar. It reached 3.1 sigma, below the bar of 5. Form alone scored 35.9%, below the guess. Neighbours alone scored about 66%, against 46–48%. On the signs Timm named, form did not predict sense. Neighbours carried some information. This is the same finding as Test 21, on his exact set.
+
 ## Test 22 — the reverse blind test (proposed by Torsten Timm)
 
 `harness/ktreverseblind.py` · `work/rohonc/ktreverseblind.txt`
@@ -1156,6 +1175,7 @@ the readings of 6 December and has not been rerun.
 
     Proposed by Torsten Timm (2026), run by this edition with bars declared before each run:
     Test 21 | form or neighbours predict sense | 44.4% accuracy, only 5.1 percentage points above the commonest-sense guess; form alone failed, while neighbours carried some information. | FAIL
+    Test 21b | Test 21 on the signs Timm named | 43.4% accuracy, only 5.2 percentage points above the commonest-sense guess, 3.1 sigma; form alone failed. | FAIL
     Test 22 | the reverse blind test | 20 of 20 readings recovered meaning. | PASS
     Test 22b | the reverse blind test, no word breaks | 19 of 20 readings recovered meaning without word breaks using the full dictionary; this does not validate the codex reading. | PASS
 

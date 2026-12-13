@@ -27,7 +27,7 @@ def sections(txt):
     out = []
     for m in re.finditer(r"^## (Test [^\n—]+?)\s*—[^\n]*\n\n?((?:`[^\n]*\n?)+)?(.*?)(?=^## )", txt, re.M | re.S):
         label, cite, body = m.group(1).strip(), m.group(2) or "", m.group(3)
-        nums = [n for n in re.findall(r"Test (\d+)", label)]
+        nums = [n for n in re.findall(r"Test (\d+[a-z]?)", label)]
         files = []
         for tok in re.findall(r"`([^`]+)`", cite):
             for part in re.split(r"\s*,\s*", tok):
@@ -117,7 +117,7 @@ def main():
     summ = re.search(r"\n## Summary\n\n(.*?)\n\n[^\s]", txt, re.S)
     rows = {}
     for line in (summ.group(1) if summ else "").split("\n"):
-        m = re.match(r"\s*Test (\d+)\S*\s*\|(.*)", line)
+        m = re.match(r"\s*Test (\d+[a-z]?)\s*\|(.*)", line)
         if m:
             rows.setdefault(m.group(1), []).append(m.group(2))
     bad = []

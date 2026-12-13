@@ -1,0 +1,17 @@
+Test 21b -- Timm's set only: senses differing in category, person, direction or polarity (Timm 2026, test 2)
+entries used                 78
+items (labelled occurrences) 546
+items scored                 500   coverage 91.6%   (bar: 30%)
+predictor accuracy           43.4%
+majority baseline, same items 38.2%   margin +5.2 points   (bar: +10)
+shuffled control             37.4% +/- 1.95   (1000 shuffles, seed 2113)
+sigma over control           3.1   (bar: 5)
+VERDICT                      FAIL
+ceiling: 127 of 546 items are the only cited line for their sense, so no leave-one-line-out guess
+         can get them; the best possible accuracy on all items is 76.7%, for predictor and baseline alike
+
+Reported, not verdicts:
+  form   alone   scored  471 of 546   accuracy  35.9%   majority  38.4%
+  left   alone   scored  158 of 546   accuracy  65.8%   majority  48.1%
+  right  alone   scored  154 of 546   accuracy  66.2%   majority  45.5%
+  direction/polarity entries (53)   scored 403 of 441   accuracy 41.9%   majority 36.5%
