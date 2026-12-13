@@ -4,9 +4,7 @@
 
 The Rohonc Codex is a paper book of the sixteenth century, 224 leaves, held at
 the Library of the Hungarian Academy of Sciences in Budapest, written in a script known from only one other place, four loose pages sent with a letter in 1571. In 2018 Levente Zoltán Király and Gábor Tokai published the decipherment that
-opened it, and their dictionary of its signs is on their website. This
-repository is an attempt to read the rest of it, and everything needed to
-check that attempt.
+opened it, and their dictionary of its signs is on their website. This repository is a reading of the rest of it, and everything needed to check that reading.
 
 **It is published so that it can be examined.**
 
@@ -128,8 +126,7 @@ the position on every file.
 
 Cite the concept DOI, which always resolves to the latest version:
 
-> Taylor, Stephen. *The Rohonc Codex, read: an attempt, and everything needed to
-> check it.* https://doi.org/10.5281/zenodo.22902166
+> Taylor, Stephen. *The Rohonc Codex, read, and everything needed to check it.* https://doi.org/10.5281/zenodo.22902166
 
 Each release is archived on Zenodo as a version under that DOI. The work it
 builds on is Király, L. Z. and Tokai, G. (2018), "Cracking the code of the
