@@ -620,5 +620,12 @@ Two photographs of the Kreuzstadl memorial are shown, both by Haeferl, Wikimedia
 CC BY-SA 4.0, credited and linked on the page:
 [Rechnitz - Kreuzstadl - 2.jpg](https://commons.wikimedia.org/wiki/File:Rechnitz_-_Kreuzstadl_-_2.jpg) and
 [Rechnitz - Kreuzstadl - 7.jpg](https://commons.wikimedia.org/wiki/File:Rechnitz_-_Kreuzstadl_-_7.jpg).
+
+The castle's ground plan is József Könyöki's drawing of 1883 (public domain), scanned from
+[varak.hu](https://varak.hu/latnivalo/index/45-Rohonc-Batthyany-varkastely/), with that site's own
+caption strip cropped off. The paragraph on the castle's rooms (stucco ceilings and ceiling
+paintings in the south and east wings, the chapel, Carlo della Torre, Filiberto Lucchese) follows
+the German and English Wikipedia articles on Schloss Rechnitz, which cite *Dehio Burgenland* (1976),
+p. 249. No photograph of the interior has been found; the castle burned in 1945 and was pulled down.
 Resized for the web only. Copies are in `data/ref/rechnitz/img/` (gitignored).
 

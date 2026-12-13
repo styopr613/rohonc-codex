@@ -47,9 +47,15 @@ def _ps(v, cls=""):
     return "".join(f"<p{c if i == 0 else ''}>{_e(p)}</p>" for i, p in enumerate(v))
 
 
+PLAN = ("konyoki1883_plan.jpg", "castle-plan-1883.jpg")   # József Könyöki's plan, 1883, public domain; scan via varak.hu
+
+
 def images():
-    """(source, published name) for the two Kreuzstadl photographs."""
-    return [(os.path.join(KZ, a), b) for a, b, _ in KZ_FILES if os.path.isfile(os.path.join(KZ, a))]
+    """(source, published name) for the two Kreuzstadl photographs and Könyöki's plan."""
+    out = [(os.path.join(KZ, a), b) for a, b, _ in KZ_FILES if os.path.isfile(os.path.join(KZ, a))]
+    if os.path.isfile(os.path.join(KZ, PLAN[0])):
+        out.append((os.path.join(KZ, PLAN[0]), PLAN[1]))
+    return out
 
 
 CSS = r"""
@@ -59,6 +65,7 @@ CSS = r"""
 .ca-hero .dek{font-size:clamp(19px,1.9vw,22.5px);line-height:1.42;margin:0 0 26px;max-width:780px}
 .ca-fig{margin:30px auto 14px;max-width:860px;padding:12px;background:#fff;border:1px solid var(--line);box-shadow:0 2px 10px rgba(0,0,0,.08);box-sizing:border-box}
 .ca-fig img{display:block;width:100%;height:auto;max-height:440px;object-fit:cover;border-radius:3px;background:#15110c}
+.ca-fig.plan{max-width:660px}.ca-fig.plan img{max-height:none;object-fit:contain;background:#fff}
 .ca-fig figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:9px}
 .ca-fig .cr{font-style:italic}
 .prose .ca-fig .cr a{color:inherit}
@@ -80,10 +87,10 @@ def page(kz_base="/rohonc/img/castle"):
         return (f'<section class="vy-card ca-card" id="{key}"><p class="no">{n:02d}</p><h2>{_e(C[key + "_h"])}</h2>'
                 f'{_ps(C[key], "lede")}</section>')
 
-    def band(src, alt, cap, credit, crop=True):
+    def band(src, alt, cap, credit, crop=True, cls=""):
         # 2026-12-13: the full-width bands were too big to look at; a picture now sits in the text column,
         # no taller than 380px, with its caption underneath instead of laid over it.
-        return (f'<figure class="ca-fig"><img src="{src}" alt="{html.escape(alt)}" loading="lazy">'
+        return (f'<figure class="ca-fig{(" " + cls) if cls else ""}"><img src="{src}" alt="{html.escape(alt)}" loading="lazy">'
                 f'<figcaption>{cap} <span class="cr">{credit}</span></figcaption></figure>')
 
     hero = (f'<header class="ca-hero"><h1>{_e(TITLE)}</h1><p class="dek">{_e(C["dek"])}</p>'
@@ -99,7 +106,11 @@ def page(kz_base="/rohonc/img/castle"):
         '<figcaption><b>Long ago</b>Rechnitz, the castle and the town. An old drawing, undated, artist not recorded. '
         'Image from the Batthyány family&rsquo;s website, batthyany.at.</figcaption></figure>'
         '<figure><img src="/rohonc/img/origin/castle-air.webp" alt="Aerial photograph of Schloss Rechnitz and the town square" loading="lazy">'
-        '<figcaption><b>From the air</b>The castle and the square before it, before 1945. Photograph, anonymous, public domain.</figcaption></figure></div>')
+        '<figcaption><b>From the air</b>The castle and the square before it, before 1945. Photograph, anonymous, public domain.</figcaption></figure></div>'
+        + band(f"{kz_base}/{PLAN[1]}?v={V}",
+               "Hand-drawn ground plan of the castle: wings around a large trapezoid courtyard with a well in its centre, and a scale bar",
+               "The castle&rsquo;s ground plan, drawn by József Könyöki in 1883: the wings around the great courtyard, the well at its centre.",
+               'Drawing, public domain; scan from <a href="https://varak.hu/latnivalo/index/45-Rohonc-Batthyany-varkastely/" rel="noopener">varak.hu</a>.', cls="plan"))
 
     paper = '<a href="https://doi.org/10.1080/01611194.2026.2711207"><em>Cryptologia</em> (2026)</a>'
     scribe = card(2, "scribe") + (
