@@ -477,8 +477,8 @@
   "tier": "A"
  },
  "060ae1": {
-  "evidence": "one stroke plus the numeral terminator, used as the counted unit: 'the Lord Jesus in thirty [years]' 023v:8 = Luke 3:23",
-  "gloss": "years",
+  "evidence": "one stroke plus the numeral terminator: 'one', the same shape as five+terminator and seven+terminator, read so. Corrected 2026-12-13: the gloss was 'years', and after 'thirty' it hid the one; Kiraly and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5) reads 023v08, 170v01, 175v03 and 193v05 as 31, and 178r01-02 as 32. The terminator is 'year' or 'day' by the sentence, as for the other numerals.",
+  "gloss": "one",
   "n": 6,
   "tier": "C"
  },
@@ -1770,8 +1770,8 @@
   "tier": "G"
  },
  "460060060060460": {
-  "evidence": "the length of Noah's ark at 008r:5, with fifty for the breadth on the next line, which is Genesis 6:15. Ten, then three, then ten, so the multipliers stand on both sides of the digits",
-  "gloss": "three hundred",
+  "evidence": "ten, three strokes, ten, beside the ark's measures at 008r:5. Corrected 2026-12-13: the gloss was 'three hundred', read from Genesis 6:15; Kiraly and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5) gives this shape at 008r05 as 30, and the forty on the same line as 40. The codex's ark is not Genesis's.",
+  "gloss": "thirty",
   "n": 1,
   "tier": "C"
  },

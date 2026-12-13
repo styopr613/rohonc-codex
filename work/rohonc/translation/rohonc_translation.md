@@ -651,8 +651,10 @@ and it matches.
 **4**  destroyed. And the Lord God said: Noah, make one … the Lord | […]
 `destroy and_said Lord_God Noah do one exist Lord | [...]`
 
-**5**  was the Lord; it was forty cubits long; in turn three hundred
+**5**  was the Lord; it was forty cubits long; in turn thirty
 `~exist Lord exist on-two-two-ten cubit long in_turn three_hundred*`
+
+> Corrected 2026-12-13: 30, as Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5) reads this shape; printed before as three hundred, from Genesis.
 
 **6**  broad, in turn five high; one hid. Noah took every creature two by two; and
 `broad in_turn five high one-hide grab Noah every create two-DISTR-two and`
@@ -789,8 +791,10 @@ and it matches.
 **12**  a hundred years and twenty years; from Abraham <subject marker> [until]
 `one hundred-year and ten-ten-year from Abraham [?] table [?]`
 
-**13**  Moses one thousand five hundred and fifty from Abraham until
+**13**  Moses three thousand five hundred and fifty from Abraham until
 `Moses half-+three_thousand and fifty from Abraham until`
+
+> Corrected 2026-12-13: 3,550 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 1,550.
 
 > Line 13 first read as three blanks. The numerals are five strokes and a
 > thousand sign, five strokes and a ten sign, read by Király & Tokai's rule
@@ -1013,8 +1017,10 @@ and it matches.
 **4**  Of Mary, created. For ever and ever, amen. And then Mary
 `Mary create for_ever_and_ever = amen and then Mary`
 
-**5**  was twelve, the feast, and … three days; and at that time opened
+**5**  was twelve, the feast, and fifteen years; and at that time opened
 `exist six-six feast and [?]-+three_days and time open`
+
+> Corrected 2026-12-13: 15 (six, six, three) in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as '… three days'.
 
 **6**  the Father of heaven, because he saw hidden every world, darkness, the sky.
 `the_Father heaven because see hide every world darkness sky.`
@@ -1375,8 +1381,10 @@ without any dictionary at all.
 **8**  [in that] town twelve years; and five; and this [returned] table
 `town six-six-year and five and this [returned] table`
 
-**9**  twenty, two, nine years. Here ends this holy gospel. One
+**9**  twenty-nine years. Here ends this holy gospel. One
 `ten-ten-two-nine-year here_ends this holy_gospel one`
+
+> Corrected 2026-12-13: 29 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); twelve years in Egypt and seventeen in Nazareth.
 
 **10**  day; he called twelve apostles; and three years preached; and | who, this
 `day call six-six apostle and three_days preach and | who-this`
@@ -1452,8 +1460,10 @@ without any dictionary at all.
 **5**  a king's son, because he was at the point of death; and the son […]
 `one king son because exist on-die and son [?]`
 
-**6**  did. And [the next] sign the Lord Jesus showed in Jerusalem: the evil
+**6**  did. And the eleventh sign the Lord Jesus showed in Jerusalem: the evil
 `~do in_turn-and can show Lord-Jesus inside Jerusalem evil^`
+
+> Corrected 2026-12-13: 11 in the grammar's numeral section (Király and Tokai, Cryptologia 2026, p. 8).
 
 **7**  spirit, when the Lord cast a devil out of one man.
 `then Lord inside one man^ devil = exorcise`
@@ -1502,8 +1512,10 @@ without any dictionary at all.
 **7**  Moses and Elijah. Saint Luke writes that when
 `[?] and Elijah write holy-Luke then-exist`
 
-**8**  the Lord Jesus was thirty years, at that time the Lord Jesus went […]
+**8**  the Lord Jesus was thirty-one years, at that time the Lord Jesus went […]
 `Lord-Jézus inside thirty [?] time go Lord-Jézus [?]`
+
+> Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5).
 
 **9**  [to] Mount Tabor with his apostles; and he was transfigured; and
 `Mount_Tabor and <of> apostle and be_glorified ~and`
@@ -1767,8 +1779,10 @@ Family stayed twelve years in Egypt.
 **4**  of the Virgin Mary; she conceived, and bore; and [on the eighth] … five thousand years
 `Virgin_Mary conceive and be_born and [on_the_eighth] five_thousand-~year`
 
-**5**  and one hundred and sixty years, and five, and, and the moon.
+**5**  and one hundred and sixty-five years, and, and the moon.
 `and one hundred and six-ten-year and five and and moon.`
+
+> Corrected 2026-12-13: 5,165 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5).
 
 **6**  at that time the Father of heaven opened, because he saw hidden every
 `time open the_Father heaven because see hide every`
@@ -3960,11 +3974,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  in turn to the Lord; the Lord went to hell, and destroyed hell; and who
 `in_turn to-Lord go-Lord on-hell and hell destroy and who`
 
-**9**  the people who died within a hundred years, and within | five
+**9**  the people who died in five thousand one hundred and | ninety-nine
 `people die inside one hundred-year and inside | +five`
 
-**10**  sat, year; and within nine […]; and nine years; all the prophets
+**10**  years (the thousands and hundreds in reversed order); all the prophets
 `sit-~year and inside nine-[?] and nine-~year every prophet`
+
+> Corrected 2026-12-13: 5,199 across lines 9-10 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'within a hundred years, and within five'.
 
 **11**  went into hell; and [brought out] three souls, all out the Lord went,
 `go on-netherworld and [?] +three soul each,_every [?] go Lord`
@@ -4004,8 +4020,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **10**  and the Lord went to the souls; and then twenty-five
 `and go Lord soul and then two-ten-ten five`
 
-**11**  hours; and this was […] the sixth hour.
+**11**  hours; and this was thirty-six hours.
 `hour and this out(ward) [?] six hour`
+
+> Corrected 2026-12-13: 36 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as '[…] the sixth hour'.
 
 > The descent into hell, from the Gospel of Nicodemus, with Augustine cited
 > by name. Adam's soul kneeling to the Virgin is later devotional material,
@@ -4644,8 +4662,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  written by holy John
 `write holy-John`
 
-**3**  in the fourteen-and-one chapter of his writing.
+**3**  in the fifteenth chapter of his writing.
 `fourteen-+one chapter of-write`
+
+> Corrected 2026-12-13: 15, their alternate form built on 14, in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'fourteen-and-one'.
 
 **4**  At that time Lord Jesus said
 `time say Lord-Jézus`
@@ -5666,8 +5686,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  the Holy Spirit goes; father Abraham, and Abraham
 `go holy-spirit father Abraham and Abraham`
 
-**5**  the spirit goes on the eleven, forty years, to the spirit
+**5**  the spirit goes on the fiftieth day to the spirit
 `spirit go on-ten-+one-forty_years to spirit`
+
+> Corrected 2026-12-13: 50 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'the eleven, forty years'.
 
 **6**  and the apostles, Mary, find, go on this; said, said the Lord Jesus, God the Father of the Lord:
 `and apostle-Mary find go on-this say say Lord-Jesus God_the_Father of-Lord`
@@ -5767,8 +5789,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  the Jews [received], and [baptized], baptized, three thousand, and
 `Jew [received] and [baptized] ~baptize three_thousand and`
 
-**3**  one […] son, seven sons; and from the son received holy
+**3**  forty-seven sons; and from the son received holy
 `+one-[?]-[?] ~son +seven ~son and from ~son grab | holy`
+
+> Corrected 2026-12-13: 47 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5).
 
 **4**  the soul proceeds on the spirit, the Holy Spirit, every | man, Jew,
 `soul^ proceed* on-spirit holy-spirit every | somebody-Jew`
@@ -5947,8 +5971,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  it is the Lord God [who] gave it, by his angel, in the Old
 `SUBJ exist Lord_God give on-angel of-Lord inside Old_Testament`
 
-**6**  Testament word, father Abraham […] ten and one commandment
+**6**  Testament word, father Abraham seventy-seven commandments
 `word father Abraham [?]-ten and +one-[?] commandment`
+
+> Corrected 2026-12-13: 77 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); Book One printed seventy-one.
 
 **7**  [guilty of all] this, more than these, go and be saved among men; the Lord
 `[?] this ?more_than_these go be_saved among somebody Lord`
@@ -6032,11 +6058,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  angels. And then holy Elijah took a torch, and the torch
 `angel and then-exist grab holy-Elijah torch ~and torch`
 
-**7**  light; in turn this [figure], flame, went to Elijah from | four
+**7**  light; in turn this [figure], flame, went to Elijah from | eight
 `light in_turn this [figure] flame* go to-Elijah from | two-two`
 
-**8**  four peoples; and every one from the people, the torch gave light; in turn
+**8**  peoples; and every one from the people, the torch gave light; in turn
 `two-two ~people and every from-~people torch light in_turn`
+
+> Corrected 2026-12-13: 8 across lines 7-8 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'four, four'.
 
 **9**  holy Elijah [chariot] little and in Elijah, until
 `holy-Elijah [?] [?] and inside Elijah from-until`
@@ -12125,8 +12153,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 170v — can the children of the bridegroom mourn?
 
-**1**  his thirtieth year; the time the Lord Jesus went into the temple at Jerusalem, and | then
+**1**  his thirty-first year; the time the Lord Jesus went into the temple at Jerusalem, and | then
 `thirty years* time go Lord-Jézus inside Jerusalem temple and | then`
+
+> Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the sign after 'thirty' is one plus the terminator, read before as 'years'.
 
 **2**  he was in the temple; the Lord Jesus went, and the Lord saw who, much joy
 `exist inside temple go Lord-Jesus and see-Lord who* many joy`
@@ -12491,8 +12521,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  in the sixth chapter of the writing: the time,
 `inside six chapter <of>-write time`
 
-**3**  then the Lord Jesus within thirty years;
+**3**  then the Lord Jesus within thirty-one years;
 `then Lord-Jesus inside thirty years*`
+
+> Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the sign after 'thirty' is one plus the terminator, read before as 'years'.
 
 **4**  the time the Lord Jesus went among the people, and the Lord's apostles, from town
 `time go Lord-Jézus among_the_people* and <of>-Lord apostle from town`
@@ -12629,8 +12661,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  the fifth chapter of the writing: at that time, then, the Lord Jesus, within thirty | one
 `five chapter of-write time then Lord-Jesus inside thirty | one`
 
-**2**  years: at that time the Lord Jesus went into Jerusalem; and went to the Lord
+**2**  one year, thirty-two: at that time the Lord Jesus went into Jerusalem; and went to the Lord
 `years* time go Lord-Jesus inside Jerusalem and go to Lord`
+
+> Corrected 2026-12-13: 32 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as thirty-one.
 
 **3**  and many people; and then the Lord Jesus went, the people, into the field, and
 `many people and then-exist go Lord-Jézus people on-+field-+one and`
@@ -13509,17 +13543,19 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  the Lord Jesus appeared, on a Sunday, in Jerusalem, to the Lord's twelve apostles,
 `appear Lord-Jézus inside Sunday inside Jerusalem six-six apostle <of>-Lord`
 
-**3**  to the whole wide world, and to Thomas; and then, after the Lord Christ's execution, | in the twentieth
+**3**  to the whole wide world, and to Thomas; and then, after the Lord Christ's execution, | forty
 `to-the_whole_wide_world Thomas and then-exist on-execute Lord-Christ | one-ten-+one-ten`
 
-**4**  […] year, the time the apostles sat at table in Jerusalem, in the Lord's house
+**4**  years, the time the apostles sat at table in Jerusalem, in the Lord's house
 `[?]-year time sit apostle at_table inside Jerusalem inside Lord house`
 
 **5**  where the Lord God, the Lord Jesus, made the supper; the time there appeared
 `where Lord-<divine> Lord-Jézus dinner do, time appear`
 
-**6**  two, from the putting to death of the Lord Christ until | […] […]
+**6**  two, from the putting to death of the Lord Christ until | forty
 `two-?from execute Lord-Christ until | [?]-[?]`
+
+> Corrected 2026-12-13: 40 here and at lines 3-4, in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'the twentieth' and '[…]'.
 
 **7**  year; and to leave to the Lord's Father, from heaven, town, chapter, in turn;
 `year and to-leave to-of-Lord the_Father from_heaven* town-chapter-in_turn`
@@ -13690,8 +13726,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  then the Lord Jesus within
 `then Lord-Jesus inside`
 
-**5**  thirtieth year, the time
+**5**  thirty-first year, the time
 `thirty years* time`
+
+> Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the sign after 'thirty' is one plus the terminator, read before as 'years'.
 
 **6**  he preached in | there was
 `preach inside | ~exist`
@@ -14730,10 +14768,12 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  by the Lord's angel; the time, then, from Adam, trespass.
 `on-angel of-Lord time then from ~Adam ~trespass.`
 
-**3**  until Abraham, one hundred years and […] years; from
+**3**  until Abraham, one hundred and twenty years; from
 `until Abraham one hundred-year and [?]-year from`
 
-**4**  Abraham <subject marker> out until Moses, [fifteen hundred]
+> Corrected 2026-12-13: 120 here and 3,550 on the next line, in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as '[…] years' and '[fifteen hundred]'.
+
+**4**  Abraham <subject marker> out until Moses, three thousand five hundred
 `Abraham SUBJ ~out until Moses half-+three_thousand`
 
 **5**  and fifty; from Abraham until Moses, the time
@@ -14780,8 +14820,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  written by holy Matthew, in
 `write holy-Matthew inside`
 
-**3**  the fourteen-and-one chapter | of
+**3**  the fifteenth chapter | of
 `fourteen-+one end_of_numeral* chapter | of`
+
+> Corrected 2026-12-13: 15, their alternate form built on 14, in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'fourteen-and-one'.
 
 **4**  the writing: the time,
 `write time`
@@ -15462,11 +15504,13 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  chisel three tables of stone by the Lord's angel, and wrote three commandments.
 `three stone-tablet chisel on-angel <of>-Lord and write three commandment`
 
-**5**  Thanks to the Lord God. The time, then, from Adam, trespass, seven […] and
+**5**  Thanks to the Lord God. The time, then, from Adam, trespass, seventy and
 `to-Lord thanks Lord_God time then from ~Adam ~trespass seven-[?] and`
 
-**6**  fifteen hundred; and the time of these three tablets of Moses, prayer,
+**6**  three thousand five hundred; and the time of these three tablets of Moses, prayer,
 `half-+three_thousand and time this three tablet Moses pray`
+
+> Corrected 2026-12-13: 3,570 across lines 5-6, tens and thousands in reversed order, in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'seven […] and fifteen hundred'.
 
 **7**  two church fathers, two high priests at Jerusalem: Gamaliel the high priest and Nicodemus
 `two church_father two high_priest-high_priest on-Jerusalem Gamaliel high_priest and Nicodemus`
@@ -15866,7 +15910,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  the day the earth quaked, out, the first
 `day <subject> earth quake out(ward) first`
 
-**2**  Spirit, Friday; and the years and three of God, from the Spirit, four years
+**2**  Spirit, Friday; and one and three of God, from the Spirit, four years
 `spirit Friday and years* and three_days God from spirit two-two-year`
 
 **3**  [a wind] from the Spirit [shall come] the earth quaked, and the moon

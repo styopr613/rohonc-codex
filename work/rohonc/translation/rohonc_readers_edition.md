@@ -312,13 +312,13 @@ words. There are 971 of them now.
 
 ## 008r — Noah and the ark
 
-> seven And then three at that time the Lord God appeared to Noah; and then the Lord God said: Noah, sorrow, Lord, leave, who, somebody, of them, leave; that he had made them, because [flood] he who keeps his commandment. The Lord God would have all destroyed. And the Lord God said: Noah, make one … the Lord | […] was the Lord; it was forty cubits long; in turn three hundred broad, in turn five high; one hid. Noah took every creature two by two; and [inside] the ark. And then this [dove]: I, this Noah, go, Lord. And then Noah took every creature two by two, and went before the Lord God; and within was the Lord God, to the cup; and to the Lord lost, and [drunken] the Lord God; every four directions; the water dispersed, fifth, from heaven high and the rain came, forty; and five towns were destroyed. The Lord God; and the angel of God said [to] Elijah: the Lord God was [with] Noah; Noah remain all this [three] was; and the other [sons] departed; and this
+> seven And then three at that time the Lord God appeared to Noah; and then the Lord God said: Noah, sorrow, Lord, leave, who, somebody, of them, leave; that he had made them, because [flood] he who keeps his commandment. The Lord God would have all destroyed. And the Lord God said: Noah, make one … the Lord | […] was the Lord; it was forty cubits long; in turn thirty broad, in turn five high; one hid. Noah took every creature two by two; and [inside] the ark. And then this [dove]: I, this Noah, go, Lord. And then Noah took every creature two by two, and went before the Lord God; and within was the Lord God, to the cup; and to the Lord lost, and [drunken] the Lord God; every four directions; the water dispersed, fifth, from heaven high and the rain came, forty; and five towns were destroyed. The Lord God; and the angel of God said [to] Elijah: the Lord God was [with] Noah; Noah remain all this [three] was; and the other [sons] departed; and this
 
   1  seven and then three time appear Lord_God Noah
   2  and then and_said Lord_God Noah sad-Lord leave who somebody on-of leave*
   3  create because [flood] this who carry of commandment ~exist Lord_God want every
   4  destroy and_said Lord_God Noah do one exist Lord | [...]
-  5  ~exist Lord exist on-two-two-ten cubit long in_turn three_hundred*
+  5  ~exist Lord exist on-two-two-ten cubit long in_turn thirty*
   6  broad in_turn five high one-hide grab Noah every create two-DISTR-two and
   7  [inside] of-ark and then this [dove] I this-Noah go-Lord
   8  and then Noah grab every create two-DISTR-two and go before Lord_God
@@ -362,7 +362,7 @@ words. There are 971 of them now.
 
 ## 005v — the ram, and a prophecy of Christ
 
-> And then, from the lamb sacrifice, the Lord God said from the cloud, from the angel of the Lord, to Abraham: born within of Isaac one holy Mary; from the Virgin Mary a son born, to whom The son is the body, Jesus; and the Lord went among the people He preached the gospel, did many various miracles, and the Lord suffered crucified; and on the third day rose from the dead. And the Lord God said, from the angel, to Abraham: and from seeing, the Lord's chapter is believe truly [in] the Son of the living God; every man is saved […] One man […]; but every man is saved [from] the yoke; and man […] the Lord […] believes; and one […] […] but every man was damned, from Adam, trespass, table, until Abraham, a hundred years and twenty years; from Abraham [until] Moses one thousand five hundred and fifty from Abraham until
+> And then, from the lamb sacrifice, the Lord God said from the cloud, from the angel of the Lord, to Abraham: born within of Isaac one holy Mary; from the Virgin Mary a son born, to whom The son is the body, Jesus; and the Lord went among the people He preached the gospel, did many various miracles, and the Lord suffered crucified; and on the third day rose from the dead. And the Lord God said, from the angel, to Abraham: and from seeing, the Lord's chapter is believe truly [in] the Son of the living God; every man is saved […] One man […]; but every man is saved [from] the yoke; and man […] the Lord […] believes; and one […] […] but every man was damned, from Adam, trespass, table, until Abraham, a hundred years and twenty years; from Abraham [until] Moses three thousand five hundred and fifty from Abraham until
 
   1  and then from lamb sacrifice and_said Lord_God on-cloud
   2  on-angel of-Lord Abraham say ~be_born inside of Isaac
@@ -466,7 +466,7 @@ words. There are 971 of them now.
 
 ## 018r — Gabriel: Hail, full of grace
 
-> [Five] months, until the offering in the temple, the blessed Virgin Mary. And then Mary was [at] three [years] in the temple; from the beginning she went and hid in the temple. […] and said […] that Mary would keep her virginity | Of Mary, created. For ever and ever, amen. And then Mary was twelve, the feast, and … three days; and at that time opened the Father of heaven, because he saw hidden every world, darkness, the sky. And at that time the Father of heaven opened, and went. the Lord's angel Gabriel, in the temple, to the blessed Virgin Mary. Saint Luke writes chapter in his writing: at that time the angel said, Gabriel: Hail, this Virgin Mary, full of grace! Out, the Lord God, Mary. And said this Virgin Mary: How can this be, this maiden knowing not … this maiden? … this maiden wants, the Virgin Mary, to keep … of the maiden, created … For ever and ever, amen. And the angel Gabriel said [to] Mary:
+> [Five] months, until the offering in the temple, the blessed Virgin Mary. And then Mary was [at] three [years] in the temple; from the beginning she went and hid in the temple. […] and said […] that Mary would keep her virginity | Of Mary, created. For ever and ever, amen. And then Mary was twelve, the feast, and fifteen years; and at that time opened the Father of heaven, because he saw hidden every world, darkness, the sky. And at that time the Father of heaven opened, and went. the Lord's angel Gabriel, in the temple, to the blessed Virgin Mary. Saint Luke writes chapter in his writing: at that time the angel said, Gabriel: Hail, this Virgin Mary, full of grace! Out, the Lord God, Mary. And said this Virgin Mary: How can this be, this maiden knowing not … this maiden? … this maiden wants, the Virgin Mary, to keep … of the maiden, created … For ever and ever, amen. And the angel Gabriel said [to] Mary:
 
   1  half-ten moon until offering inside temple blessed^ Virgin_Mary
   2  and then Mary exist inside three from begin go-hide-this inside temple
@@ -603,7 +603,7 @@ words. There are 971 of them now.
 
 ## 022r — Egypt, and the twelve
 
-> into the land of Egypt; and [dwelt]; and the Lord went Joseph in the land of Egypt, into every city [idols] […] evil fell, bowed down; and | … mother … Joseph. [arise]; die … from Joseph; they remained in Egypt twelve years. at that time the angel Gabriel said Joseph Flee into the land of Egypt, into Nazareth city. And … mother … Joseph … left for Nazareth. [in that] town twelve years; and five; and this [returned] table twenty, two, nine years. Here ends this holy gospel. One day; he called twelve apostles; and three years preached; and | who, this and this miracle did: the blind eye the Lord, through light; the dead the Lord resurrects; the evil among the people the Lord drives out.
+> into the land of Egypt; and [dwelt]; and the Lord went Joseph in the land of Egypt, into every city [idols] […] evil fell, bowed down; and | … mother … Joseph. [arise]; die … from Joseph; they remained in Egypt twelve years. at that time the angel Gabriel said Joseph Flee into the land of Egypt, into Nazareth city. And … mother … Joseph … left for Nazareth. [in that] town twelve years; and five; and this [returned] table twenty-nine years. Here ends this holy gospel. One day; he called twelve apostles; and three years preached; and | who, this and this miracle did: the blind eye the Lord, through light; the dead the Lord resurrects; the evil among the people the Lord drives out.
 
   1  inside Egypt earth and [dwelt] and go Lord Joseph
   2  on-Egypt earth inside every town [idols] hell.
@@ -638,7 +638,7 @@ words. There are 971 of them now.
 
 ## 023r — the ninth, tenth and eleventh signs
 
-> a pagan; and within the girl was a devil; and the evil [one] the Lord drove out. The ninth sign the Lord Jesus showed in | … a proud man paralytic because the man […] did. The tenth sign the Lord Jesus showed in Galilee: a king's son, because he was at the point of death; and the son […] did. And [the next] sign the Lord Jesus showed in Jerusalem: the evil spirit, when the Lord cast a devil out of one man. First, before the birth of the Lord Jesus Christ, the Son of God cannot a prophet, a forefather, this […] did as Christ did; and by miracle they confessed that the Lord Jesus is truly the Son of God. five confessed […] the Lord Jesus that the Lord Jesus is truly the Son of God. First confessed … the Lord Jesus: Moses and Elijah. The second confessed
+> a pagan; and within the girl was a devil; and the evil [one] the Lord drove out. The ninth sign the Lord Jesus showed in | … a proud man paralytic because the man […] did. The tenth sign the Lord Jesus showed in Galilee: a king's son, because he was at the point of death; and the son […] did. And the eleventh sign the Lord Jesus showed in Jerusalem: the evil spirit, when the Lord cast a devil out of one man. First, before the birth of the Lord Jesus Christ, the Son of God cannot a prophet, a forefather, this […] did as Christ did; and by miracle they confessed that the Lord Jesus is truly the Son of God. five confessed […] the Lord Jesus that the Lord Jesus is truly the Son of God. First confessed … the Lord Jesus: Moses and Elijah. The second confessed
 
   1  one pagan and inside girl exist devil = and evil^
   2  out exorcise-Lord in_turn-nine can show Lord-Jesus inside | exist.
@@ -656,7 +656,7 @@ words. There are 971 of them now.
 
 ## 023v — who confessed him, and the Transfiguration
 
-> … the Lord Jesus: the Father of the Lord. The third confessed the devils, that the Lord Jesus is truly the Son of God. The second-two confessed the Lord Jesus — the angel, that the Lord Jesus is truly the Son of God. Fifth They confessed […]; and the earth, the sun, the moon, that the Lord Jesus is truly the Son of God; and all this confessed. that the Lord Jesus is truly the Son of God. First confessed it Saint Peter, Moses and Elijah. Saint Luke writes that when the Lord Jesus was thirty years, at that time the Lord Jesus went […] [to] Mount Tabor with his apostles; and he was transfigured; and the disciples saw Moses and Elijah [in] white clothes, and they saw the light [from heaven]; and then there stopped | the Lord Jesus, and Moses and Elijah; and then the apostles, through took fright, down [fell], bowed; and then the disciples, the voice.
+> … the Lord Jesus: the Father of the Lord. The third confessed the devils, that the Lord Jesus is truly the Son of God. The second-two confessed the Lord Jesus — the angel, that the Lord Jesus is truly the Son of God. Fifth They confessed […]; and the earth, the sun, the moon, that the Lord Jesus is truly the Son of God; and all this confessed. that the Lord Jesus is truly the Son of God. First confessed it Saint Peter, Moses and Elijah. Saint Luke writes that when the Lord Jesus was thirty-one years, at that time the Lord Jesus went […] [to] Mount Tabor with his apostles; and he was transfigured; and the disciples saw Moses and Elijah [in] white clothes, and they saw the light [from heaven]; and then there stopped | the Lord Jesus, and Moses and Elijah; and then the apostles, through took fright, down [fell], bowed; and then the disciples, the voice.
 
   1  ~have Lord-Jesus the_Father of-Lord third confess devil =
   2  that* Lord-Jesus righteous son God second-two confess ~have
@@ -665,7 +665,7 @@ words. There are 971 of them now.
   5  moon that Lord-Jesus righteous son God and this every confess.
   6  that Lord-Jesus righteous son God first confess holy-Peter
   7  Moses and Elijah write holy-Luke then
-  8  Lord-Jesus inside thirty years* time go Lord-Jesus on.
+  8  Lord-Jesus inside thirty one* time go Lord-Jesus on.
   9  Tabor and of disciple^ and be_glorified ~and
  10  see disciple^ Moses and Elijah white clothes
  11  and see light [from_heaven] and then stop | Lord
@@ -763,7 +763,7 @@ words. There are 971 of them now.
 
 ## 027r — Mary's confession
 
-> the mother, the blessed Virgin Mary. After these confessed the blessed | Virgin Mary. The angel of God said: at that time the Lord was; the Lord God went; the Lord's angel [to] the blessed Virgin Mary; then out, from … to the house of the Virgin Mary; she conceived, and bore; and [on the eighth] … five thousand years and one hundred and sixty years, and five, and, and the moon. at that time the Father of heaven opened, because he saw hidden every world, darkness, the sky. At that time the Father in heaven; and [he] sent the Lord's angel Gabriel […] to the blessed Virgin Mary, and these said. Saint Luke writes chapter in his writing; and the man who believes in the Lord, that he is truly the Son of the living God — every man is saved; and one man is damned; and the Lord not believes; and one is saved; but every man
+> the mother, the blessed Virgin Mary. After these confessed the blessed | Virgin Mary. The angel of God said: at that time the Lord was; the Lord God went; the Lord's angel [to] the blessed Virgin Mary; then out, from … to the house of the Virgin Mary; she conceived, and bore; and [on the eighth] … five thousand years and one hundred and sixty-five years, and, and the moon. at that time the Father of heaven opened, because he saw hidden every world, darkness, the sky. At that time the Father in heaven; and [he] sent the Lord's angel Gabriel […] to the blessed Virgin Mary, and these said. Saint Luke writes chapter in his writing; and the man who believes in the Lord, that he is truly the Son of the living God — every man is saved; and one man is damned; and the Lord not believes; and one is saved; but every man
 
   1  mother happy Virgin_Mary after_these confess happy | virgin
   2  Mary say angel God time exist Lord go Lord_God of-Lord
@@ -1666,7 +1666,7 @@ words. There are 971 of them now.
 
 ## 058r — the harrowing of hell
 
-> eclipse; and every tree into the world humbled itself; and all creation mourned when Christ was crucified. And four hours the Lord Jesus suffered upon the cross; and the Lord within the tomb | the apostles laid him, Mary, the angel; and then the Lord within the tomb they laid, the Lord; and at that hour, at that time, came from the Father God in heaven, from the Father, an angel within, before the Lord Jesus; and rise, from prayer; in turn the angel within the tomb stay in turn to the Lord; the Lord went to hell, and destroyed hell; and who the people who died within a hundred years, and within | five sat, year; and within nine […]; and nine years; all the prophets went into hell; and [brought out] three souls, all out the Lord went, in turn three souls within hell stayed; the Lord | spoke.
+> eclipse; and every tree into the world humbled itself; and all creation mourned when Christ was crucified. And four hours the Lord Jesus suffered upon the cross; and the Lord within the tomb | the apostles laid him, Mary, the angel; and then the Lord within the tomb they laid, the Lord; and at that hour, at that time, came from the Father God in heaven, from the Father, an angel within, before the Lord Jesus; and rise, from prayer; in turn the angel within the tomb stay in turn to the Lord; the Lord went to hell, and destroyed hell; and who the people who died in five thousand one hundred and | ninety-nine years (the thousands and hundreds in reversed order); all the prophets went into hell; and [brought out] three souls, all out the Lord went, in turn three souls within hell stayed; the Lord | spoke.
 
   1  eclipse and every tree into_the_world* this humble and every create mourn
   2  then Christ crucified and two-two hour
@@ -1683,7 +1683,7 @@ words. There are 971 of them now.
 
 ## 058v — Adam's soul kneels to the Virgin
 
-> Saint Augustine: within many years, and not one soul went into heaven; but then to the Lord went to the souls, the Lord, and [brought out] three souls every [one] out the Lord went to the souls; and the Lord appeared the blessed Virgin Mary; and Adam's soul knelt before the blessed Virgin Mary; and the girl had mercy, asked, and blessed the blessed Virgin Mary; and all the souls, soul upon soul, left before the blessed Virgin Mary; and within Paradise the souls, the Lord, the souls; and the Lord went to the souls; and then twenty-five hours; and this was […] the sixth hour.
+> Saint Augustine: within many years, and not one soul went into heaven; but then to the Lord went to the souls, the Lord, and [brought out] three souls every [one] out the Lord went to the souls; and the Lord appeared the blessed Virgin Mary; and Adam's soul knelt before the blessed Virgin Mary; and the girl had mercy, asked, and blessed the blessed Virgin Mary; and all the souls, soul upon soul, left before the blessed Virgin Mary; and within Paradise the souls, the Lord, the souls; and the Lord went to the souls; and then twenty-five hours; and this was thirty-six hours.
 
   1  Saint_Augustine inside many-to-year and one soul not
   2  ~go inside heaven = but then to-Lord
@@ -1957,7 +1957,7 @@ words. There are 971 of them now.
 
 ## 066v — whatsoever ye shall ask the Father in my name
 
-> Here begins this holy gospel written by holy John in the fourteen-and-one chapter of his writing. At that time Lord Jesus said to his apostles, at the last supper, verily verily I speak to you: love. Whatsoever ye shall ask of the Lord's Father in the Lord's name, ye shall all receive it saved from heaven, from I, Christ. And this said, spoke the Lord Jesus: on the way, to his apostles, and said, O the Lord's son.
+> Here begins this holy gospel written by holy John in the fifteenth chapter of his writing. At that time Lord Jesus said to his apostles, at the last supper, verily verily I speak to you: love. Whatsoever ye shall ask of the Lord's Father in the Lord's name, ye shall all receive it saved from heaven, from I, Christ. And this said, spoke the Lord Jesus: on the way, to his apostles, and said, O the Lord's son.
 
   1  here_begins this holy_gospel
   2  write holy-John
@@ -2376,7 +2376,7 @@ words. There are 971 of them now.
 
 ## 081r — the Spirit comes upon them
 
-> holy Peter, the wife, to the apostles: Master, speak to the apostles; the Lord is from the sky goes the Holy Spirit; and Peter […] year, this is. And then the Virgin Mary: then God the Father from the sky the Holy Spirit goes; father Abraham, and Abraham the spirit goes on the eleven, forty years, to the spirit and the apostles, Mary, find, go on this; said, said the Lord Jesus, God the Father of the Lord: I from the sky send the Lord's brothers the Holy Spirit and the Lord's mother. And then God the Father: how, in what form would he like to go if he goes into God, the Son, the Spirit; the Lord, Father, Son, Holy Spirit not suffer this world on the cross crucified. And then God the Father, | holy
+> holy Peter, the wife, to the apostles: Master, speak to the apostles; the Lord is from the sky goes the Holy Spirit; and Peter […] year, this is. And then the Virgin Mary: then God the Father from the sky the Holy Spirit goes; father Abraham, and Abraham the spirit goes on the fiftieth day to the spirit and the apostles, Mary, find, go on this; said, said the Lord Jesus, God the Father of the Lord: I from the sky send the Lord's brothers the Holy Spirit and the Lord's mother. And then God the Father: how, in what form would he like to go if he goes into God, the Son, the Spirit; the Lord, Father, Son, Holy Spirit not suffer this world on the cross crucified. And then God the Father, | holy
 
   1  holy-Peter wife apostle-to Master speak to apostle exist-Lord
   2  from sky go holy-spirit and Peter [?]-~year this
@@ -2421,7 +2421,7 @@ words. There are 971 of them now.
 
 ## 082v — three thousand added, and the Trinity begins
 
-> man, Jew, apostle, Mary, received the Holy Spirit; and two years, baptized, from the Jews [received], and [baptized], baptized, three thousand, and one […] son, seven sons; and from the son received holy the soul proceeds on the spirit, the Holy Spirit, every | man, Jew, son […] received the Holy Spirit and believed in the Lord Jesus Christ proceeds, on believing, somebody wants, one can, heaven land. Here ends this holy gospel, this Holy Spirit. [proceedeth] from the Father, out and out, the Spirit proceeds; in turn the Son, this Son, from, to God the Father sits; see, as this | remained sun the Sun; this sun has three good things; first
+> man, Jew, apostle, Mary, received the Holy Spirit; and two years, baptized, from the Jews [received], and [baptized], baptized, three thousand, and forty-seven sons; and from the son received holy the soul proceeds on the spirit, the Holy Spirit, every | man, Jew, son […] received the Holy Spirit and believed in the Lord Jesus Christ proceeds, on believing, somebody wants, one can, heaven land. Here ends this holy gospel, this Holy Spirit. [proceedeth] from the Father, out and out, the Spirit proceeds; in turn the Son, this Son, from, to God the Father sits; see, as this | remained sun the Sun; this sun has three good things; first
 
   1  somebody-Jew-apostle-Mary grab holy-spirit and two-year ~baptize from
   2  Jew [received] and [baptized] ~baptize three_thousand and
@@ -2490,7 +2490,7 @@ words. There are 971 of them now.
 
 ## 085r — one commandment broken is all of them broken
 
-> and among you, through transgressing one commandment of God; to the commandment, all; somebody [in one point] takes before face thanks to the Lord, because if a man one transgresses; how then all commandments transgresses somebody? | because it is the Lord God [who] gave it, by his angel, in the Old Testament word, father Abraham […] ten and one commandment [guilty of all] this, more than these, go and be saved among men; the Lord of the Jews, Jesus, apostle to the gentiles, most high serpent the Son of the living God Lord Jesus Christ; and to the man from face and to the man the soul upon the cross […] and for the man his blood was shed, and the man the Lord redeemed from hell fire; [stay] somebody, many; stay the ten commandments; believe truly, Christian, one God
+> and among you, through transgressing one commandment of God; to the commandment, all; somebody [in one point] takes before face thanks to the Lord, because if a man one transgresses; how then all commandments transgresses somebody? | because it is the Lord God [who] gave it, by his angel, in the Old Testament word, father Abraham seventy-seven commandments [guilty of all] this, more than these, go and be saved among men; the Lord of the Jews, Jesus, apostle to the gentiles, most high serpent the Son of the living God Lord Jesus Christ; and to the man from face and to the man the soul upon the cross […] and for the man his blood was shed, and the man the Lord redeemed from hell fire; [stay] somebody, many; stay the ten commandments; believe truly, Christian, one God
 
   1  and among you through transgress one
   2  commandment God to-commandment all^ somebody-+SUBJ [in_one_point] grab before
@@ -2524,7 +2524,7 @@ words. There are 971 of them now.
 
 ## 086r — the torch lit from heaven
 
-> forty and six years; at that time holy Elijah knelt and prayed; thanks to the Lord; and fire God opened, the angel of heaven; and from [but rather] fire [from heaven] one [torch] [became] said the angel of God: Elijah, this signifies the Lord, the Lord of angels. And then holy Elijah took a torch, and the torch light; in turn this [figure], flame, went to Elijah from | four four peoples; and every one from the people, the torch gave light; in turn holy Elijah [chariot] little and in Elijah, until stay. And then holy Elijah, then | two, two, two, two ten years. This is written by holy Moses in the Old Testament word.
+> forty and six years; at that time holy Elijah knelt and prayed; thanks to the Lord; and fire God opened, the angel of heaven; and from [but rather] fire [from heaven] one [torch] [became] said the angel of God: Elijah, this signifies the Lord, the Lord of angels. And then holy Elijah took a torch, and the torch light; in turn this [figure], flame, went to Elijah from | eight peoples; and every one from the people, the torch gave light; in turn holy Elijah [chariot] little and in Elijah, until stay. And then holy Elijah, then | two, two, two, two ten years. This is written by holy Moses in the Old Testament word.
 
   1  forty and six-year time kneel holy-Elijah
   2  and pray to-Lord thanks Lord_God to fire
@@ -3784,7 +3784,7 @@ words. There are 971 of them now.
   9  holy-Hezekiah and cry_out who prepare-chapter-to-and
  10  go to-of-Hezekiah Creator_Lord and the_rest^ say God angel
  11  Hezekiah Lord_God this_is say prolong_life-chapter-to-and exist
- 12  until five-fourteen-?years living-chapter-to-and and prolong_life
+ 12  until five-fourteen-?one living-chapter-to-and and prolong_life
 
 ## 127v — Hezekiah dies, and Paul sets his house in order
 
@@ -5017,9 +5017,9 @@ words. There are 971 of them now.
 
 ## 170v — can the children of the bridegroom mourn?
 
-> his thirtieth year; the time the Lord Jesus went into the temple at Jerusalem, and | then he was in the temple; the Lord Jesus went, and the Lord saw who, much joy and much sorrow; and from afar off were the apostles of holy John baptize, baptize; and then the Lord Jesus left. And then the apostles: Master, the apostles fast, the apostles; and the Pharisees fast; in turn the Lord's apostles not fast, the apostles. And then the Lord Jesus to the apostles: | on joy, in turn; then the apostles go in joy, keeping watch, while the apostles fast, on, that is, the apostles leave the Lord Jesus; from the head And then the apostle Jairus: Jairus's daughter died, to the high priest, this was who: Master; and he took this head.
+> his thirty-first year; the time the Lord Jesus went into the temple at Jerusalem, and | then he was in the temple; the Lord Jesus went, and the Lord saw who, much joy and much sorrow; and from afar off were the apostles of holy John baptize, baptize; and then the Lord Jesus left. And then the apostles: Master, the apostles fast, the apostles; and the Pharisees fast; in turn the Lord's apostles not fast, the apostles. And then the Lord Jesus to the apostles: | on joy, in turn; then the apostles go in joy, keeping watch, while the apostles fast, on, that is, the apostles leave the Lord Jesus; from the head And then the apostle Jairus: Jairus's daughter died, to the high priest, this was who: Master; and he took this head.
 
-  1  thirty years* time go Lord-Jesus inside Jerusalem temple and | then
+  1  thirty one* time go Lord-Jesus inside Jerusalem temple and | then
   2  exist inside temple go Lord-Jesus and see-Lord who* many joy
   3  and many sad and from-to-far exist apostle holy-John
   4  ~baptize baptize and then leave^ Lord-Jesus and_said apostle
@@ -5162,11 +5162,11 @@ words. There are 971 of them now.
 
 ## 175v — the Lord goes from town to town
 
-> This holy gospel begins, written by holy Luke in the sixth chapter of the writing: the time, then the Lord Jesus within thirty years; the time the Lord Jesus went among the people, and the Lord's apostles, from town until town; from temple until temple; from village until village; and the Lord's apostles; and went
+> This holy gospel begins, written by holy Luke in the sixth chapter of the writing: the time, then the Lord Jesus within thirty-one years; the time the Lord Jesus went among the people, and the Lord's apostles, from town until town; from temple until temple; from village until village; and the Lord's apostles; and went
 
   1  here_begins this holy_gospel write holy-Luke
   2  inside six chapter of-write time
-  3  then Lord-Jesus inside thirty years*
+  3  then Lord-Jesus inside thirty one*
   4  time go Lord-Jesus among_the_people* and of-Lord apostle from town
   5  until town from temple until temple from
   6  village until village and of-Lord apostle and go
@@ -5223,10 +5223,10 @@ words. There are 971 of them now.
 
 ## 178r — the ten lepers
 
-> the fifth chapter of the writing: at that time, then, the Lord Jesus, within thirty | one years: at that time the Lord Jesus went into Jerusalem; and went to the Lord and many people; and then the Lord Jesus went, the people, into the field, and left, stood far away, ten leper people; and began the ten lepers began to cry out: son of David, king, have mercy — the ten lepers, son; and they cried to the Lord Jesus; go, ten lepers, and let the ten shew themselves to the priest; and the priest took the ten lepers, from all that was [shew yourselves] the commandment of Moses; and then the ten lepers went | from
+> the fifth chapter of the writing: at that time, then, the Lord Jesus, within thirty | one one year, thirty-two: at that time the Lord Jesus went into Jerusalem; and went to the Lord and many people; and then the Lord Jesus went, the people, into the field, and left, stood far away, ten leper people; and began the ten lepers began to cry out: son of David, king, have mercy — the ten lepers, son; and they cried to the Lord Jesus; go, ten lepers, and let the ten shew themselves to the priest; and the priest took the ten lepers, from all that was [shew yourselves] the commandment of Moses; and then the ten lepers went | from
 
   1  five chapter of-write time then Lord-Jesus inside thirty | one
-  2  years* time go Lord-Jesus inside Jerusalem and go to Lord
+  2  one* time go Lord-Jesus inside Jerusalem and go to Lord
   3  many people and then go Lord-Jesus people on-~field-+one and
   4  leave stood far_away ten leper people and begin ten
   5  leper shout-to son David king have_mercy
@@ -5587,7 +5587,7 @@ words. There are 971 of them now.
 
 ## 191r — the Ascension, and the two men in white
 
-> the Lord, the gate; and then, after the Lord Christ's execution, in the eighth year, the time the Lord Jesus appeared, on a Sunday, in Jerusalem, to the Lord's twelve apostles, to the whole wide world, and to Thomas; and then, after the Lord Christ's execution, | in the twentieth […] year, the time the apostles sat at table in Jerusalem, in the Lord's house where the Lord God, the Lord Jesus, made the supper; the time there appeared two, from the putting to death of the Lord Christ until | […] […] year; and to leave to the Lord's Father, from heaven, town, chapter, in turn; and there appeared two angels in white clothes, And then the two angels, angel [and] angel: you [of] Galilee,
+> the Lord, the gate; and then, after the Lord Christ's execution, in the eighth year, the time the Lord Jesus appeared, on a Sunday, in Jerusalem, to the Lord's twelve apostles, to the whole wide world, and to Thomas; and then, after the Lord Christ's execution, | forty years, the time the apostles sat at table in Jerusalem, in the Lord's house where the Lord God, the Lord Jesus, made the supper; the time there appeared two, from the putting to death of the Lord Christ until | forty year; and to leave to the Lord's Father, from heaven, town, chapter, in turn; and there appeared two angels in white clothes, And then the two angels, angel [and] angel: you [of] Galilee,
 
   1  Lord gate and then on-execute Lord-Christ six-two-year time
   2  appear Lord-Jesus inside Sunday inside Jerusalem six-six apostle of-Lord
@@ -5659,13 +5659,13 @@ words. There are 971 of them now.
 
 ## 193v — the call of Matthew at the receipt of custom
 
-> This holy gospel begins, written by holy Matthew, in the […] chapter of the writing: the time, then the Lord Jesus within thirtieth year, the time he preached in | there was afterward, one; and then the Lord Jesus [was] teaching in Capharnaum, and left, down, on preaching; and [many] followed the Lord. to him; and then the Lord went into the town, and saw, the Lord Jesus, at the publican's [place], sat holy Matthew. And then the Lord Jesus
+> This holy gospel begins, written by holy Matthew, in the […] chapter of the writing: the time, then the Lord Jesus within thirty-first year, the time he preached in | there was afterward, one; and then the Lord Jesus [was] teaching in Capharnaum, and left, down, on preaching; and [many] followed the Lord. to him; and then the Lord went into the town, and saw, the Lord Jesus, at the publican's [place], sat holy Matthew. And then the Lord Jesus
 
   1  here_begins this holy_gospel
   2  write holy-Matthew inside and
   3  chapter of-write time
   4  then Lord-Jesus inside
-  5  thirty years* time
+  5  thirty one* time
   6  preach inside | ~exist
   7  °afterward-+one and then teaching Lord-Jesus inside Capharnaum
   8  and leave down on-preach and follow^ to-Lord
@@ -6098,7 +6098,7 @@ words. There are 971 of them now.
 
 ## 209r — from Adam to Abraham to Moses
 
-> heaven land; and these three commandments the Lord God confirmed [to] Moses by the Lord's angel; the time, then, from Adam, trespass. until Abraham, one hundred years and […] years; from Abraham out until Moses, [fifteen hundred] and fifty; from Abraham until Moses, the time the Lord God first confirmed to Moses by the Lord's angel; and God's angel said: Moses, because of this, teach, Moses, this people the three commandments of the Lord; because this, the people believe one
+> heaven land; and these three commandments the Lord God confirmed [to] Moses by the Lord's angel; the time, then, from Adam, trespass. until Abraham, one hundred and twenty years; from Abraham out until Moses, three thousand five hundred and fifty; from Abraham until Moses, the time the Lord God first confirmed to Moses by the Lord's angel; and God's angel said: Moses, because of this, teach, Moses, this people the three commandments of the Lord; because this, the people believe one
 
   1  heaven land and this three commandment confirm Lord_God Moses
   2  on-angel of-Lord time then from ~Adam ~trespass.
@@ -6122,7 +6122,7 @@ words. There are 971 of them now.
 
 ## 210r — a man possessed brought before the Lord
 
-> This holy gospel begins, written by holy Matthew, in the fourteen-and-one chapter | of the writing: the time, then the Lord Jesus within thirty-three and a half [years]; at that time preaching | the Lord Jesus preached in Jerusalem; and then they brought one man before the Lord Jesus, in [the synagogue]; the man was [with] a devil; And then the Jews: he [by] the prince of devils, the help
+> This holy gospel begins, written by holy Matthew, in the fifteenth chapter | of the writing: the time, then the Lord Jesus within thirty-three and a half [years]; at that time preaching | the Lord Jesus preached in Jerusalem; and then they brought one man before the Lord Jesus, in [the synagogue]; the man was [with] a devil; And then the Jews: he [by] the prince of devils, the help
 
   1  here_begins this holy_gospel
   2  write holy-Matthew inside
@@ -6413,7 +6413,7 @@ words. There are 971 of them now.
 
 ## 218r — Gamaliel and Nicodemus, and a servant named Saul
 
-> the second, this holy man remits; the mother, the temple; let a man hear the preaching, from the seeing; heaven and earth; and the time of prayer, the two church fathers at Jerusalem; three chiselled on tables of stone, because the Lord God had Moses chisel three tables of stone by the Lord's angel, and wrote three commandments. Thanks to the Lord God. The time, then, from Adam, trespass, seven […] and fifteen hundred; and the time of these three tablets of Moses, prayer, two church fathers, two high priests at Jerusalem: Gamaliel the high priest and Nicodemus the high priest; and then two servants hired out, learning, these two high priests; one man there was, and his name was Saul,
+> the second, this holy man remits; the mother, the temple; let a man hear the preaching, from the seeing; heaven and earth; and the time of prayer, the two church fathers at Jerusalem; three chiselled on tables of stone, because the Lord God had Moses chisel three tables of stone by the Lord's angel, and wrote three commandments. Thanks to the Lord God. The time, then, from Adam, trespass, seventy and three thousand five hundred; and the time of these three tablets of Moses, prayer, two church fathers, two high priests at Jerusalem: Gamaliel the high priest and Nicodemus the high priest; and then two servants hired out, learning, these two high priests; one man there was, and his name was Saul,
 
   1  two holy-this-somebody remit mother temple preach hear-somebody
   2  of-from-see SUBJ heaven land and time pray two
@@ -6583,10 +6583,10 @@ words. There are 971 of them now.
 
 ## 223r — more of the same table
 
-> the day the earth quaked, out, the first Spirit, Friday; and the years and three of God, from the Spirit, four years [a wind] from the Spirit [shall come] the earth quaked, and the moon in turn on; and the year half the father, our [heaven] from [render] somebody; and [within] in truth believing, the Lord bears the man [shall be saved] believeth not; and this, every one, unmerciful, man [shall perish] and the man would, Christ, against, leave; the man, God, learn, the throne [shall be fulfilled] wants somebody [shall sit], the Lord's throne [shall be saved], righteous of the Lord.
+> the day the earth quaked, out, the first Spirit, Friday; and one and three of God, from the Spirit, four years [a wind] from the Spirit [shall come] the earth quaked, and the moon in turn on; and the year half the father, our [heaven] from [render] somebody; and [within] in truth believing, the Lord bears the man [shall be saved] believeth not; and this, every one, unmerciful, man [shall perish] and the man would, Christ, against, leave; the man, God, learn, the throne [shall be fulfilled] wants somebody [shall sit], the Lord's throne [shall be saved], righteous of the Lord.
 
   1  day SUBJ earth quake out first
-  2  spirit Friday and years* and three God from spirit two-two-year
+  2  spirit Friday and one* and three God from spirit two-two-year
   3  [a_wind] from spirit [shall_come] earth quake and moon
   4  in_turn on and year SUBJ half
   5  the_father our [heaven] from [render] somebody and

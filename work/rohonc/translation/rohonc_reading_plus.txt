@@ -220,7 +220,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  2  and then and_said Lord_God Noah sad-Lord year who somebody on-of ?leave
  3  create because °flood this who carry of commandment ~exist Lord_God want every
  4  destroy and_said Lord_God Noah do one exist Lord | [?]
- 5  ~exist Lord exist on-two-two-ten cubit long in_turn ?three_hundred
+ 5  ~exist Lord exist on-two-two-ten cubit long in_turn ?thirty
  6  broad in_turn +five raise +one-hide grab Noah every create two-DISTR-two and
  7  °inside of-ark and then this °dove I this-Noah go-Lord
  8  and then Noah grab every create two-DISTR-two and go before Lord_God
@@ -525,7 +525,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  5  moon +that Lord-Jesus righteous son God and this every confess.
  6  +that Lord-Jesus righteous son God first confess holy-Peter
  7  +Moses and Elijah write holy-Luke then
- 8  Lord-Jesus inside thirty ?years time go Lord-Jesus on.
+ 8  Lord-Jesus inside thirty ?one time go Lord-Jesus on.
  9  Tabor and of apostle and be_glorified ~and
 10  see apostle +Moses and Elijah +white who-+name-believe-year
 11  and see light °from_heaven and then from-leave | Lord
@@ -3240,7 +3240,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  9  holy-Hezekiah and cry_out who prepare-chapter-to-and
 10  go to-of-Hezekiah Creator_Lord and two say God angel
 11  Hezekiah Lord_God +this_is say prolong_life-chapter-to-and exist
-12  +until +five-fourteen-?years living-chapter-to-and and prolong_life
+12  +until +five-fourteen-?one living-chapter-to-and and prolong_life
 
 
 === 127v ===
@@ -4301,7 +4301,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 
 === 170v ===
- 1  thirty ?years time go Lord-Jesus inside Jerusalem temple and | then
+ 1  thirty ?one time go Lord-Jesus inside Jerusalem temple and | then
  2  exist inside temple go Lord-Jesus and see-Lord ?who many joy
  3  and many sad and from-to-far exist apostle holy-John
  4  ~baptize baptize and then leave Lord-Jesus and_said apostle
@@ -4428,7 +4428,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 === 175v ===
  1  here_begins this holy_gospel write holy-Luke
  2  inside six chapter of-write time
- 3  then Lord-Jesus inside thirty ?years
+ 3  then Lord-Jesus inside thirty ?one
  4  time go Lord-Jesus ?among_the_people and of-Lord apostle from town
  5  until town from temple until temple from
  6  village until village and of-Lord apostle and go
@@ -4478,7 +4478,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 === 178r ===
  1  +five chapter of-write time then Lord-Jesus inside thirty | +one
- 2  ?years time go Lord-Jesus inside Jerusalem and go to Lord
+ 2  ?one time go Lord-Jesus inside Jerusalem and go to Lord
  3  many people and then go Lord-Jesus people on-~field-+one and
  4  leave +stood far ten leper people and begin ten
  5  leper shout-to son David king have_mercy
@@ -4855,7 +4855,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  2  write holy-Matthew inside and
  3  chapter of-write time
  4  then Lord-Jesus inside
- 5  thirty ?years time
+ 5  thirty ?one time
  6  preach inside | ~exist
  7  °afterward-+one and then from-preach Lord-Jesus inside +Capharnaum
  8  and leave to-down on-preach and prepare to-Lord
@@ -5642,7 +5642,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 === 223r ===
  1  +day +SUBJ +earth quake out first
- 2  spirit Friday and ?years and +three God from spirit two-two-year
+ 2  spirit Friday and ?one and +three God from spirit two-two-year
  3  °a_wind from spirit °shall_come +earth quake and moon
  4  in_turn on and year +SUBJ half
  5  the_father our °heaven from °render somebody and
