@@ -651,3 +651,17 @@ Cryotank, CC BY 3.0 (File:Joe Nickell European Skeptics Congress Budapest.png); 
 inscription, by Photo Dharma, CC BY 2.0 (File:Lumbini inscription (complete).jpg). The picture of
 Literati's shop with its mammoth-skeleton sign is NOT historical: it was made with an AI image
 generator (Gemini image model, via OpenRouter) and is labelled on the page as a representation.
+
+Checked against the originals (2026-12-13):
+- Szabó's charge: Károly Szabó, "A régi hun-székely írásról", *Budapesti Szemle* 6 (1866), read in the
+  MTAK scan (real-j.mtak.hu/2271): the codex "if I am not mistaken" came, like the forged King Andrew
+  prayers, from the hands of "Literati Nemes Sámuel, known for his readiness and skill at forgery".
+- Literati as forger, forgeries kept by the National Széchényi Library: *Magyar Életrajzi Lexikon*
+  1000-1990 (MEK). The mammoth-skeleton shop sign: Hungarian sources ("Mamut cégér alatt"), after
+  Kelecsényi, OSZK Évkönyv 1972 (1975), 307-27. The count of 23 forgeries is Láng's, from the boxes.
+- Singh: "Rohonci Kódex", *Turán* 7-8 (2004-5): 9-40; the critique, Csaba Varga, *Turán* 9 (2005):
+  198-202 (bibliographic records; the texts were not seen). The editor's words are as Láng quotes them.
+- Nickell and the Maybrick diary: NCJRS abstract of Nickell, *International Journal of Forensic
+  Document Examiners* 3 (1997); English Wikipedia, Joe Nickell and James Maybrick. Nickell's visit to
+  the codex rests on Láng's first-hand account alone; the 2010 Budapest congress is confirmed by the
+  Commons photograph's record.
