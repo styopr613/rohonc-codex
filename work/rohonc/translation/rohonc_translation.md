@@ -1851,8 +1851,10 @@ Family stayed twelve years in Egypt.
 
 ## 028r — the Passover lamb, and the twelfth sign
 
-**1**  And then Mary, the Lord, kissed the Lord Jesus, the Lord's mother,
+**1**  And then the Lord Jesus kissed the Lord's mother,
 `and then-Mary exist-Lord kiss Lord-Jesus of-Lord mother`
+
+> Corrected 2026-12-13: Király and Tokai, 'The grammar of the Rohonc Codex' (Cryptologia 2026), read 028r01-02 'then the Lord Jesus kissed his mother, the blessed Virgin Mary'; this line read before as Mary kissing him.
 
 **2**  the blessed Virgin Mary; and then Mary was, and from Mary.
 `happy Virgin_Mary and then-Mary exist and from Mary.`
