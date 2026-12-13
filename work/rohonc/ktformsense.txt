@@ -1,17 +1,17 @@
 Test 21 -- does the sign, or the signs beside it, say which meaning a line uses? (Timm 2026, test 2)
 entries used                 113
 items (labelled occurrences) 686
-items scored                 630   coverage 91.8%   (bar: 30%)
-predictor accuracy           46.5%
-majority baseline, same items 42.1%   margin +4.4 points   (bar: +10)
-shuffled control             38.8% +/- 1.53   (1000 shuffles, seed 2113)
-sigma over control           5.0   (bar: 5)
+items scored                 628   coverage 91.5%   (bar: 30%)
+predictor accuracy           44.4%
+majority baseline, same items 39.3%   margin +5.1 points   (bar: +10)
+shuffled control             37.9% +/- 1.65   (1000 shuffles, seed 2113)
+sigma over control           4.0   (bar: 5)
 VERDICT                      FAIL
-ceiling: 163 of 686 items are the only cited example of their sense, so no leave-one-out guess
-         can get them; the best possible accuracy on all items is 76.2%, for predictor and baseline alike
+ceiling: 180 of 686 items are the only cited line for their sense, so no leave-one-line-out guess
+         can get them; the best possible accuracy on all items is 73.8%, for predictor and baseline alike
 
 Reported, not verdicts:
-  form   alone   scored  598 of 686   accuracy  40.5%   majority  42.1%
-  left   alone   scored  201 of 686   accuracy  65.7%   majority  54.7%
-  right  alone   scored  194 of 686   accuracy  67.5%   majority  50.0%
-  direction/polarity entries (74)   scored 491 of 536   accuracy 45.8%   majority 40.9%
+  form   alone   scored  594 of 686   accuracy  38.4%   majority  39.6%
+  left   alone   scored  196 of 686   accuracy  64.8%   majority  52.0%
+  right  alone   scored  190 of 686   accuracy  66.8%   majority  47.4%
+  direction/polarity entries (74)   scored 489 of 536   accuracy 43.1%   majority 37.4%

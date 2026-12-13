@@ -816,23 +816,23 @@ the same.
 
 Test 21 asks whether a sign's written form or its neighbours predict which sense it has in a line, before any translation is consulted. It is Torsten Timm's test 2, proposed in section 12 of A Scribe Who Would Not Write on Request: The Porhócs Letter of 1571 and the Testability of the Proposed Rohonc Codex Grammar (2026, self-published) as a test of Király and Tokai's decipherment.
 
-The test used 113 dictionary entries with line citations for their senses, giving 686 labelled occurrences. For each occurrence, the others sharing its exact form, preceding sign or following sign voted on its sense. The control shuffled senses within each entry 1,000 times. Before the first run, this edition set three requirements: 5 sigma above the shuffles, 10 percentage points above the commonest-sense guess, and 30% coverage. Timm did not set these thresholds or see the runs.
+The test used 113 dictionary entries with line citations for their senses, giving 686 labelled occurrences. For each occurrence, the others sharing its exact form, preceding sign or following sign voted on its sense; occurrences from the same cited line were held out together, because they carry the same label. The control shuffled senses among each entry's cited lines 1,000 times. Before the first run, this edition set three requirements: 5 sigma above the shuffles, 10 percentage points above the commonest-sense guess, and 30% coverage. Timm did not set these thresholds or see the runs.
 
     entries used                 113
     items (labelled occurrences) 686
-    items scored                 630   coverage 91.8%   (bar: 30%)
-    predictor accuracy           46.5%
-    majority baseline, same items 42.1%   margin +4.4 points   (bar: +10)
-    shuffled control             38.8% +/- 1.53   (1000 shuffles, seed 2113)
-    sigma over control           5.0   (bar: 5)
+    items scored                 628   coverage 91.5%   (bar: 30%)
+    predictor accuracy           44.4%
+    majority baseline, same items 39.3%   margin +5.1 points   (bar: +10)
+    shuffled control             37.9% +/- 1.65   (1000 shuffles, seed 2113)
+    sigma over control           4.0   (bar: 5)
     VERDICT                      FAIL
-    ceiling: 163 of 686 items are the only cited example of their sense, so no leave-one-out guess
-             can get them; the best possible accuracy on all items is 76.2%, for predictor and baseline alike
+    ceiling: 180 of 686 items are the only cited line for their sense, so no leave-one-line-out guess
+             can get them; the best possible accuracy on all items is 73.8%, for predictor and baseline alike
     
 
-Test 21 failed the required margin. Accuracy was 46.5%, against 42.1% for always choosing the commonest sense: a gain of 4.4 percentage points, despite reaching 5.0 sigma above the shuffles. Form alone scored 40.5%, below the commonest-sense guess. The written variants carried no information about sense in this test, supporting Timm's point. Neighbours alone scored about 66-68% on about 200 occurrences each, against baselines of 50-55%, so context carried some information.
+Test 21 failed both the required margin and the required sigma. Accuracy was 44.4%, against 39.3% for always choosing the commonest sense: a gain of 5.1 percentage points, at 4.0 sigma above the shuffles. Form alone scored 38.4%, below the commonest-sense guess. The written variants did not predict sense in this test, supporting Timm's point. Neighbours alone scored about 65-67% on about 190 occurrences each, against baselines of 47-52%, so context carried some information.
 
-The test also has a ceiling: 163 of the 686 occurrences are the sole cited examples of their senses. No vote from other occurrences can recover those senses, limiting the best possible score to 76.2%.
+The test also has a ceiling: 180 of the 686 occurrences sit on the only cited line for their sense. No vote from other lines can recover those senses, limiting the best possible score to 73.8%.
 
 ## Test 22 — the reverse blind test (proposed by Torsten Timm)
 
@@ -1155,7 +1155,7 @@ the readings of 6 December and has not been rerun.
     Test 20 | a source found from the reading, judged blind | two outside models, shown the story of 154v–158v as published on 22 September and twenty tales of the Gesta Romanorum, each name tale 5 in 5 of 5 trials, and in 0 of 5 on control pages; chance is 1 in 20 | PASS
 
     Proposed by Torsten Timm (2026), run by this edition with bars declared before each run:
-    Test 21 | form or neighbours predict sense | 46.5% accuracy, only 4.4 percentage points above the commonest-sense guess; form alone failed, while neighbours carried some information. | FAIL
+    Test 21 | form or neighbours predict sense | 44.4% accuracy, only 5.1 percentage points above the commonest-sense guess; form alone failed, while neighbours carried some information. | FAIL
     Test 22 | the reverse blind test | 20 of 20 readings recovered meaning. | PASS
     Test 22b | the reverse blind test, no word breaks | 19 of 20 readings recovered meaning without word breaks using the full dictionary; this does not validate the codex reading. | PASS
 

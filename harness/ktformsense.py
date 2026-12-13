@@ -21,16 +21,18 @@ FEATURES, read from the transcription only (rohonc_kt.load), never from any
 gloss: the token's exact written form (with its affixes and variant spelling),
 the token before it and the token after it on the same line.
 
-PREDICTOR, leave-one-out within each entry: the item is set aside; every other
-item of the same entry that shares its exact form, OR its left neighbour, OR its
-right neighbour, casts one vote per shared feature for its own sense. The sense
+PREDICTOR, leave-one-line-out within each entry: the item is set aside with every
+other item of the same entry on the same cited line (they carry the same label, so
+they may not vote for each other); every remaining item of the same entry that
+shares its exact form, OR its left neighbour, OR its right neighbour, casts one
+vote per shared feature for its own sense. The sense
 with most votes is the prediction; a tie goes to the sense listed first. An item
 that shares nothing with any other item is an abstention and is not scored.
 
-CONTROL. The sense labels are shuffled among the items of each entry, keeping
-each entry's sense counts, 1,000 times (seed 2113), and the same predictor is
+CONTROL. The sense labels are shuffled among the cited lines of each entry (every
+item on a line keeps the line's one label), keeping each entry's line counts, 1,000 times (seed 2113), and the same predictor is
 run. Sigma = (observed - control mean) / control sd. The baseline is the
-leave-one-out majority sense of the entry, scored on the same items.
+leave-one-line-out majority sense of the entry, scored on the same items.
 
 THE BAR, declared before the first run (2026-12-13) and not to be moved:
   PASS if, on the scored items, the predictor's accuracy is at least 5 sigma
@@ -156,7 +158,7 @@ def predict(items, order, feats=("form", "left", "right")):
     for i, x in enumerate(items):
         votes = collections.Counter()
         for j, y in enumerate(items):
-            if i != j:
+            if i != j and y["at"] != x["at"]:
                 for f in feats:
                     if x[f] == y[f]:
                         votes[y["sense"]] += 1
@@ -170,8 +172,8 @@ def predict(items, order, feats=("form", "left", "right")):
 
 def majority(items, order):
     out = []
-    for i in range(len(items)):
-        c = collections.Counter(y["sense"] for j, y in enumerate(items) if j != i)
+    for i, x in enumerate(items):
+        c = collections.Counter(y["sense"] for y in items if y["at"] != x["at"])
         top = max(c.values()) if c else 0
         out.append(min((s for s in c if c[s] == top), key=lambda s: order.index(s) if s in order else 99) if c else None)
     return out
@@ -202,9 +204,12 @@ def main():
     for _ in range(SHUFFLES):
         labs = []
         for e in entries:
-            s = [x["sense"] for x in e["items"]]
+            lines = sorted({x["at"] for x in e["items"]})
+            lab = {x["at"]: x["sense"] for x in e["items"]}
+            s = [lab[ln] for ln in lines]
             rng.shuffle(s)
-            labs.append(s)
+            m = dict(zip(lines, s))
+            labs.append([m[x["at"]] for x in e["items"]])
         h, _, nn, _ = score(entries, labels=labs)
         ctl.append(h / nn * 100)
     mu, sd = statistics.mean(ctl), statistics.pstdev(ctl)
@@ -220,8 +225,8 @@ def main():
     ok = sig >= 5 and acc - bacc >= 10 and cov >= 30
     print(f"VERDICT                      {'PASS' if ok else 'FAIL'}")
     solo = sum(1 for e in entries for x in e["items"]
-               if sum(1 for y in e["items"] if y["sense"] == x["sense"]) == 1)
-    print(f"ceiling: {solo} of {tot} items are the only cited example of their sense, so no leave-one-out guess")
+               if not any(y["sense"] == x["sense"] and y["at"] != x["at"] for y in e["items"]))
+    print(f"ceiling: {solo} of {tot} items are the only cited line for their sense, so no leave-one-line-out guess")
     print(f"         can get them; the best possible accuracy on all items is {(tot - solo) / tot * 100:.1f}%, for predictor and baseline alike")
     print("\nReported, not verdicts:")
     for feats in (("form",), ("left",), ("right",)):
