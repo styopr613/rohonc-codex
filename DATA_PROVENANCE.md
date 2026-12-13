@@ -358,6 +358,11 @@ check:
   evidence on the Rohonc Codex: authorship, provenance, and script continuity",
   *Cryptologia* (2026), [doi:10.1080/01611194.2026.2711207](https://doi.org/10.1080/01611194.2026.2711207).
   The 1571 letter, its four enclosed pages, and the earlier dating of the codex.
+- Torsten Timm, "A Scribe Who Would Not Write on Request: The Porhócs Letter
+  of 1571 and the Testability of the Proposed Rohonc Codex Grammar" (2026), on
+  his [Academia.edu page](https://independent.academia.edu/TorstenTimm). A
+  critique of the decipherment this edition builds on. Not a source of any
+  reading here; listed because it is worth reading beside the tests.
 - Levente Zoltán Király, "A Rohonci kódex teológiai karaktere", in *Hagyomány,
   Identitás, Történelem 2022*, KRE HTK, Budapest 2023, 363-376.
 - Ottó Gyürk, "Megfejthető-e a Rohonci-kódex?", *Élet és Tudomány* 25
