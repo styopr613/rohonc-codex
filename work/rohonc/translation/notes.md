@@ -329,8 +329,9 @@ source: 072r:8, 072r:11, 182r:4, 191r:4; K&T entry glossed "table"; Douay-Rheims
 ## anchor: «two ten ten five hour» and then «thirty … six hour»
 
 The hours are counted twice on this folio: «two ten ten five hour» at line 10
-and «thirty [?] six hour» at line 11, where one sign is unread. Neither count
-has been changed to match the other.
+and «thirty [?] six hour» at line 11. Király and Tokai's index of numbers
+(Cryptologia 2026, Figure 5) reads them 25 and 36; this note said before that
+a sign at line 11 was unread. Neither count has been changed to match the other.
 source: 058v:10–11
 
 ## anchor: «son Moses»
@@ -387,11 +388,12 @@ Nativity of the Virgin, which is how it reached the Latin west. None of it is
 in the gospels.
 source: 016v, 017r:5–6, 017v:3; *Protevangelium of James* 1–4; *Gospel of Pseudo-Matthew* 3; *Golden Legend*, "The Birth of the Blessed Virgin Mary"
 
-## anchor: When Mary was twelve years old
+## anchor: When Mary was fifteen years old
 
-The number at 018r:5 is two six signs, the codex's spelling of twelve
-wherever it counts apostles, legions or years; the word for year is not on
-the line, and the next line sends Gabriel. The *Protevangelium of James*,
+The line at 018r:5 has twelve (two six signs) by the feast, then two sixes
+and three strokes with the numeral terminator: fifteen, as Király and Tokai
+read it (Cryptologia 2026, p. 8). This note said before that only twelve
+stood here, with no sign for year; that was wrong. The next line sends Gabriel. The *Protevangelium of James*,
 chapter 8, has the priests take counsel when Mary "reached the age of twelve
 years in the temple", and chapter 12 has her sixteen "when these mysteries
 happened". The *Gospel of Pseudo-Matthew*, chapter 8, and the *Golden Legend*'s

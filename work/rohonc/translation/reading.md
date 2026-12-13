@@ -24,7 +24,7 @@ They knew evil and good, as the Lord God knows. The serpent plucked the fruit; E
 
 When the second hour was fulfilled, the Lord God came into Paradise with the angels and called with his own mouth: Adam, where are you? Adam hid himself. The Lord God said, Adam, why are you hiding? Adam said that he was naked. The Lord God said, Adam, why are you naked? Adam answered that Eve had given him the food. The Lord God spoke to Eve, and Eve answered that she was naked, and that the serpent had given her the food. Then the Lord God said to Adam: you had one commandment, and [you did not keep it]. (001v)
 
-Adam must till the earth. Because of the food that was taken, Eve would pine and bear in pain. There was evil, and the earth was [cursed] for man's sake. The serpent would die, and the Lord God turned Adam and Eve out. The Lord God went, and the angel stood with fire and a sword. Adam and Eve were driven out of Paradise, and the angel with the sword was set within it. (007r)
+Adam must till the earth. Because of the food that was taken, Eve would pine and bear in pain. There was evil, and the earth was [cursed] for man's sake. The serpent would die, and the Lord God turned Adam and Eve out. The Lord God went, and the angel stood with fire and a sword. Adam and Eve were driven out of Paradise, and the angel with the sword was set at the gate of Paradise. (007r)
 
 No one could be inside Paradise but the angel. When the third hour was fulfilled, the angel of God said to Elijah: Elijah, when the Lord God drove Adam out from Paradise, Eve lived in the field for many years. Adam had sons by Eve: Cain was the firstborn, Abel was the second, and Seth was the third. Adam became blind in both eyes, and he asked that a son should go into Paradise and bring him [mercy] from the tree. (007v)
 
@@ -42,7 +42,7 @@ From Noah until Abraham the forefather, the people were pagans. The angel of God
 
 The son went with the father, and the sheep and the lamb were there. Abraham the father, for love of the Lord, made an offering to the Lord God and was ready to sacrifice his son. Isaac was tied up; but there was a [ram] in Isaac's place. Abraham drew out the sword to slay Isaac, and the Lord God cried from the cloud by the angel of the Lord God: Abraham, stop. Abraham loved the Lord. He looked up and saw the lamb caught in the thornbush. (005r)
 
-Abraham sacrificed the lamb. From the cloud, by the angel of the Lord, the Lord God said to Abraham: of Isaac's line holy Mary shall be born, the Virgin Mary, and she shall bear a son, and the son shall be Jesus. The Lord will go among the people, preach the gospel, do many miracles, suffer crucifixion, and rise from the dead on the third day. The Lord God said to Abraham by the angel: believe truly in the Son of the living God. Everyone who believes is saved from the yoke. From Adam until Abraham all were damned; from Abraham until Moses the count began, three thousand five hundred and fifty years. (005v)
+Abraham sacrificed the lamb. From the cloud, by the angel of the Lord, the Lord God said to Abraham: of Isaac's line holy Mary shall be born, the Virgin Mary, and she shall bear a son, and the son shall be Jesus. The Lord will go among the people, preach the gospel, do many miracles, suffer crucifixion, and rise from the dead on the third day. The Lord God said to Abraham by the angel: believe truly in the Son of the living God. Everyone who believes is saved from the yoke. From Adam until Abraham, one hundred and twenty years, all were damned; from Abraham until Moses the count began, three thousand five hundred and fifty years. (005v)
 
 Afterward David the king humbled himself before the Lord and began his repentance. The king had sinned, and he asked for mercy. At that time the angel of God appeared to David the king and spoke of the Lord God. David kept the Lord's commandment, and the Lord confirmed him on his throne. The king proclaimed it to the people. The Lord said that a son would be born [of David], and that son would be the Son of God. Then the angel departed from David. From David the king until the Virgin Mary, the years were counted. (015r)
 
@@ -94,7 +94,7 @@ When Jesus was thirty-one years old (a later line says thirty), he went to Saint
 
 The devils confessed that Jesus is truly the Son of God. When Jesus was thirty years old, he entered Capharnaum, where a man knelt before him. The man had a son who was possessed, and the apostles had been unable to heal him. He begged Jesus to have mercy and heal his afflicted son. The son was brought before Jesus and made whole. Through this miracle the devils confessed that Jesus is truly the Son of God. The fourth witnesses were the angels, who confessed him when he was born in Bethlehem. (025r)
 
-Before the birth, a star appeared over the town of Bethlehem. When the shepherds saw it, they rejoiced at the wonder. An angel told them, “I bring great joy. A king has been born in Bethlehem, in a barn. He lies in a donkey’s manger among the hay, with the ox and the donkey. He is Christ, the son of Mary.” The shepherds hurried to Bethlehem. They all knelt before him and gave thanks to [the Most High Lord]. Here ends this holy gospel. (025v)
+Before the birth, a star appeared over the town of Bethlehem. The shepherds saw it, and the star was a wonder. An angel told them, “I bring great joy. A king has been born in Bethlehem, in a barn. He lies in a donkey’s manger among the hay, with the ox and the donkey. He is Christ, the son of Mary.” The shepherds hurried to Bethlehem. The sheep knelt, and all of them knelt before him and gave thanks to [the Most High Lord]. Here ends this holy gospel. (025v)
 
 When Christ was crucified, the earth quaked and the rocks and stones split apart. (026r)
 
@@ -138,7 +138,7 @@ The sign was needed because John looked like Jesus. Jesus called out to the crow
 
 All the Jews again fell [backward]; Jesus told them to rise, and they rose and took up their clubs again. Jesus asked a third time, “Whom are you looking for?” They answered, “Jesus of Nazareth.” Jesus said, “I am he. If you are looking for me, take me, for the hour of God my Father has come.” Then the Jews seized Jesus. (036r)
 
-Peter struck one of the Jews with his sword and cut off his ear. The man’s name was Malchus. Jesus said, “Peter, Peter, whoever cuts with the sword will die by the sword.” He picked up the ear, put it back in place, and healed it. Jesus performed this miracle before the pagans, and some Jews believed in him. One of the Jews took off [his] clothes and fled. Jesus could also have escaped, but he did not. He kept his good [will] toward the apostles, and the Jews seized him. (036v)
+Peter struck one of the Jews with his sword and cut off his ear. The man’s name was Malchus. Jesus said, “Peter, Peter, whoever cuts with the sword will die by the sword.” He picked up the ear, put it back in place, and healed it. Jesus performed this miracle before the pagans, but the Jews did not believe in him. One of the Jews took off [his] clothes and fled. Jesus could also have escaped, but he did not. He kept his good [will] toward the apostles, and the Jews seized him. (036v)
 
 They bound Jesus’ hands and led him down from the mountain. Many Jews crowded around him, and one of them struck him. [They led him first through the town, then to the Lord’s house, and a third time onward.] They crossed the Kidron by a bridge. Jesus fell on the bridge, and [they struck] him. Lord Jesus, have mercy on us. (037r)
 
@@ -172,7 +172,7 @@ The Jews seated Jesus on a throne in the middle of the house. Pilate knelt befor
 
 [An angel went to Bethlehem.] The Jews shouted, “The cross for the Lord!” They told Pilate that if he wanted the Lord [freed], he was the emperor's enemy, and that it was right to crucify him. Pilate ordered the soldiers to lead Jesus into the house. Jesus was brought out a second time, and Pilate cried, “Look at Jesus of Nazareth, the King of the Jews!” [Again an angel went to Bethlehem.] The Jews demanded the cross and said again that it was right to crucify him. Pilate told the soldiers to take him back inside. (046v)
 
-Jesus was brought out a third time, and Pilate cried, “Look at Jesus of Nazareth, the King of the Jews!” [Caesar and an angel went to Bethlehem.] The Jews again demanded the cross. They told Pilate that if he wanted Jesus [freed], he was the emperor's enemy, and that it was right to crucify him. Some people called Jesus King of the Jews, while others accused him of blasphemy. Pilate cried out that Jesus was a righteous man. (047r)
+Jesus was brought out a third time, and Pilate cried, “Look at Jesus of Nazareth, the King of the Jews!” [Caesar and an angel went to Bethlehem.] The Jews again demanded the cross. They told Pilate that if he wanted Jesus [freed], he was the emperor's enemy, and that it was right to crucify him. Some people called Jesus King of the Jews, while others called him a heretic and a blasphemer. Pilate cried out that Jesus was a righteous man. (047r)
 
 Pilate had water brought in a basin and washed his hands. He said, “I am innocent of the Lord’s blood.” The Jews said, “Let this be on the Jews and on their sons.” Then Pilate asked the Jews, “Whom do you want me to release, Barabbas or Jesus?” They shouted, “Release Barabbas, and send Jesus to the cross!” Pilate told the soldiers to take him up into the house. (047v)
 
@@ -188,7 +188,7 @@ The Virgin Mary came to Jesus, whose hands were bound. Jesus spoke [a commandmen
 
 They pierced Jesus’ feet and [all his limbs]. The inscription concerning Jesus Christ was written in three languages. On a tablet Pilate wrote, “Jesus of Nazareth, King of the Jews.” The Jews told him, “Write that he said he was King of the Jews.” Pilate answered, “What I have written, I have written.” The two thieves were nailed to their crosses with Jesus between them. At the ninth hour, Jesus prayed from the cross to God his eternal Father. (050v)
 
-Mary remained in grief. Three long nails had been driven through Jesus into the cross. Jesus grew thirsty. The apostles bought sweet wine and took it to the chief of the Jews, but Jesus was given vinegar. They soaked a sponge with the wine, placed it on a stick, and wiped his face with the sponge, and a little wine reached his mouth. Jesus prayed from the cross to God his Father in heaven and entrusted his spirit into his Father’s hands. (051v)
+Mary remained in grief. Three long nails had been driven through Jesus into the cross. Jesus grew thirsty. The apostles bought sweet wine and took it to the chief of the Jews, who did not give it to the Lord; the Jews drank it, and Jesus was given vinegar. They soaked a sponge with the wine, placed it on a stick, and wiped his face with the sponge, and a little wine reached his mouth. Jesus prayed from the cross to God his Father in heaven and entrusted his spirit into his Father’s hands. (051v)
 
 [...] Here ends the evangelist’s account of the Passion of the Lord Jesus. (052r)
 
@@ -304,7 +304,7 @@ The Most High rules all peoples in eternal glory with the nine orders of angels.
 
 Saint John writes in the sixteenth chapter of his book that Jesus told his apostles at the Last Supper, “I am going to my Father in the heavenly kingdom. I must go away and die. If I do not leave, the Holy Spirit will not come to you. When I die, I will send him. He will convict the world first of sin, second of righteousness, and third of judgment. You will receive the Holy Spirit, and he will guide you.” (080r)
 
-“He will give you every good thing in humility. The apostles will speak in new languages and work many miracles. The living words of the Old Testament will be fulfilled before the day of judgment.” Here ends this teaching gospel. Here begins the holy gospel written by Saint Luke in the second chapter of his book. After Christ’s crucifixion, the apostles remained in prayer with the Virgin Mary in the room where Jesus had eaten the supper. The text counts forty years from Christ's execution, then ten years, and says this [continued] for another ten years. (080v)
+“He will give you every good thing in humility. The apostles will speak in new languages and work many miracles. The living words of the Old Testament will be fulfilled before the day of judgment.” Here ends this teaching gospel. Here begins the holy gospel written by Saint Luke in the second chapter of his book. After Christ’s crucifixion, the apostles remained in prayer with the Virgin Mary in the room where Jesus had eaten the supper. The text counts forty days from Christ's execution, then ten days, and says this [continued] for another ten days. (080v)
 
 Saint Peter told the apostles, “The Lord sends the Holy Spirit from heaven, and the Spirit comes to Peter [the rock].” The Virgin Mary was with them when the Father sent the Holy Spirit from heaven. As the Spirit had come upon Father Abraham, he now came, on the fiftieth day, upon the apostles and Mary. Jesus had said that his Father would send his own Holy Spirit from heaven to them and to his mother. The Father, Son, and Holy Spirit are one God. The people had crucified the Son. (081r)
 
@@ -336,7 +336,7 @@ A rich man sees a blind beggar sitting beside the road and asking for alms in Je
 
 Here begins the holy gospel written by Saint Luke in the sixth chapter of his book. Jesus told his apostles and the Jewish people about a rich man who dressed in purple and feasted every day. A poor man named Lazarus came to his house. Lazarus was covered with sores from head to foot. The rich man seated lords and ladies, kings and emperors, and lords of every kind at his table. (088v)
 
-Lazarus asked the rich man for alms, but the rich man gave him none and drove him away. Covered with sores, Lazarus lay alone outside the gate and longed for the crumbs that [fell from] the rich man’s table. The rich man’s dogs came and licked his sores. The dogs showed Lazarus more mercy than their master did. Lazarus died, and God the Father sent an angel from the glory of heaven. The angel took Lazarus and carried him into the bosom of the forefather Abraham. (089r)
+Lazarus asked the rich man for alms, but the rich man gave him none and drove him away. Covered with sores, Lazarus lay alone outside the gate and longed for the crumbs that [fell from] the rich man’s table. The rich man’s dogs came and licked his sores. The dogs showed Lazarus more mercy than their master did. Lazarus died, and God the Father sent an angel from the glory of heaven. The angel took Lazarus and carried him into the bosom of the forefather Abraham. Lazarus had still believed in mercy, and the rich man saw this miracle. (089r)
 
 The rich man also died and was buried in hell. Suffering in hell, he looked up and saw Lazarus in Abraham’s bosom. He cried, “Father Abraham, send Lazarus to dip his little finger in water and cool my tongue, for this flame torments my soul.” Abraham answered, “Son, [remember] that you received good things in your lifetime, while Lazarus received evil. You were rich, and of the crumbs that [fell from] your table you gave Lazarus nothing.” (089v)
 
@@ -362,7 +362,7 @@ Here begins the holy gospel written by Saint John in the sixth chapter of his bo
 
 Jesus took a cup of wine, poured water into it, and blessed the wine and water. He said, “Whoever eats this bread eats the Lord's body. Whoever does not eat this bread and believe in the Lord is damned. Whoever believes and receives the holy Host from the altar will live forever.” The Jews asked, “How can this man give us his body to eat and his blood to drink?” Jesus told them that the mystery was hidden from them and urged them to believe that he is the true Son of the living God. “My flesh is true food, and my blood is true drink. Whoever eats this bread will live forever. Your fathers ate in the wilderness, but this is the bread of life. I came from my Father into this world and will return to the living Father. Whoever believes in me lives in the Lord forever. Whoever keeps my commandment and my law of love remains in me, and I remain in that person.” The Father, the Son, God, Jesus, the Holy Spirit, Mary, Christ, the apostles, and the angels remain with that person and lead him into the heavenly land. (095v–097r)
 
-The whole company of heaven remains with that person forever. Amen. Jesus said that whoever eats the holy Host from the altar [at the thirty] will not die but live forever. Amen. Here ends this holy gospel. The Lord be loved. Here begins a holy gospel attributed to Saint Luke. On the thirtieth day of the first year, Jesus went out to preach. (097v)
+The whole company of heaven remains with that person forever. Amen. Jesus said that whoever eats the holy Host from the altar [at the thirty] will not die but live forever. Amen. Here ends this holy gospel. The Lord be loved. Here begins a holy gospel attributed to Saint Luke. When Jesus was thirty-one, he went out to preach. (097v)
 
 Jesus preached among the leaders of the Jews, his apostles, and the people: “The eye is the lamp of the body. If your eye is sound, your whole body is filled with light. If sin comes from your heart and makes your eye evil, your whole body is filled with darkness. Take care that you do not sin in your heart against the Lord and God the Father.” (098r)
 
@@ -416,7 +416,7 @@ The people would be scattered. Twenty-four years after the execution of Christ, 
 
 Those taken captive were crucified or sold. Thirty people were sold for one denarius, and nine hundred for thirty denarii, because Judas had sold Christ for thirty denarii. The fourth sorrow occurred on Holy Tuesday, when the Lord stood at the tomb of Lazarus. (112r)
 
-Jesus was deeply grieved because Lazarus had lain in the tomb for three days. The fifth sorrow occurred on Good Friday, when Christ was crucified. Jesus grieved not only at his own death, but for the believers who he foresaw would be scattered. The Jews [looked up] to heaven and to Jerusalem. Here ends this teaching from the holy gospel. On judgment day an angel will divide the people into two groups. (112v)
+Jesus was deeply grieved because Lazarus had lain in the tomb for three days. The fifth sorrow occurred on Good Friday, when Christ was crucified. Jesus grieved not only at his own death, but for the people [who did not] believe, who he foresaw would be scattered. Here ends this teaching from the holy gospel. On judgment day an angel will divide the people into two groups. (112v)
 
 At judgment one group will be sent through the gate to hell, while the other will be taken into the kingdom of heaven, where there is great joy. Here begins the holy gospel, attributed to the first chapter of Saint Matthew. Jesus told his apostles and the Jewish people that the Lord God had two sons: the angel and the soul. The younger, the son of the soul, asked the Father for his share. (113r)
 
@@ -444,7 +444,7 @@ Whoever loves the Most High above every creature and keeps God's commandments wi
 
 He carried the sheep home on his shoulder and called his friends and neighbors, saying, “I have found the sheep that was lost. Rejoice with me!” There is greater joy over that sheep than over the other ninety-nine. Jesus then spoke of a woman who had ten drachmas and lost one. The woman is Eve, and her lamp is Mary's Son, born and crucified. By that light Eve found the lost drachma, the kingdom of heaven, and rejoiced over Christ's death. (119v)
 
-Eve rejoiced more over the one drachma than over the other nine under the law. Here ends this holy gospel. Jesus explained the parable to his apostles and the Jewish people. The one sheep belongs to the Lord, while the other nine represent the nine orders of angels in the kingdom of heaven. The Father of heaven made the holy angels in the kingdom of heaven. One of them was named Lucifer, [and a second angel], and Lucifer prayed for forty years. (120r)
+Eve rejoiced more over the one drachma than over the other nine under the law. Here ends this holy gospel. Jesus explained the parable to his apostles and the Jewish people. The one sheep belongs to the Lord, while the other nine represent the nine orders of angels in the kingdom of heaven. The Father of heaven made the holy angels in the kingdom of heaven. One of them was named Lucifer, [and a second angel], and Lucifer prayed for forty days. (120r)
 
 For forty nights Lucifer remained among the angels of heaven before turning to evil. One angelic order then fell. The Lord came from Father God to establish a tenth order. The fallen order's place will remain empty until judgment day, when the Lord will fill it with the redeemed. Father God, the Son, Jesus, the Holy Spirit, Mary, Christ, the apostles, and the angels will judge the living and redeem the dead. (120v)
 
@@ -474,7 +474,7 @@ The holy prophet Hezekiah had been warned and prepared himself. Paul likewise pr
 
 The apostles understood that he was the Lord Jesus Christ. As Saint John relates, Jesus breathed upon them, and all the apostles received the Holy Spirit. Jesus then said, “Go into the world as my apostles and preach the gospel.” (129r)
 
-“Baptize them in the name of the Father, the Son, and the Holy Spirit. Everyone who believes is saved. No one who does not believe is saved. Whoever does not believe is damned.” Jesus also told them, “You will be brought before kings and emperors, but the Lord will be with you and teach you what to say. It will not be you who speak. Even if you must die, remain apostles of Lord God, and the Lord will keep your souls forever.” (129v)
+“Whoever believes and is baptized in the name of the Father, the Son, and the Holy Spirit is saved. Whoever is not baptized, none of them is saved, but every one is damned.” Jesus also told them, “You will be brought before kings and emperors, but the Lord will be with you and teach you what to say. It will not be you who speak. Even if you must die, remain apostles of Lord God, and the Lord will keep your souls forever.” (129v)
 
 After the Lord's death, the apostles went out to preach. They began at Jerusalem and carried the gospel throughout the whole world. Here ends this holy gospel, and Lord Jesus departed from among the apostles. Here begins another holy gospel, attributed to the second chapter of Saint John. At the Last Supper Jesus told his apostles that he was going to his Father. (130r)
 
@@ -486,7 +486,7 @@ Jesus continued, “Those who believe in me will perform many miracles in my nam
 
 “Go out and heal everyone in the Lord's name.” Here ends this holy gospel. Then an angel of God appeared to the holy prophet Elijah. (132v)
 
-[From Adam ... until this time were a thousand] five hundred and thirty-six years. An angel of God appeared to Elijah and said, “Elijah, thus says Lord God: fast forty [days], and go to the distant mountain called Horeb.” Elijah set out for Horeb but lay down beneath a tree. The angel came a second time and told him to take food. Elijah found it, ate, regained his strength, and traveled forty days to Horeb, the mountain loved by Lord God. (133r)
+Five hundred and thirty-six years [had passed]. An angel of God appeared to Elijah and said, “Elijah, thus says Lord God: fast forty [days], and go to the distant mountain called Horeb.” Elijah set out for Horeb but lay down beneath a tree. The angel came a second time and told him to take food. Elijah found it, ate, regained his strength, and traveled forty days to Horeb, the mountain loved by Lord God. (133r)
 
 Horeb is the mountain loved by the Most High Lord God above every creature. Before Elijah climbed it, the holy prophet lay [under a juniper] tree and found a cake and a cup of water. He ate and drank, and the food strengthened him for the climb. After the fast of forty [days], Elijah and Noah were taken alive into the heights of heaven. The manuscript calls Elijah's companion Noah, though the source story names Enoch. They will return to earth and bear the sword against the evil one. (133v)
 
@@ -594,13 +594,13 @@ Jesus returned to his own town and entered a house. Word spread that he was ther
 
 Lord Christ was about to perform a miracle, and every miracle of the Lord should be proclaimed. While he preached in Capharnaum, four bearers carried a paralytic to him on a stretcher. Among them were faith, love, hope, and forgiveness. Unable to pass through the crowd, they climbed onto the temple, broke through it, and prepared to lower the man through. (161r)
 
-The four bearers lowered the man by a rope before Lord Jesus Christ. Jesus saw their asking, love, hope, and forgiveness and had compassion on the man. He said, “Son, through asking, love, hope, and forgiveness you shall be healed. Your sins are [forgiven]. Rise and go.” (161v)
+The four bearers lowered the man by a rope before Lord Jesus Christ. Jesus saw their asking, love, hope, and forgiveness and had compassion on the man. He said, “Son, through asking, love, hope, and forgiveness you shall be healed. Your sins are [forgiven]. Do not be afraid. Rise and go.” (161v)
 
-The Jews questioned Jesus, but the Lord again spoke of faith, love, hope, and mercy. That day the healed man took his stretcher onto his shoulder and went home. The text says that through those virtues he was saved and gained a home in heaven. Here ends this holy gospel. (162r)
+The Jews questioned Jesus, but the Lord again spoke of faith, love, hope, and mercy, and told the man not to be afraid. That day the healed man took his stretcher onto his shoulder and went home. The text says that through those virtues he was saved and gained a home in heaven. Here ends this holy gospel. (162r)
 
 Lord Christ raised three people from death. First he raised a ruler's daughter in Jerusalem. Second he raised Lazarus in Jerusalem. Third he raised a son at Nain. The daughter, Lazarus, and the son all rose by the power of the Father working through the Lord's finger. The Lord is Father, Son, God, Jesus, and Holy Spirit. Lord God be loved. (162v)
 
-Here begins a holy gospel attributed to the first chapter of Saint Luke. When Jesus was thirty-two (the text says days, not years), he went to a town called Nain. Many people followed him, including the seventy and the twelve apostles. As he approached, the only son of a widow was being carried out of the town. (163r)
+Here begins a holy gospel attributed to the first chapter of Saint Luke. When Jesus was thirty-two, he went to a town called Nain. Many people followed him, including the seventy and the twelve apostles. As he approached, the only son of a widow was being carried out of the town. (163r)
 
 Four men carried the dead son out, and a large crowd followed. At the town gate the funeral procession met the people following Jesus. The Lord saw the grieving crowd and the sorrow of the widow, who had now been left alone. He had [compassion] and said, “Widow's son, stand up.” (163v)
 
@@ -652,7 +652,7 @@ Another reading, attributed to the fifth chapter, tells how Jesus went toward Je
 
 [As they went], all ten lepers were cleansed. They appeared before the Jewish priests, who questioned how they had been healed. One of the healed men left the priests and turned back. (178v)
 
-The Jewish priests claimed that Moses and the Old Testament had healed them, though it was the Son of David who had done so. Nine believed the priests, but the tenth had faith and returned to Jesus. He bowed at the Lord's feet. (179r)
+The Jewish priests claimed that Moses and the Old Testament had healed them, though it was the Son of David who had done so. Nine believed the priests, but the tenth did [not] believe them, and returned to Jesus. He bowed at the Lord's feet. (179r)
 
 The tenth man kissed the Lord's feet and gave thanks. Jesus asked his apostles, “[Were not ten] lepers cleansed? Where are the other nine?” The one who keeps the commandment is loved by the Lord. The grateful man was a heathen. Here ends this holy gospel. Three things must be believed in this world. First, believe in the Most High. (179v)
 
@@ -703,7 +703,7 @@ On Sundays Jesus raised the widow's son at Nain, gave sight to a blind man near 
 
 He destroyed [hell], and on Sunday the Lord rose from death and appeared five times. First he appeared at Bethany to the Virgin Mary, second at the tomb to Mary Magdalene, and third on the road toward Jerusalem. Fourth he appeared to Luke and Cleopas as they traveled from Jerusalem to Emmaus, where he blessed bread, wine, and water. Fifth he appeared in Jerusalem to the ten apostles. (190v)
 
-The Lord also appeared on a Sunday in Jerusalem to all twelve apostles, including Thomas. Later, while the apostles sat at table in the house where Jesus had made the supper, the Lord ascended to his Father in the eternal city. Two angels in white clothing appeared and addressed the apostles. (The manuscript puts this appearance to the twelve in the eighth year after the execution, and the meal at the table forty years after it.) (191r)
+The Lord also appeared on a Sunday in Jerusalem to all twelve apostles, including Thomas. Later, while the apostles sat at table in the house where Jesus had made the supper, the Lord ascended to his Father in the eternal city. Two angels in white clothing appeared and addressed the apostles. (The manuscript puts this appearance to the twelve on the eighth day after the execution, and the meal at the table forty days after it.) (191r)
 
 The angels said, “Why do you stand looking up to heaven? The Lord whom you saw ascend will return at judgment to judge the living and the dead.” Lord God be loved, and thanks be given. Here begins a holy gospel attributed to the second chapter of Saint Luke, concerning the Virgin Mary and the coming of Jesus. (191v)
 
@@ -735,7 +735,7 @@ The prophets, including holy Elijah, and the apostles teach every person to pray
 
 Here begins a holy gospel attributed to the twenty-fifth chapter of Saint Matthew. When Jesus was thirty-three and a half, he told his apostles and the Jewish people: “A rich man who owned a vineyard had two sons, one signifying the pagan and the other the Jew.” (199r)
 
-“He told each son, ‘[Go work today] in my vineyard.’ One refused but later went, while the other agreed but did not go. Which one did his father's will?” The Jewish leaders answered, “The first.” Jesus then told a second parable. A rich lord leased his vineyard to tenant farmers. After many years he sent his servants—the prophets and angels—to collect its fruit, but the tenants killed them. (199v–200r)
+“He told each son, ‘[Go work today] in my vineyard.’ One refused but later went, while the other agreed but did not go. Which one did his father's will?” The Jewish leaders answered, “The first.” Jesus then told a second parable. A rich lord leased his vineyard to tenant farmers. After many years he sent his servants—the prophets and angels—to collect the rent, but the tenants did [not] pay it, and killed them all. (199v–200r)
 
 Last of all the lord sent his son, thinking, “They will respect my son.” When the tenants saw him, they said, “This is [the heir]. Let us kill him and take the vineyard.” They [cast him out] and killed him. Jesus then told a third parable. A king prepared a wedding for his son, but none of those invited would come. In anger he destroyed their city with fire and water, then invited people from the whole world to the supper. (200v–201r)
 
@@ -755,7 +755,7 @@ Through heavenly faith and baptism, a pagan is forgiven and brought into the Lor
 
 Third, each person owes the Lord fasting, prayer, and obedience to Father God's Ten Commandments. Kneel before Father God, pray humbly at home, please the Lord, and give thanks. Heaven and earth belong to him. Honor the rulers of this world, but give the Lord what is owed to the Lord. (205r)
 
-Here begins a holy gospel attributed to Saint Luke. Jesus entered Jericho when he was thirty-one (the text says days, not years). A chief tax collector named Zacchaeus wanted to see him, but he was short and the crowd blocked his view. He climbed a tree. Jesus looked up and said, “Zacchaeus, come down quickly, for today I must stay in your house.” Zacchaeus came down joyfully, and Jesus entered with his apostles. The Jewish leaders murmured that the Son of God had become the guest of a sinner and extortioner. Zacchaeus said, “Master, I give half my riches to the poor of God, and if I have taken anything by extortion, I repay it fourfold.” (205v–207r)
+Here begins a holy gospel attributed to Saint Luke. Jesus entered Jericho when he was thirty-one. A chief tax collector named Zacchaeus wanted to see him, but he was short and the crowd blocked his view. He climbed a tree. Jesus looked up and said, “Zacchaeus, come down quickly, for today I must stay in your house.” Zacchaeus came down joyfully, and Jesus entered with his apostles. The Jewish leaders murmured that the Son of God had become the guest of a sinner and extortioner. Zacchaeus said, “Master, I give half my riches to the poor of God, and if I have taken anything by extortion, I repay it fourfold.” (205v–207r)
 
 Jesus said, “Zacchaeus is truly a son of Father Abraham. Today salvation has come to this house.” The Lord, the true Son of the living God, came into the world to seek sinners. He loves the repentant sinner and is pleased when that person is saved and gives thanks. Here ends this holy gospel. (207v)
 
@@ -781,7 +781,7 @@ While preaching in Jerusalem, Jesus rebuked the apostles and Jewish people for s
 
 Jesus had healed the sick on a holy feast. He said, “[Keep my word] and love the Lord. Everyone who believes in the Lord is saved. No one who does not believe is saved. Whoever does not believe is damned. Whoever keeps my word shall never die.” The Jews answered by speaking of Abraham, who had believed God. (214v)
 
-They said, “Abraham heard God's word, yet he died. Are you greater than Abraham?” Jesus answered that Father Abraham had [rejoiced] to see his day. The Jewish leaders said, “You are not yet fifty, while Abraham lived two thousand years ago. How have you seen him?” Jesus replied, “Before your father Abraham [was made], I am.” (215r)
+They said, “Abraham heard God's word, yet he died. Are you greater than Abraham?” Jesus answered that Father Abraham had [rejoiced] to see his day. The Jewish leaders said, “You are not yet fifty, while Abraham lived two thousand years ago. How have you seen him?” Jesus replied, “I was before your father Abraham [was made].” (215r)
 
 ## IX. The Acts of the Apostles
 
@@ -789,7 +789,7 @@ They said, “Abraham heard God's word, yet he died. Are you greater than Abraha
 
 The Jews said, “This confirms that he is a blasphemer.” They took up stones to kill Jesus, but he passed through them and left the temple with his apostles. Here ends this holy gospel. Lord God be loved. The law of Moses commanded stoning for blasphemy, which is why they seized the stones. [The closing reference to Elijah and Moses is incomplete.] (215v)
 
-The Lord, king of heaven and earth, lived humbly and performed many miracles. He died upon the Cross, rose from death on the third day, and appeared to many people. After remaining among them for forty years (Acts says forty days), he ascended into heaven. Those who believe confess that he is the true Son of the living God, King of kings, Lord of lords, and ruler of heaven and earth. (014r)
+The Lord, king of heaven and earth, lived humbly and performed many miracles. He died upon the Cross, rose from death on the third day, and appeared to many people. After remaining among them for forty days, he ascended into heaven. Those who believe confess that he is the true Son of the living God, King of kings, Lord of lords, and ruler of heaven and earth. (014r)
 
 Here begins a holy gospel attributed to the twenty-first chapter of Saint Matthew. (014v)
 
@@ -829,7 +829,7 @@ Ananias found Saul, [laid his hands] upon him, and placed the Lord's name upon h
 
 A table of signs follows. On a Friday the earth shook. On a Wednesday the moon was eclipsed for one hour. In another year an earthquake occurred on Friday, and on the Sunday before a three-day fast for the Virgin Mary the earth shook again. Signs appeared in heaven and on earth, [the sun was darkened], and [within the holy church ...]. Two years of [famine and pestilence] followed. (221v)
 
-The table continues with an earthquake on Friday and, four years later, [a wind], another earthquake, and a sign involving the moon. Its final lines turn to faith and judgment: the Lord bears and saves the person who truly believes, while the unbeliever [shall perish]. Whoever learns from God and remains with Christ will sit at the Lord's throne and be saved. (223r)
+The table continues with an earthquake on Friday and, four years later, [a wind], another earthquake, and a sign involving the moon. Its final lines turn to faith and judgment: the Lord bears and saves the person who truly believes, while the unbeliever and every unmerciful person [shall perish]. Whoever learns from God and remains with Christ will sit at the Lord's throne and be saved. (223r)
 
 ## X. The Last Things, and the Writer's Own Days
 

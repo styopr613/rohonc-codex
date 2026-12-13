@@ -138,7 +138,7 @@ every creature into the ark.
 
 ## 004r — the throne
 
-A formula repeats six times in thirteen lines. I have kept the repetition
+A formula repeats eight times in thirteen lines. I have kept the repetition
 rather than smoothing it, because it is the shape of the page. Printings
 before 13 December 2026 read the formula as Lucifer hiding and stealing a
 cup; that was wrong. The pair of signs is Király and Tokai's "(?)get off"
@@ -521,8 +521,10 @@ and it matches.
 
 ## 007v — outside the garden: Cain, Abel, Seth, and Adam goes blind
 
-**1**  at the gate Eve, Eden; and one creature
+**1**  at the gate of Eden; and one creature
 `on-~gate Eve Eden and one create`
+
+> Corrected 2026-12-13: the 'Eve'-like mark is the scribe's false start, as Király and Tokai explain (Cryptologia 2026, p. 20); printed before as 'at the gate Eve, Eden'.
 
 **2**  can be within Eden, but the angel. And the Lord God said,
 `can_be inside Eden but angel and_said Lord_God`
@@ -1606,8 +1608,10 @@ without any dictionary at all.
 **4**  a man knelt down before the Lord Jesus,
 `then-exist kneel_(down) one somebody before Lord-Jézus`
 
-**5**  and said, Lord, the man's mouth: I have one son, and in [him]
+**5**  and said, Lord: I have one son, and in [him]
 `and_said Lord mouth man^ have one son and inside-+SUBJ`
+
+> Corrected 2026-12-13: the sign read as 'mouth' is a variant of 'I' at this line in Király and Tokai's dictionary.
 
 **6**  a devil [cast out]. The man's son — his apostles son could not
 `hell evil [?] somebody son <of> apostle to-hide_oneself-to [?] can`
@@ -1976,8 +1980,10 @@ Family stayed twelve years in Egypt.
 **7**  the Lord's clothes. And the Lord Jesus said: one apostle
 `Lord of-Lord clothes and_said Lord-Jesus one apostle`
 
-**8**  among seventy apostles, and among seven apostles, and the body
+**8**  among seventy-seven apostles, and the body
 `among seven-ten apostle and among seven apostle and ~body`
+
+> Corrected 2026-12-13: 77 in Király and Tokai's Figure 5; the noun repeats with each place (p. 10).
 
 **9**  an apostle was Titus; in turn [he] carried one bucket [of] water
 `apostle exist Titus-in_turn carry one bucket water`
@@ -6408,8 +6414,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 090v — neither will they be persuaded, though one rose from the dead
 
-**1**  the rich man; our father Abraham, [they] do not want the prophet [and] teacher to believe [fell from]
+**1**  the rich man; our father Abraham, [they] do not want to believe the prophet [and] teacher
 `rich our_father Abraham not_want prophet teacher believe [fell_from]`
+
+> Corrected 2026-12-13: Király and Tokai, Figure 23: 'They don't want to believe the prophets and teachers'; printed before with the prophets believing.
 
 **2**  [neither] good; somebody, Lazarus; believe, brother
 `[neither] good somebody-Lazarus believe-brother`
@@ -9062,9 +9070,9 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > cite only at 007r06 and 125r07). Read that way, line 8 says the serpent
 > slid out and was cast from the garden.
 
-## 126r — the cherub at the gate, and the third saying
+## 126r — the angel at the gate, and the third saying
 
-**1**  And [he] placed the angel with the sword at the gate; Eve,
+**1**  And [he] placed the angel with the sword at the gate
 `and place^ angel sword on-gate Eve`
 
 **2**  of Eden; and one creature can be within
@@ -13862,10 +13870,12 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  world. This holy gospel begins,
 `world begins this holy-gospel.`
 
-**5**  written by holy Matthew | [sixteen]
+**5**  written by holy Matthew | eighteen
 `write holy-Matthew | [sixteen]`
 
-**6**  the fourth chapter of the writing:
+> Corrected 2026-12-13: 18 across lines 5-6 in Király and Tokai's Figure 5; printed before as '[sixteen] … the fourth'.
+
+**6**  the chapter of the writing:
 `two-two chapter of-write.`
 
 **7**  the time, then, | the Lord

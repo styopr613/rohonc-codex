@@ -261,7 +261,7 @@ words. There are 971 of them now.
 
 ## 007v — outside the garden: Cain, Abel, Seth, and Adam goes blind
 
-> at the gate Eve, Eden; and one creature can be within Eden, but the angel. And the Lord God said, upon the angel, this fill, three from the hour, and from two-two-two-two said | to Elijah. The angel of God: Elijah, when the Lord God [drove] Adam out […] from Paradise; and then | Eve he dwelt in the field many years; and Adam had Eve offspring, these two sons. And the firstborn was Cain, and the second … named, was Abel. Third, by name, was Seth. And then Adam was blind from the eyes; and then Adam went into Paradise the son […]; and this son was [Cain] the son [Abel] Adam. And then Adam said: bring, Adam, from the tree.
+> at the gate of Eden; and one creature can be within Eden, but the angel. And the Lord God said, upon the angel, this fill, three from the hour, and from two-two-two-two said | to Elijah. The angel of God: Elijah, when the Lord God [drove] Adam out […] from Paradise; and then | Eve he dwelt in the field many years; and Adam had Eve offspring, these two sons. And the firstborn was Cain, and the second … named, was Abel. Third, by name, was Seth. And then Adam was blind from the eyes; and then Adam went into Paradise the son […]; and this son was [Cain] the son [Abel] Adam. And then Adam said: bring, Adam, from the tree.
 
   1  on-~gate Eve Eden and one create
   2  can_be inside Eden but angel and_said Lord_God
@@ -700,7 +700,7 @@ words. There are 971 of them now.
 
 ## 025r — the devils confess him
 
-> the devils that the Lord Jesus is truly the Son of God. Because when the Lord Jesus was thirty years old, at that time the Lord Jesus went into | [afterward] the town; and then he went into Capharnaum. At that time a man knelt down before the Lord Jesus, and said, Lord, the man's mouth: I have one son, and in [him] a devil [cast out]. The man's son — his apostles son could not heal [him]. That he begged the Lord to heal this, our son. Said the Lord Jesus: have mercy, gain [lunatic] son; [he] can, from the year, [be] a healthy man. And then the son came before the Lord Jesus; and […] he was made whole; and this three confessed — the devils that the Lord Jesus is truly the Son of God, because by miracle they confessed. The second-two confessed […] the Lord Jesus — the angels, at the birth of the Lord Jesus Christ. Because then the Lord Jesus was born [in] Bethlehem
+> the devils that the Lord Jesus is truly the Son of God. Because when the Lord Jesus was thirty years old, at that time the Lord Jesus went into | [afterward] the town; and then he went into Capharnaum. At that time a man knelt down before the Lord Jesus, and said, Lord: I have one son, and in [him] a devil [cast out]. The man's son — his apostles son could not heal [him]. That he begged the Lord to heal this, our son. Said the Lord Jesus: have mercy, gain [lunatic] son; [he] can, from the year, [be] a healthy man. And then the son came before the Lord Jesus; and […] he was made whole; and this three confessed — the devils that the Lord Jesus is truly the Son of God, because by miracle they confessed. The second-two confessed […] the Lord Jesus — the angels, at the birth of the Lord Jesus Christ. Because then the Lord Jesus was born [in] Bethlehem
 
   1  devil = that Lord-Jesus righteous son God because exist
   2  Lord-Jesus inside thirty year time go Lord-Jesus inside | exist
@@ -844,7 +844,7 @@ words. There are 971 of them now.
 
 ## 029v — the supper, and the washing of feet
 
-> the apostles brought to the table; and the Lord Jesus said: brothers of the Lord, from the lamb, the Lord wants you to eat this Passover lamb. Therefore the Lord asks you: do not, apostles, be offended in the Lord, because I go to death — the Lord dies; and I | on the third day up rise, the Lord; and I appear to you. And the Lord Jesus stood up from the table, and took off, the Lord, | the Lord's clothes. And the Lord Jesus said: one apostle among seventy apostles, and among seven apostles, and the body an apostle was Titus; in turn [he] carried one bucket [of] water and a washing-dish; and then water into the dish poured; and the Lord Jesus went to Saint Peter; in turn Titus, in turn brought the water in the dish to the Lord Jesus; and Saint Peter said:
+> the apostles brought to the table; and the Lord Jesus said: brothers of the Lord, from the lamb, the Lord wants you to eat this Passover lamb. Therefore the Lord asks you: do not, apostles, be offended in the Lord, because I go to death — the Lord dies; and I | on the third day up rise, the Lord; and I appear to you. And the Lord Jesus stood up from the table, and took off, the Lord, | the Lord's clothes. And the Lord Jesus said: one apostle among seventy-seven apostles, and the body an apostle was Titus; in turn [he] carried one bucket [of] water and a washing-dish; and then water into the dish poured; and the Lord Jesus went to Saint Peter; in turn Titus, in turn brought the water in the dish to the Lord Jesus; and Saint Peter said:
 
   1  carry apostle on table and_said Lord-Jesus brother of-Lord from
   2  lamb* want Lord to you eat this Passover.
@@ -2673,7 +2673,7 @@ words. There are 971 of them now.
 
 ## 090v — neither will they be persuaded, though one rose from the dead
 
-> the rich man; our father Abraham, [they] do not want the prophet [and] teacher to believe [fell from] [neither] good; somebody, Lazarus; believe, brother who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the teacher and good from somebody, Lazarus, dead, not; the brother believes; and the body rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
+> the rich man; our father Abraham, [they] do not want to believe the prophet [and] teacher [neither] good; somebody, Lazarus; believe, brother who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the teacher and good from somebody, Lazarus, dead, not; the brother believes; and the body rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
 
   1  rich our_father Abraham not_want prophet teacher believe [fell_from]
   2  [neither] good somebody-Lazarus believe-brother
@@ -3740,9 +3740,9 @@ words. There are 971 of them now.
   7  Eve flame^ sword and | ~earth
   8  slide out on-inside Eden exorcise
 
-## 126r — the cherub at the gate, and the third saying
+## 126r — the angel at the gate, and the third saying
 
-> And [he] placed the angel with the sword at the gate; Eve, of Eden; and one creature can be within Eden; but the angel. And then the Lord Jesus: this third table, from the hour, said the Lord Jesus: this this silver [coin]; and it is lost then, from the forbidden fruit, [which] the two ate. Adam; and Eve and Adam slid out; cast out, the Lord, the Father, the Son, the Holy Spirit; and then hell, the evil; from Adam and Eve taken, from the good, one commandment of God; which chapter Adam and Eve had.
+> And [he] placed the angel with the sword at the gate of Eden; and one creature can be within Eden; but the angel. And then the Lord Jesus: this third table, from the hour, said the Lord Jesus: this this silver [coin]; and it is lost then, from the forbidden fruit, [which] the two ate. Adam; and Eve and Adam slid out; cast out, the Lord, the Father, the Son, the Holy Spirit; and then hell, the evil; from Adam and Eve taken, from the good, one commandment of God; which chapter Adam and Eve had.
 
   1  and place^ angel sword on-gate Eve
   2  Eden and one create can_be inside
@@ -5716,7 +5716,7 @@ words. There are 971 of them now.
 
 ## 195v — he shall come to judge the quick and the dead
 
-> to the Lord's Father, on the heavenly kingdom; | sat down the Lord, the Father, on the right; from there has the Lord [to] go, the Lord, to judge the living and the dead; and before the ascension he blessed all the whole world. This holy gospel begins, written by holy Matthew | [sixteen] the fourth chapter of the writing: the time, then, | the Lord Jesus, thirty-three and a half [years]; at that time said the disciples [to] the Lord Jesus: Master, who is to the Lord, he, on Holy, within heaven's
+> to the Lord's Father, on the heavenly kingdom; | sat down the Lord, the Father, on the right; from there has the Lord [to] go, the Lord, to judge the living and the dead; and before the ascension he blessed all the whole world. This holy gospel begins, written by holy Matthew | eighteen the chapter of the writing: the time, then, | the Lord Jesus, thirty-three and a half [years]; at that time said the disciples [to] the Lord Jesus: Master, who is to the Lord, he, on Holy, within heaven's
 
   1  to-of-Lord the_Father on-heaven kingdom^ | sit_down
   2  Lord the_Father on-right from_there have-Lord go-Lord judge
