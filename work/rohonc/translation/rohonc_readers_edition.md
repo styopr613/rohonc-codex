@@ -1448,7 +1448,7 @@ words. There are 969 of them now.
   7  Mary and Lord Simon cross carry and | then
   8  exist Jew [?]-+cross-[?] inside ~Eden
   9  and put-Jews cross on-earth and
- 10  take_off believe on-Lord-Jesus food [garments]
+ 10  take_off clothes on-Lord-Jesus food [garments]
  11  [they_parted] Lord take_off-Jews Lord-Jesus and
 
 ## 050r — laid upon the cross

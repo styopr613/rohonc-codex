@@ -529,7 +529,7 @@ mother, [while], sleep". Caxton's Golden Legend, in its chapter on Saint
 Matthias, tells of a Judas who killed his father and married his mother before
 he followed Christ, and calls that history "not authentic". No gospel has it.
 The signs do not settle whether 035r:8 tells that story or says only that his
-father had died; Book One prints the second, in brackets.
+father had died; Book One leaves the line out of the story.
 source: 035r:8; Caxton's Golden Legend, Saint Matthias
 
 ## anchor: «one woman and Lady» (147r)
@@ -557,3 +557,178 @@ Christ. Where the tale has pirates, this book has a robber. This edition
 identified the tale on 7 December 2026, from its reading of these folios,
 which was first published on 22 September 2026.
 source: 154v:6-10, 155v:2-3, 157v:2-6, 158v:1-4; Gesta Romanorum, tale 5, "Of Fidelity", in Charles Swan's translation (London: Routledge, 1905)
+
+## anchor: thirty-one years old, he went to Saint John (024r)
+
+The age at the baptism is written thirty and one at 024r:5–6, and thirty at 024r:12, a few lines on. Király and Tokai's index of numbers lists 024r05 under 31.
+source: 024r:5–6, 024r:12; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
+
+## anchor: When Jesus was thirty years old, he entered Capharnaum (025r)
+
+Király and Tokai's index of numbers lists 025r02 under 31, but the signs on the line are thirty and the year sign alone, as at 102r:4, which their dictionary reads as the thirtieth year. At 023v:8, which they also count 31, a stroke for one stands before the year sign. This edition prints thirty here.
+source: 025r:2, 102r:4, 023v:8; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; K&T entry for thirty
+
+## anchor: He spoke of the Father and the Spirit (006v)
+
+At 006v:10–11 the line names Seth, the Father, the Spirit and Adam together; who is speaking to whom is not settled by the signs.
+source: 006v:10–11
+
+## anchor: Mary his mother, the Holy Spirit, and Joseph fled (021v)
+
+Mary his mother, the Holy Spirit and Joseph are written at 021v:14 as one joined sign; Book One keeps the three names together as the sign does.
+source: 021v:14
+
+## anchor: Jesus is the Son of the living God (085r)
+
+Before «son living God», 085r:8 runs together signs read as Jew, Jesus, apostle and pagan, «above high» and «serpent». How they join is not read, and Book One leaves the list out.
+source: 085r:8
+
+## anchor: Caiaphas spoke of a righteous man (039r)
+
+The line has Caiaphas say «but rather he righteously man». Whether the man is Jesus is not said.
+source: 039r:10–11
+
+## anchor: He is in the holy host, God's body (180v)
+
+The word read as thirty stands beside the holy host at 031r:3, 086v:11, 095v:8, 097v:3, 180v:7 and 188v:3. What it means there is not read; Book One prints the host and leaves the thirty out.
+source: 031r:3, 086v:11, 095v:8, 097v:3, 180v:7, 188v:3
+
+## anchor: Three souls remained in hell (058r)
+
+The Lord brings out three souls at 058r:11, and three souls stay in hell at 058r:12. Book One prints both.
+source: 058r:11–12
+
+## anchor: Forty days after Christ's death the apostles were still at prayer (080v)
+
+Forty is written twice from the execution at 080v:6–7, and ten twice at 080v:9. The ending sign is year or day by the sentence (Király and Tokai 2026, pp. 10, 18); read as days, forty and ten make the fiftieth day of 081r:5.
+source: 080v:6–9, 081r:5; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", pp. 10, 18
+
+## anchor: The baptized received the Holy Spirit (082v)
+
+Király and Tokai's index of numbers reads 082v03 as forty-seven, before the word for son. Whose sons are counted is not said.
+source: 082v:3; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
+
+## anchor: From Adam five hundred and thirty [years] are counted (100v)
+
+Király and Tokai's index of numbers reads 530 at 100v08–09 and 46 at 100v10. The word «destroy» stands with five towns at 100v:9 and with the forty-six years at 100v:10; John 2:20 gives forty-six years for the building of the temple.
+source: 100v:7–10; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 2:20
+
+## anchor: Many will die (110r)
+
+The sign before «die» at 110r:10 is read as hunger with a question mark.
+source: 110r:10
+
+## anchor: which the text calls the five senses (113v)
+
+The list at 113v:8–9 and 116r:6–7 has seven terms, sight, speech, hearing, love, mercy, faith and righteousness, and ends with the sign for «five sense».
+source: 113v:8–9, 116r:6–7
+
+## anchor: The serpent plucked the fruit and [beguiled] Eve (123v)
+
+Folios 121v–126r tell 002v–007r again, with Jesus as the speaker, and both tellings give the taking of the fruit after the eating (001r:1–3, 123v:1–5). At 123v:9 Lucifer is named beside the Father, Son and Spirit; the line does not say what he does.
+source: 001r:1–3, 123v:1–9
+
+## anchor: I will lengthen your life (127r)
+
+The years added to Hezekiah's life, at 127r:12 and 127v:1, are written in a numeral Király and Tokai list as undeciphered. Isaiah 38:5 gives fifteen years.
+source: 127r:12, 127v:1; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8; Douay-Rheims Isaiah 38:5
+
+## anchor: Five hundred and thirty-six years had passed (133r)
+
+The count at 133r:1–2 runs from Adam «until this»; Király and Tokai's index of numbers reads it 536. Earlier printings of this edition added a thousand in brackets.
+source: 133r:1–2; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
+
+## anchor: Noah and Elijah remain alive (101r)
+
+At 101r:6–7 and again at 133v:9–10 the two who are taken up and will return with the sword are Noah and Elijah. The tradition the passage follows has Enoch and Elijah (Apocalypse of Elijah 4:7–19).
+source: 101r:6–7, 133v:9–10; Apocalypse of Elijah 4:7–19
+
+## anchor: [A broken passage on Herod] (042v)
+
+At 042v:5 the gloss reads «he can Herod [white] this die crucify [garment]»; the subject and sense are not settled.
+source: 042v:5
+
+## anchor: a soldier, and Barabbas (046r)
+
+At 046r:7 Jesus, a soldier and Barabbas stand together: «say Jesus this soldier Barabbas I righteous speak». What passes between them is not read.
+source: 046r:7–8
+
+## anchor: «Caesar», an angel, and Bethlehem (046v)
+
+The same phrase, «[Caesar] in turn angel Bethlehem town», stands three times as Pilate presents Jesus, at 046v:1, 046v:7–8 and 047r:3–4. Caesar is a restoration and no verb is written.
+source: 046v:1, 046v:7–8, 047r:3–4
+
+## anchor: the cloud at Emmaus (063r)
+
+«Cloud» stands after the bread and wine at 063r:4, and the Holy Spirit at 063r:7; what the cloud does is not written.
+source: 063r:4, 063r:7
+
+## anchor: Monday (073v)
+
+A sign read as Monday stands with the apostles at 073v:7; the sense of the clause is not settled.
+source: 073v:7
+
+## anchor: Jairus at the Ascension (075r)
+
+The name Jairus stands alone at the end of 075r:10, in the angels' words at the Ascension. Nothing in the scene explains it.
+source: 075r:10
+
+## anchor: water and Peter (076v)
+
+076v:1 reads «stop on-water heaven [high] Peter Peter»; Book One opens with the words to Peter that follow.
+source: 076v:1
+
+## anchor: the firstborn and the bosom (079r)
+
+079r:8–9 has «firstborn» and «be damned», a restored «bosom» beside a sign read as Lazarus, and a restored «torment everlasting fire». The division is not settled.
+source: 079r:8–9
+
+## anchor: a thief at the supper (094v)
+
+094v:10–11 names a thief at the rich lord's supper; the verb that brings him there is not written.
+source: 094v:10–11
+
+## anchor: he rose after prayer (103r)
+
+103r:2–3 has an angel, the soul, Jesus and «rise from pray»; who rises is not settled.
+source: 103r:2–3
+
+## anchor: a hundred sins (118r)
+
+118r:9 has «commandment God, hundred, [?], sin, be saved». The number and the sins stand together, without a verb.
+source: 118r:9
+
+## anchor: the lost sheep (128r)
+
+128r:4 reads «brother go-this-somebody because lose [the sheep]»; «the sheep» is a restoration, and who goes is not said.
+source: 128r:4
+
+## anchor: a denarius was set before him (196r)
+
+The tax brought before Jesus at 196r:8–9 and 196v:1 is not followed up; the next words give Peter the keys.
+source: 196r:8–9, 196v:1–2
+
+## anchor: three thousand five hundred and seventy years from Adam (218r)
+
+From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written.
+source: 005v:12–13, 209r:3–5, 218r:5–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
+
+## anchor: the five witnesses (023r)
+
+The codex numbers the witnesses who confess Jesus at 023r:11–13 and 023v:1–6, then begins the count again on the next folios (025r:10–12, 025v:13, 026v:13–14). Book One keeps each local number.
+source: 023r:11–13, 023v:1–6, 025r:10–12, 026v:13–14
+
+## anchor: Peter, Paul, and John (160v)
+
+The three apostles at 160v:9–161r:1 are Peter, Paul and John. Király and Tokai's dictionary takes Paul here as a scribal error for James, comparing Luke 5:1–11. Book One follows the manuscript.
+source: 160v:9, 161r:1; K&T entry for Paul, b) James (scribal error); Douay-Rheims Luke 5:10
+
+## anchor: for two days (177r)
+
+The count at 177r:8 ends in the sign Király and Tokai read as year or day by the sentence; John 4:40 has two days.
+source: 177r:8; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", pp. 10, 18; Douay-Rheims John 4:40
+
+## anchor: On the eighth day after Christ's death (191r)
+
+Eight at 191r:1 and forty at 191r:3–4 and 191r:6 carry the year-or-day sign; read as days they agree with John 20:26 and Acts 1:3.
+source: 191r:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 20:26, Acts 1:3

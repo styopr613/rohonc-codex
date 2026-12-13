@@ -896,8 +896,9 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
  },
  "049v": {
-  "english": "\"I go,\" [he said]. The Jews were at Kidron; and then the Lord went, the Jews, over Kidron; and then down, the [ground], ..., the Lord Jesus, and collapsed from [weakness]. The Lord Jesus fell to the cross, and the Jews knelt before the Lord Jesus, and the Jews spoke: \"Hail, Jesus of Nazareth,\" and left to the Lord. The Virgin Mary; and the Lord, Simon carried the cross; and then the Jews ... cross ... in Golgotha; and the Jews put the cross on the earth, and took off, believe, on the Lord Jesus ... [garments]; [they parted] the Lord's [garments]; the Jews took off the Lord Jesus'; and",
+  "english": "\"I go,\" [he said]. The Jews were at Kidron; and then the Lord went, the Jews, over Kidron; and then down, the [ground], ..., the Lord Jesus, and collapsed from [weakness]. The Lord Jesus fell to the cross, and the Jews knelt before the Lord Jesus, and the Jews spoke: \"Hail, Jesus of Nazareth,\" and left to the Lord. The Virgin Mary; and the Lord, Simon carried the cross; and then the Jews ... cross ... in Golgotha; and the Jews put the cross on the earth, and took off the clothes on the Lord Jesus ... [garments]; [they parted] the Lord's [garments]; the Jews took off the Lord Jesus'; and",
   "leaks": [
+   "cloth",
    "fell",
    "golgotha",
    "hail",
@@ -908,7 +909,7 @@
    "weakn",
    "went"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-13 (flow review): the sign read as 'believe' at line 10 is filed under 'clothes' in Király and Tokai's dictionary (with a question mark)."
  },
  "050r": {
   "english": "the Virgin Mary left to the Lord Jesus; and from ... [they bound] ... the Lord's handcuffs. And the Lord Jesus said ..., the Lord's; the Jews have trespass. [They wrote] this in the commandment, this, one apostle of the Lord's apostles; and the Jews saw [the title], good, all the world; on the year of suffering the Lord went; and [written], the Jews, in the Lord believe. And to the Lord they set on the cross; and the Lord's one hand the Jews nailed, and the two [between] on the cross; and can [not] take, and the hands the Jews drew with chains, and the hands the Jews nailed, and the Lord's feet can",
@@ -1434,7 +1435,7 @@
   "corrected": "2026-09-26: Kiraly & Tokai's set phrases (harness/ktexpr.json) applied by hand; the earlier English rendered their phrases sign by sign. | 2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-11: on the lines named in the table of hand decisions the sign for go, come, send and lead prints the meaning the line needs, each a meaning Király and Tokai give for it."
  },
  "080v": {
-  "english": "humble, every good; and are, disciples, new, new tongues, say [truly]; you [will] be many miracles, say, which mouth ... in the Old Testament word; and living, go before [continuing], baptize [until] doomsday.\" End of this apostle's holy gospel. Begins this holy gospel: holy Luke writes in the second chapter of the writing: at that time then, on the crucifixion of the Lord Christ, forty days; and then the Lord, forty days; at that time the disciples stood [at] prayer in the divine one's house, where the Lord God, the Lord Jesus, did the dinner, on out ten years; and then went on this ten years; at that time the disciples stood on prayer; and holy Peter left to the Virgin Mary and said:",
+  "english": "humble, every good; and are, disciples, new, new tongues, say [truly]; you [will] be many miracles, say, which mouth ... in the Old Testament word; and living, go before [continuing], baptize [until] doomsday.\" End of this apostle's holy gospel. Begins this holy gospel: holy Luke writes in the second chapter of the writing: at that time then, on the crucifixion of the Lord Christ, forty days; and then the Lord, forty days; at that time the disciples stood [at] prayer in the divine one's house, where the Lord God, the Lord Jesus, did the dinner, on out ten days; and then went on this ten days; at that time the disciples stood on prayer; and holy Peter left to the Virgin Mary and said:",
   "leaks": [
    "crucifixion",
    "day",
@@ -1445,7 +1446,7 @@
    "two",
    "went"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-13 (GPT review, checked): the numeral's terminator is year or day by the sentence (Király and Tokai 2026, pp. 10, 18); days fits the forty days before the Ascension and the fiftieth day at 081r."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-13 (GPT review, checked): the numeral's terminator is year or day by the sentence (Király and Tokai 2026, pp. 10, 18); days fits the forty days before the Ascension and the fiftieth day at 081r. 2026-12-13 (flow review): the year/day sign read as days, as the forty before it (Király and Tokai, 'The grammar of the Rohonc Codex' (Cryptologia 2026), pp. 10, 18)."
  },
  "081r": {
   "english": "holy Peter's wife, to the apostles: \"Master, speak to the apostles; the Lord [said] from the sky goes the Holy Spirit.\" And Peter ... this. And the Virgin Mary said: \"Then God the Father from the sky [will send], goes the Holy Spirit, father Abraham, and Abraham's spirit goes on the fiftieth day to the spirit.\" And the apostles, Mary, found, went on this, said, said the Lord Jesus: \"God the Father of the Lord, I from the sky send the Lord's brothers the Holy Spirit, and the Lord's mother.\" And God the Father said: \"How, in form, would [he] go, if [he] goes into God, Son, Spirit, Lord, Father, Son, Holy Spirit? Not suffer, this world, on the cross crucified.\" And God the Father said: \"Holy",
@@ -2352,12 +2353,12 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
  },
  "133r": {
-  "english": "from Adam, the Creator Lord, until this [thousand] five hundred days and thirty-six years, at that time God's angel appeared [to] holy Elijah the prophet, and God's angel said: \"Elijah, the Lord God, this is what the Lord says: fast forty [days], go, Elijah, on a far mount, and the body ... Horeb.\" And then Elijah went on this mount Horeb; and then Elijah lay to one tree; and the second [time] God's angel said: \"Elijah, take, find, Elijah, eat, Elijah, be strengthened, and go, Elijah, [forty days].\" Elijah on this mount Horeb loved the Lord God:",
+  "english": "from Adam, the Creator Lord, until this, five hundred and thirty-six years, at that time God's angel appeared [to] holy Elijah the prophet, and God's angel said: \"Elijah, the Lord God, this is what the Lord says: fast forty [days], go, Elijah, on a far mount, and the body ... Horeb.\" And then Elijah went on this mount Horeb; and then Elijah lay to one tree; and the second [time] God's angel said: \"Elijah, take, find, Elijah, eat, Elijah, be strengthened, and go, Elijah, [forty days].\" Elijah on this mount Horeb loved the Lord God:",
   "leaks": [
    "lay",
    "went"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-13 (flow review): 536 in Király and Tokai, 'The grammar of the Rohonc Codex' (Cryptologia 2026), Figure 5; the bracketed thousand was a guess."
  },
  "133v": {
   "english": "this is this mount, love the Lord God highest above all creation. And then Elijah went on this mount Horeb, and before went from ..., [under a juniper] lay holy Elijah the prophet; found, Elijah, one cake and one cup of water, and ate and drank and was strengthened on this mount [of God], Elijah. And from the fast of forty [days], and these forty then; at that time, to Elijah, the two, Noah, [wished to die], [a cake]; and Elijah [and] Noah were caught up to heaven high; and from Elijah, man, is Noah, Elijah, [the] sword carries [against] hell; one gate open, and [Enoch], leave, Noah, Elijah, on earth.",
@@ -3161,12 +3162,13 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
  },
  "177r": {
-  "english": "[the woman]; and then went into the village, and began the heathen [woman] [to] say this: \"This people, sit, one Lord to the well, still more from the Lord, to pleasing the Lord, the prophet, through predicted, because of the heathen['s] home, did, love, the heathen, did, the heathen['s] divorce; of the heathen, every [thing] did, [all things] ... said ...\" And then this people in the Lord, somebody, believed, the people; and went the people [to] this well, because, the Lord, wanted, the people, pray. Then ..., and the people ... the Lord preached one ... two years;",
+  "english": "[the woman]; and then went into the village, and began the heathen [woman] [to] say this: \"This people, sit, one Lord to the well, still more from the Lord, to pleasing the Lord, the prophet, through predicted, because of the heathen['s] home, did, love, the heathen, did, the heathen['s] divorce; of the heathen, every [thing] did, [all things] ... said ...\" And then this people in the Lord, somebody, believed, the people; and went the people [to] this well, because, the Lord, wanted, the people, pray. Then ..., and the people ... the Lord preached one ... two days;",
   "leaks": [
    "began",
+   "day",
    "went"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-13 (flow review): the year/day sign read as days, as John 4:40 has (Király and Tokai, 'The grammar of the Rohonc Codex' (Cryptologia 2026), pp. 10, 18)."
  },
  "177v": {
   "english": "And even more to the Lord Jesus: to go, Lord, inside Galilee, a town. Here ends this holy gospel, Lord, with all thy heart.* This holy gospel begins. Write, holy Luke, inside.",
