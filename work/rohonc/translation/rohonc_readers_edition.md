@@ -5223,7 +5223,7 @@ words. There are 971 of them now.
 
 ## 178r — the ten lepers
 
-> the fifth chapter of the writing: at that time, then, the Lord Jesus, within thirty | one one year, thirty-two: at that time the Lord Jesus went into Jerusalem; and went to the Lord and many people; and then the Lord Jesus went, the people, into the field, and left, stood far away, ten leper people; and began the ten lepers began to cry out: son of David, king, have mercy — the ten lepers, son; and they cried to the Lord Jesus; go, ten lepers, and let the ten shew themselves to the priest; and the priest took the ten lepers, from all that was [shew yourselves] the commandment of Moses; and then the ten lepers went | from
+> the fifth chapter of the writing: at that time, then, the Lord Jesus, within thirty | one and one year, thirty-two years in all: at that time the Lord Jesus went into Jerusalem; and went to the Lord and many people; and then the Lord Jesus went, the people, into the field, and left, stood far away, ten leper people; and began the ten lepers began to cry out: son of David, king, have mercy — the ten lepers, son; and they cried to the Lord Jesus; go, ten lepers, and let the ten shew themselves to the priest; and the priest took the ten lepers, from all that was [shew yourselves] the commandment of Moses; and then the ten lepers went | from
 
   1  five chapter of-write time then Lord-Jesus inside thirty | one
   2  one* time go Lord-Jesus inside Jerusalem and go to Lord

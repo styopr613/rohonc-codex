@@ -652,7 +652,7 @@ and it matches.
 `destroy and_said Lord_God Noah do one exist Lord | [...]`
 
 **5**  was the Lord; it was forty cubits long; in turn thirty
-`~exist Lord exist on-two-two-ten cubit long in_turn three_hundred*`
+`~exist Lord exist on-two-two-ten cubit long in_turn thirty`
 
 > Corrected 2026-12-13: 30, as Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5) reads this shape; printed before as three hundred, from Genesis.
 
@@ -12156,7 +12156,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 ## 170v — can the children of the bridegroom mourn?
 
 **1**  his thirty-first year; the time the Lord Jesus went into the temple at Jerusalem, and | then
-`thirty years* time go Lord-Jézus inside Jerusalem temple and | then`
+`thirty one time go Lord-Jesus inside Jerusalem temple and | then`
 
 > Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the sign after 'thirty' is one plus the terminator, read before as 'years'.
 
@@ -12524,7 +12524,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `inside six chapter <of>-write time`
 
 **3**  then the Lord Jesus within thirty-one years;
-`then Lord-Jesus inside thirty years*`
+`then Lord-Jesus inside thirty one`
 
 > Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the sign after 'thirty' is one plus the terminator, read before as 'years'.
 
@@ -12663,8 +12663,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  the fifth chapter of the writing: at that time, then, the Lord Jesus, within thirty | one
 `five chapter of-write time then Lord-Jesus inside thirty | one`
 
-**2**  one year, thirty-two: at that time the Lord Jesus went into Jerusalem; and went to the Lord
-`years* time go Lord-Jesus inside Jerusalem and go to Lord`
+**2**  and one year, thirty-two years in all: at that time the Lord Jesus went into Jerusalem; and went to the Lord
+`one time go Lord-Jesus inside Jerusalem and go to Lord`
 
 > Corrected 2026-12-13: 32 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as thirty-one.
 
@@ -13729,7 +13729,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `then Lord-Jesus inside`
 
 **5**  thirty-first year, the time
-`thirty years* time`
+`thirty one time`
 
 > Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the sign after 'thirty' is one plus the terminator, read before as 'years'.
 
@@ -15913,7 +15913,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `day <subject> earth quake out(ward) first`
 
 **2**  Spirit, Friday; and one and three of God, from the Spirit, four years
-`spirit Friday and years* and three_days God from spirit two-two-year`
+`spirit Friday and one and three_days God from spirit two-two-year`
 
 **3**  [a wind] from the Spirit [shall come] the earth quaked, and the moon
 `[?] from spirit [?] earth quake and moon`
