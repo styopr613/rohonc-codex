@@ -461,7 +461,7 @@ source: K&T entries for “mother” and “be born”; 004r:11; 002r:1; Király
 The Paradise story names three hours: first, 003r:8, Adam sleeps; second, 001v:1, God enters Paradise; third, 007v:3, after expulsion. Its opening sign varies Király and Tokai’s “fill, fulfil,” including elapsed or completed time: their entry lists 540 (003r08), 771 (001v01), and 772 (007v03). Their 2018 paper identifies 121r09–126r04 as a copy of 002r12–007v03; its hours occur at 122v:6, 124r:4, and 126r:3. Earlier versions here read the copy’s sign as “table” and its hours as three “teachings.” In Paradiso 26.139–142, Adam places his Eden stay from the first hour to the hour after the sixth.
 source: K&T entry 770 (2), “fill (in), fulfill”; 003r:8; 001v:1; 007v:3; 122v:6; 124r:4; 126r:3; Király and Tokai, Cryptologia 42:4 (2018); Dante, Paradiso 26.139–142
 
-## anchor: «The mother of the Lord God was born» (002r)
+## anchor: «God made known that the mother of the Lord God would be born» (002r)
 
 The same three signs stand at 004r:11, and Király and Tokai's entries for
 *mother* and *be born* each cite that line. The Life of Adam and Eve, chapter
