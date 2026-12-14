@@ -1013,7 +1013,8 @@ def build():
                 "Barlaam and Ioasaph, the Roman Missal and the Office of Holy "
                 "Week, Josephus, the English play cycles -- are described at the "
                 "back, under The corpus; most of what the compiler wrote fits "
-                "inside them. A word in brackets is a restoration. Where this and "
+                "inside them. It is a free translation: it says what the folios mean, and leaves out "
+                "what cannot be read. Book Two marks every restoration in brackets. Where this and "
                 "Book Two disagree, Book Two is right.")
             first = False
         chapters.append(ch)
