@@ -10,11 +10,11 @@ Audit note, 22 September 2026: this reading covers all 441 folios through 224v. 
 
 In time the Lord God made the earth, the sun and the moon. God's angel told Elijah the prophet that before we were created, the Lord had made our forefather Adam. God the Father had many holy angels in heaven, and they were there two hundred and fifty-seven years before we were made. Adam was there with a brother named Satan, who was an angel, and with two other angels. Satan prayed for forty days and forty nights. Then he sat on God the Father's throne. (004v)
 
-God told his angel that proud Satan would not get down from the throne. The angel went to Satan and came back to the Father with the same answer. Then two went to Satan, and the Father's angel told him to get down. God himself went to Satan, but when the angel returned to God, he reported that Satan still would not leave. Satan spoke to the Lord about the coming birth of the Lord God's mother. When God made known that she would be born, Satan sat on the throne in envy. (004r, 002r)
+God told his angel that proud Satan would not get down from the throne. The angel went to Satan and came back to the Father with the same answer. Then two went to Satan, and the Father's angel told him to get down. A third time God sent his angel to Satan, and the angel came back and reported that Satan still would not leave. Satan spoke to the Lord about the coming birth of the Lord God's mother. When God made known that she would be born, Satan sat on the throne in envy. (004r, 002r)
 
 The Father of heaven said to the angel Michael, his faithful servant, “Stand up.” Michael stood. “Go to Satan,” the Father told him. Satan was to bow at the Lord's throne. Then the Father of heaven cried out. He had commanded Satan to bow to every angel, but Satan, the Father said, refused to go. (002r)
 
-The third time God's angel spoke to Elijah the prophet, Elijah said, “The Father exists.” The Holy Spirit went to the Son. The Father and the Son began to create someone, and the Father asked the Holy Spirit, “What form shall he have?” The Son said that man should take the Lord's form, and man was made in God's likeness. The Father, the Son and the Holy Spirit made man and all living creatures. They are not many gods, but one Lord, one God. The soul hears and man sees, but few live righteously. (002r–002v)
+When the angel spoke to Elijah the prophet for the third time, Elijah replied that the Father exists. The Holy Spirit went to the Son. The Father and the Son began to create someone, and the Father asked the Holy Spirit, “What form shall he have?” The Son said that man should take the Lord's form, and man was made in God's likeness. The Father, the Son and the Holy Spirit made man and all living creatures. They are not many gods, but one Lord, one God. The soul hears and man sees, but few live righteously. (002r–002v)
 
 The Lord God formed man from the slime of the earth for Paradise, and man became a soul. God breathed on Adam, and Adam went forth alive. Then the Lord God took him into Eden, where he had already created everything. The Lord God said, “Adam, I give you every righteous thing.” There was no hunger or thirst, no sin or death. But God laid a commandment on Adam like a yoke: “Do not eat the forbidden fruit. Adam, if you eat it, you will die.” (002v–003r)
 
@@ -172,7 +172,7 @@ Before Caiaphas, the accusers called Jesus a heretic from Galilee who had fed al
 
 At the second hour, Jesus was brought before Pilate, Caiaphas’ brother, and accused on three counts. “Pilate, we bring you a heretic,” the accusers said. They made Jesus suffer greatly, spitting on him and striking his holy face. Lord Jesus, have mercy on us! Before Pilate they charged that Jesus was a heretic who had fed all the people with bread, with manna; that he called himself the Son of God; and that he called himself king. (039r–040r)
 
-Peter went to someone for bread, for manna; he wanted the sacrament and wanted to worship. One of the Jews said that Peter was an apostle of Jesus. “By God, I don’t know him,” Peter said. This was his third denial, and at that moment the cock crowed. Peter remembered aloud what the Master had said and went away in sorrow. (040r)
+Meanwhile Peter had gone to someone for bread. One of the Jews said that Peter was an apostle of Jesus. “By God, I don’t know him,” Peter said. This was his third denial, and at that moment the cock crowed. Peter remembered aloud what the Master had said and went away in sorrow. (040r)
 
 Pilate asked Jesus, “You say you are the Son of God. How is your preaching righteous?” Jesus answered, “Listen to what I preach. The Jews have rejected my righteous preaching.” Pilate based his judgment on what Jesus said. Then Jesus declared, “I am the righteous Son of the living God.” Pilate said, “You say you are King of the Jews.” Jesus answered, “Those are your words, Pilate. I am the righteous Son of the living God.” Pilate said, “This is a righteous man.” But the Jews shouted, “Crucify the Lord, Pilate! Put this accursed man on the cross!” Pilate told them, “If you want the Lord, let him go.” “The emperor is right to crucify him!” came the reply. “Then take him,” Pilate said. At the third hour, Jesus was brought before King Herod, Pilate’s brother. (040r–041r)
 
@@ -240,7 +240,7 @@ The Lord Jesus suffered on the cross for four hours and was laid in the tomb. At
 
 Saint Augustine says that for many years not one soul entered heaven. Then the Lord went down to the souls in hell and brought three of them out. The Lord appeared to the blessed Virgin Mary, and Adam’s soul knelt before her. She had mercy on him, and he blessed her. The souls the Lord had brought out left the blessed Virgin Mary and went with him into Paradise. (058v)
 
-Then twenty-five hours, then thirty-six hours. On the third day, the Lord Jesus Christ rose from the dead. (058v–059r)
+Twenty-five hours passed, then thirty-six. On the third day, the Lord Jesus Christ rose from the dead. (058v–059r)
 
 Here begins this holy gospel. In the first chapter, Saint Luke writes that two apostles went from Jerusalem toward a town called Emmaus. They spoke about the Lord Jesus, how he was a righteous man, how he had preached and performed many wonders, and how the leaders of the Jews had crucified him. Then the living Lord Jesus appeared to them in the form of a traveller. (059v)
 
@@ -294,7 +294,7 @@ The gate of heaven stood before Jesus, and he entered heaven in glory. His brigh
 
 Love the Lord; let the Lord God be loved. Jesus Christ had spoken to his apostles, and they prayed the Our Father he had taught them. (075v)
 
-Afterward, many things were said to the apostles. Saint Paul writes in a chapter of an apostolic letter that Jesus left the apostles when he was thirty-three years, five months, and three days old. Saint Peter asked, “Master, I am eager to forgive. How often must I forgive?” Jesus answered, “Peter, Peter, if someone sins against you in the course of a year and comes asking for mercy, forgive him. When the sun goes down, say that he is merciful. Peter, Peter, people sin in many ways: one is a thief, another a robber, another a murderer who sheds blood. One is an adulterer, another is proud, and another is a drunkard.” (076r–076v)
+Afterward, many things were said to the apostles. Saint Paul writes in a chapter of an apostolic letter that Jesus left the apostles when he was thirty-three years, five months, and three days old. Saint Peter asked, “Master, I am eager to forgive. How often must I forgive?” Jesus answered, “Peter, Peter, if someone sins against you in the course of a year and comes asking for mercy, forgive him. As the sun goes down, speak to him with mercy. Peter, Peter, people sin in many ways: one is a thief, another a robber, another a murderer who sheds blood. One is an adulterer, another is proud, and another is a drunkard.” (076r–076v)
 
 There is penance and mercy for Adam and for humanity. Even the rich can be forgiven through penance. Saint Paul writes in his apostolic letter that Jesus said, “Forgive a person’s sin. Through penance, a person is saved. Forgive seventy times seven. Even one who hides a sin can do penance before the Lord Jesus Christ and be saved. Otherwise every sinner is condemned. Peter, Peter, if the sinner will not listen to you—that is, to the church—he is not an apostle. Treat him as you would a heathen or a tax collector.” Jesus asked Peter, “Do you love me more than these? If someone among you sins, go to his house alone and rebuke him for his sin. Then go, two of you, and rebuke him again. Then go, three of you, and warn him about his sin.” (077r–077v)
 
@@ -388,7 +388,7 @@ Elijah lived in the days of Noah, and he carries the sword against hell. One gat
 
 Saint Luke says, “Glory to the Lord God. Lord, have mercy.” This is the Lord’s gate, and with the Lord are many homes. (101v)
 
-Many holy fathers long to see the Lord Jesus Christ, the consolation of Israel. How shall we see Simeon? Simeon held the Lord Jesus Christ close to his chest. (101v–102r)
+Many holy fathers long to see the Lord Jesus Christ, the consolation of Israel. How shall we see him, as Simeon did? Simeon held the Lord Jesus Christ close to his chest. (101v–102r)
 
 The Lord Jesus Christ saw the apostles and the Jewish people, and they saw him in the body. When Jesus was thirty years old, he went from town to town and from temple to temple. His apostles went out into the world, and the Lord preached the gospel and worked many miracles: he gave light to the blind, raised the dead, and healed the lame and those possessed by evil. (102r–102v)
 
@@ -476,7 +476,7 @@ Jesus told how God the Father spoke to Adam about one commandment. Adam would ti
 
 The Lord had created the earth, hell, and heaven. Now he sent two angels. There was a flame and a sword, and the Lord—Father, Son, and Holy Spirit—drove Adam and Eve out of Eden. The Lord placed the angel with the sword at Eden’s gate, and no creature but the angel could be inside Eden. (125v–126r)
 
-Jesus said, “The third hour had ended. This is the silver that was lost when Adam and Eve ate the forbidden fruit. Evil and hell robbed them of the good they had through God’s one commandment. The two could search every house and still not find the silver. There was no redemption. Then the mother of the Lord was born, and with her love and redemption. I was born of my mother, and there is redemption. On the cross I long to find this silver. I want to take away their trespass and redeem them for my Father in heaven.” (126r–126v)
+When the third hour had ended, Jesus said, “This is the silver that was lost when Adam and Eve ate the forbidden fruit. Evil and hell robbed them of the good they had through God’s one commandment. The two could search every house and still not find the silver. There was no redemption. Then the mother of the Lord was born, and with her love and redemption. I was born of my mother, and there is redemption. On the cross I long to find this silver. I want to take away their trespass and redeem them for my Father in heaven.” (126r–126v)
 
 An angel of God spoke in a dream to the holy prophet Hezekiah: “Hezekiah, this is what the Lord God says: within three days you will die.” At first Hezekiah laughed. Then he grew sad, cried out, and prepared to go to the Lord, his Creator. The angel said, “Hezekiah, this is what the Lord God says: I will prolong your life.” (127r)
 
@@ -506,7 +506,7 @@ The debtor knelt before the heavenly servant and pleaded, “Have compassion and
 
 The king was the Father of heaven, who rules over every land in heaven and every king on earth. He recalled how his servant had pleaded with him and how he had forgiven the debt of ten thousand talents, and how a man who owed a hundred denarii had then knelt before that servant and begged him to forgive the debt. The king, the Lord Christ, grew angry and went after the heavenly servant. The servant, who was an angel, came before him. “I showed you mercy and forgave you ten thousand talents,” the king said. “You should have forgiven your fellow servant a hundred denarii in turn.” (136r–137r)
 
-The Lord Christ drove out the devil. Then the king asked the servant, “Should you not have had compassion, as I did?” He spoke of forgiving debt and sin, and of those who forgive others and those who do not. Here ends this holy gospel. (137r)
+The king, the Lord Christ, seized the wicked servant and drove out the devil. Then he asked the servant, “Should you not have had compassion, as I did?” He spoke of forgiving debt and sin, and of those who forgive others and those who do not. Here ends this holy gospel. (137r)
 
 Hail, holy Mary, mother of God and gate into Paradise. Hail, Mary, who was a wife in this world and ascended to heaven as its queen! You are the one Virgin Mary who conceived Jesus without sin. You bore the Creator, the Lord and Redeemer. Do not doubt, but believe. Pray for forgiveness, so that soul and body may be set free and the soul may rise. Amen. This prayer brings a hundred years of mercy. (137v)
 
@@ -552,7 +552,7 @@ Adam, son of Seth, writes of a man named Adam who travelled by way of Jerusalem 
 
 Two mice, one black and one white, gnawed halfway through the tree. Then Adam saw a dragon, which cried out to him. Adam was in danger whether he climbed or hung on to the tree. If he went down, the dragon would tear him apart. He was blinded by terror. (148v–149r)
 
-The Lord Christ died, and a soldier pierced his side with a lance. Through Christ’s suffering and death, evil could be cut in half. “Escape from this pit, Adam,” the soldier said. Adam grasped the lance, but the soldier said, “Adam is not coming out of this pit.” Adam stayed in the pit and died, and that death meant damnation. Baptized Adam is saved, but he cannot see. (149r–149v)
+The Lord Christ died, and a soldier pierced his side with a lance. Through Christ’s suffering and death, evil could be cut in half. “Escape from this pit, Adam,” the soldier said. Adam grasped the lance, but the soldier said, “Adam is not coming out of this pit.” The Adam who stays in the pit dies, and that death is damnation. The Adam who is baptized is saved. (149r–149v)
 
 There was a man who had one son, and this son was sold three times. Could anyone redeem the son? The son went away, and a share was set aside for him. “Son!” cried the father. In that last year, father and son kissed. Then came a curse, and the son left. (150r–150v)
 
@@ -766,7 +766,7 @@ May the Lord God be loved. Here begins this holy gospel. Saint Luke writes in th
 
 Jesus came to the tree, saw him there, and said, “Zacchaeus, come down. Today I will sit at your table.” Zacchaeus came down joyfully and went home with Jesus and the apostles. As Jesus sat there, the Jews and high priests began to murmur: “They call him the Son of God, yet he is with a sinner, an extortioner.” (206r–207r)
 
-Zacchaeus stood up and said, “Master, I give half the wealth I gained unjustly to God’s poor in spirit. Let one of you take that half for the poor. If I have extorted even one denarius from anyone, I will repay it fourfold.” Jesus saw that Zacchaeus was a righteous son of Father Abraham. He said, “Zacchaeus, Zacchaeus, today salvation is in your house, for I am the righteous Son of the living God.” Then he said to the high priests, “Take this commandment to heart. I came into this world for sinners, and today a sinner has found salvation.” The Lord was God-fearing, and a sinner gave thanks. Here ends this holy gospel. (207r–207v)
+Zacchaeus stood up and said, “Master, I give half the wealth I gained unjustly to God’s poor in spirit. Let one of you take that half for the poor. If I have extorted even one denarius from anyone, I will repay it fourfold.” Jesus saw that Zacchaeus was a righteous son of Father Abraham. He said, “Zacchaeus, Zacchaeus, today salvation is in your house, for I am the righteous Son of the living God.” Then he said to the high priests, “Take this commandment to heart. I came into this world for sinners, and today a sinner has found salvation.” The sinner, now God-fearing, gave thanks to the Lord. Here ends this holy gospel. (207r–207v)
 
 May the Lord God be loved. Zacchaeus stands at the head of every sinner and every tax collector, and of all who have taken from others and need the Lord God’s mercy. The sinner who loves God and carries out his commandments walks in righteousness. Zacchaeus also stands for the spiritually blind who receive God’s mercy. He loves the Lord God Most High above all creation and loves everyone as his neighbour. In this way he keeps God’s righteous commandment. (208r)
 

@@ -268,6 +268,15 @@ from a Georgian and Greek line of descent out of an Indian original. The lance
 of the soldier as the means of rescue is not in any version of it found here.
 source: 148v:4–8, 149r:4–9; *Barlaam and Josaphat*, chapter 12
 
+## anchor: The Adam who is baptized is saved (149v)
+at: «The Adam who is baptized is saved.»
+
+Line 149v:8 reads «exist exist Adam [is baptized] be saved»: «is baptized»
+is supplied, and the signs give only Adam and saved. Line 7 before it has
+Adam die and «be damned». The contrast between the two is this edition's
+reading.
+source: 149v:7–8
+
 ## anchor: «eye, say, hear, love, have mercy, believe, righteously»
 at: «His riches from God the Father were the five senses»
 
@@ -348,7 +357,7 @@ source: 072r:8, 072r:11, 182r:4, 191r:4; K&T entry glossed "table"; Douay-Rheims
 16:14
 
 ## anchor: «two ten ten five hour» and then «thirty … six hour»
-at: «Then twenty-five hours, then thirty-six hours.»
+at: «Twenty-five hours passed, then thirty-six.»
 
 The hours are counted twice on this folio: «two ten ten five hour» at line 10
 and «thirty [?] six hour» at line 11. Király and Tokai's index of numbers
