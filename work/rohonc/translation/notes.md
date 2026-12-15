@@ -32,6 +32,7 @@ witness to the same belief is not known.
 source: 004v:1, 008v:6, 132v, 133v; 2 Enoch 22-23; Apocalypse of Elijah 1:1, 4:7-19; Kalmany, Vilagunk alakulasai (Szeged 1893) 11, 28-29; Balint, Nepi kozmogonia, MFME 1978/79-2, 430-432
 
 ## anchor: the angels bow before Adam is made
+at: «He had commanded Satan to bow to every angel»
 
 In the Latin *Life of Adam and Eve*, chapters 12 to 16, the angels are told to
 worship Adam after he is made, and Satan refuses. Here the angels bow on 002r
@@ -40,6 +41,7 @@ refused is supplied.
 source: *Vita Adae et Evae* 12–16; the folios are 002r, 004v
 
 ## anchor: «bone bone, in turn two soul one»
+at: «Bone of bone—two souls, yet one.»
 
 Genesis 2:23 in the Douay-Rheims reads "This now is bone of my bones, and
 flesh of my flesh." The codex writes the doubling and adds a clause the verse
@@ -47,6 +49,7 @@ does not have.
 source: 003v:1; Douay-Rheims Genesis 2:23
 
 ## anchor: «[refused] to go» (002r)
+at: «refused to go»
 
 The fallen angel's name at 002r:10 is written as two signs joined: the one
 Király and Tokai gloss "hide oneself" and the sign for angel. The same first
@@ -55,6 +58,7 @@ sign stands at 001v:3, where Adam hides from God as in Genesis 3:8. The word
 source: 002r:10, 001v:3; K&T entry for the sign glossed "hide oneself"; Douay-Rheims Genesis 3:8; proposals.json, tier G
 
 ## anchor: 5,199. That is precisely the figure of the Roman
+at: «Five thousand one hundred and ninety-nine years passed»
 
 The Roman Martyrology's Christmas proclamation gives the age of the world at
 the Nativity as 5,199 years. The codex spells the same figure out sign by
@@ -62,6 +66,7 @@ sign: five thousand, and a hundred, and nine ten, and nine.
 source: 223v:9–10; *Martyrologium Romanum*, 25 December
 
 ## anchor: «thousand year, five hundred, and six ten year»
+at: «One thousand five hundred and sixty years have passed»
 
 Király and Tokai read this line as 1593. Their 2026 paper with Láng and Bobory
 no longer takes it as the date of the whole book: comparing the pages enclosed
@@ -95,6 +100,7 @@ from his side.
 source: 030v:7; Council of Trent, session 22, chapter 7 and canon 9 (1562); Douay-Rheims John 19:34
 
 ## anchor: «Lord exist inside Wednesday»
+at: «on Wednesday, Judas got up»
 
 Matthew 26:14–16 places the bargain with Judas after the anointing at Bethany
 without naming a day. Mark 14:1 sets the plot against Jesus when the pasch
@@ -102,6 +108,7 @@ without naming a day. Mark 14:1 sets the plot against Jesus when the pasch
 source: 032r:2; Douay-Rheims Matthew 26:14–16, Mark 14:1, 14:10
 
 ## anchor: «each, every Jew(ish) back bow down»
+at: «Jesus shouted, and they all fell backward»
 
 Only John reports that the arresting party went backward and fell to the
 ground. Matthew, Mark and Luke have no such detail.
@@ -115,6 +122,7 @@ on this folio.
 source: 036v:2, 036v:6; Douay-Rheims John 18:10, Luke 22:51
 
 ## anchor: «[O my] this people to good [what] then exist Lord this Lord»
+at: «People of the Lord, what have I done?»
 
 The Reproaches, *Popule meus, quid feci tibi*, are sung at the veneration of
 the cross on Good Friday in the Roman rite. They put the Exodus — the sea
@@ -123,6 +131,7 @@ two folios follow.
 source: 048r:8, 048v:1–9; *Missale Romanum*, Good Friday, Improperia
 
 ## anchor: «was named soldier exist Longinus»
+at: «named Longinus»
 
 The name Longinus for the soldier who pierced the side, and his cure of
 blindness by the blood, are in the *Golden Legend*, not in the gospels. John
@@ -131,6 +140,7 @@ source: 052v:5–11; Jacobus de Voragine, *Golden Legend*, "Saint Longinus";
 Douay-Rheims John 19:34
 
 ## anchor: «grab virgin Mary inside bosom»
+at: «Saint John drew the Virgin Mary into his bosom»
 
 Király and Tokai gloss the sign here *öl*, Hungarian for lap or bosom. The
 same sign stands at 089r:11 and 089v:4, where Lazarus is carried into the
@@ -139,17 +149,20 @@ three places.
 source: 054r:7, 089r:11, 089v:4; K&T entry glossed "öl"; Douay-Rheims Luke 16:22
 
 ## anchor: «angel sit on left (side) direction»
+at: «sitting on the left»
 
 Mark 16:5 puts the young man on the right side. The codex writes left. The
 difference is left standing.
 source: 055v:1; Douay-Rheims Mark 16:5
 
 ## anchor: «say … of Lord disciple and Peter»
+at: «tell the Lord’s disciples and Peter»
 
 "And Peter" is in Mark alone. Matthew 28:7 and Luke 24:9 have no such phrase.
 source: 055v:8; Douay-Rheims Mark 16:7
 
 ## anchor: «kneel down Adam soul before … happy virgin Mary»
+at: «Adam’s soul knelt before her»
 
 Adam's soul doing reverence to the Virgin at the harrowing of hell is not in
 the gospels, nor in the Latin *Life of Adam and Eve*, nor in the *Gospel of
@@ -181,6 +194,7 @@ Király and Tokai's own entry. **This edition**, tier G for both.
 source: 008v:6, 101r:7, 133v:10; proposals.json, tier G
 
 ## anchor: «[of a harlot] through be born»
+at: «The Antichrist, the evil son of Satan, will be born.»
 
 Antichrist fathered by the devil is the medieval Antichrist legend. Adso of
 Montier-en-Der's tenth-century letter, its standard Latin form, has him born
@@ -190,6 +204,7 @@ The harlot here is a bracketed guess, not a reading.
 source: 101r:8, 134r:1; Adso of Montier-en-Der, *De ortu et tempore Antichristi*
 
 ## anchor: «this people chapter go on Egypt [out of] living servant»
+at: «Adam was a servant who had sinned against the Lord God»
 
 The traveller who goes down to Jericho is written throughout these folios with
 the sign Király and Tokai read as Adam, and Augustine is cited by name on 107v
@@ -200,6 +215,7 @@ of love, or the promise of this life and the next.
 source: 105v:7–11, 106r, 107v:2–3; Augustine, *Quaestiones Evangeliorum* 2.19
 
 ## anchor: «carry» «the most beautiful robe»
+at: «the angels brought the finest clothes»
 
 Luke 15:22 has the father call for the first robe and says nothing about what
 it stands for. The three namings — love, mercy, righteousness — are the
@@ -207,6 +223,7 @@ manuscript's own.
 source: 115r:5–7; Douay-Rheims Luke 15:22
 
 ## anchor: «Lord nine order angel inside heaven land»
+at: «I leave the nine orders of angels»
 
 Nine orders of angels, a tenth order lost with its leader, and the saved
 filling the empty place is Gregory the Great's reading of the lost sheep and
@@ -232,6 +249,7 @@ chapter on Saint James the Less.
 source: 111v:8–9; Josephus, *Jewish War* 6.201–213; *Golden Legend*, "Saint James the Less"
 
 ## anchor: «the Roman on head», «Vespasi-» «-anus», «son Titus»
+at: «Jerusalem was destroyed by the Roman general»
 
 Titus, son of the emperor Vespasian, took Jerusalem in AD 70. The *Golden
 Legend*, in its chapter on Saint James the Less, has Vespasian made emperor
@@ -242,6 +260,7 @@ source: 110v:1–2, 111v:3–5; Josephus, *Jewish War* 6; *Golden Legend*, "Sain
 James the Less"
 
 ## anchor: «go two mouse, one black, in turn two white»
+at: «Two mice, one black and one white»
 
 The man in the pit, the tree gnawed by a black mouse and a white, and the
 dragon below are the apologue of *Barlaam and Josaphat*, which came into Latin
@@ -250,6 +269,7 @@ of the soldier as the means of rescue is not in any version of it found here.
 source: 148v:4–8, 149r:4–9; *Barlaam and Josaphat*, chapter 12
 
 ## anchor: «eye, say, hear, love, have mercy, believe, righteously»
+at: «His riches from God the Father were the five senses»
 
 Luke 15:13 says the younger son wasted his substance and does not say what the
 substance was. The codex lists seven things, sight, speech, hearing, love,
@@ -298,6 +318,7 @@ Stephen as their servants, is not in Acts; no source for it has been found.
 source: 216r:6–8, 218r:7–9; Douay-Rheims Acts 7:57
 
 ## anchor: «this Lord Christ proud out on Jerusalem carry cross tree, but humble carry»
+at: «out of Jerusalem in humility, not in pride»
 
 Heraclius stopped by an angel at the gate of Jerusalem, and going in barefoot
 and without his purple, is the *Golden Legend*'s account of the Exaltation of the Cross, kept on 14
@@ -327,6 +348,7 @@ source: 072r:8, 072r:11, 182r:4, 191r:4; K&T entry glossed "table"; Douay-Rheims
 16:14
 
 ## anchor: «two ten ten five hour» and then «thirty … six hour»
+at: «Then twenty-five hours, then thirty-six hours.»
 
 The hours are counted twice on this folio: «two ten ten five hour» at line 10
 and «thirty [?] six hour» at line 11. Király and Tokai's index of numbers
@@ -335,6 +357,7 @@ a sign at line 11 was unread. Neither count has been changed to match the other.
 source: 058v:10–11
 
 ## anchor: «son Moses»
+at: «Those years stand for nine hours»
 
 The sign read as Moses at 223v:6 is this edition's reading, tier B, and the
 sign after it is unread. The line stands in a count of years that begins
@@ -343,6 +366,7 @@ changed.
 source: 223v:5–7; proposals.json, tiers B and G
 
 ## anchor: «second chapter» (090v)
+at: «Saint John writes in the second chapter of his book: Nicodemus»
 
 The rubric names John's second chapter and the reading that follows is John's
 third, the night visit of Nicodemus. Sixteen of the codex's chapter citations
@@ -351,6 +375,7 @@ chapter of the right evangelist, and this is one of the six that do not.
 source: 090v:8–9; Douay-Rheims John 3:1–21; ROHONC.md, the citation check (sixteen folios)
 
 ## anchor: The sign Király and Tokai gloss as *the name of the author* stands five
+at: «Hail, holy Mary, mother of God and gate into Paradise.»
 
 Király and Tokai gloss one sign as the name of the author. It stands on three
 folios: five times at 137v, four at 138r, and seven at 222v. On the first
@@ -358,6 +383,7 @@ two it stands inside a prayer to the Virgin.
 source: 137v, 138r, 222v; K&T entry glossed "the name of the author"
 
 ## anchor: «[on the holy day] Monday inside wound … [I went] to house»
+at: «I went to the house. On Friday»
 
 On this folio the sign glossed as the name of the author stands beside the
 weekdays Monday, Friday and Sunday and the verbs go, carry and
@@ -366,6 +392,7 @@ Lord's house*, *I fasted*, *wrote*, are this edition's guesses, tier G.
 source: 222v:1–9; proposals.json, tier G
 
 ## anchor: after the flood Noah is «drunken» (008r)
+at: «Noah came before the Lord God with the creatures two by two.»
 
 Genesis 9:20–21 has Noah plant a vineyard, drink the wine and lie uncovered in
 his tent.
@@ -379,6 +406,7 @@ restoration.
 source: 005r; Douay-Rheims Genesis 22:13; proposals.json
 
 ## anchor: «the golden gate» Joachim meets his wife Anne
+at: «was then cast out of the temple»
 
 Joachim's offering refused, the angel in the wilderness and the meeting at
 the gate are in the *Protevangelium of James*, chapters 1 to 4, where the
@@ -389,6 +417,7 @@ in the gospels.
 source: 016v, 017r:5–6, 017v:3; *Protevangelium of James* 1–4; *Gospel of Pseudo-Matthew* 3; *Golden Legend*, "The Birth of the Blessed Virgin Mary"
 
 ## anchor: When Mary was fifteen years old
+at: «When she was fifteen»
 
 The line at 018r:5 has twelve (two six signs) by the feast, then two sixes
 and three strokes with the numeral terminator: fifteen, as Király and Tokai
@@ -401,6 +430,7 @@ chapter on her nativity make it fourteen.
 source: 018r:5; *Protevangelium of James* 8, 12; *Gospel of Pseudo-Matthew* 8; *Golden Legend*, "The Nativity of Our Lady"
 
 ## anchor: «have mercy, girl»
+at: «Hail, Virgin Mary, full of grace.»
 
 Luke 1:28 in the Douay-Rheims reads "Hail, full of grace." The codex writes
 its own greeting, and this edition has not changed it to Luke's.
@@ -415,6 +445,7 @@ Pseudo-Matthew* and the *Golden Legend* give no age at the birth.
 source: 019v:5; *Protevangelium of James* 12; *Gospel of Pseudo-Matthew* 8; *Golden Legend*, "The Nativity of Our Lady"
 
 ## anchor: «the very old Joseph» (019r)
+at: «God’s angel appeared to the aged Joseph»
 
 Joseph as an old man is not in Matthew or Luke; it comes from the
 *Protevangelium of James* 9, where he is a widower with sons and objects that
@@ -422,6 +453,7 @@ he is too old. The codex uses the phrase as a fixed title.
 source: 019r; *Protevangelium of James* 9
 
 ## anchor: in every town of Egypt «idols» «fall down» (022r)
+at: «In every town the idols fell and bowed down.»
 
 Idols falling as the child enters Egypt is in the *Gospel of Pseudo-Matthew*,
 chapter 23, and in the *Golden Legend*. Matthew 2:14–15 reports the flight and
@@ -429,6 +461,7 @@ nothing else.
 source: 022r:2–3; *Gospel of Pseudo-Matthew* 23; Douay-Rheims Matthew 2:14–15
 
 ## anchor: «six-six apostle» — the codex's way of
+at: «the Lord called the twelve apostles»
 
 Király and Tokai read the codex's numerals as strokes followed by a sign for
 ten, hundred or thousand that multiplies them. Six and six written side by
@@ -437,6 +470,7 @@ apostles.
 source: 022r:10; K&T grammar, the numeral system
 
 ## anchor: «Mount Carmel» rather than at the Jordan (024r)
+at: «who was baptizing on Mount Carmel»
 
 Matthew 3:13 and Mark 1:9 place the baptism at the Jordan. Carmel is Elijah's
 mountain in 3 Kings 18. The codex puts the baptism on Carmel here and again at
@@ -457,11 +491,13 @@ At 004r:11 the signs read “Lord God,” “mother,” “be born”; the same 
 source: K&T entries for “mother” and “be born”; 004r:11; 002r:1; Király and Tokai, Cryptologia 42:4 (2018), page order
 
 ## anchor: «When the first hour was fulfilled» (003r)
+at: «When the first hour was over»
 
 The Paradise story names three hours: first, 003r:8, Adam sleeps; second, 001v:1, God enters Paradise; third, 007v:3, after expulsion. Its opening sign varies Király and Tokai’s “fill, fulfil,” including elapsed or completed time: their entry lists 540 (003r08), 771 (001v01), and 772 (007v03). Their 2018 paper identifies 121r09–126r04 as a copy of 002r12–007v03; its hours occur at 122v:6, 124r:4, and 126r:3. Earlier versions here read the copy’s sign as “table” and its hours as three “teachings.” In Paradiso 26.139–142, Adam places his Eden stay from the first hour to the hour after the sixth.
 source: K&T entry 770 (2), “fill (in), fulfill”; 003r:8; 001v:1; 007v:3; 122v:6; 124r:4; 126r:3; Király and Tokai, Cryptologia 42:4 (2018); Dante, Paradiso 26.139–142
 
 ## anchor: «God made known that the mother of the Lord God would be born» (002r)
+at: «When God made known that she would be born»
 
 The same three signs stand at 004r:11, and Király and Tokai's entries for
 *mother* and *be born* each cite that line. The Life of Adam and Eve, chapter
@@ -493,6 +529,7 @@ Seth comes back, and this book alone has him healed.
 source: K&T entries for the signs glossed "branch or seedling or seed", "light" (b), "heal" (III) and "place" (b, expr. immediately); 006r:1-3, 9-11; Caxton's Golden Legend, The Invention of the Holy Cross; Latin Life of Adam and Eve 40-42; Erdy-kodex, Teleki-kodex, as quoted in Borbala Lovas, "Adam a kereszt alatt" (ELTE, magyar-irodalom.elte.hu)
 
 ## anchor: «Master, when will judgment day come?» (223v)
+at: «Master, when will doomsday come?»
 
 The answer stands on the next leaf, 222r:2-4: "in turn, [?], out, [after]
 two thousand, this is ... one day, and ... judgment year, because the new Son
@@ -512,6 +549,7 @@ the year 801, so its count is the last two thousand of the three.
 source: 222r:2-4, 223v:1-2, 223v:13, 215r:4; proposals.json 060060990990990971ae1 tier A, 531ae0b14ae0 tier G; Sanhedrin 97a; Melanchthon, Chronicon Carionis (1532)
 
 ## anchor: «thirty-three and a half» (188r)
+at: «At the Last Supper, when Jesus was thirty-three and a half»
 
 The age is written thirty, half, three, with the sign for year or day, at
 188r:6, 189v:9, 190r:2, 190r:4-5, 195r:6, 195v:8, 199r:6, 202v:10, 210r:6,
@@ -523,6 +561,7 @@ half of the thirty-fourth.
 source: 188r:6, 189v:9, 195v:8, 011r:1; K&T entry for half, "33 and a half" 189v09, 195v08; K&T entry for year/day (1. year, 2. day); Ezzolied, Vorau manuscript
 
 ## anchor: «Judas he_who the_father die and mother» (035r)
+at: «Judas was among them.»
 
 The gloss of 035r:8 names Judas and goes on "he who, the father, die, and
 mother, [while], sleep". Caxton's Golden Legend, in its chapter on Saint
@@ -533,6 +572,7 @@ father had died; Book One leaves the line out of the story.
 source: 035r:8; Caxton's Golden Legend, Saint Matthias
 
 ## anchor: «one woman and Lady» (147r)
+at: «Then the king led the woman away»
 
 The woman of 144r to 147v prays for three years before an image of the Virgin
 (144r:5-8) and grows angry (146r:4); then "son" stands three times beside the
@@ -544,6 +584,7 @@ back. No prison and no hostage can be read in the codex.
 source: 147r:1-7, 144r:5-8, 146r:4, 147v:1-2; Caxton's Golden Legend, The Nativity of Our Lady
 
 ## anchor: «A new story begins: a robber captured a baptized son» (154v)
+at: «robbers captured a baptized son of the king of the world»
 
 The Gesta Romanorum is a Latin book of moral tales compiled about 1300 and
 printed many times before 1500. The story that starts here and runs to 158v is
@@ -559,56 +600,67 @@ which was first published on 22 September 2026.
 source: 154v:6-10, 155v:2-3, 157v:2-6, 158v:1-4; Gesta Romanorum, tale 5, "Of Fidelity", in Charles Swan's translation (London: Routledge, 1905)
 
 ## anchor: thirty-one years old, he went to Saint John (024r)
+at: «When Jesus was thirty-one years old, he went to Saint John»
 
 The age at the baptism is written thirty and one at 024r:5–6, and thirty at 024r:12, a few lines on. Király and Tokai's index of numbers lists 024r05 under 31.
 source: 024r:5–6, 024r:12; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: When Jesus was thirty years old, he entered Capharnaum (025r)
+at: «he went into a town and then into Capharnaum»
 
 Király and Tokai's index of numbers lists 025r02 under 31, but the signs on the line are thirty and the year sign alone, as at 102r:4, which their dictionary reads as the thirtieth year. At 023v:8, which they also count 31, a stroke for one stands before the year sign. This edition prints thirty here.
 source: 025r:2, 102r:4, 023v:8; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; K&T entry for thirty
 
 ## anchor: He spoke of the Father and the Spirit (006v)
+at: «Seth spoke of his father’s spirit.»
 
 At 006v:10–11 the line names Seth, the Father, the Spirit and Adam together; who is speaking to whom is not settled by the signs.
 source: 006v:10–11
 
 ## anchor: Mary his mother, the Holy Spirit, and Joseph fled (021v)
+at: «Then Mary his mother, the Holy Spirit, and Joseph escaped with the child.»
 
 Mary his mother, the Holy Spirit and Joseph are written at 021v:14 as one joined sign; Book One keeps the three names together as the sign does.
 source: 021v:14
 
 ## anchor: Jesus is the Son of the living God (085r)
+at: «The Lord Jesus Christ is the Son of the living God.»
 
 Before «son living God», 085r:8 runs together signs read as Jew, Jesus, apostle and pagan, «above high» and «serpent». How they join is not read, and Book One leaves the list out.
 source: 085r:8
 
 ## anchor: Caiaphas spoke of a righteous man (039r)
+at: «Caiaphas asked Jesus»
 
 The line has Caiaphas say «but rather he righteously man». Whether the man is Jesus is not said.
 source: 039r:10–11
 
 ## anchor: He is in the holy host, God's body (180v)
+at: «Christ is present in the holy host»
 
 The word read as thirty stands beside the holy host at 031r:3, 086v:11, 095v:8, 097v:3, 180v:7 and 188v:3. What it means there is not read; Book One prints the host and leaves the thirty out.
 source: 031r:3, 086v:11, 095v:8, 097v:3, 180v:7, 188v:3
 
 ## anchor: Three souls remained in hell (058r)
+at: «Three souls remained in hell.»
 
 The Lord brings out three souls at 058r:11, and three souls stay in hell at 058r:12. Book One prints both.
 source: 058r:11–12
 
 ## anchor: Forty days after Christ's death the apostles were still at prayer (080v)
+at: «Forty days after the crucifixion, the disciples were at prayer»
 
 Forty is written twice from the execution at 080v:6–7, and ten twice at 080v:9. The ending sign is year or day by the sentence (Király and Tokai 2026, pp. 10, 18); read as days, forty and ten make the fiftieth day of 081r:5.
 source: 080v:6–9, 081r:5; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", pp. 10, 18
 
 ## anchor: The baptized received the Holy Spirit (082v)
+at: «forty-seven sons were baptized»
 
 Király and Tokai's index of numbers reads 082v03 as forty-seven, before the word for son. Whose sons are counted is not said.
 source: 082v:3; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: From Adam five hundred and thirty [years] are counted (100v)
+at: «Five hundred and thirty years passed from Adam»
 
 Király and Tokai's index of numbers reads 530 at 100v08–09 and 46 at 100v10. The word «destroy» stands with five towns at 100v:9 and with the forty-six years at 100v:10; John 2:20 gives forty-six years for the building of the temple.
 source: 100v:7–10; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 2:20
@@ -619,6 +671,7 @@ The sign before «die» at 110r:10 is read as hunger with a question mark.
 source: 110r:10
 
 ## anchor: which the text calls the five senses (113v)
+at: «His riches from God the Father were the five senses»
 
 The list at 113v:8–9 and 116r:6–7 has seven terms, sight, speech, hearing, love, mercy, faith and righteousness, and ends with the sign for «five sense».
 source: 113v:8–9, 116r:6–7
@@ -639,6 +692,7 @@ The count at 133r:1–2 runs from Adam «until this»; Király and Tokai's index
 source: 133r:1–2; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: Noah and Elijah remain alive (101r)
+at: «Elijah lived in the days of Noah»
 
 At 101r:6–7 and again at 133v:9–10 the two who are taken up and will return with the sword are Noah and Elijah. The tradition the passage follows has Enoch and Elijah (Apocalypse of Elijah 4:7–19).
 source: 101r:6–7, 133v:9–10; Apocalypse of Elijah 4:7–19
@@ -649,11 +703,13 @@ At 042v:5 the gloss reads «he can Herod [white] this die crucify [garment]»; t
 source: 042v:5
 
 ## anchor: a soldier, and Barabbas (046r)
+at: «Outside the town they struck Jesus in the face»
 
 At 046r:7 Jesus, a soldier and Barabbas stand together: «say Jesus this soldier Barabbas I righteous speak». What passes between them is not read.
 source: 046r:7–8
 
 ## anchor: «Caesar», an angel, and Bethlehem (046v)
+at: «Then Jesus was brought up onto the roof»
 
 The same phrase, «[Caesar] in turn angel Bethlehem town», stands three times as Pilate presents Jesus, at 046v:1, 046v:7–8 and 047r:3–4. Caesar is a restoration and no verb is written.
 source: 046v:1, 046v:7–8, 047r:3–4
@@ -664,11 +720,13 @@ source: 046v:1, 046v:7–8, 047r:3–4
 source: 063r:4, 063r:7
 
 ## anchor: Monday (073v)
+at: «when they saw him a third time»
 
 A sign read as Monday stands with the apostles at 073v:7; the sense of the clause is not settled.
 source: 073v:7
 
 ## anchor: Jairus at the Ascension (075r)
+at: «Then two angels dressed in white appeared»
 
 The name Jairus stands alone at the end of 075r:10, in the angels' words at the Ascension. Nothing in the scene explains it.
 source: 075r:10
@@ -679,16 +737,19 @@ source: 075r:10
 source: 076v:1
 
 ## anchor: the firstborn and the bosom (079r)
+at: «but Lazarus rests in the bosom»
 
 079r:8–9 has «firstborn» and «be damned», a restored «bosom» beside a sign read as Lazarus, and a restored «torment everlasting fire». The division is not settled.
 source: 079r:8–9
 
 ## anchor: a thief at the supper (094v)
+at: «There was a thief at the supper.»
 
 094v:10–11 names a thief at the rich lord's supper; the verb that brings him there is not written.
 source: 094v:10–11
 
 ## anchor: he rose after prayer (103r)
+at: «and the soul entered the Lord Jesus»
 
 103r:2–3 has an angel, the soul, Jesus and «rise from pray»; who rises is not settled.
 source: 103r:2–3
@@ -699,21 +760,25 @@ source: 103r:2–3
 source: 118r:9
 
 ## anchor: the lost sheep (128r)
+at: «Paul too prepared for his last day»
 
 128r:4 reads «brother go-this-somebody because lose [the sheep]»; «the sheep» is a restoration, and who goes is not said.
 source: 128r:4
 
 ## anchor: a denarius was set before him (196r)
+at: «set a denarius before him»
 
 The tax brought before Jesus at 196r:8–9 and 196v:1 is not followed up; the next words give Peter the keys.
 source: 196r:8–9, 196v:1–2
 
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
+at: «Three thousand five hundred and seventy years passed»
 
 From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written.
 source: 005v:12–13, 209r:3–5, 218r:5–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: the five witnesses (023r)
+at: «Moses and Elijah are the first of five witnesses.»
 
 The codex numbers the witnesses who confess Jesus at 023r:11–13 and 023v:1–6, then begins the count again on the next folios (025r:10–12, 025v:13, 026v:13–14). Book One keeps each local number.
 source: 023r:11–13, 023v:1–6, 025r:10–12, 026v:13–14
@@ -724,11 +789,13 @@ The three apostles at 160v:9–161r:1 are Peter, Paul and John. Király and Toka
 source: 160v:9, 161r:1; K&T entry for Paul, b) James (scribal error); Douay-Rheims Luke 5:10
 
 ## anchor: for two days (177r)
+at: «He preached among them for two days.»
 
 The count at 177r:8 ends in the sign Király and Tokai read as year or day by the sentence; John 4:40 has two days.
 source: 177r:8; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", pp. 10, 18; Douay-Rheims John 4:40
 
 ## anchor: On the eighth day after Christ's death (191r)
+at: «Eight days after Christ’s crucifixion»
 
 Eight at 191r:1 and forty at 191r:3–4 and 191r:6 carry the year-or-day sign; read as days they agree with John 20:26 and Acts 1:3.
 source: 191r:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 20:26, Acts 1:3

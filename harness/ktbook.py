@@ -243,6 +243,43 @@ def _n(s, w=0):
     return out.rjust(w) if w else out
 
 
+def para_cover(body):
+    """(start, cite_at, folios) for every paragraph of Book One's prose.
+
+    ONE reader for "which paragraph renders which folio", used by annotate()
+    to place a note and by ktnotecheck to refuse a note it cannot place.
+    cite_at is where the paragraph's closing citation begins, which is where a
+    note marker goes; a range covers every folio between its ends in the
+    edition's reading order.
+    """
+    cite = re.compile(r"\((\d{3}[rv](?:\s*[-–,]\s*\d{3}[rv])*)\)\s*$")
+    order = [pg for pg, _, _, _ in folios()]
+    paras, pos = [], 0
+    for chunk in re.split(r"(\n\s*\n)", body):
+        if chunk.strip():
+            m = cite.search(chunk)
+            covered = set()
+            if m:
+                for bit in re.split(r"\s*,\s*", m.group(1)):
+                    ends = re.split(r"\s*[-–]\s*", bit)
+                    if len(ends) == 2 and ends[0] in order and ends[1] in order:
+                        a, b = order.index(ends[0]), order.index(ends[1])
+                        covered.update(order[min(a, b):max(a, b) + 1])
+                    else:
+                        covered.update(e for e in ends if e in order)
+            paras.append((pos, pos + (m.start() if m else len(chunk)), covered))
+        pos += len(chunk)
+    return paras
+
+
+def note_home(anchor, src):
+    """The one folio a note belongs to: the anchor's, else the source line's first."""
+    home = ktrefs.FOLIO_REF.search(anchor) or ktrefs.FOLIO_REF.search(src)
+    if not home:
+        return None
+    return home.group(0) if not home.groups() else home.group(1)
+
+
 def annotate(body, part="p"):
     """Put [1], [2] ... into a part's prose and return its notes in order.
 
@@ -263,23 +300,8 @@ def annotate(body, part="p"):
     # that is not found is placed by FOLIO instead: the note's own source line
     # names one, and every paragraph of the translation closes with the folios
     # it renders. The marker goes at the end of that paragraph.
-    cite = re.compile(r"\((\d{3}[rv](?:\s*[-–,]\s*\d{3}[rv])*)\)\s*$")
-    order = [pg for pg, _, _, _ in folios()]
-    paras, pos = [], 0
-    for chunk in re.split(r"(\n\s*\n)", body):
-        if chunk.strip():
-            m = cite.search(chunk)
-            covered = set()
-            if m:
-                for bit in re.split(r"\s*,\s*", m.group(1)):
-                    ends = re.split(r"\s*[-–]\s*", bit)
-                    if len(ends) == 2 and ends[0] in order and ends[1] in order:
-                        a, b = order.index(ends[0]), order.index(ends[1])
-                        covered.update(order[min(a, b):max(a, b) + 1])
-                    else:
-                        covered.update(e for e in ends if e in order)
-            paras.append((pos + (m.start() if m else len(chunk)), covered))
-        pos += len(chunk)
+    paras = para_cover(body)
+    place = N.places()
     for anchor, note in N.notes():
         pat = re.compile(r"\s+".join(re.escape(t) for t in anchor.split()))
         m = pat.search(body)
@@ -293,14 +315,33 @@ def annotate(body, part="p"):
         # eleven notes stood twice or three times on 2026-12-06 (the Carmel
         # note in Parts IV, VII and VIII). The home is the folio the anchor
         # names, else the first one the source line cites.
-        home = ktrefs.FOLIO_REF.search(anchor) or ktrefs.FOLIO_REF.search(src)
+        home = note_home(anchor, src)
         if not home:
             continue
-        cited = {home.group(0) if not home.groups() else home.group(1)}
-        for end, covered in paras:
-            if cited & covered:
-                hits.append((end, anchor, note))
-                break
+        # ONE HOME PARAGRAPH. A folio named one paragraph while every
+        # paragraph was a folio. Since the paragraphs follow the sense
+        # (1.40.0) a folio is often shared by two or three of them, and "the
+        # first paragraph that cites it" put 35 of 97 notes one paragraph
+        # early on 2026-12-15, with every gate green. A note whose folio is
+        # shared now carries an `at:` phrase out of Book One that names its
+        # paragraph, chosen by hand in notes.md; ktnotecheck refuses a shared
+        # folio without one, and a phrase that is not there exactly once. The
+        # marker still goes at the end of the paragraph, as it always has.
+        # A note with a phrase is placed by the phrase alone: this runs once
+        # per part, and falling back to the folio here would print the note
+        # again in any other part that cites it.
+        at = place.get(anchor)
+        spot = None
+        if at:
+            am = re.search(r"\s+".join(re.escape(t) for t in at.split()), body)
+            if am:
+                spot = next((end for start, end, covered in paras
+                             if start <= am.start() < end), None)
+        elif spot is None:
+            spot = next((end for start, end, covered in paras
+                         if home in covered), None)
+        if spot is not None:
+            hits.append((spot, anchor, note))
     hits.sort()
     out, notes, last = [], [], 0
     for i, (end, _, note) in enumerate(hits, 1):
@@ -1008,7 +1049,8 @@ def build():
                 "from, because an elliptical text does not become English on "
                 "its own. Every paragraph names the folios it renders, and the "
                 "gloss of every one of them is printed in Book Two, line for "
-                "line. The books it was read against -- the Vulgate, in the Douay-Rheims English, the Life "
+                "line. The paragraphs are the editor's: they follow the sense, not "
+                "the manuscript's pages. The books it was read against -- the Vulgate, in the Douay-Rheims English, the Life "
                 "of Adam and Eve, the Golden Legend, the apocryphal gospels, "
                 "Barlaam and Ioasaph, the Roman Missal and the Office of Holy "
                 "Week, Josephus, the English play cycles -- are described at the "

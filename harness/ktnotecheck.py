@@ -122,16 +122,41 @@ def split_note(body):
     return body[:m.start()].strip(), " ".join(body[m.start():].split())
 
 
-def notes():
-    """(anchor, body) for every note, in file order."""
+# Where a note stands in Book One, when its folio does not say. Second line of
+# the note, straight under the anchor:   at: «a phrase out of Book One»
+AT = re.compile(r"\Aat:[ \t]*«(.+?)»[ \t]*(?:\n|\Z)")
+
+
+def _parse():
+    """(anchor, place, body) for every note, in file order."""
     if not os.path.exists(NOTES):
         return []
     txt = open(NOTES, encoding="utf-8").read()
     out = []
     for m in re.finditer(r"^## anchor: (.+?)\n(.*?)(?=^## anchor: |\Z)",
                          txt, re.M | re.S):
-        out.append((m.group(1).strip(), m.group(2).strip()))
+        body, place = m.group(2).strip(), None
+        a = AT.match(body)
+        if a:
+            place, body = " ".join(a.group(1).split()), body[a.end():].strip()
+        out.append((m.group(1).strip(), place, body))
     return out
+
+
+def notes():
+    """(anchor, body) for every note, in file order. The `at:` line is not body."""
+    return [(anchor, body) for anchor, _, body in _parse()]
+
+
+def places():
+    """anchor -> the phrase of Book One whose paragraph the note stands on.
+
+    A note is placed by the folio it cites, at the end of the paragraph that
+    renders that folio. Since 1.40.0 the paragraphs follow the sense and a
+    folio is often shared by two or three of them, so the folio alone no
+    longer names one. The phrase does, and it is chosen by hand.
+    """
+    return {anchor: place for anchor, place, _ in _parse() if place}
 
 
 def count(rt, anchor):
@@ -150,6 +175,8 @@ def main(argv):
     rt = open(RT, encoding="utf-8").read() if os.path.exists(RT) else ""
     import ktbook
     CITED = ktbook.cited_folios(rt)
+    PARAS = ktbook.para_cover(rt)
+    PLACE = places()
     ns = notes()
     bad = 0
     if "--words" in argv:
@@ -168,6 +195,26 @@ def main(argv):
             why.append("source line names no folio, so the note cannot be placed")
         elif not (fol & CITED):
             why.append("no paragraph of Book One cites " + " or ".join(sorted(fol)))
+        # 1b. and exactly one paragraph to land on. The folio names it unless
+        #     two paragraphs cite that folio; then the note must say which,
+        #     with a phrase that stands in Book One once, in one of them.
+        if count(rt, anchor) == 0:
+            _, src = split_note(body)
+            home = ktbook.note_home(anchor, src)
+            share = [k for k, (_, _, cov) in enumerate(PARAS) if home in cov]
+            at = PLACE.get(anchor)
+            if at:
+                hits = [m.start() for m in re.finditer(
+                    r"\s+".join(re.escape(t) for t in at.split()), rt)]
+                if len(hits) != 1:
+                    why.append(f"at: phrase stands {len(hits)} times in Book One, "
+                               f"must be once: «{at}»")
+                elif not any(s <= hits[0] < e for k, (s, e, _) in enumerate(PARAS)
+                             if k in share):
+                    why.append(f"at: phrase is not in a paragraph that cites {home}: «{at}»")
+            elif len(share) > 1:
+                why.append(f"{len(share)} paragraphs cite {home} and the note has "
+                           "no at: line to say which one it stands on")
         if anchor in seen:
             why.append("duplicate anchor")
         seen.add(anchor)
