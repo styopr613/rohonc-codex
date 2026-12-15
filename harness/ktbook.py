@@ -396,13 +396,13 @@ def _intro_all():
     v = ktverify.accounting()
     return """The Rohonc Codex is a sixteenth-century manuscript written in an obscure script that has baffled scholars for centuries. The book is 224 leaves, or about 450 pages long, and came to the Library of the Hungarian Academy of Sciences in Budapest in 1838. It was donated along with the library of Count Gusztáv Batthyány, from his estate at Rohonc -- now Rechnitz, Austria. The estate gave the book its name though it did not give anyone the means to read it.
 
-The pictures offered a way in. There were crucifixions and gospel scenes. But the script ran from right to left, and its several hundred signs did not behave like the letters of a familiar alphabet. Most stood for whole words. Even the language beneath them was not Hungarian. The scribe appears to have invented it.
+The pictures offered a way in. There were crucifixions and gospel scenes. But the script ran from right to left, and its several hundred signs did not behave like the letters of a familiar alphabet. Most stood for whole words.
 
 For 180 years nobody could read the book. There was no shortage of attempts. One reader found Sumerian in it. Another took it for a chronicle of the Vlachs. Another read it as Hindi written in Brahmi script. None of these readings matched the pictures.
 
 There was also a simpler way to account for the failure. In 1866, the scholar Károly Szabó called the codex a forgery. That singular judgment held for a century and a half. A book that could not be read might be a book that had never said anything at all.
 
-But two Hungarian researchers, **Gábor Tokai**, an art historian, and **Levente Zoltán Király**, a theologian and software developer, had been working independently before joining forces to decipher the manuscript. In 2018, Király and Tokai published their findings in the journal *Cryptologia*. They also made a dictionary of 841 signs available online.
+But two Hungarian researchers, **Gábor Tokai**, an art historian, and **Levente Zoltán Király**, a theologian and software developer, had been working independently before joining forces to decipher the manuscript. In 2018, Király and Tokai published their findings in the journal *Cryptologia*. They also made a dictionary of 841 signs available online. In a later study of the grammar, they argued that the codex was written in a specially devised language.
 
 What emerged was a Catholic devotional book: stories, prayers, and sermons, some familiar, some traditional, and some found nowhere else. It opens as a revelation. An angel of God speaks, and the prophet Elijah listens. It ends, after all its sacred material, with a few pages of one man's diary.
 
@@ -418,7 +418,7 @@ Folded inside the letter were two small leaves, four pages in all. They were a s
 
 The four pages also supplied a test that had not been available in 2018. Király and Tokai's dictionary could be applied to writing outside the codex. It read the enclosure as four passages from the Gospel of Luke.
 
-The date on that letter settled something else. The script was in use by 1571. The old charge of forgery was finished. It also forced a more careful account of the codex's own date. Comparing the four enclosed pages with the manuscript, the four scholars concluded that by 1571 the codex had already been written at least as far as folio 65, and probably as far as folio 161. The calculation that gave 1593 could no longer date the whole book.
+The letter showed that the script was in use by 1571. That ruled out a nineteenth-century forgery. But when was the codex itself written? Comparing the four enclosed pages with the manuscript, the four scholars concluded that by 1571 the codex had already been written at least as far as folio 65, and probably as far as folio 161. The calculation that gave 1593 could no longer date the whole book.
 
 Two possibilities remained. The scribe may have worked on it slowly, over more than twenty years. Or he may have added the last leaves later. In either case, 1593 dates those last leaves only. The scribe's name is still not known.
 
@@ -428,14 +428,13 @@ Király and Tokai's dictionary left four signs in ten without a meaning. Those s
 
 This edition was built to be validated, tested, and -- if possible -- broken. Every figure comes from a program that anyone can run again. The tests that failed are printed beside the tests that passed. One check comes from an outside source. An anonymous transcription published in 2014, four years before Király and Tokai's paper, agrees with their transcription on 91.1% of the signs that can be compared. When the same lines are paired at random, the agreement is 12.9%. This is evidence about the transcription of the signs, not proof of every meaning assigned to them. It also has a condition: the agreement counts as independent support only if the two transcriptions were made independently. That independence cannot be proven.
 
-The edition has two parts. Book One is the translation in continuous English, made against the books the codex draws on. Each paragraph names the folios from which it comes, so that its English can be traced back to a specific place in the manuscript. Book Two is the evidence. It proceeds folio by folio, line by line, and sign by sign. Where the two disagree, Book Two is right.
+The edition has two parts. Book One is the translation in continuous English, made against the books the codex draws on. Each paragraph names the folios from which it comes, so that its English can be traced back to a specific place in the manuscript. Book Two is the evidence. It proceeds folio by folio, line by line, and sign by sign. Where the two differ, Book Two takes precedence.
 
 The book, tests and related materials are available at [rohonc.org](https://rohonc.org/), with each translated folio displayed alongside the corresponding page of the original manuscript. The code and tests are available at [github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
 
 ## How to read the marks
 
-Every word on every page carries one of these marks, so that what is known can
-be told apart from what is not.
+In Book Two, the marks show how certain each reading is. A word printed without a mark counts as read.
 
 **word** — read. Király and Tokai's own dictionary, or a reading of this
 project that survives every occurrence of the sign in the book.
@@ -1060,8 +1059,8 @@ def build():
                 "Week, Josephus, the English play cycles -- are described at the "
                 "back, under The corpus; most of what the compiler wrote fits "
                 "inside them. It is a free translation: it says what the folios mean, and leaves out "
-                "what cannot be read. Book Two marks every restoration in brackets. Where this and "
-                "Book Two disagree, Book Two is right.")
+                "what cannot be read. Book Two marks every restoration in brackets. Where the two books "
+                "differ, Book Two takes precedence.")
             first = False
         chapters.append(ch)
 
