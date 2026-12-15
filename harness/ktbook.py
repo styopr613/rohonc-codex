@@ -85,9 +85,10 @@ PARTS = [
     ("016r", "III. Joachim and Anne, and the Birth of Christ",
      "The Protevangelium and the Golden Legend: the offering refused, the "
      "angel in the wilderness, the golden gate, the Annunciation, the manger."),
-    ("022v", "IV. The Twelve Signs of His Coming",
+    ("022v", "IV. The Signs of Christ and the Five Witnesses",
      "A numbered list of the signs Jesus worked, his healings and the "
-     "devils he cast out, told twice."),
+     "devils he cast out, broken by the five witnesses that he is the Son "
+     "of God, and told twice."),
     ("029r", "V. The Passion",
      "The section whose sources the codex names: "
      "Matthew and John, with the supper, the garden, Pilate, Herod, the "
@@ -104,10 +105,10 @@ PARTS = [
      "The legend as the Golden Legend tells it: Chosroes on his tower of "
      "gold, and Heraclius turned back at the gate of Jerusalem until he "
      "puts off his purple and his shoes and carries the Cross barefoot."),
-    ("215v", "IX. The Acts of the Apostles",
+    ("014r", "IX. The Acts of the Apostles",
      "Stephen's testimony and his stoning, Gamaliel and Nicodemus, and the "
      "road to Damascus."),
-    ("223v", "X. The Last Things, and the Writer's Own Days",
+    ("221v", "X. The Last Things, and the Writer's Own Days",
      "A table of portents by weekday; two dates, one of them the age of the "
      "world at the Nativity as the Roman Martyrology gives it; and on 222v "
      "a calendar in which the sign Király and Tokai gloss as 'the name of "
@@ -1050,7 +1051,10 @@ def build():
                 "its own. Every paragraph names the folios it renders, and the "
                 "gloss of every one of them is printed in Book Two, line for "
                 "line. The paragraphs are the editor's: they follow the sense, not "
-                "the manuscript's pages. The books it was read against -- the Vulgate, in the Douay-Rheims English, the Life "
+                "the manuscript's pages. The book returns to the same events in "
+                "different sermons. A preacher may pause a story to explain what a "
+                "person or object stands for, then pick up the story again. Some "
+                "tellings differ in their details. The books it was read against -- the Vulgate, in the Douay-Rheims English, the Life "
                 "of Adam and Eve, the Golden Legend, the apocryphal gospels, "
                 "Barlaam and Ioasaph, the Roman Missal and the Office of Holy "
                 "Week, Josephus, the English play cycles -- are described at the "

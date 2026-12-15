@@ -100,12 +100,13 @@ from his side.
 source: 030v:7; Council of Trent, session 22, chapter 7 and canon 9 (1562); Douay-Rheims John 19:34
 
 ## anchor: «Lord exist inside Wednesday»
-at: «on Wednesday, Judas got up»
+at: «On Wednesday, while Jesus was in Jerusalem»
 
 Matthew 26:14–16 places the bargain with Judas after the anointing at Bethany
 without naming a day. Mark 14:1 sets the plot against Jesus when the pasch
 "was after two days," and puts Judas's visit to the chief priests at 14:10.
-source: 032r:2; Douay-Rheims Matthew 26:14–16, Mark 14:1, 14:10
+At 190r the sale falls on Wednesday and the supper on Thursday.
+source: 032r:1–4, 190r:6–8; Douay-Rheims Matthew 26:14–16, Mark 14:1, 14:10
 
 ## anchor: «each, every Jew(ish) back bow down»
 at: «Jesus shouted, and they all fell backward»
@@ -118,8 +119,9 @@ source: 035v:5; Douay-Rheims John 18:6
 
 John is the only evangelist who gives the name of the servant whose ear was
 cut off. Luke is the only one who reports that the ear was healed. Both stand
-on this folio.
-source: 036v:2, 036v:6; Douay-Rheims John 18:10, Luke 22:51
+on this folio. Malchus is called a Jew at 036v:1–2; at 036v:7 a miracle is done
+«on pagan», without a name. Whether the same healing is meant is not said.
+source: 036v:1–2, 036v:6–7; Douay-Rheims John 18:10, Luke 22:51
 
 ## anchor: «[O my] this people to good [what] then exist Lord this Lord»
 at: «People of the Lord, what have I done?»
@@ -171,6 +173,7 @@ scene. No source for it has been found.
 source: 058v:5–7; *Gospel of Nicodemus* (*Acta Pilati*) 18–24
 
 ## anchor: «and then Cleopas, Luke, this Lord to two [foolish]»
+at: «Cleopas said to Luke»
 
 Luke names one of the two on the Emmaus road Cleophas and leaves the other
 unnamed. Origen calls the pair Simon and Cleopas. The codex names the second
@@ -249,7 +252,7 @@ chapter on Saint James the Less.
 source: 111v:8–9; Josephus, *Jewish War* 6.201–213; *Golden Legend*, "Saint James the Less"
 
 ## anchor: «the Roman on head», «Vespasi-» «-anus», «son Titus»
-at: «Jerusalem was destroyed by the Roman general»
+at: «would later destroy Jerusalem»
 
 Titus, son of the emperor Vespasian, took Jerusalem in AD 70. The *Golden
 Legend*, in its chapter on Saint James the Less, has Vespasian made emperor
@@ -287,6 +290,7 @@ mercy, belief and righteousness, and calls them the five senses, at
 source: 113v:8–9, 116r:6–7; Douay-Rheims Luke 15:13
 
 ## anchor: «this holy spirit [proceedeth] on father … go out spirit,
+at: «The sun has three good things.»
 
 The sun, its ray and the tip of the ray as a figure of the three Persons is
 Tertullian's, in his book against Praxeas, chapter 8. The manuscript puts
@@ -411,8 +415,10 @@ source: 008r:9; Douay-Rheims Genesis 9:20–21
 
 Genesis 22:13 has one ram caught by the horns in a thicket. The codex writes a
 sheep and a lamb, and the word this edition renders *ram* on this line is a
-restoration.
-source: 005r; Douay-Rheims Genesis 22:13; proposals.json
+restoration. The sheep and the lamb are named just after father and son set out;
+whether they went with them is not said, and in the second telling Isaac asks
+where they will get them (062r). Book One keeps the lamb in the bush.
+source: 005r; 062r; Douay-Rheims Genesis 22:13; proposals.json
 
 ## anchor: «the golden gate» Joachim meets his wife Anne
 at: «was then cast out of the temple»
@@ -506,7 +512,7 @@ The Paradise story names three hours: first, 003r:8, Adam sleeps; second, 001v:1
 source: K&T entry 770 (2), “fill (in), fulfill”; 003r:8; 001v:1; 007v:3; 122v:6; 124r:4; 126r:3; Király and Tokai, Cryptologia 42:4 (2018); Dante, Paradiso 26.139–142
 
 ## anchor: «God made known that the mother of the Lord God would be born» (002r)
-at: «When God made known that she would be born»
+at: «when God made known that she would be born»
 
 The same three signs stand at 004r:11, and Király and Tokai's entries for
 *mother* and *be born* each cite that line. The Life of Adam and Eve, chapter
@@ -748,14 +754,44 @@ source: 076v:1
 ## anchor: the firstborn and the bosom (079r)
 at: «but Lazarus rests in the bosom»
 
-079r:8–9 has «firstborn» and «be damned», a restored «bosom» beside a sign read as Lazarus, and a restored «torment everlasting fire». The division is not settled.
-source: 079r:8–9
+079r:8–9 has «firstborn» and «be damned», a restored «bosom» beside a sign read as Lazarus, and a restored «torment everlasting fire». The division is not settled. At 089r an angel carries Lazarus into Abraham’s bosom.
+source: 079r:8–9, 089r:10–12
 
 ## anchor: a thief at the supper (094v)
 at: «There was a thief at the supper.»
 
 094v:10–11 names a thief at the rich lord's supper; the verb that brings him there is not written.
 source: 094v:10–11
+
+## anchor: who rises at the burial (058r)
+at: «At that hour God the Father in heaven came to Jesus through his angel.»
+
+058r:6–7 has the Father's angel go to the Lord Jesus and «rise from pray», as 103r:2–3 does; who rises is not settled. Book One gives the resurrection on the third day, at 059r:1.
+source: 058r:5–7, 103r:2–3, 059r:1
+
+## anchor: Adam goes into Paradise (007v)
+at: «Then Adam became blind and went into Paradise.»
+
+007v:9 has Adam, blind, «go inside Paradise», after he has been cast out of Eden at 007v:4–5. The next line names his son, and on 006r Seth goes to the gate of Eden and brings back the branch. How the two lines join is not settled.
+source: 007v:4–5, 007v:9–11; 006r
+
+## anchor: Saul and Stephen, apostles who believe (218v)
+at: «are remembered here as apostles and believers in Christ»
+
+218v:2–4 calls both servants apostles, from Damascus, believing in Christ, before the stoning of Stephen and the road to Damascus. Stephen is called the first martyr at 218v:1, before his death, so the lines read as looking back over both men.
+source: 218v:1–4
+
+## anchor: Pilate and the emperor (041r)
+at: «There was talk of the emperor and of crucifixion.»
+
+041r:7 reads «Pilate if want Jews Lord Jews [release]», and the last word is a restoration; 041r:8 reads «emperor righteous crucify». Who says either is not written. The exchange may concern releasing Jesus.
+source: 041r:6–9
+
+## anchor: the voice from the cloud (143v)
+at: «The Lord God spoke from the cloud.»
+
+143v:1–2 reads «I from Jesus | and-Lord SUBJ crucified». How the words fit together, and where the speech ends, are not settled.
+source: 143v:1–2
 
 ## anchor: he rose after prayer (103r)
 at: «and the soul entered the Lord Jesus»
@@ -808,3 +844,51 @@ at: «Eight days after Christ’s crucifixion»
 
 Eight at 191r:1 and forty at 191r:3–4 and 191r:6 carry the year-or-day sign; read as days they agree with John 20:26 and Acts 1:3.
 source: 191r:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 20:26, Acts 1:3
+
+## anchor: the fallen angel (004v)
+at: «a brother named Satan»
+
+The angel called Lucifer in the chapter title is the one called Satan here. The account of Adam’s creation begins again at 002r, after the story of the throne.
+source: 004v:5–15, 002r:11–14, 002v
+
+## anchor: the count of the signs (022v)
+at: «Among his first signs»
+
+The wine and the loaves are told together before the fourth sign. The count breaks off at eleven for the witnesses and resumes with the twelfth sign at 028r. It ends at fourteen.
+source: 022v:1–5, 023r, 028r:10–12, 028v:1–5
+
+## anchor: the apostles at supper (029v)
+at: «Titus, one of the seventy-seven apostles»
+
+The call at 022r names twelve apostles. Here the count is seventy and seven. After Judas goes to the Jewish leader, the account again counts twelve apostles at the brook.
+source: 029v:7–9, 022r:10, 032r:1–4, 033r:3–4
+
+## anchor: the promise at supper (068v)
+at: «I am leaving to die. If I do not die, the Holy Spirit will not come to you.»
+
+Book Two gives “Paraclete” in brackets at 068v:8. The next two lines name the Holy Spirit whom Jesus promises to send.
+source: 068v:8–11
+
+## anchor: the Samaritan and the Lord (106v)
+at: «He poured wine on Adam’s wound»
+
+The traveller is called a Samaritan and a servant of the Lord. The next lines call the one who pours the wine, binds the wound and lifts Adam onto his shoulder “the Lord.” Jesus names the Samaritan again in his question.
+source: 106v:1–7, 107r
+
+## anchor: the servant with ten talents (175r)
+at: «give it to the servant who has ten talents»
+
+The three servants receive one, three and five talents. The first mention of ten comes in the order to give the single talent away. The account leaves out how the servant came to have ten.
+source: 175r:7–9, 173r:1–4, 173v–174v
+
+## anchor: grapes and water (193r)
+at: «I made grapes on water.»
+
+At 193r the words are “grape” and “water.” The account of the wedding at 189r has “water” and “wine.”
+source: 193r:8, 189r:2–4
+
+## anchor: the writings about Elijah (100v)
+at: «Church fathers and pagans wrote about Elijah.»
+
+The words “in three days” beside “write” at 100v:1 are a restoration. The line gives no title for the work.
+source: 100v:1–4, 100r:10–11
