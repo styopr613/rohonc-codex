@@ -1,0 +1,148 @@
+Test 23a -- the Emmaus story twice, aligned sign by sign (Torsten Timm's test 3)
+
+NEW    page 3 of the 1571 pages, line 7 to the foot: 52 words, 127 signs
+CODEX  059v line 1 onward: the first 254 signs offered; the alignment used them up to 060r:1
+
+identity: 98 of 127 signs of the new page sit on an identical codex sign = 77.2%
+control:  988 other stretches of the codex, mean 20.9%, sd 3.8%, highest 35.4%
+sigma:    14.6
+bar:      identity >= 50% and sigma >= 5  ->  PASS
+
+THE ALIGNMENT, word group by word group. Codes are Kiraly and Tokai's font codes, three hex digits a sign.
+Readings: K&T's dictionary alone / with this edition's readings added.
+
+  =  p3:7   059v:1   060ae0a10ae0   [begins]
+  =  p3:7   059v:1   569   [this]
+  =  p3:7   059v:1   8713e2   [holy-gospel]
+  =  p3:7   059v:2   845   [write]
+  =  p3:8   059v:2   871670090ae0   [holy-Luke]
+  =  p3:8   059v:2   060   [+one]
+  =  p3:8   059v:3   b60845   [of-write]
+  =  p3:8   059v:3   8c1211690   [time]
+  =  p3:9   059v:4   810670ae0   [then]
+  =  p3:9   059v:4   4a7   [go]
+  =  p3:9   059v:4   060060   [two]
+  =  p3:9   059v:5   7e1   [apostle]
+  =  p3:9   059v:5   3b1   [Jerusalem]
+  =  p3:9   059v:5   7b4   [inside]
+  X  p3:10  059v:5   new:   5202c0a10850520 | 812520ae0520ae0
+                     codex: 5202c0a10850670 | 812670812 | 670ae0670 | ae01f6 | 670ae0
+                     K&T alone:    new [understand-eat in_turn-brother]  codex [one town exist-chapter [?] exist]  -> NOT READ
+                     with edition: new [understand-eat in_turn-brother]  codex [one town exist-chapter [?] exist]  -> NOT READ
+  X         059v:6   new:   -
+                     codex: 080
+                     K&T alone:    new [-]  codex [and]  -> ONE TEXT ONLY
+                     with edition: new [-]  codex [and]  -> ONE TEXT ONLY
+  =  p3:11  059v:7   7b25209901c5   [Emmaus]
+  =  p3:11  059v:7   080   [and]
+  X  p3:11  059v:7   new:   810520ae1 | 670152a10
+                     codex: 810670ae0 | 5201520600607e1 | a10
+                     K&T alone:    new [[?] [?]]  codex [then to-high-two-apostle from]  -> NOT READ
+                     with edition: new [[?] [?]]  codex [then find-two-apostle from]  -> NOT READ
+  =  p3:12  059v:7   574   [living]
+  =  p3:12  059v:8   270308   [Lord-Jesus]
+  X  p3:12  059v:8   new:   4a24a04a0
+                     codex: 080
+                     K&T alone:    new [and]  codex [and]  -> SAME READING
+                     with edition: new [and]  codex [and]  -> SAME READING
+  X  p3:12  059v:8   new:   a41150a10060060
+                     codex: 810670ae0 | 060060
+                     K&T alone:    new [[?]]  codex [then two]  -> NOT READ
+                     with edition: new [[?]]  codex [then two]  -> NOT READ
+  X         059v:8   new:   -
+                     codex: 431a10
+                     K&T alone:    new [-]  codex [speak]  -> ONE TEXT ONLY
+                     with edition: new [-]  codex [speak]  -> ONE TEXT ONLY
+  X  p3:13  059v:8   new:   b33
+                     codex: b33270
+                     K&T alone:    new [how?]  codex [how?-Lord]  -> RELATED READING
+                     with edition: new [how?]  codex [how?-Lord]  -> RELATED READING
+  X  p3:13  059v:8   new:   a10 | 270
+                     codex: 569270
+                     K&T alone:    new [from Lord]  codex [he]  -> DIFFERENT READING
+                     with edition: new [from Lord]  codex [he]  -> DIFFERENT READING
+  X         059v:9   new:   -
+                     codex: 670ae0
+                     K&T alone:    new [-]  codex [exist]  -> ONE TEXT ONLY
+                     with edition: new [-]  codex [exist]  -> ONE TEXT ONLY
+  =  p3:13  059v:9   214   [righteous]
+  =  p3:13  059v:9   a10003a10060   [somebody]
+  =  p3:13  059v:9   214 | 270   [righteous Lord]
+  X  p3:14  059v:9   new:   5202d7520
+                     codex: 5202d7060
+                     K&T alone:    new [+preach]  codex [~preach]  -> SAME READING
+                     with edition: new [+preach]  codex [~preach]  -> SAME READING
+  =  p3:14  059v:9   7a0080569080   [various]
+  =  p3:14  059v:10  520b56   [miracle]
+  X  p3:14  059v:10  new:   520ae0850270ae0
+                     codex: 670ae0850270ae0
+                     K&T alone:    new [~do,]  codex [do,]  -> SAME READING
+                     with edition: new [~do]  codex [do]  -> SAME READING  (recovery doubt)
+  X  p3:15  059v:10  new:   520270
+                     codex: 520270a61
+                     K&T alone:    new [to-Lord]  codex [°spoke_of]  -> DIFFERENT READING
+                     with edition: new [to-Lord]  codex [°spoke_of]  -> DIFFERENT READING
+  X  p3:15  059v:10  new:   b60
+                     codex: b600600607e1
+                     K&T alone:    new [<preposition_of_genitive>]  codex [<preposition_of_genitive>-two-apostle]  -> RELATED READING
+                     with edition: new [of]  codex [of-two-apostle]  -> DIFFERENT READING
+  X         059v:10  new:   -
+                     codex: 4a04b0
+                     K&T alone:    new [-]  codex [Jew(ish)]  -> ONE TEXT ONLY
+                     with edition: new [-]  codex [Jew]  -> ONE TEXT ONLY
+  X  p3:15  059v:11  new:   5202c1a57
+                     codex: 5202c1a57520
+                     K&T alone:    new [~head]  codex [head]  -> SAME READING
+                     with edition: new [~head]  codex [head]  -> SAME READING
+  =  p3:15  059v:11  520060234   [execute]
+  =  p3:15  059v:11  8c1211690   [time]
+  X  p3:15           new:   810670ae0
+                     codex: -
+                     K&T alone:    new [then]  codex [-]  -> ONE TEXT ONLY
+                     with edition: new [then]  codex [-]  -> ONE TEXT ONLY
+  X  p3:15  059v:11  new:   810520ae0
+                     codex: 7e5
+                     K&T alone:    new [[?]]  codex [appear]  -> NOT READ
+                     with edition: new [[?]]  codex [appear]  -> NOT READ
+  =  p3:15  059v:12  0600607e1   [two-apostle]
+  =  p3:16  059v:12  270308   [Lord-Jesus]
+  =  p3:16  059v:12  5d18c0670130   [form]
+  X  p3:16  059v:12  new:   5401587b4
+                     codex: 5200100607b4
+                     K&T alone:    new [[?]]  codex [traveller]  -> NOT READ
+                     with edition: new [[?]]  codex [traveller]  -> NOT READ
+  X  p3:16  059v:12  new:   4a24a04a0
+                     codex: 080
+                     K&T alone:    new [and]  codex [and]  -> SAME READING
+                     with edition: new [and]  codex [and]  -> SAME READING
+  X  p3:16  059v:12  new:   5f1520ae0
+                     codex: 810670ae0
+                     K&T alone:    new [[?]]  codex [then]  -> NOT READ
+                     with edition: new [[?]]  codex [then]  -> NOT READ
+  =  p3:16  060r:1   0600607e1   [two-apostle]
+  X         060r:1   new:   -
+                     codex: 4a7783
+                     K&T alone:    new [-]  codex [°drew_near]  -> ONE TEXT ONLY
+                     with edition: new [-]  codex [°drew_near]  -> ONE TEXT ONLY
+  X  p3:16  060r:1   new:   4b5308
+                     codex: 270308
+                     K&T alone:    new [[?]]  codex [Lord-Jézus]  -> NOT READ
+                     with edition: new [[?]]  codex [Lord-Jesus]  -> NOT READ  (recovery doubt)
+  =  p3:16  060r:1   4a24a04a0   [and]
+
+word groups identical in both texts: 30
+word groups that differ:             22  (of these, recovery doubt: 2)
+  classed under K&T's dictionary alone:
+    SAME READING       5
+    RELATED READING    2
+    DIFFERENT READING  2
+    ONE TEXT ONLY      6
+    NOT READ           7
+  classed under with this edition's readings:
+    SAME READING       5
+    RELATED READING    1
+    DIFFERENT READING  3
+    ONE TEXT ONLY      6
+    NOT READ           7
+
+The classes carry no verdict. Each difference is printed above so that it can be judged by eye.

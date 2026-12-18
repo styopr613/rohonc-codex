@@ -1,0 +1,142 @@
+Test 23b -- are the differences between the two Emmaus texts variations the codex itself makes?
+(Torsten Timm's test 3; the alignment is Test 23a's)
+
+codex outside 059v-061r: 29735 words, 4972 different words, 1587 different signs
+word groups that differ: 22
+
+EVERY DIFFERING WORD GROUP. E = pairs of codex words (or shared frames) found; reach = controls of 40
+that reach E; planted = planted variations found of 20 (TESTABLE needs 16).
+
+  p3:10  059v:5   new:   5202c0a10850520 | 812520ae0520ae0   [understand-eat in_turn-brother]
+                  codex: 5202c0a10850670 | 812670812 | 670ae0670 | ae01f6 | 670ae0   [one town exist-chapter [?] exist]
+                  dictionary (K&T alone): NOT READ   ->  UNTESTABLE
+                    drop 1f6         E 0, reach 40, planted 7  UNTESTABLE
+                    drop 670         E 4, reach 8, planted 12  UNTESTABLE
+                    drop 812         E 2, reach 14, planted 13  UNTESTABLE
+                    drop ae0         E 2, reach 20, planted 12  UNTESTABLE
+                    swap 520/670     E 22, reach 0, planted 17  ATTESTED
+         059v:6   new:   -   [-]
+                  codex: 080   [and]
+                  dictionary (K&T alone): ONE TEXT ONLY   ->  ONE TEXT ONLY
+  p3:11  059v:7   new:   810520ae1 | 670152a10   [[?] [?]]
+                  codex: 810670ae0 | 5201520600607e1 | a10   [then to-high-two-apostle from]
+                  dictionary (K&T alone): NOT READ   ->  NOT BACKED
+                    drop 152         E 1, reach 22, planted 9  UNTESTABLE
+                    drop 670         E 4, reach 8, planted 12  UNTESTABLE
+                    drop ae0         E 2, reach 20, planted 12  UNTESTABLE
+                    swap 060/670     E 0, reach 40, planted 18  NOT ATTESTED
+                    swap 060/ae1     E 0, reach 40, planted 11  UNTESTABLE
+                    swap 152/7e1     E 0, reach 40, planted 18  NOT ATTESTED
+  p3:12  059v:8   new:   4a24a04a0   [and]
+                  codex: 080   [and]
+                  dictionary (K&T alone): SAME READING   ->  NOT BACKED
+                    word pair, 1593 and 753 occurrences: E 9, reach 3, planted 20  NOT ATTESTED
+                    drop 4a0         E 1, reach 29, planted 12  UNTESTABLE
+                    drop 4a2         E 0, reach 40, planted 10  UNTESTABLE
+                    swap 080/4a0     E 0, reach 40, planted 19  NOT ATTESTED
+  p3:12  059v:8   new:   a41150a10060060   [[?]]
+                  codex: 810670ae0 | 060060   [then two]
+                  dictionary (K&T alone): NOT READ   ->  NOT BACKED
+                    swap 150/670     E 0, reach 40, planted 2  UNTESTABLE
+                    swap 810/a41     E 0, reach 40, planted 0  UNTESTABLE
+                    swap a10/ae0     E 0, reach 40, planted 18  NOT ATTESTED
+         059v:8   new:   -   [-]
+                  codex: 431a10   [speak]
+                  dictionary (K&T alone): ONE TEXT ONLY   ->  ONE TEXT ONLY
+  p3:13  059v:8   new:   b33   [how?]
+                  codex: b33270   [how?-Lord]
+                  dictionary (K&T alone): RELATED READING   ->  UNTESTABLE
+                    word pair, 64 and 0 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    drop 270         E 18, reach 1, planted 11  UNTESTABLE
+  p3:13  059v:8   new:   a10 | 270   [from Lord]
+                  codex: 569270   [he]
+                  dictionary (K&T alone): DIFFERENT READING   ->  NOT BACKED
+                    swap 569/a10     E 2, reach 2, planted 19  NOT ATTESTED
+         059v:9   new:   -   [-]
+                  codex: 670ae0   [exist]
+                  dictionary (K&T alone): ONE TEXT ONLY   ->  ONE TEXT ONLY
+  p3:14  059v:9   new:   5202d7520   [+preach]
+                  codex: 5202d7060   [~preach]
+                  dictionary (K&T alone): SAME READING   ->  NOT BACKED
+                    word pair, 2 and 1 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    swap 060/520     E 2, reach 5, planted 18  NOT ATTESTED
+  p3:14  059v:10  new:   520ae0850270ae0   [~do,]
+                  codex: 670ae0850270ae0   [do,]
+                  dictionary (K&T alone): SAME READING   ->  BACKED
+                    word pair, 34 and 83 occurrences: E 4, reach 0, planted 18  ATTESTED
+                    swap 520/670     E 22, reach 0, planted 17  ATTESTED
+  p3:15  059v:10  new:   520270   [to-Lord]
+                  codex: 520270a61   [°spoke_of]
+                  dictionary (K&T alone): DIFFERENT READING   ->  UNTESTABLE
+                    word pair, 93 and 0 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    drop a61         E 0, reach 40, planted 0  UNTESTABLE
+  p3:15  059v:10  new:   b60   [<preposition_of_genitive>]
+                  codex: b600600607e1   [<preposition_of_genitive>-two-apostle]
+                  dictionary (K&T alone): RELATED READING   ->  UNTESTABLE
+                    word pair, 87 and 0 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    drop 060         E 23, reach 2, planted 13  UNTESTABLE
+                    drop 7e1         E 2, reach 13, planted 14  UNTESTABLE
+         059v:10  new:   -   [-]
+                  codex: 4a04b0   [Jew(ish)]
+                  dictionary (K&T alone): ONE TEXT ONLY   ->  ONE TEXT ONLY
+  p3:15  059v:11  new:   5202c1a57   [~head]
+                  codex: 5202c1a57520   [head]
+                  dictionary (K&T alone): SAME READING   ->  UNTESTABLE
+                    word pair, 1 and 59 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    drop 520         E 24, reach 1, planted 12  UNTESTABLE
+  p3:15           new:   810670ae0   [then]
+                  codex: -   [-]
+                  dictionary (K&T alone): ONE TEXT ONLY   ->  ONE TEXT ONLY
+  p3:15  059v:11  new:   810520ae0   [[?]]
+                  codex: 7e5   [appear]
+                  dictionary (K&T alone): NOT READ   ->  UNTESTABLE
+                    word pair, 22 and 4 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    drop 520         E 24, reach 1, planted 12  UNTESTABLE
+                    drop 810         E 1, reach 26, planted 12  UNTESTABLE
+                    swap 7e5/ae0     E 0, reach 40, planted 2  UNTESTABLE
+  p3:16  059v:12  new:   5401587b4   [[?]]
+                  codex: 5200100607b4   [traveller]
+                  dictionary (K&T alone): NOT READ   ->  UNTESTABLE
+                    word pair, 0 and 0 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    drop 520         E 24, reach 1, planted 12  UNTESTABLE
+                    swap 010/540     E 0, reach 40, planted 1  UNTESTABLE
+                    swap 060/158     E 0, reach 40, planted 0  UNTESTABLE
+  p3:16  059v:12  new:   4a24a04a0   [and]
+                  codex: 080   [and]
+                  dictionary (K&T alone): SAME READING   ->  NOT BACKED
+                    word pair, 1593 and 753 occurrences: E 9, reach 3, planted 20  NOT ATTESTED
+                    drop 4a0         E 1, reach 29, planted 12  UNTESTABLE
+                    drop 4a2         E 0, reach 40, planted 10  UNTESTABLE
+                    swap 080/4a0     E 0, reach 40, planted 19  NOT ATTESTED
+  p3:16  059v:12  new:   5f1520ae0   [[?]]
+                  codex: 810670ae0   [then]
+                  dictionary (K&T alone): NOT READ   ->  UNTESTABLE
+                    word pair, 0 and 463 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    swap 520/670     E 22, reach 0, planted 17  ATTESTED
+                    swap 5f1/810     E 0, reach 40, planted 0  UNTESTABLE
+         060r:1   new:   -   [-]
+                  codex: 4a7783   [°drew_near]
+                  dictionary (K&T alone): ONE TEXT ONLY   ->  ONE TEXT ONLY
+  p3:16  060r:1   new:   4b5308   [[?]]
+                  codex: 270308   [Lord-Jézus]
+                  dictionary (K&T alone): NOT READ   ->  UNTESTABLE
+                    word pair, 525 and 0 occurrences: E 0, reach 40, planted 0  UNTESTABLE
+                    swap 270/4b5     E 0, reach 40, planted 0  UNTESTABLE
+
+word groups by the dictionary's class and by what the codex shows:
+  SAME READING        5   1 BACKED, 3 NOT BACKED, 1 UNTESTABLE
+  RELATED READING     2   2 UNTESTABLE
+  DIFFERENT READING   2   1 NOT BACKED, 1 UNTESTABLE
+  NOT READ            7   2 NOT BACKED, 5 UNTESTABLE
+  ONE TEXT ONLY       6   6 ONE TEXT ONLY
+
+different swaps and drops among the differences: 28
+  ATTESTED 1, NOT ATTESTED 6, UNTESTABLE 21
+
+THE BAR. S = groups the dictionary alone reads the same: 5. T = those not UNTESTABLE: 4. BACKED: 1.
+  under Test 23a's alignment                  -> FAIL
+  200 other equally good alignments           -> 4 FAIL, 196 INCONCLUSIVE
+    (S, T, BACKED) seen among them: 3, 2, 1; 4, 3, 1; 5, 4, 1
+  identical +2, different -1, no partner -1   -> FAIL  (S 5, T 4, BACKED 1)
+  identical +1, different -1, no partner -2   -> INCONCLUSIVE  (S 3, T 2, BACKED 1)
+VERDICT: INCONCLUSIVE

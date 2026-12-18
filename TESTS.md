@@ -910,11 +910,69 @@ Test 22c follows Timm's test 1 as he worded it: sentences composed “using only
 
 PASS. Nineteen of 20 readings scored 2 or 3. The real mean was 2.65, against 0.35 for the control. No control pair scored 2 or above. Every sentence used subject-verb-object order and repeated the subject as a personal suffix on the verb. Of 89 words, 25 joined more than one sign. The sentences were simpler than Test 22's: mostly four to six words in one pattern. Errors included son read as boy, daughter as girl, and “will buy” read as “buys”. One sentence lost its destination: “to the village” became “from the house”. The result shows that the published grammar and glossary together can carry simple new sentences to a blind reader. It does not show that the codex is read correctly.
 
-## Timm's tests 3 and 4 — the Emmaus alignment and a frozen dictionary
+## Test 23a — parallel passage identification: the Emmaus story twice, aligned sign by sign (proposed by Torsten Timm)
+
+`harness/ktparallel.py` · `work/rohonc/ktparallel.txt`
+
+Test 23a is the first of two tests based on Torsten Timm's test 3, parallel alignment, proposed in section 12 of his 2026 self-published study. He wrote: "A published sign-by-sign alignment would show whether the differences are consistent substitutions of meaning or variations of sign form." The two tests have separate verdicts. Test 23a asks only whether the two tellings are the same passage, sign for sign. Timm takes this as given. Test 23b addresses his question about the differences. The texts are the Emmaus story in the codex, beginning at folio 059v line 1, and the same story on page 3 of the four 1571 pages published by Láng et al. in 2026.
+
+The new passage runs from line 7, where the story begins, to the foot of the page. It has 52 words and 127 signs. A program recovered the signs from the paper's printed figure by matching them against Király and Tokai's font. Across 203 checkable words, this recovery agreed with their printed glosses on 188. Both passages were reduced to sign streams, without word breaks, because the sources divide words differently. A standard sequence alignment measured the share of the new page's signs aligned with identical codex signs. For the control, the same signs were aligned in the same way against 988 other codex stretches of the same length, none touching 059v-061r.
+
+Before any alignment was computed, this edition required at least 50% identical signs and a result 5 sigma above the control. The openings had already been seen to agree while the data were being loaded, so the threshold was set with that agreement known. Timm did not set the threshold or see the run.
+
+    signs of the new page, line 7 to the foot      127  (52 words)
+    on an identical codex sign                     98 = 77.2%   (bar: at least 50%)
+    988 other stretches of the codex               mean 20.9%, sd 3.8%, highest 35.4%
+    sigma over the control                         14.6   (bar: at least 5)
+    word groups identical / differing              30 / 22
+    VERDICT                                        PASS
+
+The test passed. The alignment matched 98 of 127 signs, or 77.2%, and ran from 059v line 1 to 060r line 1. The other stretches had a mean of 20.9% and a highest score of 35.4%. The result was 14.6 sigma above the control mean. Of the 52 word groups, 30 were identical and 22 differed.
+
+Timm's question concerns those differences. Under Király and Tokai's dictionary alone, 5 have the same reading with different spellings. These include different spellings of "and" at two places, and forms of "preach", "do", and "head" that each differ by one sign. Another 2 have related readings, with a longer joined word in one text, and 2 have different readings. In 6 cases, a word occurs in only one text, 5 only in the codex and 1 only on the new page. In 7 cases, one side has no reading and cannot be classified. Of the 22 differences, 2 are flagged because the codex word was among the close candidates considered by the image matcher. Those differences may come from the recovery rather than the scribe. These classes carry no verdict. Every difference is printed in the saved run at work/rohonc/ktparallel.txt.
+
+The result shows that the passages are the same text in the same signs, not independent tellings of the story. Most of the new passage repeats the codex sign for sign. But this was not in dispute. Láng and colleagues point to the codex parallel in their paper, and Timm takes it as given. The pass clears a low bar set by this edition, not by Timm. Identical signs agree whatever they mean, so the 77.2% says nothing about whether the reading is right. Only the differences bear on meaning. The 5 same-reading cases fit the dictionary, but that is the dictionary's own statement, not an independent check. The forms of "preach", "do", and "head" count as variants of one word only because Király and Tokai list them that way or give a substitution rule that makes them so. The ways of writing "and" are also dictionary entries. Timm objects to exactly this kind of support, so the alignment cannot answer his objection. The 5 cases are also too few to carry much weight.
+
+Both sign streams come from Király and Tokai. The codex side is their transcription. The new-page side is their transliteration, printed in their font in the paper's figure. The program read those signs back from the figure, not from the leaf. The same authors supplied both streams, and their paper notes the parallel, so the agreement is not independent of their work.
+
+Test 23b checks the differences against the rest of the codex.
+
+## Test 23b — the differences between the two Emmaus texts, checked against the rest of the codex (proposed by Torsten Timm)
+
+`harness/ktparallel2.py` · `work/rohonc/ktparallel2.txt`
+
+Test 23b addresses Timm's question about the differences. It uses the same two sign streams and the same alignment as Test 23a, in which 22 word groups differ. Test 23a classified those differences using Király and Tokai's dictionary, but those classes state only what the dictionary says. The dictionary selects the groups for the verdict. The program then measures how often variations recur elsewhere in the codex without consulting any readings. Each sign difference is treated as a swap or a drop. A swap puts one sign where the other text has another. A drop leaves a sign present in only one text, within a word group that has words on both sides. A word found in only one text is counted as an omission but is not tested.
+
+The instrument uses the codex outside 059v-061r, which contains 29735 words, 4972 different words, and 1587 different signs. A word's frame consists of the word before it and the word after it. For a swap a/b, the instrument counts pairs of codex words that differ only by a/b and share a frame. Such pairs show that the codex writes both forms in the same phrase. Drops are counted in the same way. For a group with one word on each side, the instrument also counts the frames shared by those words. Each count is compared with the same count for 40 other signs or words nearest in frequency. For an item that passes the known-answer check, the variation is attested if its count is at least 3 and no more than 2 of the 40 controls reach that count. Each item also has a known-answer check. A free variation is planted in the codex at a matching frequency, 20 times. The instrument must find it in 16 of 20 checks. Otherwise the item is untestable because the instrument cannot detect variation at that frequency. A group is backed if its word pair is attested or every swap and drop in it is attested. It is not backed if a testable item in it is not attested. Otherwise it is untestable.
+
+The claim at risk is that, where the dictionary alone says the two texts write the same word in different signs, the codex uses that variation elsewhere. There are 5 such groups. Before any frames were counted, this edition required at least 4 testable groups and at least 80% backed for PASS. At least 4 testable groups and at most 50% backed would give FAIL. Any other result would be INCONCLUSIVE. The verdict was also to be recomputed under 200 other alignments with the same score and under 2 other scoring rules. Any disagreement would make the verdict INCONCLUSIVE. When these rules were set, Test 23a's run, including its 22 differences and their readings, had already been seen. Timm did not set the rules or see the run.
+
+    word groups that differ between the two texts          22
+    different swaps and drops among them                   28
+      attested                                             1
+      not attested                                         6
+      untestable                                          21
+    groups the dictionary alone reads as the same word     5
+      backed by the codex                                  1   (do)
+      not backed                                           3   (and twice, preach)
+      untestable                                           1   (head)
+    bar                                                    at least 4 testable, four in five or more backed for PASS, half or fewer for FAIL
+    under Test 23a's alignment                             FAIL, 1 of 4 testable groups backed
+    200 runs with random tie breaking                      4 FAIL, 196 INCONCLUSIVE
+    two other scoring rules                                1 FAIL, 1 INCONCLUSIVE
+    VERDICT                                                INCONCLUSIVE
+
+The result was INCONCLUSIVE. Under Test 23a's alignment, 4 of the 5 same-word groups were testable. Only 1 of those 4 met the rule for support, so that alignment gave FAIL. Of 200 further runs with ties broken at random, 4 gave FAIL and 196 gave INCONCLUSIVE because fewer than 4 groups were testable. The two other scoring rules gave 1 FAIL and 1 INCONCLUSIVE. No run gave PASS.
+
+The forms read as "do" shared 4 frames, a count no control reached. Their swap 520/670 occurred in 22 pairs of codex words. No control reached that count, and the program detected 17 of 20 planted swaps. The forms read as "head" were untestable. The program detected only 12 of 20 planted drops for sign 520. It counted 24 pairs with a drop of 520 anywhere in the word. In only 5 of those pairs could the drop be at the end, as it was here. The forms read as "preach" occurred 2 and 1 times. Their swap 060/520 occurred in only 2 pairs, a count reached by 5 controls. The two occurrences of "and" involve the same pair of spellings. The spellings occurred 1593 and 753 times and shared 9 frames, but 3 of 40 controls reached 9. The rule allowed only 2.
+
+Of 28 distinct swaps and drops, only the swap 520/670 met the criteria for attestation. Six fell short and 21 were untestable. Of the 7 groups with no reading on one side, 2 lacked support and 5 were untestable. The 6 groups with a word in only one text were excluded. Shared frames show where two forms occur in the same surroundings. A change in a grammatical ending could give the same result. The planted variation was free to occur across words, which makes it easier to detect than a variation confined to particular words. Both sign streams still come from Király and Tokai. Whether the differences consistently change the meaning remains open.
+
+Correction on 18 December 2026. The first run accepted positive results before checking whether the program detected at least 16 of 20 planted variations. Applying the published rule to every item reclassified drops of 520, 270 and 060 as untestable. The verdict remains INCONCLUSIVE.
+
+## Timm's test 4 — a frozen dictionary
 
 Timm's test 4 asks for dated dictionary versions so readers can trace meanings added as new material is read. This edition keeps a dated copy each time it fetches the dictionary. The copy fetched on 13 December 2026 is byte-for-byte identical to the copy from 20 September 2026. It has no entry from the four 1571 pages. The dictionary did not change over that interval. This does not yet show how it changes as new pages are read.
-
-Timm's test 3, a sign-by-sign alignment of the Emmaus text at 059v with the new page, has not run because the new page exists only as an image in Király and Tokai's font and must first be transcribed.
 
 ## Every run regenerated — 2026-09-22
 
@@ -1196,6 +1254,8 @@ the readings of 6 December and has not been rerun.
     Test 22 | the reverse blind test | 20 of 20 readings recovered meaning. | PASS
     Test 22b | the reverse blind test, no word breaks | 19 of 20 readings recovered meaning without word breaks using the full dictionary; this does not validate the codex reading. | PASS
     Test 22c | the reverse blind test with the published grammar | 19 of 20 readings recovered meaning from sentences written with Király and Tokai's grammar and glossary; this does not validate the codex reading. | PASS
+    Test 23a | the Emmaus story twice: are the two one passage | 98 of 127 signs matched, or 77.2%, against 20.9% for other stretches, a result 14.6 sigma above the control mean. This shows that the texts are the same passage, which was not in dispute. It does not test meaning. | PASS
+    Test 23b | the Emmaus differences, checked against the rest of the codex | Of 5 groups the dictionary reads as the same word, 4 were testable and only 1 (“do”) had support. Across 200 runs with alignment ties broken at random, 4 gave FAIL and 196 were inconclusive. Of 28 distinct sign changes, 1 was attested, 6 fell short and 21 were untestable. | INCONCLUSIVE
 
     PASS and FAIL are verdicts on the readings against a bar declared before the run.
     NO VERDICT means the instrument failed its own check on Király and Tokai's words,
@@ -1205,6 +1265,8 @@ the readings of 6 December and has not been rerun.
     band it was predicted to, and the consequence declared for that band was applied.
     SEED-DEPENDENT is a test that cleared its bar on the one random seed it was declared
     with and on fewer than 18 of twenty other seeds. It is not counted as a PASS.
+    INCONCLUSIVE means the result fell between the declared PASS and FAIL thresholds or
+    changed between equally good ways of running the test. It is not counted as PASS.
 
 Where that leaves the 676 tier A/B readings. The passage map survives
 without them (Test 11), so the tests still have a target. Test 9 retains its
