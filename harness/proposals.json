@@ -290,7 +290,7 @@
   "tier": "A"
  },
  "0600601f7060060460ae1": {
-  "evidence": "138v:1, its only occurrence, and the reading is not supported by the way this book writes numbers. Numerals here are tally strokes followed by a ten or hundred or thousand multiplier, closed by ae1. This sign is 060 060 1f7 060 060 460 ae1 -- two strokes, 1f7, two strokes, TEN, the numeral end mark -- which reads as two and twenty, not as three. The glyph 1f7 always stands between two equal runs of strokes: 0600600600601f7060060060060 is four and four, and 0800800800801f7080080080080 is the same shape built from K&T's 'and'. The line is a prayer, 'amen, this prayer, have, from ___, have mercy', so a count of repetitions would suit it. Left as it stands rather than guessed again, with the tally written down against a later pass.",
+  "evidence": "138v:1, its only occurrence, and the reading is not supported by the way this book writes numbers. Numerals here are tally strokes followed by a ten or hundred or thousand multiplier, closed by ae1. This sign is 060 060 1f7 060 060 460 ae1 -- two strokes, 1f7, two strokes, TEN, the numeral end mark -- which reads as two and twenty, not as three. The glyph 1f7 also stands between two runs of four strokes in 0600600600601f7060060060060 and 0800800800801f7080080080080, the chapter number Király and Tokai read as 18. The line is a prayer, 'amen, this prayer, have, from ___, have mercy', so a count of repetitions would suit it. Left as it stands rather than guessed again, with the tally written down against a later pass.",
   "gloss": "three",
   "n": 1,
   "tier": "G"
