@@ -821,7 +821,7 @@ source: 196r:8–9, 196v:1–2
 ## anchor: «eighteenth chapter» (202v)
 at: «Saint Matthew writes in the eighteenth chapter that when Jesus was thirty-three and a half»
 
-The rubric names Matthew's eighteenth chapter and the reading that follows is Matthew's twenty-second, the tribute to Caesar. Király and Tokai read the number as eighteen; the same sign stands before readings from Matthew 18 at 087v and 195v.
+The rubric at 202v:8 names Matthew and gives a sign that Király and Tokai read as eighteen, but the reading at 203r–203v is the tribute to Caesar from Matthew 22. The same sign occurs at 087v and 195v, where the readings follow Matthew 18.
 source: 202v:8, 203r:1–203v:6; Douay-Rheims Matthew 22:15–21; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
@@ -880,8 +880,8 @@ source: 068v:8–11
 ## anchor: «eighteenth chapter» (071r)
 at: «Saint Luke writes in the eighteenth chapter of his book»
 
-The rubric names Luke's eighteenth chapter and the reading that follows is John's sixteenth, the sorrow that turns to joy. Király and Tokai read the number as eighteen; three of their other examples stand before readings from Matthew 18, at 087v, 134r and 195v.
-source: 071r:10, 071v:1–12; Douay-Rheims John 16:2, 16:20–22; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
+The rubric at 071r:10 names Luke and gives a sign that Király and Tokai read as eighteen, but the reading on 071v follows John 16: sorrow turning to joy and the woman in labour. The same number occurs at 087v, 134r, and 195v, where the readings follow Matthew 18.
+source: 071r:10, 071v:4–12; Douay-Rheims John 16:20–22; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: the Samaritan and the Lord (106v)
 at: «He poured wine on Adam’s wound»

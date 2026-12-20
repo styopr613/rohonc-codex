@@ -71,11 +71,13 @@ edition. The weakest of the weak are the last two leaves, 224r and 224v, which
 are the worst-preserved in the book and cite no source; their brackets are
 marked WEAK in the deposit and should be read as little more than placeholders.
 
-Five brackets carry the chapter number eighteen. The sign is four strokes, a
-mark, four strokes, and Király and Tokai read it as 18. The passage that
-follows it is Matthew 18 on 087v, 134r and 195v, Matthew 22 on 202v and John 16
-on 071r. Their dictionary has no entry for the sign, so it is not counted as
-read; each folio prints the number in brackets.
+Five bracketed entries give the same chapter number, eighteen, for a sign made
+up of four strokes, a mark, and four more strokes, which occupies the
+chapter-citation position on five folios. Király and Tokai read the sign as
+eighteen. The readings following it are from Matthew 18 at 087v, 134r, and
+195v, Matthew 22 after 202v, and John 16 after 071r. Their dictionary has no
+entry for the sign, so the number is not counted as read and is printed in
+brackets on each folio.
 
 ## What this edition is worth, in numbers
 

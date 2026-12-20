@@ -13,10 +13,13 @@ result did.
       restored as bracketed guesses      975
       still with no reading at all         5  (one sign, five folios)
 
-The five are the chapter-number sign. It stands in the citation slot on five
-folios. Király and Tokai read it as 18, and the passage that follows it is
-Matthew 18 on three of the five, Matthew 22 on 202v and John 16 on 071r.
-`ktfolio.py` prints the number in brackets, without counting the sign as read.
+Five bracketed entries give the same chapter number, eighteen, for a sign made
+up of four strokes, a mark, and four more strokes, which occupies the
+chapter-citation position on five folios. Király and Tokai read the sign as
+eighteen. The readings following it are from Matthew 18 at 087v, 134r, and
+195v, Matthew 22 after 202v, and John 16 after 071r. Their dictionary has no
+entry for the sign, so the number is not counted as read and is printed in
+brackets on each folio.
 
 ## The three things that actually worked
 
