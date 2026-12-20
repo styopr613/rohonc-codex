@@ -110,7 +110,7 @@ PARTS = [
      "road to Damascus."),
     ("221v", "X. The Last Things, and the Writer's Own Days",
      "A table of portents by weekday; two dates, one of them the age of the "
-     "world at the Nativity as the Roman Martyrology gives it; and on 222v "
+     "world at the Nativity as the older Roman Martyrology gives it; and on 222v "
      "a calendar in which the sign Király and Tokai gloss as 'the name of "
      "the author' stands seven times. It is the only page in the book about "
      "the man who made it."),
@@ -420,7 +420,7 @@ The four pages also supplied a test that had not been available in 2018. Király
 
 The letter showed that the script was in use by 1571. That ruled out a nineteenth-century forgery. But when was the codex itself written? Comparing the four enclosed pages with the manuscript, the four scholars concluded that by 1571 the codex had already been written at least as far as folio 65, and probably as far as folio 161. The calculation that gave 1593 could no longer date the whole book.
 
-Two possibilities remained. The scribe may have worked on it slowly, over more than twenty years. Or he may have added the last leaves later. In either case, 1593 dates those last leaves only. The scribe's name is still not known.
+Two possibilities remained. The scribe may have worked on it slowly, over more than twenty years. Or he may have added the last leaves later. In either case, 1593 can date only those last leaves. The scribe's name is still not known.
 
 This edition is the first complete reading of the Rohonc Codex in a modern language. It presents the whole book in plain English, including passages whose readings remain uncertain. It is built on Király and Tokai's dictionary and grammar and uses frontier models to build and extend their published work. Their full translation remains unpublished.
 
@@ -464,7 +464,8 @@ signs that they read as "be healed".
 
 A hyphen inside a word (*cup-to*) is one sign of the manuscript
 read as the smaller signs it is built from. A piece of such a word can carry
-a mark of its own: *+* read, *?* read from one passage, *°* a guess. This script writes phrases without
+a mark of its own: *+* read, *?* read from one passage, *°* a guess. A *[?]* in
+such a word is a piece with no reading. This script writes phrases without
 spaces, which is the central fact Király and Tokai established about it. A `~`
 marks a spelling their own apparatus files as a variant. A vertical bar is a
 gap or an unreadable glyph in the transcription.
@@ -810,13 +811,13 @@ replication would show how well that result holds up."""},
 carries its genre's material without alteration here.
 
 Two things a modern reader meets in the sermons are worth naming.
-The siege in which a starving mother eats her own child, at 111v–112r, is not
-an invention of this book: it is scripture, at 4 Kings 6:28–29 (2 Kings 6:28–29
+The siege in which the starving eat their own sons, at 111v–112r, is not
+an invention of this book: a mother who eats her child in a siege is scripture, at 4 Kings 6:28–29 (2 Kings 6:28–29
 in modern numbering) and Lamentations 4:10, under the curse of Deuteronomy
 28:53–57, and it reached the medieval
 Passion sermon through Josephus' account of Jerusalem. The arithmetic on the
-same leaves -- thirty Jews sold for one penny, because Judas sold the Lord for
-thirty -- is not scripture. It is a medieval addition out of the Vindicta
+same leaves -- thirty heads sold for one denarius, with Judas named beside the
+sale -- is not scripture. It is a medieval addition out of the Vindicta
 Salvatoris tradition, and it is anti-Jewish polemic of a kind that ran through
 Passion preaching all over Europe.
 
@@ -843,7 +844,7 @@ In Romanian carols recorded in the nineteenth and twentieth centuries, Judas tak
 **Adam healed by the branch has a Hungarian relative.** In the Golden Legend,
 Seth comes back with the branch and finds Adam dead.
 
-In the Teleki codex, Hungarian, 1525 to 1531, and nowhere else, Adam is still
+In the Teleki codex, Hungarian, 1525 to 1531, Adam is still
 alive. On 006r he is alive and more: his eyes are opened.
 
 No source has the healing. It is the book's own.
@@ -862,7 +863,7 @@ or one of its sources, is not known.
 reading of the Samaritan's two pence that is not Augustine's.
 
 At 084r he tells of Augustine and the child emptying the sea into a hole, a
-story first printed in 1483.
+story Caxton added to the Golden Legend in 1483.
 
 Both are what a preacher picks up from sermon books and church pictures. That
 fits a man writing from memory.

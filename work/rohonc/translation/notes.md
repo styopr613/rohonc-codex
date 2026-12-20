@@ -60,10 +60,10 @@ source: 002r:10, 001v:3; K&T entry for the sign glossed "hide oneself"; Douay-Rh
 ## anchor: 5,199. That is precisely the figure of the Roman
 at: «Five thousand one hundred and ninety-nine years passed»
 
-The Roman Martyrology's Christmas proclamation gives the age of the world at
+The Roman Martyrology's Christmas proclamation, in its older text, gives the age of the world at
 the Nativity as 5,199 years. The codex spells the same figure out sign by
 sign: five thousand, and a hundred, and nine ten, and nine.
-source: 223v:9–10; *Martyrologium Romanum*, 25 December
+source: 223v:9–10; *Martyrologium Romanum* (1846 printing), 25 December
 
 ## anchor: «thousand year, five hundred, and six ten year»
 at: «One thousand five hundred and sixty years have passed»
@@ -74,8 +74,8 @@ in a letter of 28 June 1571 with the codex, the authors conclude that the
 codex was written at least as far as folio 65, and probably folio 161, by
 then. (*Cryptologia*,
 doi:10.1080/01611194.2026.2711207.) The count on this line runs from the departure to the Father, named on line 1 of the same
-folio, not from the Nativity; 33 plus 1560 is 1593. The addition is this
-edition's, not the manuscript's. Counted from the same point, the two
+folio, not from the Nativity; 33 plus 1560 is 1593. The addition is
+Tokai's (2011), not the manuscript's. Counted from the same point, the two
 thousand years that 222r:2–4 sets before the judgment end in 2033; the note
 on the question at 223v gives that count.
 source: 223v:1–2, 222r:2–4; Király and Tokai, *Cryptologia* 42:4 (2018); Láng, Bobory, Király and Tokai, *Cryptologia* (2026)
@@ -389,10 +389,8 @@ source: 223v:5–7; proposals.json, tiers B and G
 at: «Saint John writes in the second chapter of his book: Nicodemus»
 
 The rubric names John's second chapter and the reading that follows is John's
-third, the night visit of Nicodemus. In an earlier check, sixteen of the codex's
-chapter citations were read against the passage that follows them; ten named the
-right chapter of the right evangelist, and this is one of the six that did not.
-source: 090v:8–9; Douay-Rheims John 3:1–21; ROHONC.md, the citation check (sixteen folios)
+third, the night visit of Nicodemus.
+source: 090v:8–9; Douay-Rheims John 3:1–21
 
 ## anchor: The sign Király and Tokai gloss as *the name of the author* stands five
 at: «Hail, holy Mary, mother of God and gate into Paradise.»
@@ -543,13 +541,13 @@ of their expression "immediately", four times on the folio. No source has Adam h
 Golden Legend, in the Invention of the Holy Cross, has the angel give Seth a
 branch of the tree Adam ate from and say that when it bears fruit Adam "should
 be guerished and all whole"; Seth comes home to find Adam dead and plants it
-on his grave. The Érdy codex (1526–27) follows that; the Teleki codex
-(1525–31) is the one telling in which Adam is still alive when Seth comes
-back, and asks him to plant the branch at his head when he dies. The Life of Adam and Eve, chapters 40–42,
+on his grave. The Érdy codex (1526–27) follows that; in the Teleki codex
+(1525–31) Adam is still alive when Seth comes
+back, and asks him to plant the branch at his head when he dies. The Life of Adam and Eve, chapters 40–45,
 sends Seth for the oil of mercy and has Michael refuse it until the end of
-time. Of the tellings named here, the Teleki codex alone has Adam alive when
-Seth comes back, and this book alone has him healed.
-source: K&T entries for the signs glossed "branch or seedling or seed", "light" (b), "heal" (III) and "place" (b, expr. immediately); 006r:1–3, 9–11; Caxton's Golden Legend, The Invention of the Holy Cross; Latin Life of Adam and Eve 40–42; Érdy-kódex, Teleki-kódex, as quoted in Borbála Lovas, "Ádám a kereszt alatt" (ELTE, magyar-irodalom.elte.hu)
+time; Seth comes home with spices to a living Adam, who dies six days later.
+Of the tellings named here, this book alone has him healed.
+source: K&T entries for the signs glossed "branch or seedling or seed", "light" (b), "heal" (III) and "place" (b, expr. immediately); 006r:1–3, 9–11; Caxton's Golden Legend, The Invention of the Holy Cross; Latin Life of Adam and Eve 40–45; Érdy-kódex, Teleki-kódex, as quoted in Borbála Lovas, "Ádám a kereszt alatt" (ELTE, magyar-irodalom.elte.hu)
 
 ## anchor: «Master, when will judgment day come?» (223v)
 at: «Master, when will doomsday come?»
@@ -841,6 +839,90 @@ at: «Saint Matthew writes in the fifteenth chapter»
 
 The rubric at 210r:2–3 names Matthew and gives chapter fifteen, but the reading at 210r–211r contains the dispute over the prince of devils and the unclean spirit returning with seven others, which Matthew tells in chapter 12 and Luke in chapter 11.
 source: 210r:2–3, 210r:7–9, 210v; Douay-Rheims Matthew 12:22–45, Luke 11:14–26
+
+## anchor: «seventh chapter» (055r)
+at: «In the seventh chapter, the three Marys»
+
+The rubric at 054v and 055r:1 names Mark and gives chapter seven, but the reading at 055r tells of the three Marys going to the tomb and finding a young man sitting there, from Mark 16:1–8.
+source: 054v, 055r:1–5; Douay-Rheims Mark 16:1–8
+
+## anchor: «seventh chapter» (057v)
+at: «Saint Mark writes of Christ’s death in the seventh chapter»
+
+The rubric at 057v:10 names Mark and gives chapter seven, but the reading at 057v:10–058r describes Christ's death on the cross, an earthquake, split rocks, and the darkening of the sun and moon. The death is in Mark 15:37; the earthquake and split rocks are in Matthew 27:51, not in Mark.
+source: 057v:10–12; Douay-Rheims Mark 15:37, Matthew 27:51
+
+## anchor: «first chapter» (059v)
+at: «In the first chapter, Saint Luke writes that two apostles»
+
+The rubric at 059v:2 names Luke and gives "one", but the reading at 059v–061r concerns the two disciples on the road to Emmaus, from Luke 24:13–35, in Luke's last chapter.
+source: 059v:2, 059v:4–8; Douay-Rheims Luke 24:13–35
+
+## anchor: «seventeenth chapter» (069r)
+at: «Saint Luke writes in the seventeenth chapter»
+
+At 069r:8–9, the rubric names Luke and gives a numeral Király and Tokai read as seventeen, but the reading at 069r–070v concerns the vine and branches at the Last Supper, from John 15:1–6. This passage is not in Luke.
+source: 069r:8–9, 069r:10–14; Douay-Rheims John 15:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
+
+## anchor: «twenty-five chapters» (072r)
+at: «written by Saint Mark, in twenty-five chapters»
+
+The rubric at 072r:3–4 names Mark and gives a numeral Király and Tokai read as twenty-five, although Mark has sixteen chapters. The reading at 072r describes Jesus appearing to the apostles at table, from Mark 16:14.
+source: 072r:3–4, 072r:8–10; Douay-Rheims Mark 16:14; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 9
+
+## anchor: «second chapter» (080v)
+at: «Saint Luke writes in the second chapter of his book. Forty days»
+
+The rubric at 080v:5 names Luke and gives chapter two, but the reading at 080v–081v describes the apostles at prayer and the promise of the Holy Spirit for the fiftieth day. This is Pentecost, which Luke tells in Acts 2, not in his gospel.
+source: 080v:5, 080v:6–9, 081r; Douay-Rheims Acts 2:1–4
+
+## anchor: «sixth chapter» (088v)
+at: «Saint Luke writes in the sixth chapter that the Lord Jesus spoke»
+
+At 088v:2–3, the rubric names Luke and gives chapter six, but the reading at 088v–090v is the rich man and Lazarus, from Luke 16:19–31.
+source: 088v:2–3; Douay-Rheims Luke 16:19–31
+
+## anchor: «first chapter» (113r)
+at: «Saint Matthew writes in the first chapter»
+
+The rubric at 113r:7 names Matthew and gives chapter one, but the reading at 113r–113v tells of the younger of two sons taking his share and going far away, from Luke 15:11–32. This story is not in Matthew.
+source: 113r:7, 113r:9–12; Douay-Rheims Luke 15:11–32
+
+## anchor: «seventh chapter» (118v)
+at: «Saint Luke writes in the seventh chapter»
+
+The rubric at 118v:7 names Luke and gives chapter seven, but the reading at 118v–119r contains the sinners coming to Jesus, the murmuring Pharisees, and the lost sheep, from Luke 15:1–7.
+source: 118v:7, 118v:8–119r:6; Douay-Rheims Luke 15:1–7
+
+## anchor: «second chapter» (130r)
+at: «from the second chapter of Saint John’s writing»
+
+At 130r:6, the rubric names John and gives chapter two, but the reading at 130r–130v contains the questions of Thomas and Philip at the Last Supper, from John 14:5–9.
+source: 130r:6, 130r:8–130v; Douay-Rheims John 14:5–9
+
+## anchor: «sixth chapter» (167r)
+at: «Saint Luke writes in the sixth chapter that the Lord Jesus said»
+
+The rubric at 167r:2–3 names Luke and gives chapter six, but the reading at 167r–168r concerns the steward accused of wasting his master's goods, from Luke 16:1–9.
+source: 167r:2–3, 167r:4–8; Douay-Rheims Luke 16:1–9
+
+## anchor: «sixth chapter» (175v)
+at: «Holy Luke writes in the sixth chapter»
+
+The rubric at 175v:1–2 names Luke and gives chapter six, but the reading at 175v–176r describes Jesus sitting tired at a well, the disciples going for bread, and a woman arriving, from John 4:5–8. This passage is not in Luke.
+source: 175v:1–2, 176r:1–4; Douay-Rheims John 4:5–8
+
+## anchor: «second chapter» (182v)
+at: «Holy Luke writes in the second chapter.»
+
+At 182v:7–8, the rubric names Luke and gives chapter two, but what follows at 182v–183r is not a gospel reading. It tells of Chosroes taking Jerusalem and carrying off the Cross, from the legend of the Exaltation of the Cross.
+source: 182v:7–8, 183r:1–5
+
+## anchor: «twenty-fifth chapter» (199r)
+at: «Saint Matthew writes in the twenty-fifth chapter»
+
+The rubric at 199r:2–3 names Matthew and gives a numeral Király and Tokai read as twenty-five, but the reading at 199r–199v concerns a man with a vineyard and two sons, from Matthew 21:28–32.
+source: 199r:2–3, 199r:9–199v:5; Douay-Rheims Matthew 21:28–32; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 9
 
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
 at: «Three thousand five hundred and seventy years passed»

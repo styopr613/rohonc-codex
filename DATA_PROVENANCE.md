@@ -228,8 +228,8 @@ supplied:
 - **Borbála Lovas, "Ádám a kereszt alatt" (Adam under the cross), a
   Hungarian study on the ELTE server.** Quotes the Seth episode from the Érdy
   codex (1526–27), the Teleki codex (1525–31) and the Debreceni codex (1519),
-  which were not reachable themselves, and says the Teleki codex is the one
-  telling in which Adam is alive when Seth returns. Read at
+  which were not reachable themselves, and says that among these Hungarian
+  tellings the Teleki codex is the one in which Adam is alive when Seth returns. Read at
   `https://magyar-irodalom.elte.hu/arianna/plaustrum/01LBoriD.html`.
 - **The Old Hungarian Corpus (Ómagyar Korpusz), Hungarian Research Centre for
   Linguistics.** The plain text of all 47 Old Hungarian codices it holds,

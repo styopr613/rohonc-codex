@@ -808,7 +808,7 @@ Jesus said to the Jews, “Believe what I preach to you. In the year of judgment
 
 A holy prophet was taken up, and so was Elijah the prophet. Whoever keeps God’s commandment does not commit sin. Many who keep God’s commandment are saved and suffer no pain, forever and ever. Amen. The names of our people are written in heaven’s house. There is also everlasting death for body and soul. Amen. (198v)
 
-Here begins this holy gospel. Saint Matthew writes in the fifth chapter that when Jesus was thirty-three and a half, he preached in Jerusalem to his apostles and the Jewish people. (199r)
+Here begins this holy gospel. Saint Matthew writes in the twenty-fifth chapter that when Jesus was thirty-three and a half, he preached in Jerusalem to his apostles and the Jewish people. (199r)
 
 “There is a vineyard,” Jesus said. A rich man had two sons, one a Jew and the other a pagan. He told his Jewish son, “Go and work in the Lord’s vineyard today.” The son said he would go. The rich man also sent his second son to tend the vines, and it was the pagan son who went. Jesus asked the high priests and his apostles, “Which son did what was right?” The high priests answered, “The pagan son.” Jesus said, “You Jews have answered rightly.” (199r–200r)
 
