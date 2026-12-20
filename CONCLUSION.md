@@ -323,12 +323,12 @@ guesses land on a word that actually stands in the verse the folio cites. The
 weakest are the last two leaves, 224r and 224v, the worst-preserved in the
 manuscript, whose brackets are tagged WEAK in the deposit.
 
-Five brackets carry a chapter number that differs from folio to folio. One
-sign, written as four strokes, a mark and four strokes, stands in the
-chapter-citation slot on five folios, and the passage that follows it is
-Matthew 16 on 195v, Matthew 18 on 134r, Matthew 22 on 202v and Luke 14 on
-071r. One sign cannot be four chapters, so it is not read; `ktfolio.py` simply
-prints the chapter each folio's own following text shows.
+Five brackets carry the chapter number eighteen. One sign, written as four
+strokes, a mark and four strokes, stands in the chapter-citation slot on five
+folios. Király and Tokai read it as 18. The passage that follows it is
+Matthew 18 on 087v, 134r and 195v, Matthew 22 on 202v and John 16 on 071r.
+Their dictionary has no entry for the sign, so it is not counted as read;
+`ktfolio.py` prints the number in brackets.
 
 ## The dictionary cites the manuscript, and the citations had never been followed back
 

@@ -818,6 +818,12 @@ at: «set a denarius before him»
 The tax brought before Jesus at 196r:8–9 and 196v:1 is not followed up; the next words give Peter the keys.
 source: 196r:8–9, 196v:1–2
 
+## anchor: «eighteenth chapter» (202v)
+at: «Saint Matthew writes in the eighteenth chapter that when Jesus was thirty-three and a half»
+
+The rubric names Matthew's eighteenth chapter and the reading that follows is Matthew's twenty-second, the tribute to Caesar. Király and Tokai read the number as eighteen; the same sign stands before readings from Matthew 18 at 087v and 195v.
+source: 202v:8, 203r:1–203v:6; Douay-Rheims Matthew 22:15–21; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
+
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
 at: «Three thousand five hundred and seventy years passed»
 
@@ -870,6 +876,12 @@ at: «I am leaving to die. If I do not die, the Holy Spirit will not come to you
 
 Book Two gives “Paraclete” in brackets at 068v:8. The next two lines name the Holy Spirit whom Jesus promises to send.
 source: 068v:8–11
+
+## anchor: «eighteenth chapter» (071r)
+at: «Saint Luke writes in the eighteenth chapter of his book»
+
+The rubric names Luke's eighteenth chapter and the reading that follows is John's sixteenth, the sorrow that turns to joy. Király and Tokai read the number as eighteen; three of their other examples stand before readings from Matthew 18, at 087v, 134r and 195v.
+source: 071r:10, 071v:1–12; Douay-Rheims John 16:2, 16:20–22; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: the Samaritan and the Lord (106v)
 at: «He poured wine on Adam’s wound»

@@ -1,17 +1,15 @@
 """Restorations that differ from folio to folio, keyed (page, sign).
 
-proposals.json holds ONE gloss per sign, which is right for a dictionary and
-wrong for five signs in this book. The chapter-number sign written as four
-strokes, a mark, four strokes stands on five folios and the passage that
-follows it is Matthew 16 at 195v, Matthew 18 at 134r, Matthew 22 at 202v and
-Luke 14 at 071r. One sign, four chapters. Recorded as a failure in
-ktqueue.json and left dark for that reason.
+proposals.json holds ONE gloss per sign and has no entry for the chapter
+number written as four strokes, a mark, four strokes. It stands on five
+folios. Király and Tokai read it as 18 (Cryptologia 2026, "The grammar of the
+Rohonc Codex", p. 8). The passage that follows is Matthew 18 at 087v, 134r
+and 195v. At 202v it is Matthew 22 and at 071r John 16: there the rubric
+names the wrong chapter.
 
-This file does not solve that. It only lets the READER'S EDITION print, in
-brackets, the chapter the folio's own following passage shows, folio by
-folio, the same way ktsensefit prints the sense the passage uses. The deposit
-is untouched: nothing here is a reading, nothing here is counted, and every
-entry appears as [word] like any other guess.
+This file lets the READER'S EDITION print the number in brackets, folio by
+folio. The deposit is untouched: nothing here is counted, and every entry
+appears as [word] like any other guess.
 
     {"PAGE|HEX": ["gloss", "why"]}
 """

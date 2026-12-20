@@ -248,7 +248,7 @@ A blind soldier from Jerusalem named Longinus pierced the side of Jesus Christ w
 
 ### folios 053r–009v
 
-Many believed in the Lord Jesus Christ because of his power and went home rejoicing. When darkness came, the Jews who had crucified the Son of God were sorrowful and made accusations. From the ninth hour, Jesus had suffered on the cross for four hours. The Jews went home in sorrow, beating their breasts, while the apostles were scattered in Galilee. (053r–053v)
+Many believed in the Lord Jesus Christ because of his power and went home rejoicing. When darkness came, the Jews who had crucified the Son of God were sorrowful and made accusations. It was the ninth hour. Jesus had suffered on the cross for four hours. The Jews went home in sorrow, beating their breasts, while the apostles were scattered in Galilee. (053r–053v)
 
 Then two merciful men of Jerusalem, Joseph and Nicodemus, asked Pilate for the body of the suffering Lord Jesus. Afterward they went away. The two men went to where many Jews had gathered and saw the Virgin Mary and Mary Magdalene. Many people went through Jerusalem in alarm, for the Jews wanted Jesus taken down from the cross. Mary had escaped the Jews and was now on the mount. (053v–054r)
 
@@ -308,7 +308,7 @@ Here begins this holy gospel. Saint Luke writes in the seventeenth chapter of hi
 
 Saint Paul the apostle says, “If you want to be saved, ask for three things in Jesus’ name. First, as the letter says, love the Lord God above all creation, and love everyone as your neighbour. Second, believe in the Lord Jesus and ask in his name. Third, ask the Lord Jesus for salvation in his name, and you will be saved.” Here ends this apostle’s holy gospel. Amen. (070v–071r)
 
-Here begins this holy gospel. Saint Luke writes in the fourteenth chapter of his book that at the Last Supper Jesus said to his apostles, “Every one of you, believe in the Lord’s name. The Jews will put the Lord to death. You will grieve deeply for him while they rejoice. But after a little while your sorrow will turn to joy. A woman suffers greatly when she gives birth to a son, but once he is born, she rejoices in him.” He said to Peter, “Now you are sorrowful while the Jews rejoice, but in the year of judgment your sorrow will become great joy.” Here ends this holy gospel. (071r–071v)
+Here begins this holy gospel. Saint Luke writes in the eighteenth chapter of his book that at the Last Supper Jesus said to his apostles, “Every one of you, believe in the Lord’s name. The Jews will put the Lord to death. You will grieve deeply for him while they rejoice. But after a little while your sorrow will turn to joy. A woman suffers greatly when she gives birth to a son, but once he is born, she rejoices in him.” He said to Peter, “Now you are sorrowful while the Jews rejoice, but in the year of judgment your sorrow will become great joy.” Here ends this holy gospel. (071r–071v)
 
 Here begins the holy gospel written by Saint Mark, in twenty-five chapters. The apostles were sitting at a table in the Lord’s house in Jerusalem, where Jesus had eaten supper. Jesus appeared among them, sat at the table, and urged them to believe. (072r)
 
@@ -818,7 +818,7 @@ Jesus then told a third parable. A king held a wedding for his son and invited e
 
 When the king entered his house, he saw a man in ragged clothes who had come without a wedding garment. The king called him “friend.” Who was this man? The king spoke to Gabriel, his friend and brother. Then Gabriel ordered an angel, “Bind the guest hand and foot and cast him out into darkness. There will be weeping and grinding of teeth forever.” May the Lord God be loved. Here ends this holy gospel. (202r–202v)
 
-Here begins this holy gospel. Saint Matthew writes in the twenty-second chapter that when Jesus was thirty-three and a half, he was preaching in Jerusalem. Some Jews came to him and said, “Master, we know you are truthful and righteous, a prophet of the Lord who truly teaches God’s way. The Jews collect one drachma from everyone, and the emperor is a pagan. Should we pay the tax to the emperor?” (202v–203r)
+Here begins this holy gospel. Saint Matthew writes in the eighteenth chapter that when Jesus was thirty-three and a half, he was preaching in Jerusalem. Some Jews came to him and said, “Master, we know you are truthful and righteous, a prophet of the Lord who truly teaches God’s way. The Jews collect one drachma from everyone, and the emperor is a pagan. Should we pay the tax to the emperor?” (202v–203r)
 
 Jesus said, “Bring me the coin used to pay the tax.” They brought it before him, and he asked, “Whose image is this?” They answered, “The emperor’s.” He asked, “Whose writing is this?” They said, “The emperor’s.” Jesus replied, “The image is the emperor’s, and so is the writing. Give the emperor what you owe him, and give God what you owe God.” Here ends this holy gospel. (203v–204r)
 

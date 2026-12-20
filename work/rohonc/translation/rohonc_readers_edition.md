@@ -71,11 +71,11 @@ edition. The weakest of the weak are the last two leaves, 224r and 224v, which
 are the worst-preserved in the book and cite no source; their brackets are
 marked WEAK in the deposit and should be read as little more than placeholders.
 
-Five brackets carry a chapter number that differs from folio to folio. The
-sign is four strokes, a mark, four strokes, and the passage that follows it is
-Matthew 16 on 195v, Matthew 18 on 134r, Matthew 22 on 202v and Luke 14 on
-071r. One sign cannot be four chapters, so it is not read; each folio simply
-prints the chapter its own following text shows.
+Five brackets carry the chapter number eighteen. The sign is four strokes, a
+mark, four strokes, and Király and Tokai read it as 18. The passage that
+follows it is Matthew 18 on 087v, 134r and 195v, Matthew 22 on 202v and John 16
+on 071r. Their dictionary has no entry for the sign, so it is not counted as
+read; each folio prints the number in brackets.
 
 ## What this edition is worth, in numbers
 
@@ -263,7 +263,7 @@ words. There are 969 of them now.
 
 > at the gate of Eden; and one creature can be within Eden, but the angel. And the Lord God said, upon the angel, this fill, three from the hour, and from two-two-two-two said | to Elijah. The angel of God: Elijah, when the Lord God [drove] Adam out […] from Paradise; and then | Eve he dwelt in the field many years; and Adam had Eve offspring, these two sons. And the firstborn was Cain, and the second … named, was Abel. Third, by name, was Seth. And then Adam was blind from the eyes; and then Adam went into Paradise the son […]; and this son was [Cain] the son [Abel] Adam. And then Adam said: bring, Adam, from the tree.
 
-  1  on-~gate Eve Eden and one create
+  1  on-~gate Eve? Eden and one create
   2  can_be inside Eden but angel and_said Lord_God
   3  on-angel this fill three from hour and from two-two-two-two say | to
   4  Elijah God angel Elijah then Lord_God ~Adam
@@ -645,7 +645,7 @@ words. There are 969 of them now.
   3  proud on-one paralytic man^ because man^ healing.
   4  do in_turn-ten can show Lord-Jesus inside Galilee
   5  one king son because exist on-die and son healing.
-  6  ~do in_turn-and can show Lord-Jesus inside Jerusalem evil^
+  6  ~do in_turn-eleven can show Lord-Jesus inside Jerusalem evil^
   7  then Lord inside one man^ devil = exorcise
   8  first before be_born Lord-Jesus-Christ son God cannot.
   9  one prophet one forefather this miracle.
@@ -2099,7 +2099,7 @@ words. There are 969 of them now.
 
 ## 071r — the great commandment, repeated
 
-> somebody, Paul: love the Lord God, from the literal, [above] every creature, and everybody | how? the neighbour […] and the man shall be saved. The second has somebody, Paul, asks within the Lord's | and name: leave, believe; asks somebody, Paul: of Lord Jesus, in the Lord's name. The third he has, Paul the man asks in the Lord's name, saved by Lord Jesus, in the Lord's name; and the man shall be saved. Here ends this apostle's holy gospel [amen] Here begins this holy gospel, written by holy Luke, in [fourteen] of his writing. Lord Jesus said to his apostles at the last supper: you shall be driven out
+> somebody, Paul: love the Lord God, from the literal, [above] every creature, and everybody | how? the neighbour […] and the man shall be saved. The second has somebody, Paul, asks within the Lord's | and name: leave, believe; asks somebody, Paul: of Lord Jesus, in the Lord's name. The third he has, Paul the man asks in the Lord's name, saved by Lord Jesus, in the Lord's name; and the man shall be saved. Here ends this apostle's holy gospel [amen] Here begins this holy gospel, written by holy Luke, in [eighteen] of his writing. Lord Jesus said to his apostles at the last supper: you shall be driven out
 
   1  somebody Paul love Lord_God from literal every create and everybody = | how?
   2  to neighbour [?]-from-°creature and exist somebody be_saved
@@ -2110,7 +2110,7 @@ words. There are 969 of them now.
   7  from Lord-Jesus inside of-Lord name and exist
   8  somebody be_saved end this apostle holy-gospel [amen]
   9  here_begins this holy_gospel write
- 10  holy-Luke inside [fourteen] | of
+ 10  holy-Luke inside [eighteen] | of
  11  write say Lord-Jesus apostle of-Lord
  12  at_the_Last_Supper = you | chase
 
@@ -3744,7 +3744,7 @@ words. There are 969 of them now.
 
 > And [he] placed the angel with the sword at the gate of Eden; and one creature can be within Eden; but the angel. And then the Lord Jesus: this fill, three from the hour, said the Lord Jesus: this this silver [coin]; and it is lost then, from the forbidden fruit, [which] the two ate. Adam; and Eve and Adam slid out; cast out, the Lord, the Father, the Son, the Holy Spirit; and then hell, the evil; from Adam and Eve taken, from the good, one commandment of God; which chapter Adam and Eve had.
 
-  1  and place^ angel sword on-gate Eve
+  1  and place^ angel sword on-gate Eve?
   2  Eden and one create can_be inside
   3  Eden but angel and_said Lord-Jesus
   4  this fill three from hour say Lord-Jesus this SUBJ this
@@ -5722,8 +5722,8 @@ words. There are 969 of them now.
   2  Lord the_Father on-right from_there have-Lord go-Lord judge
   3  the_living and the_dead and before ascension bless every all_the_world
   4  world here_begins this holy_gospel.
-  5  write holy-Matthew | [sixteen]
-  6  two-two chapter of-write.
+  5  write holy-Matthew | [eighteen]
+  6  = chapter of-write.
   7  time then | Lord
   8  Jesus thirty half-+three time say disciple^ Lord-Jesus.
   9  Master who? exist to-Lord he on_Holy inside heaven
@@ -5914,7 +5914,7 @@ words. There are 969 of them now.
 
 ## 202v — bind him hand and foot
 
-> said, within the Lord God's heaven house, found, the year; good, said this king, Gabriel, friend, brother by name, this most high, to, sat, the will; Gabriel spoke and said: bind the man's hands and feet, and cast the man out, the angel, outside, darkness there is seen the grinding of teeth, weeping, ever ever. Here ends this holy gospel. The Lord God, be loved. This holy gospel begins, written by holy Matthew, [twenty-two] chapter | of the writing: the time, then, | the Lord Jesus, thirty-three and a half [years]; at that time
+> said, within the Lord God's heaven house, found, the year; good, said this king, Gabriel, friend, brother by name, this most high, to, sat, the will; Gabriel spoke and said: bind the man's hands and feet, and cast the man out, the angel, outside, darkness there is seen the grinding of teeth, weeping, ever ever. Here ends this holy gospel. The Lord God, be loved. This holy gospel begins, written by holy Matthew, [eighteen] chapter | of the writing: the time, then, | the Lord Jesus, thirty-three and a half [years]; at that time
 
   1  say inside of-Lord_God heaven house find-~year good say this king
   2  Gabriel friend brother-+name this-high to-°sat will
@@ -5923,7 +5923,7 @@ words. There are 969 of them now.
   5  there exist see grinding tooth weep ever
   6  ever here_ends this holy_gospel Lord_God be_loved
   7  here_begins this holy_gospel write.
-  8  holy-Matthew [twenty_two] chapter | of.
+  8  holy-Matthew [eighteen] chapter | of.
   9  write time then | Lord
  10  Jesus thirty half-three time
 

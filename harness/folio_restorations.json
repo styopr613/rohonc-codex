@@ -1,8 +1,23 @@
 {
  "_note": "Per-folio guesses. Tier G by nature: printed [word], never counted. See ktfolio.py.",
- "195v|0600600600601f7": ["sixteen", "195v cites its chapter here and the passage that follows, on 196r, is Peter and the keys and the third day -- Matthew 16:13-21. The sign is four strokes, a mark, four strokes, and it stands on five folios whose following passages are four DIFFERENT chapters, so it cannot be one number. Printed here as the chapter this folio's own text shows."],
- "134r|080080080080451080080080080": ["eighteen", "134r's following passage is the king who takes account of his servants and the unforgiving servant, which runs on into 134v and 135r -- Matthew 18:23-35."],
- "202v|0600600600601f7060060060060": ["twenty_two", "202v's following passage, on 203r, is the tribute to Caesar: 'Master, we know that thou art a true speaker... shew me the coin of the tribute' -- Matthew 22:15-21."],
- "071r|0800800800801f7080080080080": ["fourteen", "071r's following passage, on 071v, is the lowest place at the wedding feast -- Luke 14:7-11."],
- "087v|0600600600601f7060060060060": ["eighteen", "087v cites no verse and its sermon is on the poor man of God (reader pass 3, 2026-09-26; earlier printed as the man who is blind to God), leading into the rich man. The same shape as 134r, so the same number is printed, and this is the weakest of the five."]
+ "195v|0600600600601f7": [
+  "eighteen",
+  "Király and Tokai read the sign as 18 (Cryptologia 2026, 'The grammar of the Rohonc Codex', p. 8). The sign runs over the line here. The passage that follows, 195v:9 to 196r:7, is who is greatest in the kingdom of heaven and the little child -- Matthew 18:1-4."
+ ],
+ "134r|080080080080451080080080080": [
+  "eighteen",
+  "Király and Tokai read the sign as 18 (Cryptologia 2026, 'The grammar of the Rohonc Codex', p. 8). 134r's following passage is the king who takes account of his servants and the unforgiving servant, which runs on into 134v and 135r -- Matthew 18:23-35."
+ ],
+ "202v|0600600600601f7060060060060": [
+  "eighteen",
+  "Király and Tokai read the sign as 18 (Cryptologia 2026, 'The grammar of the Rohonc Codex', p. 8). The passage that follows, on 203r, is the tribute to Caesar -- Matthew 22:15-21 -- so the rubric names the wrong chapter here."
+ ],
+ "071r|0800800800801f7080080080080": [
+  "eighteen",
+  "Király and Tokai read the sign as 18 (Cryptologia 2026, 'The grammar of the Rohonc Codex', p. 8). The passage that follows, on 071v, is the sorrow turned to joy and the woman in travail -- John 16:2 and 16:20-22 -- so the rubric names the wrong gospel and chapter here."
+ ],
+ "087v|0600600600601f7060060060060": [
+  "eighteen",
+  "Király and Tokai read the sign as 18 (Cryptologia 2026, 'The grammar of the Rohonc Codex', p. 8). The sermon that follows speaks of the little child and of who does not go into heaven -- Matthew 18:1-6."
+ ]
 }

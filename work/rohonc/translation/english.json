@@ -1290,11 +1290,11 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
  },
  "071r": {
-  "english": "somebody, Paul: love the Lord God from the letter, above all creation, and everybody, how, to the neighbour ...; and somebody is saved. The second, somebody, Paul, has to ask in the Lord's name ... believe, ask, somebody, Paul, from the Lord Jesus in the Lord's name; the third, somebody, Paul, has to ask in the Lord's name, be saved, from the Lord Jesus in the Lord's name; and somebody is saved. End of this apostle's holy gospel, [amen]. Here begins this holy gospel. Holy Luke writes in the [fourteenth] of the writing, says the Lord Jesus to the Lord's apostles at the Last Supper: \"You ... chase",
+  "english": "somebody, Paul: love the Lord God from the letter, above all creation, and everybody, how, to the neighbour ...; and somebody is saved. The second, somebody, Paul, has to ask in the Lord's name ... believe, ask, somebody, Paul, from the Lord Jesus in the Lord's name; the third, somebody, Paul, has to ask in the Lord's name, be saved, from the Lord Jesus in the Lord's name; and somebody is saved. End of this apostle's holy gospel, [amen]. Here begins this holy gospel. Holy Luke writes in the [eighteenth] of the writing, says the Lord Jesus to the Lord's apostles at the Last Supper: \"You ... chase",
   "leaks": [
    "lett"
   ],
-  "corrected": "2026-09-26: Kiraly & Tokai's set phrases (harness/ktexpr.json) applied by hand; the earlier English rendered their phrases sign by sign. | 2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
+  "corrected": "2026-09-26: Kiraly & Tokai's set phrases (harness/ktexpr.json) applied by hand; the earlier English rendered their phrases sign by sign. | 2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-20: line 10, Király and Tokai read the sign as 18 (Cryptologia 2026, 'The grammar of the Rohonc Codex', p. 8); the earlier English had '[fourteenth]'. The passage that follows on 071v is John 16."
  },
  "071v": {
   "english": "\"the Jews out, on hearing how one has mercy, apostles, believe, every [one], to the Lord's name; and then you [they will] chase, want, apostles, say, this is ..., who, apostles, apostles.\" The Master [spoke]: \"And the Lord, the Jews [will make him] die, and you will be many sad over the Lord; in turn the Jews [will have] joy; [but] you [who are] sad, [your sorrow] [shall be turned] ... a little. How then one woman, the head, a son is born, remains in much suffering, has, but then, is born ... on the son joy.\" This [to] Peter: \"And you [are] sad, in turn the Jews [have] joy; [they] want many sad ..., and that on the year of judgement, in turn, you, sad, many [have] joy ..., and that on the year of judgement.\" Here ends this holy gospel.",
@@ -3515,7 +3515,6 @@
  "195v": {
   "english": "To the Lord's Father, on the heavenly kingdom, the Lord sits down, the Father on the right; from there the Lord has to go, the Lord, to judge the living and the dead; and before the ascension he blesses all the whole world. Here begins this holy gospel, written by holy Matthew, the eighteenth chapter of the writing. At that time then the Lord Jesus, thirty-three and a half; at that time the disciples say to the Lord Jesus: \"Master, who is to the Lord, he, on Holy, within heaven's ...\"",
   "leaks": [
-   "eighteenth",
    "whol"
   ],
   "corrected": "2026-09-29: written by hand from the folio's gloss lines and nothing else; the model's English for this folio had been refused by the leak gate, and the site showed no English. Leak check run on the hand text and recorded here. 2026-12-13 (numbers checked against Figure 5): lines 5-6 are 18 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the earlier English had '[sixteen], the fourth'."
@@ -3628,14 +3627,13 @@
   ]
  },
  "202v": {
-  "english": "[he] said: \"In the Lord God['s] heaven['s] house find ..., good.\" Said this king [to] Gabriel, friend, brother ..., this high ... will. Spoke Gabriel, said: \"Bind somebody [hand] and foot, and somebody cast out, angel, on out [into] darkness: there is seen grinding of teeth, weeping, ever, ever.\" Here ends this holy gospel. The Lord God be loved. Here begins this holy gospel. Holy Matthew writes [in the twenty-second] chapter of the writing: at that time then the Lord Jesus, at thirty-three and a half [years],",
+  "english": "[he] said: \"In the Lord God['s] heaven['s] house find ..., good.\" Said this king [to] Gabriel, friend, brother ..., this high ... will. Spoke Gabriel, said: \"Bind somebody [hand] and foot, and somebody cast out, angel, on out [into] darkness: there is seen grinding of teeth, weeping, ever, ever.\" Here ends this holy gospel. The Lord God be loved. Here begins this holy gospel. Holy Matthew writes [in the eighteenth] chapter of the writing: at that time then the Lord Jesus, at thirty-three and a half [years],",
   "leaks": [
    "seen",
    "spok",
-   "teeth",
-   "two"
+   "teeth"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-09-28: thirty, half-three is thirty-three and a half (Kiraly and Tokai's reading); it was printed three days."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-09-28: thirty, half-three is thirty-three and a half (Kiraly and Tokai's reading); it was printed three days. 2026-12-20: line 8, Király and Tokai read the sign as 18 (Cryptologia 2026, 'The grammar of the Rohonc Codex', p. 8); the earlier English had '[in the twenty-second]'. The passage that follows on 203r is Matthew 22:15-21."
  },
  "203r": {
   "english": "at that time preached the Lord Jesus in Jerusalem, and to leave, the Jews, to the Lord Jesus; and the Jews said, \"Master,\" the Jews: \"[Master], [we know] [thou art a] true man, and righteous, the Lord['s] prophet, because truly God's way goes, the Lord, and [of] the divine one ... have, king and emperor, [thou teachest], go, name, the Lord, learn how ... want, the divine one, take from, would say, do ... The Jews take from everybody on one drachma; the emperor, heathen.\" And the Jews said: \"How ... want, the Lord, take from, would say, do?\" Said",

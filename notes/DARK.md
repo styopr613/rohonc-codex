@@ -11,14 +11,12 @@ result did.
     of the 1,087:
       read properly, tiers A to D       ~110
       restored as bracketed guesses      975
-      still with no reading at all         5  (one sign, five folios,
-                                               four different chapters)
+      still with no reading at all         5  (one sign, five folios)
 
 The five are the chapter-number sign. It stands in the citation slot on five
-folios and the passage that follows it is Matthew 16, Matthew 18, Matthew 22
-and Luke 14. One sign cannot be four chapters, so it is not read. `ktfolio.py`
-prints the chapter each folio's own following text shows, in brackets, without
-claiming the sign is read.
+folios. Király and Tokai read it as 18, and the passage that follows it is
+Matthew 18 on three of the five, Matthew 22 on 202v and John 16 on 071r.
+`ktfolio.py` prints the number in brackets, without counting the sign as read.
 
 ## The three things that actually worked
 

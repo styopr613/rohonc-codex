@@ -522,7 +522,7 @@ and it matches.
 ## 007v — outside the garden: Cain, Abel, Seth, and Adam goes blind
 
 **1**  at the gate of Eden; and one creature
-`on-~gate Eve Eden and one create`
+`on-~gate Eve? Eden and one create`
 
 > Corrected 2026-12-13: the 'Eve'-like mark is the scribe's false start, as Király and Tokai explain (Cryptologia 2026, p. 20); printed before as 'at the gate Eve, Eden'.
 
@@ -1463,7 +1463,7 @@ without any dictionary at all.
 `one king son because exist on-die and son [?]`
 
 **6**  did. And the eleventh sign the Lord Jesus showed in Jerusalem: the evil
-`~do in_turn-and can show Lord-Jesus inside Jerusalem evil^`
+`~do in_turn-eleven can show Lord-Jesus inside Jerusalem evil^`
 
 > Corrected 2026-12-13: 11 in the grammar's numeral section (Király and Tokai, Cryptologia 2026, p. 8).
 
@@ -5040,8 +5040,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  Here begins this holy gospel, written by
 `begins this holy-gospel write`
 
-**10**  holy Luke, in [fourteen] of
-`holy-Luke inside [fourteen] | of`
+**10**  holy Luke, in [eighteen] of
+`holy-Luke inside [eighteen] | of`
 
 **11**  his writing. Lord Jesus said to his apostles
 `write say Lord-Jézus apostle <preposition_of_genitive>-Lord`
@@ -9073,7 +9073,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 ## 126r — the angel at the gate and the third hour
 
 **1**  And [he] placed the angel with the sword at the gate
-`and place^ angel sword on-gate Eve`
+`and place^ angel sword on-gate Eve?`
 
 **2**  of Eden; and one creature can be within
 `Eden and one create can_be inside`
@@ -13871,12 +13871,12 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `world begins this holy-gospel.`
 
 **5**  written by holy Matthew | eighteen
-`write holy-Matthew | [sixteen]`
+`write holy-Matthew | [eighteen]`
 
 > Corrected 2026-12-13: 18 across lines 5-6 in Király and Tokai's Figure 5; printed before as '[sixteen] … the fourth'.
 
 **6**  the chapter of the writing:
-`two-two chapter of-write.`
+`= chapter of-write.`
 
 **7**  the time, then, | the Lord
 `time then-exist | Lord`
@@ -14360,8 +14360,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  This holy gospel begins, written by
 `begins this holy-gospel write.`
 
-**8**  holy Matthew, [twenty-two] chapter | of
-`holy-Matthew [twenty_two] chapter | of.`
+**8**  holy Matthew, [eighteen] chapter | of
+`holy-Matthew [eighteen] chapter | of.`
 
 **9**  the writing: the time, then, | the Lord
 `write time then-exist | Lord`

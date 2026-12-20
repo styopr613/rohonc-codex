@@ -737,7 +737,7 @@
    "date": "1743",
    "lane": "book",
    "label": "A catalogue entry, perhaps",
-   "desc": "A 1743 catalogue of the Batthyany library at Rohonc lists 'Magyar imadsagok, volumen I in 12' -- Hungarian prayers, one small volume. It may or may not be the codex.",
+   "desc": "A 1743 catalogue of the Batthyány library at Rohonc lists 'Magyar imádságok, volumen I in 12' -- Hungarian prayers, one small volume. It may or may not be the codex.",
    "source": "en.wikipedia.org/wiki/Rohonc_Codex and hu.wikipedia.org/wiki/Rohonci_kodex, both read 2026-09-23; both say the identification is uncertain."
   },
   {
@@ -746,15 +746,15 @@
    "lane": "book",
    "label": "To the Academy",
    "star": true,
-   "desc": "Count Gusztav Batthyany gives his library at Rohonc, some 30,000 volumes, to the Hungarian Academy of Sciences. The codex is in it and takes the town's name. Most accounts say 1838; the Hungarian article on the town says 1839.",
-   "source": "en.wikipedia.org/wiki/Rohonc_Codex (1838); hu.wikipedia.org/wiki/Rohonc: '30 000 kotetes konyvtarat 1839-ben Batthyany Gusztav a Magyar Tudomanyos Akademianak ajandekozta.'"
+   "desc": "Count Gusztáv Batthyány gives his library at Rohonc, some 30,000 volumes, to the Hungarian Academy of Sciences. The codex is in it and takes the town's name. Most accounts say 1838; the Hungarian article on the town says 1839.",
+   "source": "en.wikipedia.org/wiki/Rohonc_Codex (1838); hu.wikipedia.org/wiki/Rohonc: '30 000 kötetes könyvtárát 1839-ben Batthyány Gusztáv a Magyar Tudományos Akadémiának ajándékozta.'"
   },
   {
    "year": 1840,
    "date": "c. 1840",
    "lane": "read",
    "label": "Toldy looks first",
-   "desc": "Ferenc Toldy is the first scholar to study it. Pal Hunfalvy follows; neither reads a word.",
+   "desc": "Ferenc Toldy is the first scholar to study it. Pál Hunfalvy follows; neither reads a word.",
    "source": "en.wikipedia.org/wiki/Rohonc_Codex; hu.wikipedia.org/wiki/Rohonci_kodex."
   },
   {
@@ -762,24 +762,24 @@
    "date": "1866",
    "lane": "read",
    "label": "Called a forgery",
-   "desc": "Karoly Szabo proposes that the codex is a hoax by Samuel Literati Nemes, a known forger of antiquities. The charge stands in the literature for a century and a half.",
+   "desc": "Károly Szabó proposes that the codex is a hoax by Sámuel Literáti Nemes, a known forger of antiquities. The charge stands in the literature for a century and a half.",
    "source": "en.wikipedia.org/wiki/Rohonc_Codex, citing Szabo 1866."
   },
   {
    "year": 1885,
    "date": "1884-85",
    "lane": "read",
-   "label": "Jirecek and Julg give up",
-   "desc": "Josef and Konstantin Jirecek, then Bernhard Julg at Innsbruck, examine it and find nothing they can read.",
+   "label": "Jireček and Jülg give up",
+   "desc": "Josef and Konstantin Jireček, then Bernhard Jülg at Innsbruck, examine it and find nothing they can read.",
    "source": "hu.wikipedia.org/wiki/Rohonci_kodex."
   },
   {
    "year": 1889,
    "date": "1889",
    "lane": "read",
-   "label": "Nemati counts 792 signs",
-   "desc": "Kalman Nemati counts the distinct signs and finds 792 -- far too many for an alphabet, which is the first real fact about the script.",
-   "source": "en.wikipedia.org/wiki/Rohonc_Codex: 'Nemati (1889) having counted 792'."
+   "label": "Némäti counts 792 signs",
+   "desc": "Kálmán Némäti counts the distinct signs and finds 792 -- far too many for an alphabet, which is the first real fact about the script.",
+   "source": "en.wikipedia.org/wiki/Rohonc_Codex: 'Némäti (1889) having counted 792'."
   },
   {
    "year": 1921,
@@ -793,33 +793,33 @@
    "year": 1970,
    "date": "1970",
    "lane": "read",
-   "label": "Gyurk: right to left, and numbers",
+   "label": "Gyürk: right to left, and numbers",
    "star": true,
-   "desc": "Otto Gyurk shows the writing runs right to left and finds the numbers. His observation that the repeated sequences break at the line is the one this edition's whole reading rests on.",
-   "source": "Otto Gyurk, 'Megfejtheto-e a Rohonci-kodex?', Elet es Tudomany 25 (1970), 1923-1928, cited in the book's Acknowledgment; en.wikipedia.org/wiki/Rohonc_Codex."
+   "desc": "Ottó Gyürk shows the writing runs right to left and finds the numbers. His observation that the repeated sequences break at the line is the one this edition's whole reading rests on.",
+   "source": "Ottó Gyürk, 'Megfejthető-e a Rohonci-kódex?', Élet és Tudomány 25 (1970), 1923–1928, cited in the book's Acknowledgment; en.wikipedia.org/wiki/Rohonc_Codex."
   },
   {
    "year": 1994,
    "date": "1990s",
    "lane": "read",
-   "label": "Locsmandi: not gibberish",
-   "desc": "Miklos Locsmandi runs the text through a computer and rejects the idea that it is meaningless filler.",
+   "label": "Locsmándi: not gibberish",
+   "desc": "Miklós Locsmándi runs the text through a computer and rejects the idea that it is meaningless filler.",
    "source": "en.wikipedia.org/wiki/Rohonc_Codex."
   },
   {
    "year": 1996,
    "date": "1996",
    "lane": "read",
-   "label": "Nyiri: Sumerian",
-   "desc": "Attila Nyiri reads it as Sumerian ligatures. Dismissed at once.",
+   "label": "Nyíri: Sumerian",
+   "desc": "Attila Nyíri reads it as Sumerian ligatures. Dismissed at once.",
    "source": "en.wikipedia.org/wiki/Rohonc_Codex."
   },
   {
    "year": 2002,
    "date": "2002",
    "lane": "read",
-   "label": "Enachiuc: Dacian",
-   "desc": "Viorica Enachiuc publishes a reading as a Daco-Romanian dialect of Vulgar Latin, a history of the Vlachs in the eleventh and twelfth centuries, read right to left and bottom to top. Rejected.",
+   "label": "Enăchiuc: Dacian",
+   "desc": "Viorica Enăchiuc publishes a reading as a Daco-Romanian dialect of Vulgar Latin, a history of the Vlachs in the eleventh and twelfth centuries, read right to left and bottom to top. Rejected.",
    "source": "en.wikipedia.org/wiki/Rohonc_Codex."
   },
   {
@@ -869,7 +869,7 @@
    "lane": "read",
    "label": "Király on its theology",
    "desc": "Király's paper on the theological character of the codex, with the transcription and dictionary put online at rechnitzer-kodex.hu so the claims can be checked.",
-   "source": "DATA_PROVENANCE.md section 2: A Rohonci kodex teologiai karaktere, in Hagyomany, Identitas, Tortenelem 2022 (publ. 2023)."
+   "source": "DATA_PROVENANCE.md section 2: A Rohonci kódex teológiai karaktere, in Hagyomány, Identitás, Történelem 2022 (publ. 2023)."
   },
   {
    "year": 2026,
@@ -1066,11 +1066,11 @@
    "kind": "had",
    "line": "Seth at Adam's grave, in Hungarian",
    "desc": "Made for the Poor Clares at Obuda; kept in Debrecen since 1753. One of three Hungarian codices of the 1520s that carry the Seth episode.",
-   "source": "National Szechenyi Library, nyelvemlekek.oszk.hu/adatlap/debreceni_kodex; Lovas, 'Adam a kereszt alatt' (ELTE); DATA_PROVENANCE.md section 6.",
+   "source": "National Széchényi Library, nyelvemlekek.oszk.hu/adatlap/debreceni_kodex; Lovas, 'Ádám a kereszt alatt' (ELTE); DATA_PROVENANCE.md section 6.",
    "short": "Debreceni codex"
   },
   {
-   "name": "The Erdy codex",
+   "name": "The Érdy codex",
    "place": "Lovold",
    "year": 1526,
    "date": "1526-27",
@@ -1078,7 +1078,7 @@
    "line": "the branch promised, the healing deferred",
    "desc": "Probably written by the Carthusian associated with Lovold; the exact place of composition is not certain.",
    "source": "Lovas (ELTE); DATA_PROVENANCE.md section 6.",
-   "short": "Erdy codex"
+   "short": "Érdy codex"
   },
   {
    "name": "The Teleki codex",
@@ -1193,15 +1193,15 @@
    "short": "Agreda"
   },
   {
-   "name": "Kalmany's folk tellings",
+   "name": "Kálmány's folk tellings",
    "place": "Szeged",
    "year": 1893,
    "date": "1893",
    "kind": "read",
    "line": "Elijah at the fall of the angels",
-   "desc": "Villages near Szeged; restated by Balint (1978).",
+   "desc": "Villages near Szeged; restated by Bálint (1978).",
    "source": "DATA_PROVENANCE.md section 6.",
-   "short": "Kalmany"
+   "short": "Kálmány"
   },
   {
    "name": "The Romanian carols of Judas",

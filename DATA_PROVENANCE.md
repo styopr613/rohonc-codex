@@ -178,7 +178,7 @@ supplied:
 - **Lajos Kálmány, *Világunk alakulásai nyelvhagyományainkban* (Szeged,
   1893).** Folk tellings from villages near Szeged: Elijah at the fall of the
   angels, Lucifer's war at the making of man, Elijah and Enoch taken up.
-  Public domain; the PDF is at `https://mek.oszk.hu/06900/06953/`: the Terjan
+  Public domain; the PDF is at `https://mek.oszk.hu/06900/06953/`: the Terján
   telling of Lucifer forming Elijah and Enoch is on p. 11, Elijah at the fall
   of the angels on pp. 28–29.
 - **Sándor Bálint, "Népi kozmogónia, természetismeret", *A Móra Ferenc
@@ -499,7 +499,7 @@ without one, and the Atlas page prints the whole list under the plates. The
 pages read on 2026-09-23, nothing copied, were the English and Hungarian
 Wikipedia articles on the codex (the Venetian paper of the 1530s, the 1743
 catalogue entry, the 1838 gift, the attempts from Toldy to Király and Tokai,
-Nemati's count of 792 signs), on Rohonc / Rechnitz (the Croat settlement of
+Némäti's count of 792 signs), on Rohonc / Rechnitz (the Croat settlement of
 1532, the 1839 date the Hungarian article gives for the gift, the town's
 passage to Austria in 1921), on Manlius Janos (the presses at Varasd,
 Monyorokerek, Nemetlovo, Sarvar and Keresztur), on the Long Turkish War,
