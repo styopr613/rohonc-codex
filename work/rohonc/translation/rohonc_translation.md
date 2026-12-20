@@ -2238,7 +2238,7 @@ Family stayed twelve years in Egypt.
 
 ---
 
-## 033r — over the brook Cedron, into the garden
+## 033r — over the brook Kidron, into the garden
 
 **1**  And Saint John tells of many miracles and much preaching
 `and speak holy-John many miracle and many ~preach`
@@ -3452,7 +3452,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  understood, went; Mary Magdalene, John [stood]; at that time
 `understand-go Mary Magdalene John [stood] time`
 
-## 049v — over the Cedron, and Simon carries it
+## 049v — over the Kidron, and Simon carries it
 
 **1**  I go, the Jews were [at] the Kidron; and then the Lord went
 `go I Jews exist Kidron and then go Lord`
@@ -4738,7 +4738,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > Peter's confession from Matthew 16:16, *thou art the Christ, the Son of the
 > living God*.
 
-## 067v — he that believeth and is baptized shall be saved
+## 067v — faith, salvation and the name of Jesus
 
 **1**  one [died]; and I on the third day up.
 `one [died] and I on_the_third_day up.`
@@ -6005,7 +6005,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > James 2:10, *whosoever shall keep the whole law, and yet offend in one
 > point, he is guilty of all*, set against the ten commandments.
 
-## 085v — Elijah calls down fire
+## 085v — Elijah tells of Moses and the fire
 
 **1**  our <subject marker> heaven [and] land, that is, has
 `our SUBJ heaven land that_is have`
@@ -6372,7 +6372,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > dip the tip of his finger in water, and cool my tongue... Son, remember
 > that thou in thy lifetime receivedst thy good things.*
 
-## 090r — a great gulf fixed, and they have Moses and the prophets
+## 090r — the great gulf, the prophet and the teacher
 
 **1**  said father Abraham: take Lazarus, [send] up [to] the world. And then
 `say father Abraham grab-Lazarus [send] up world and_said`
@@ -7207,7 +7207,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > own lame and resurrect signs on these lines. Lines 9-11 are a scholastic
 > question, whether Elijah did these, answered from the fathers.
 
-## 100v — the fathers on the sepulchre, a chronology, and the temple of forty-six years
+## 100v — the fathers on the sepulchre, a chronology, five towns and forty-six years
 
 **1**  the tomb, to heaven; on earth; after these writes [in three days]
 `tomb to-+heaven on-earth after_these write [in_three_days]`
@@ -7247,7 +7247,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > where "made" would stand (the Lord made first ... the sun and moon; Adam
 > ... fifty) and at 010v:9 before "heaven and earth". Flagged, not read.
 
-## 101r — Elijah's fire, and Enoch and Elijah kept for Antichrist
+## 101r — Elijah, Noah and the sword
 
 **1**  Then holy Elijah knelt down and prayed to the Lord God; to
 `time kneel_(down) holy-+Elijah and pray Lord-<divine> | to`
@@ -7622,7 +7622,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > Adam-or-man sign in the sense man, and I render it "the man" throughout
 > the parable.
 
-## 106r — stripped, half dead; the priest and the Levite pass by
+## 106r — Adam and the descendants of Abraham and Moses
 
 **1**  And the robbers began, to the man; the holy(?) found;
 `and begin robber to-~Adam ~rich ~find`
@@ -7698,7 +7698,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > binds Satan. The book puts the wounded man on the Samaritan's shoulder,
 > not his beast, the same word it uses for the cross at 103r:6.
 
-## 107r — which of these three was neighbour? Then Augustine begins
+## 107r — the Samaritan and the first coin
 
 **1**  the innkeeper: then [I] go; on doomsday all this, innkeeper, [I] give back.
 `innkeeper then go doomsday every this-innkeeper give_back`
@@ -8051,7 +8051,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > cross. The codex gives all five across 111r-112v, numbering them. Palm
 > Sunday on line 7 is Király & Tokai's own sign, cited by them at this line.
 
-## 111v — Jerusalem falls, and a mother eats her son
+## 111v — the fall of Jerusalem and the famine
 
 **1**  the Jews, the people, go, all scattered. And then, on the putting to death of the Lord,
 `Jews people go every scattered and then on-execute Lord`
@@ -8426,7 +8426,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > sign, which they cite at the same line. Lines 6-7 close the allegory by
 > listing the five senses again, as 113v did.
 
-## 116v — John the Baptist, and the soldiers and publicans who came to him
+## 116v — John the Baptist and the four groups
 
 **1**  Before the gospel:
 `before gospel-+<subj>`
@@ -8849,8 +8849,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  in that place, and died. And then Adam slept, into Paradise;
 `on-place die and then-exist Adam sleep inside +into_Paradise`
 
-**6**  and then the first table, from the hour; and then went the Holy Spirit
-`and then table first from hour and then go holy-spirit`
+**6**  and then fill, first, from the hour; and then went the Holy Spirit
+`and then fill first from hour and then go holy-spirit`
 
 **7**  within Paradise. And then this <subject marker> this, the garden; and
 `inside Paradise and_said this SUBJ this the_garden and`
@@ -8945,8 +8945,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  the Spirit of God, into heaven, land, within Eden.
 `Spirit_of_God^ on-heaven ~land inside Eden`
 
-**4**  And then the Lord Jesus: this second table, from the hour; and then
-`and_said Lord-Jesus this table two from hour and then`
+**4**  And then the Lord Jesus: this fill, two from the hour; and then
+`and_said Lord-Jesus this fill two from hour and then`
 
 **5**  left, the Lord, the Father, the Son, the Spirit; left into the kingdom of heaven,
 `leave Lord-father son spirit leave on-heaven land`
@@ -9070,7 +9070,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > cite only at 007r06 and 125r07). Read that way, line 8 says the serpent
 > slid out and was cast from the garden.
 
-## 126r — the angel at the gate, and the third saying
+## 126r — the angel at the gate and the third hour
 
 **1**  And [he] placed the angel with the sword at the gate
 `and place^ angel sword on-gate Eve`
@@ -9081,8 +9081,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  Eden; but the angel. And then the Lord Jesus:
 `Eden but angel and_said Lord-Jesus`
 
-**4**  this third table, from the hour, said the Lord Jesus: this <subject marker> this
-`this table three from hour say Lord-Jesus this SUBJ this`
+**4**  this fill, three from the hour, said the Lord Jesus: this <subject marker> this
+`this fill three from hour say Lord-Jesus this SUBJ this`
 
 **5**  silver [coin]; and it is lost then, from the forbidden fruit, [which] the two ate.
 `silver and exist lose then from forbidden_fruit eat two`
@@ -10046,7 +10046,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > because the rule that makes it a variant is written in their prose and not
 > as a variant code.
 
-## 140v — write it, and pray to the virgin Mary
+## 140v — write it, and pray to the Virgin Mary
 
 **1**  of the Lord God, the mount; then this man's mount, grape.
 `Lord_God of mount then-this-somebody mount grape.`
@@ -10364,7 +10364,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > at 064 and 119-120, and sense (2) "<a female person>" for 144v-147v, which
 > is here. The page renders their first sense and the block means the woman.
 
-## 145r — how shall we creatures speak?
+## 145r — how can a tree speak?
 
 **1**  queen, [who] took heaven [and] land, Lady Virgin Mary.
 `queen grab heaven land Lady Virgin_Mary`
@@ -10695,7 +10695,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 > died*, is the book's own; it is not a dictionary entry but every piece of
 > it is.
 
-## 149v — pulled out of the pit
+## 149v — Adam in the pit
 
 **1**  the pit; the man was scattered, and then the man was with the Lord;
 `pit scatter ~Adam and then-exist ~Adam exist-Lord`
@@ -10729,7 +10729,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 > ends against each other in the book's standing formula, *damned* against
 > *saved*, which it uses at 072v and 152r for Mark 16:16.
 
-## 150r — a certain man had two sons
+## 150r — the son sold three times
 
 **1**  writes the church father, pagan; first writes [a certain man] | on this
 `write church_father pagan first write [a_certain_man] | on-this`
@@ -10970,7 +10970,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 > on line 7, *to go with the Lord into the land of the Lord*, is the kingdom.
 > *Thief* stands nine times in nine lines.
 
-## 153v — today shalt thou be in paradise
+## 153v — the thief and Paradise
 
 **1**  the Lord; he is to the Lord [to] redeem; and the thief, the thief, one Lord
 `Lord he exist to-Lord redeem and thief thief one-Lord`
@@ -13443,7 +13443,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > Carmel as "a hill where John the Baptist baptizes", which is the codex's
 > own geography and not any gospel's.
 
-## 189v — Nain, the blind man, the cleansing of the temple
+## 189v — Nain, the blind man and the exorcism in Jerusalem
 
 **1**  the Lord Jesus fasted forty days; within Sunday the Lord
 `fast Lord-Jesus forty_days inside Sunday the_Lord`
@@ -13686,7 +13686,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > John 1:29, folded in -- the codex does this constantly, and it is why its
 > gospel readings so rarely match one book cleanly.
 
-## 193r — Simeon carries the news to the fathers in hell; the scribe marks the end of each line (EOL)
+## 193r — Simeon in the netherworld and the end-of-line marks
 
 **1**  ever, amen. Here ends this holy gospel. The Lord God <subject marker> love this.
 `ever amen here_ends this holy_gospel Lord_God SUBJ love this EOL`
@@ -15124,7 +15124,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > answered, and said to him: Do not we say well that thou art a Samaritan, and
 > hast a devil?* The accusation is on line 8 and the codex makes it Lucifer.
 
-## 214v — before Abraham was made, I am
+## 214v — the feast and the dispute over death
 
 **1**  and he on the holy feast healed the ill. And then the Lord Jesus within
 `and he on-holy-feast ill heal-Lord and_said Lord-Jesus inside`
@@ -15158,7 +15158,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > and the prophets.* The amen amen, the keeping and the not dying are here,
 > and the Jews' answer begins on line 9.
 
-## 215r — Abraham saw my day
+## 215r — before Abraham
 
 **1**  and the black one, God's word he heard, Abraham, and still is dead
 `and black <subject> God say hear Abraham and still <subject> [?]`
@@ -16077,7 +16077,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > where he went, what he carried, what he took. It is the only page in the
 > manuscript that is about the man who made it.
 
-## 224r — the last leaf but one
+## 224r — the next-to-last page
 
 **1**  ninety-six, little, one […]
 `nine-ten six little one-[?]`

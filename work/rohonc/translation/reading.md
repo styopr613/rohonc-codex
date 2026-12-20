@@ -398,7 +398,7 @@ Then a Jew rose at the table and cried, “Blessed are the poor in spirit, for t
 
 Here begins this holy gospel. Saint John writes in the sixth chapter of his book: the Lord Jesus said to his apostles and the Jewish people, “You are to eat the Lord’s body and drink the Lord’s blood.” (095r)
 
-At the Last Supper, Jesus took a baked cake in his hands, blessed the bread, and set it before himself. He gave a cup of wine, poured water into it, blessed the wine and water, and set the cup before himself. He said, “Whoever eats this bread eats the Lord’s body. Whoever does not eat this bread and believe in the Lord is damned and cut off. Whoever believes in the Lord and eats and drinks the holy host from the altar lives forever and ever. Amen.” (095r–095v)
+At the Last Supper, Jesus took a baked cake in his hands, blessed the bread, and set it before himself. He gave a cup of wine, poured water into it, blessed the wine and water, and set the cup before himself. He said, “Whoever eats this bread eats the Lord’s body. Whoever does not eat this bread and does not believe in the Lord is damned and cut off. Whoever believes in the Lord and eats and drinks the holy host from the altar lives forever and ever. Amen.” (095r–095v)
 
 The Jews argued: “How are we to eat the Lord’s body and drink his blood?” Jesus said, “Believe in the Lord, who is truly the Son of the living God. The Lord’s body is truly food, and the Lord’s blood is truly drink. (095v–096r)
 
@@ -470,7 +470,7 @@ Jesus entered the temple in Jerusalem and found merchants there, including selle
 
 The Son of God wept five times. The first was when the Lord God destroyed five towns: the Son of God did not merely shed tears, but grieved deeply. The second was at his birth in Bethlehem, when Jesus foresaw the suffering that lay ahead. The third was on Palm Sunday, as he sat looking at Jerusalem. He wept not only for its houses and tall buildings, but for those he had created, for he foresaw what would happen to them. (111r)
 
-The Jewish people would all be scattered. The Roman generals Vespasian and Titus, father and son, destroyed Jerusalem, bringing it to the ground until no stone remained upon another. They inflicted terrible misery on the Jews. People died of hunger. “How shall we live?” they asked, and the famine grew so severe that they ate their own sons. Jewish captives were crucified, and their heads were sold for a penny apiece, thirty for one denarius, and nine hundred for thirty denarii. People went from town to town collecting the heads. (111v–112r)
+The Jewish people would all be scattered. The Roman generals Vespasian and Titus, father and son, destroyed Jerusalem, bringing it to the ground until no stone remained upon another. They inflicted terrible misery on the Jews. People died of hunger. “How shall we live?” they asked, and the famine grew so severe that they ate their own sons. Jewish captives were crucified, and their heads were sold, thirty for one denarius and nine hundred for thirty denarii. People went from town to town collecting the heads. (111v–112r)
 
 The fourth time Jesus wept was on Holy Tuesday, when he called Lazarus from the tomb. Jesus did not merely shed tears for Lazarus, but grieved deeply. Lazarus had been sick and had lain in the tomb for three days when Jesus called him out. (112r–112v)
 
@@ -604,7 +604,7 @@ The Virgin Mary went up to the king. He received her and knew who she was. Then 
 
 In time the blessed Virgin Mary appeared in the image to the baptized woman, in full sight of all the people. She said, “Love this woman. The Lady is good and is not to be mocked.” The blessed Virgin Mary departed. May the people be forgiven. (147v–148r)
 
-Adam, son of Seth, writes of a man named Adam who travelled by way of Jerusalem to the town of Jericho. As Adam crossed a field, a deer came, and he fell among deer in the field. Adam fled across the field and went down into a pit. He caught hold of a tree that grew out into it and hung there. (148r–148v)
+The account tells of a man named Adam who travelled by way of Jerusalem to the town of Jericho. As Adam crossed a field, a deer came, and he fell among deer in the field. Adam fled across the field and went down into a pit. He caught hold of a tree that grew out into it and hung there. (148r–148v)
 
 Two mice, one black and one white, gnawed halfway through the tree. Then Adam saw a dragon, which cried out to him. Adam was in danger whether he climbed or hung on to the tree. If he went down, the dragon would tear him apart. He was blinded by terror. (148v–149r)
 
@@ -794,7 +794,7 @@ Here begins this holy gospel. Saint Matthew writes that Jesus preached when he w
 
 The Lord went with Matthew to his house, where a meal was prepared, as Saint Luke tells. Jews, Pharisees, and tax collectors came, and they ate and drank with the Lord and with sinners. The Jews and Pharisees asked his disciples, “This master of yours saves sinners. Is he with them, then?” Jesus answered, “I go to those in sin rather than to the righteous in this world. The healthy do not need healing, but where there is sin, there is need of healing.” Here ends this holy gospel. (194r–194v)
 
-Saint Paul says, “From the beginning of the world, from Adam’s creation to the birth of the Lord Jesus Christ, there was a righteous man, one prophet, one forefather, and one holy father who lived a holy life, but only one of them was in heaven. Then Christ was born into this world. At thirty years and some days, Jesus was on Mount Carmel. At thirty-three and a half he was crucified, and on the third day he rose from the dead. Many holy prophets, forefathers, and holy fathers came out of the netherworld, and the Lord went to heaven. After forty days, the Lord departed for his Father’s heavenly kingdom. He sits at the Father’s right hand and will come from there to judge the living and the dead. Before ascending, he blessed the whole world.” (194v–195v)
+Saint Paul says, “From the beginning of the world, from Adam’s creation to the birth of the Lord Jesus Christ, there was a righteous man, one prophet, one forefather, and one holy father who lived a holy life, but only one of them was in heaven. Then Christ was born into this world. At thirty years and some days, Jesus was on Mount Carmel. At thirty-three and a half he was crucified, and on the third day he rose from the dead. Many holy prophets, forefathers, and holy fathers came out of the netherworld. After forty days, the Lord departed for his Father’s heavenly kingdom. He sits at the Father’s right hand and will come from there to judge the living and the dead. Before ascending, he blessed the whole world.” (194v–195v)
 
 Here begins this holy gospel, written by Saint Matthew in the eighteenth chapter. When Jesus was thirty-three and a half, the disciples asked him, “Master, who belongs to the Lord in the kingdom of heaven?” Jesus called a little boy, laid his hands on the child’s head, and said, “Unless you are humble like this little boy, you will not be saved.” (195v–196r)
 
@@ -920,7 +920,7 @@ I went to the house. On Friday someone was carried to the Lord’s house, and on
 
 Lord, have mercy on me for my sins. Have mercy on my soul. I fasted on Friday. On Monday comes the Holy Ghost. (222v)
 
-On Saturday we remember Michael. We remember Matthew on the feast day, a Saturday, and again on Saturday of that same week. (224r)
+On Saturday we remember Michael. We remember Matthew on the feast day, the Saturday of that week. (224r)
 
 Jesus Christ, the Lord of all the world, saves. I pray to you, Son. Lord, have mercy. Christ, through this offering, have mercy. Have mercy on the woman and on the saints. (224v)
 

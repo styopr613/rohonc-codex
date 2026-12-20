@@ -160,30 +160,30 @@ notes, and the corrections made are stated in the notes themselves. What each
 supplied:
 
 - **The Slavonic Book of Enoch (2 Enoch).** The angel Vereviel dictates and
-  Enoch writes 360 books (chapters 22-23). Survives whole only in Church
+  Enoch writes 360 books (chapters 22–23). Survives whole only in Church
   Slavonic, over twenty manuscripts, 14th to 18th century; fragments of the
   short recension in Coptic, from Qasr Ibrim in Nubia, were published by
   Joost L. Hagen, "No Longer 'Slavonic' Only: 2 Enoch Attested in Coptic from
   Nubia", in Orlov and Boccaccini, eds., *New Perspectives on 2 Enoch*
-  (Brill 2012) 7-34, `https://www.marquette.edu/maqom/new123.pdf`. The
+  (Brill 2012) 7–34, `https://www.marquette.edu/maqom/new123.pdf`. The
   dictation is read in R. H. Charles's 1913 translation, already on the shelf
-  (section 5; the angel is Pravuil there), and the manuscript count from
+  (DATA_PROVENANCE.md, section 5; the angel is Pravuil there), and the manuscript count from
   Hagen; the Wikipedia summary, `https://en.wikipedia.org/wiki/2_Enoch`, was
   the first stop.
 - **The Apocalypse of Elijah.** Opens "The word of the Lord came to me" and
   has Enoch and Elijah killed by the Antichrist and raised after three days
-  and a half (4:7-19); the work itself ends with their second coming.
+  and a half (4:7–19); the work itself ends with their second coming.
   Coptic, third or fourth century. English text read at
   `https://www.abrahamicstudyhall.org/2026/03/15/the-apocalypse-of-elijah-apocrypha-1-elijah/`.
-- **Lajos Kalmany, *Vilagunk alakulasai nyelvhagyomanyainkban* (Szeged,
+- **Lajos Kálmány, *Világunk alakulásai nyelvhagyományainkban* (Szeged,
   1893).** Folk tellings from villages near Szeged: Elijah at the fall of the
   angels, Lucifer's war at the making of man, Elijah and Enoch taken up.
   Public domain; the PDF is at `https://mek.oszk.hu/06900/06953/`: the Terjan
   telling of Lucifer forming Elijah and Enoch is on p. 11, Elijah at the fall
-  of the angels on pp. 28-29.
-- **Sandor Balint, "Nepi kozmogonia, termeszetismeret", *A Mora Ferenc
-  Muzeum Evkonyve* 1978/79-2, 429-466.** Restates and extends Kalmany's
-  material, pp. 430-432. In copyright; consulted at
+  of the angels on pp. 28–29.
+- **Sándor Bálint, "Népi kozmogónia, természetismeret", *A Móra Ferenc
+  Múzeum Évkönyve* 1978/79-2, 429–466.** Restates and extends Kálmány's
+  material, pp. 430–432. In copyright; consulted at
   `https://epa.oszk.hu/01600/01609/00023/pdf/MFME_EPA01609_1978_1979_2_429-466.pdf`,
   not copied.
 - **The Romanian carols of Judas plundering paradise (*Iuda și prădarea
@@ -196,7 +196,7 @@ supplied:
   wreath and the sceptre made for God; Gabriel is sent and refuses out of
   fear, Michael is sent and wins them back by a ruse. Plot read in Georgi
   Minczew, "John Chrysostom's Tale on How Michael Vanquished Satanael",
-  *Studia Ceranea* 1 (2011) 23-54, open access at
+  *Studia Ceranea* 1 (2011) 23–54, open access at
   `https://czasopisma.uni.lodz.pl/sceranea/article/download/5519/5192/15883`;
   the throne above the seventh heaven is Nikolai Rainov's Bulgarian retelling
   at `https://www.otizvora.com/2013/02/5331/nikolaj-rajnov-satanailovo-tsarst/`;
@@ -207,7 +207,7 @@ supplied:
   poem has a stone falling from Lucifer's crown; the cup was added by Albert
   Schulz ("San Marte") in 1832. The finding is William Ashton Ellis's, in
   the appendix to *Life of Richard Wagner*, vol. IV (London 1904), pp.
-  481-483, `https://archive.org/details/lifeofrichardwag04glas`, public
+  481–483, `https://archive.org/details/lifeofrichardwag04glas`, public
   domain; first read in the reprint at
   `https://www.jasoncolavito.com/the-holy-grail-as-lucifers-crown-jewel.html`.
 - **John the Baptist and the Sons of the Prophets.** *Catholic Encyclopedia* (1908),
@@ -225,9 +225,9 @@ supplied:
   are told to admit as their superior "a Woman, in whose womb the Only-begotten
   of the Father was to assume flesh" and Lucifer refuses,
   `https://www.ecatholic2000.com/agreda/vol1/vol1.shtml`.
-- **Borbala Lovas, "Adam a kereszt alatt" (Adam under the cross), a
-  Hungarian study on the ELTE server.** Quotes the Seth episode from the Erdy
-  codex (1526-27), the Teleki codex (1525-31) and the Debreceni codex (1519),
+- **Borbála Lovas, "Ádám a kereszt alatt" (Adam under the cross), a
+  Hungarian study on the ELTE server.** Quotes the Seth episode from the Érdy
+  codex (1526–27), the Teleki codex (1525–31) and the Debreceni codex (1519),
   which were not reachable themselves, and says the Teleki codex is the one
   telling in which Adam is alive when Seth returns. Read at
   `https://magyar-irodalom.elte.hu/arianna/plaustrum/01LBoriD.html`.
@@ -240,7 +240,7 @@ supplied:
   `data/ref/hu_codices/`, which is kept local and is not redistributed. Searched
   for Lucifer, Satan or the devil near a word for cup, chalice or stealing.
   Quoted in the book's appendix: the Virginia codex (1515) on the throne
-  Lucifer lost through pride; the Kazinczy codex (1526-41, fols. 31v-33v) and
+  Lucifer lost through pride. Consulted: the Kazinczy codex (1526–41, fols. 31v–33v) and
   the Érsekújvár codex on the devil and the sacristan's chalices, read whole
   in the Kazinczy text.
 - **Sanhedrin 97a and Carion's Chronicle.** The "prophecy of Elias": six
@@ -272,7 +272,7 @@ check:
   exemplar, neither in English, French, ne in Latin." Voragine's Latin does
   not have it. Read in the Temple Classics edition, vol. 5, p. 66,
   `https://archive.org/details/goldenlegendorli05jaco`, public domain; that
-  is the volume that could not be fetched for the corpus (section 4).
+  is the volume that could not be fetched for the corpus (DATA_PROVENANCE.md, section 4).
 - **Adso of Montier-en-Der, *De ortu et tempore Antichristi*.** Antichrist
   born of a Jewish father and mother of the tribe of Dan, the devil filling
   the womb; no harlot. English translation at
@@ -313,7 +313,7 @@ check:
   "the priest", "the golden gate") and "The Nativity of Our Lord" ("a stable
   for an ass that he brought with him, and for an ox"), volumes 5 and 1 at
   Fordham. Neither Latin text gives Mary's age at the birth (searched for
-  fifteen and sixteen). The finding is in the Finds chapter.
+  fifteen and sixteen). The finding is in What the sources turned up.
 - **Council of Trent, session 22, chapter 7 (1562).** "It has been enjoined
   by the Church on priests, to mix water with the wine", read at
   `https://www.papalencyclicals.net/councils/trent/twenty-second-session.htm`.
@@ -327,12 +327,12 @@ check:
   six hundred and fifteen", Cosdroe carries off the Cross and Heraclius brings
   it back. Read at
   `https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume3.asp`
-  and `...Volume5.asp`.
+  and `https://sourcebooks.fordham.edu/basis/goldenlegend/GoldenLegend-Volume5.asp`.
 - **Douay-Rheims Mark 14:1, 14:10**, read at
   `http://www.drbo.org/chapter/48014.htm`.
 - **Stephan Borgehammar, "Heraclius Learns Humility: Two Early Latin
   Accounts Composed for the Celebration of Exaltatio Crucis", *Millennium* 6
-  (2009) 145-201.** Edits the *Reversio sanctae crucis* and a sermon telling
+  (2009) 145–201.** Edits the *Reversio sanctae crucis* and a sermon telling
   the same story, dates them between the end of the seventh century and the
   middle of the eighth, from an Eastern original of 630 to 636. Abstract at
   `https://www.lunduniversity.lu.se/publication/9ad2b6ac-fd3c-4655-9b21-f84b6e0ac5a5`;
@@ -342,7 +342,7 @@ check:
   young man, a subject of a king, is taken by pirates and freed by the
   pirate's daughter on his promise to marry her; the moral makes the young
   man's father the world and the pirate's daughter the divinity of Christ. Identified on 2026-12-07 from this
-  edition's reading of 154v-158v, which was first published on 2026-09-22;
+  edition's reading of 154v–158v, which was first published on 2026-09-22;
   it was not used in making that reading. Public domain, at
   `https://archive.org/details/gestaromanorumen00swan`.
 

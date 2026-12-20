@@ -29,7 +29,7 @@ to the Father for help, and in one village Lucifer forms Elijah and Enoch but
 cannot give them souls, so God does and takes them up to heaven. Those tellings are three hundred years younger than the book and are the
 earliest written record of them found here; whether the book is an earlier
 witness to the same belief is not known.
-source: 004v:1, 008v:6, 132v, 133v; 2 Enoch 22-23; Apocalypse of Elijah 1:1, 4:7-19; Kalmany, Vilagunk alakulasai (Szeged 1893) 11, 28-29; Balint, Nepi kozmogonia, MFME 1978/79-2, 430-432
+source: 004v:1, 008v:6, 132v, 133v; 2 Enoch 22–23; Apocalypse of Elijah 1:1, 4:7–19; Kálmány, Világunk alakulásai (Szeged 1893) 11, 28–29; Bálint, Népi kozmogónia, MFME 1978/79-2, 430–432
 
 ## anchor: the angels bow before Adam is made
 at: «He had commanded Satan to bow to every angel»
@@ -76,7 +76,7 @@ then. (*Cryptologia*,
 doi:10.1080/01611194.2026.2711207.) The count on this line runs from the departure to the Father, named on line 1 of the same
 folio, not from the Nativity; 33 plus 1560 is 1593. The addition is this
 edition's, not the manuscript's. Counted from the same point, the two
-thousand years that 222r:2-4 sets before the judgment end in 2033; the note
+thousand years that 222r:2–4 sets before the judgment end in 2033; the note
 on the question at 223v gives that count.
 source: 223v:1–2, 222r:2–4; Király and Tokai, *Cryptologia* 42:4 (2018); Láng, Bobory, Király and Tokai, *Cryptologia* (2026)
 
@@ -85,7 +85,7 @@ source: 223v:1–2, 222r:2–4; Király and Tokai, *Cryptologia* 42:4 (2018); L�
 The same number stands twice, each time before the word *devil*: at 028v:2
 and at 159r:5–6. Király and Tokai count it six thousand six hundred and
 sixty-six, reading the second sign at 159r:6 as thousand; Book One follows
-them. Read sign by sign it is six hundred, sixty and six, the number
+them. Leaving that sign out, it is six hundred, sixty and six, the number
 Apocalypse 13:18 gives the beast.
 source: 028v:2, 159r:5–6; Király and Tokai, dictionary, entry for six (6666
 devils, 159r05–06) and for thousand (159r06); Douay-Rheims Apocalypse 13:18
@@ -210,12 +210,13 @@ source: 101r:8, 134r:1; Adso of Montier-en-Der, *De ortu et tempore Antichristi*
 at: «Adam was a servant who had sinned against the Lord God»
 
 The traveller who goes down to Jericho is written throughout these folios with
-the sign Király and Tokai read as Adam, and Augustine is cited by name on 107v
-for the second penny signifying the birth and death of Christ; that the two
-are the two Testaments is a bracketed restoration. Augustine's own reading of
+the sign Király and Tokai read as Adam. The account names Matthew at 107r:10
+and Augustine at 107v:2. Book One assigns the second coin's association with
+Christ's birth and death to Matthew. The identification of the two coins with
+the Old and New Testaments is restored in the gloss. Augustine's own reading of
 the two pence, in his Questions on the Gospels 2.19, is the two commandments
 of love, or the promise of this life and the next.
-source: 105v:7–11, 106r, 107v:2–3; Augustine, *Quaestiones Evangeliorum* 2.19
+source: 105v:7–11, 106r, 107r:10, 107v:2–3; Augustine, *Quaestiones Evangeliorum* 2.19
 
 ## anchor: «carry» «the most beautiful robe»
 at: «the angels brought the finest clothes»
@@ -280,6 +281,12 @@ Adam die and «be damned». The contrast between the two is this edition's
 reading.
 source: 149v:7–8
 
+## anchor: the opening of the Jericho account (148r)
+at: «The account tells of a man named Adam»
+
+The four short lines at 148r:3–6 read «write Adam», «son Seth», «and this word», «write go-Adam». The speaker and kinship are uncertain.
+source: 148r:3–6
+
 ## anchor: «eye, say, hear, love, have mercy, believe, righteously»
 at: «His riches from God the Father were the five senses»
 
@@ -303,8 +310,8 @@ Augustine and the child emptying the sea into a hole is not in Augustine and
 is not in his early lives. It is a late-medieval story. Voragine's Latin does
 not have it; Caxton added it to the Golden Legend's chapter on Augustine in
 1483, from an altar-piece he had seen at the Black Friars in Antwerp, and
-says so in the text.
-source: 084r:9–14, 084v:1–9; Caxton's *Golden Legend* (1483), "Saint Augustine"
+says so in the text. The sixty years are the manuscript's count.
+source: 084r:2–4, 084r:9–14, 084v:1–9; Caxton's *Golden Legend* (1483), "Saint Augustine"
 
 ## anchor: «little»
 
@@ -382,9 +389,9 @@ source: 223v:5–7; proposals.json, tiers B and G
 at: «Saint John writes in the second chapter of his book: Nicodemus»
 
 The rubric names John's second chapter and the reading that follows is John's
-third, the night visit of Nicodemus. Sixteen of the codex's chapter citations
-have been checked against the passage that follows them; ten name the right
-chapter of the right evangelist, and this is one of the six that do not.
+third, the night visit of Nicodemus. In an earlier check, sixteen of the codex's
+chapter citations were read against the passage that follows them; ten named the
+right chapter of the right evangelist, and this is one of the six that did not.
 source: 090v:8–9; Douay-Rheims John 3:1–21; ROHONC.md, the citation check (sixteen folios)
 
 ## anchor: The sign Király and Tokai gloss as *the name of the author* stands five
@@ -451,7 +458,8 @@ Luke 1:28 in the Douay-Rheims reads "Hail, full of grace." The codex writes
 its own greeting, and this edition has not changed it to Luke's.
 source: 018r; Douay-Rheims Luke 1:28
 
-## anchor: The blessed Virgin Mary was sixteen years old
+## anchor: Mary sixteen years old (019v)
+at: «The blessed Virgin Mary was sixteen years old.»
 
 At 019v:5 the signs read ten-six-year, sixteen, as Mary and Joseph set out
 for Bethlehem. The *Protevangelium of James*, chapter 12, says she "was
@@ -497,7 +505,7 @@ source: 024r, 116v:8, 189r:6, 195r; Douay-Rheims Matthew 3:13, Mark 1:9, 3 Kings
 
 ## anchor: «Lucifer [would not] get off the Father's throne» (004r)
 
-Király and Tokai’s 2026 grammar paper, Figure 13, prints 004r01–04 sign-by-sign as unmarked negation: the Father’s angel says Lucifer [does not] leave the Father’s throne, then returns to the Father. No negation sign appears; brackets mark refusal supplied by the story. Their “(?)get off” pair occurs only on 004r, eight times. Earlier versions here read “cup” and “hide,” describing a hidden, stolen cup. Their “cup or jar” entry cites 030v, 095v, 133v, 063r and 010v, never 004r. At 002r:1–2, the same story has Lucifer seat himself on the Lord’s throne.
+Király and Tokai’s 2026 grammar paper, Figure 13, prints 004r01–04 sign-by-sign as unmarked negation: the Father’s angel says Lucifer [does not] leave the Father’s throne, then returns to the Father. No negation sign appears; brackets mark refusal supplied by the story. Their “(?)get off” pair occurs only on 004r, eight times. Earlier versions here described a hidden, stolen cup; that story is withdrawn. Book Two still prints “cup” and “hide” on this folio, and those words are unresolved. Their “cup or jar” entry cites 030v, 095v, 133v, 063r and 010v, never 004r. At 002r:1–2, the same story has Lucifer seat himself on the Lord’s throne.
 source: Király and Tokai, “The grammar of the Rohonc Codex,” Cryptologia (2026), Figure 13; K&T entry for “cup or jar”; 004r:1–13; 002r:1–2; ktexpr.json; proposals.json _withdrawn_747540
 
 ## anchor: «Lucifer spoke to the Lord, and the mother of the Lord God was born» (004r)
@@ -508,8 +516,8 @@ source: K&T entries for “mother” and “be born”; 004r:11; 002r:1; Király
 ## anchor: «When the first hour was fulfilled» (003r)
 at: «When the first hour was over»
 
-The Paradise story names three hours: first, 003r:8, Adam sleeps; second, 001v:1, God enters Paradise; third, 007v:3, after expulsion. Its opening sign varies Király and Tokai’s “fill, fulfil,” including elapsed or completed time: their entry lists 540 (003r08), 771 (001v01), and 772 (007v03). Their 2018 paper identifies 121r09–126r04 as a copy of 002r12–007v03; its hours occur at 122v:6, 124r:4, and 126r:3. Earlier versions here read the copy’s sign as “table” and its hours as three “teachings.” In Paradiso 26.139–142, Adam places his Eden stay from the first hour to the hour after the sixth.
-source: K&T entry 770 (2), “fill (in), fulfill”; 003r:8; 001v:1; 007v:3; 122v:6; 124r:4; 126r:3; Király and Tokai, Cryptologia 42:4 (2018); Dante, Paradiso 26.139–142
+The Paradise story names three hours: first, 003r:8, Adam sleeps; second, 001v:1, God enters Paradise; third, 007v:3, after expulsion. Its opening sign varies Király and Tokai’s “fill, fulfil,” including elapsed or completed time: their entry lists 540 (003r08), 771 (001v01), and 772 (007v03). Their 2018 paper identifies 121r09–126r04 as a copy of 002r12–007v03; its hours occur at 122v:6, 124r:4, and 126r:4. Earlier versions here read the copy’s sign as “table” and its hours as three “teachings.” In Paradiso 26.139–142, Adam places his Eden stay from the first hour to the hour after the sixth.
+source: K&T entry 770 (2), “fill (in), fulfill”; 003r:8; 001v:1; 007v:3; 122v:6; 124r:4; 126r:4; Király and Tokai, Cryptologia 42:4 (2018); Dante, Paradiso 26.139–142
 
 ## anchor: «God made known that the mother of the Lord God would be born» (002r)
 at: «when God made known that she would be born»
@@ -523,36 +531,36 @@ the angels, printed in 1620, three years after his death. The story form, in whi
 shows the angels Mary and Lucifer refuses to serve her, is Mary of Agreda's,
 1670, later than the book. Lucifer's throne set beside God's is Isaias 14:13
 and the Life of Adam and Eve, chapter 15.
-source: 002r:1-2, 004r:11, 223v; K&T entries for the signs glossed "mother" and "be born"; Latin Life of Adam and Eve 14-15; Douay-Rheims Isaias 14:13; Suarez, De Angelis VII.13, as cited in the Catholic Encyclopedia, "Devil"; Mary of Agreda, Mystical City of God, part I
+source: 002r:1–2, 004r:11, 223v; K&T entries for the signs glossed "mother" and "be born"; Latin Life of Adam and Eve 14–15; Douay-Rheims Isaias 14:13; Suarez, De Angelis VII.13, as cited in the Catholic Encyclopedia, "Devil"; Mary of Agreda, Mystical City of God, part I
 
 ## anchor: «Seth brought back a branch from the tree of mercy» (006r)
 
 Király and Tokai's entry for the sign Seth carries reads, whole, "branch or
 seedling or seed (maybe fruit or oil)"; this edition prints the first of
 those. Their apparatus takes 006r:2 as "make the blind's eye see" and 006r:3
-as "heal, be healed", and lists the signs at 006r:1-2 and 9-10 as a variant
+as "heal, be healed", and lists the signs at 006r:1–2 and 9–10 as a variant
 of their expression "immediately", four times on the folio. No source has Adam healed by the branch. The
 Golden Legend, in the Invention of the Holy Cross, has the angel give Seth a
 branch of the tree Adam ate from and say that when it bears fruit Adam "should
 be guerished and all whole"; Seth comes home to find Adam dead and plants it
-on his grave. The Erdy codex (1526-27) follows that; the Teleki codex
-(1525-31) is the one telling in which Adam is still alive when Seth comes
-back, and asks him to plant the branch at his head when he dies. The Life of Adam and Eve, chapters 40-42,
+on his grave. The Érdy codex (1526–27) follows that; the Teleki codex
+(1525–31) is the one telling in which Adam is still alive when Seth comes
+back, and asks him to plant the branch at his head when he dies. The Life of Adam and Eve, chapters 40–42,
 sends Seth for the oil of mercy and has Michael refuse it until the end of
 time. Of the tellings named here, the Teleki codex alone has Adam alive when
 Seth comes back, and this book alone has him healed.
-source: K&T entries for the signs glossed "branch or seedling or seed", "light" (b), "heal" (III) and "place" (b, expr. immediately); 006r:1-3, 9-11; Caxton's Golden Legend, The Invention of the Holy Cross; Latin Life of Adam and Eve 40-42; Erdy-kodex, Teleki-kodex, as quoted in Borbala Lovas, "Adam a kereszt alatt" (ELTE, magyar-irodalom.elte.hu)
+source: K&T entries for the signs glossed "branch or seedling or seed", "light" (b), "heal" (III) and "place" (b, expr. immediately); 006r:1–3, 9–11; Caxton's Golden Legend, The Invention of the Holy Cross; Latin Life of Adam and Eve 40–42; Érdy-kódex, Teleki-kódex, as quoted in Borbála Lovas, "Ádám a kereszt alatt" (ELTE, magyar-irodalom.elte.hu)
 
 ## anchor: «Master, when will judgment day come?» (223v)
 at: «Master, when will doomsday come?»
 
-The answer stands on the next leaf, 222r:2-4: "in turn, [?], out, [after]
+The answer stands on the next leaf, 222r:2–4: "in turn, [?], out, [after]
 two thousand, this is ... one day, and ... judgment year, because the new Son
 of God judges." "Two thousand" is a numeral by Király and Tokai's composition
 rule, two strokes and their thousand sign with the year ending. The same
 stem with another ending, which this edition reads from one passage (tier C),
 stands at 215r:4, "two thousand years since Abraham died", and at 075r:1. "Out" is the
-word 223v:1-2 uses for the 1,560 years run since the Ascension. "After" is
+word 223v:1–2 uses for the 1,560 years run since the Ascension. "After" is
 this edition's, tier G, and the sign before "out" is unread; what the two
 thousand are counted from is not on the leaf. From the Nativity that is the
 year 2000; from the Ascension, the epoch 223v counts from, it is 2033. The
@@ -561,19 +569,19 @@ thousand years: two thousand of chaos, two thousand of the Law, two thousand
 of the Messiah. Melanchthon put that scheme at the head of Carion's Chronicle
 in 1532. The book's own 5,199 years to the Nativity would put six thousand in
 the year 801, so its count is the last two thousand of the three.
-source: 222r:2-4, 223v:1-2, 223v:13, 215r:4; proposals.json 060060990990990971ae1 tier A, 531ae0b14ae0 tier G; Sanhedrin 97a; Melanchthon, Chronicon Carionis (1532)
+source: 222r:2–4, 223v:1–2, 223v:13, 215r:4; proposals.json 060060990990990971ae1 tier A, 531ae0b14ae0 tier G; Sanhedrin 97a; Melanchthon, Chronicon Carionis (1532)
 
 ## anchor: «thirty-three and a half» (188r)
 at: «At the Last Supper, when Jesus was thirty-three and a half»
 
 The age is written thirty, half, three, with the sign for year or day, at
-188r:6, 189v:9, 190r:2, 190r:4-5, 195r:6, 195v:8, 199r:6, 202v:10, 210r:6,
-212r:2, 213v:10-11 and 011r:1. Király and Tokai's entry for half reads it "33
+188r:6–7, 189v:9, 190r:2, 190r:4–5, 195r:6, 195v:8, 199r:6, 202v:10, 210r:6,
+212r:2, 213v:10–11 and 011r:1. Király and Tokai's entry for half reads it "33
 and a half", with 189v:9 and 195v:8 as their examples, and the ending sign's
 first sense in their entry is year. The Vorau copy of the Ezzolied, an
 eleventh-century German poem, has Christ live among us thirty-three years and
 half of the thirty-fourth.
-source: 188r:6, 189v:9, 195v:8, 011r:1; K&T entry for half, "33 and a half" 189v09, 195v08; K&T entry for year/day (1. year, 2. day); Ezzolied, Vorau manuscript
+source: 188r:6–7, 189v:9, 195v:8, 011r:1; K&T entry for half, "33 and a half" 189v09, 195v08; K&T entry for year/day (1. year, 2. day); Ezzolied, Vorau manuscript
 
 ## anchor: «Judas he_who the_father die and mother» (035r)
 at: «Judas was among them.»
@@ -590,13 +598,13 @@ source: 035r:8; Caxton's Golden Legend, Saint Matthias
 at: «Then the king led the woman away»
 
 The woman of 144r to 147v prays for three years before an image of the Virgin
-(144r:5-8) and grows angry (146r:4); then "son" stands three times beside the
-image (147r:1-6), with a king and a woman [led away] (147r:7, 147v:1-2).
+(144r:5–8) and grows angry (146r:4); then "son" stands three times beside the
+image (147r:1–6), with a king and a woman [led away] (147r:7, 147v:1–2).
 Caxton's Golden Legend, in The Nativity of Our Lady, tells of a widow whose son
 is taken by enemies: her prayers to an image of Mary go unheard, she takes the
 Child from the image as a hostage, and Mary frees the son and asks for her own
 back. No prison and no hostage can be read in the codex.
-source: 147r:1-7, 144r:5-8, 146r:4, 147v:1-2; Caxton's Golden Legend, The Nativity of Our Lady
+source: 147r:1–7, 144r:5–8, 146r:4, 147v:1–2; Caxton's Golden Legend, The Nativity of Our Lady
 
 ## anchor: «A new story begins: a robber captured a baptized son» (154v)
 at: «robbers captured a baptized son of the king of the world»
@@ -612,7 +620,7 @@ world, and from 157v it calls the daughter the daughter of the Lord Jesus
 Christ. Where the tale has pirates, this book has a robber. This edition
 identified the tale on 7 December 2026, from its reading of these folios,
 which was first published on 22 September 2026.
-source: 154v:6-10, 155v:2-3, 157v:2-6, 158v:1-4; Gesta Romanorum, tale 5, "Of Fidelity", in Charles Swan's translation (London: Routledge, 1905)
+source: 154v:6–10, 155v:2–3, 157v:2–6, 158v:1–4; Gesta Romanorum, tale 5, "Of Fidelity", in Charles Swan's translation (London: Routledge, 1905)
 
 ## anchor: thirty-one years old, he went to Saint John (024r)
 at: «When Jesus was thirty-one years old, he went to Saint John»
@@ -671,7 +679,7 @@ source: 080v:6–9, 081r:5; Király and Tokai, *Cryptologia* (2026), "The gramma
 ## anchor: The baptized received the Holy Spirit (082v)
 at: «forty-seven sons were baptized»
 
-Király and Tokai's index of numbers reads 082v03 as forty-seven, before the word for son. Whose sons are counted is not said.
+Király and Tokai's index of numbers reads 082v03 as forty-seven, before the word for son. Whose sons are counted is not said. Book Two prints «one-[?]-[?] ~son seven ~son»; Book One follows the published numeral index here.
 source: 082v:3; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: From Adam five hundred and thirty [years] are counted (100v)
@@ -685,12 +693,6 @@ source: 100v:7–10; Király and Tokai, *Cryptologia* (2026), "The grammar of th
 The sign before «die» at 110r:10 is read as hunger with a question mark.
 source: 110r:10
 
-## anchor: which the text calls the five senses (113v)
-at: «His riches from God the Father were the five senses»
-
-The list at 113v:8–9 and 116r:6–7 has seven terms, sight, speech, hearing, love, mercy, faith and righteousness, and ends with the sign for «five sense».
-source: 113v:8–9, 116r:6–7
-
 ## anchor: The serpent plucked the fruit and [beguiled] Eve (123v)
 
 Folios 121v–126r tell 002v–007r again, with Jesus as the speaker, and both tellings give the taking of the fruit after the eating (001r:1–3, 123v:1–5). At 123v:9 Lucifer is named beside the Father, Son and Spirit; the line does not say what he does.
@@ -703,7 +705,7 @@ source: 127r:12, 127v:1; Király and Tokai, *Cryptologia* (2026), "The grammar o
 
 ## anchor: Five hundred and thirty-six years had passed (133r)
 
-The count at 133r:1–2 runs from Adam «until this»; Király and Tokai's index of numbers reads it 536. Earlier printings of this edition added a thousand in brackets.
+The count at 133r:1–2 runs from Adam «until this»; Király and Tokai's index of numbers reads it 536. The gloss retains a conjectural “thousand” in brackets. Book One follows Király and Tokai's reading of 536.
 source: 133r:1–2; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: Noah and Elijah remain alive (101r)

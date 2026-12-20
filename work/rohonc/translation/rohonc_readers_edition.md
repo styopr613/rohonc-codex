@@ -958,7 +958,7 @@ words. There are 969 of them now.
  10  Judas inside house ~high_priest and many miracle
  11  and many ~preach ~do Lord-Jesus on-way
 
-## 033r — over the brook Cedron, into the garden
+## 033r — over the brook Kidron, into the garden
 
 > And Saint John tells of many miracles and much preaching did the Lord Jesus, the way; but within [it is] not written down. And then the Lord and the twelve apostles […] […] There was a brook Kidron; and of the apostles the rest of the apostles; the third apostle; the Lord gave Peter, and. John, and James, and […] over Kidron; and up into the mount; and […], because there was a garden on this, to the mount opposite Jerusalem town; and then the Lord went on Jerusalem; and into Jerusalem, behold, the Lord […] to the Lord Jesus and his apostles, because [Judas] wanted to give the Lord Jesus in the garden to arrest. as our father Adam [on the tree] [the tree]
 
@@ -1435,7 +1435,7 @@ words. There are 969 of them now.
   6  to-Mary Magdalene [appeared] and Jews SUBJ
   7  understand-go Mary Magdalene John [stood] time
 
-## 049v — over the Cedron, and Simon carries it
+## 049v — over the Kidron, and Simon carries it
 
 > I go, the Jews were [at] the Kidron; and then the Lord went the Jews, over the Kidron; and then down [to the ground], to the sick, the Lord Jesus; and collapsed | from fall down the Lord Jesus […]; and the Jews knelt before the Lord Jesus; and the Jews spoke: healthy man, Jesus of Nazareth! And there came to the Lord | the Virgin Mary; and Simon carried it for the Lord; and | when the Jews […] cross […] within Eden and the Jews put the cross on the earth, and took off [his clothes]; believe on the Lord Jesus; food [garments] [they parted] the Lord; the Jews took off the Lord Jesus [his clothes], and
 
@@ -1986,7 +1986,7 @@ words. There are 969 of them now.
  10  on-Lord have because you apostle every apostle | learn-chapter
  11  [oh_Lord] [...] return mourn and to-and one and
 
-## 067v — he that believeth and is baptized shall be saved
+## 067v — faith, salvation and the name of Jesus
 
 > one [died]; and I on the third day up. stood up; and I, you, brother, within belief did; believe there is leave for ever and ever, amen. And the two men [sendeth] you, and the apostles are one God; the apostles believe, and the man who is outside this believe and one man is saved, but every man is damned and the man who believes in […] Christ, this somebody is saved, because this [is] to the Lord, one God. Here ends this holy gospel. whatsoever the man has, he asks in Jesus' name he is saved, speaks holy Paul the apostle
 
@@ -2505,7 +2505,7 @@ words. There are 969 of them now.
  11  redeem-Lord from hell fire [stay] somebody many stay
  12  ten-commandment believe righteous Christian one God
 
-## 085v — Elijah calls down fire
+## 085v — Elijah tells of Moses and the fire
 
 > our heaven [and] land, that is, has carries the commandment of God, [does not commit] sin; somebody is saved. somebody answered: many mortal sufferings, for ever and ever, amen. Speaks holy Augustine: many believe; somebody within God's body, that God can within the body. to, from, face, bread in the place somebody takes within our mouth. Speaks holy Elijah the prophet, writes. Holy prophet, holy Moses; there was [called down] fire on all the world, to heaven on high, because all the world was destroyed; knelt one holy Elijah the prophet. At that time, then, the Lord destroyed the earth; there was fire in one place, and flame | from piercing [give account], girl, Lord God, within water; on this the destroying was three
 
@@ -2655,7 +2655,7 @@ words. There are 969 of them now.
  11  rich ~blind [lifted_up_his_eyes] this-~rich give-Lazarus trespass from crumbs
  12  crumbs [?]-~rich table ~rich give [fell_from] ~rich Lazarus not_give
 
-## 090r — a great gulf fixed, and they have Moses and the prophets
+## 090r — the great gulf, the prophet and the teacher
 
 > said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, from the deep of hell, on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, send Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man brethren, so that to the brethren Lazarus may say, about the rich man, how in [here] I, the rich man, suffer because these brethren, the man sins, from [repent] then is damned the man, as the rich man, I, the rich man, am damned. Said father Abraham, they have brothers; up [there] this prophet and teacher, in order that this prophet [and] teacher hear, somebody, brother, not damned; and a third [time] who shouts, this
 
@@ -2987,7 +2987,7 @@ words. There are 969 of them now.
  10  and-this miracle do Elijah write church_father church_father pagan
  11  first write church_father pagan church_father [concerning] Elijah
 
-## 100v — the fathers on the sepulchre, a chronology, and the temple of forty-six years
+## 100v — the fathers on the sepulchre, a chronology, five towns and forty-six years
 
 > the tomb, to heaven; on earth; after these writes [in three days] the pagan church father; after these writes: high, hide, and from the scholar. the pagan church father; after these writes the pagan scholar, the Pharisees. And the church father writes this three; and Saint Augustine the church father: Elijah the Lord God, the Creator Lord, first; than the Creator Lord, the sun and the moon, and there is living Elijah; to Elijah, two; then, from Adam; the Creator Lord fifty; and on this somebody [and six] seven people. At that time was this somebody five hundred and thirty. In the thirtieth year, then: "destroy", the Lord; five towns; and then on this: "destroy", forty and six years.
 
@@ -3002,7 +3002,7 @@ words. There are 969 of them now.
   9  thirty thirty-~year time destroy Lord_God five
  10  town and then on-this destroy forty and six-year
 
-## 101r — Elijah's fire, and Enoch and Elijah kept for Antichrist
+## 101r — Elijah, Noah and the sword
 
 > Then holy Elijah knelt down and prayed to the Lord God; to fire; and took; the angel of God said, the angel of God, to Elijah: this is the angel of the Lord; and this man from […] And Elijah, somebody, from leaving, [wished to die] [juniper]; and Elijah, the man, was taken up into heaven […] and […]. Elijah, the man [man] from the year; Noah and Elijah shall bear the sword; hell, one gate open; and [Enoch] left; Noah, Elijah on the earth. [Antichrist] [of a harlot] shall be born; two; the chief devil, and the son, Satan; and there is […] evil, who is Antichrist.
 
@@ -3150,7 +3150,7 @@ words. There are 969 of them now.
  10  Jericho town evening-from-to build and then go
  11  ~servant ~Adam on-~field and then meet robber
 
-## 106r — stripped, half dead; the priest and the Levite pass by
+## 106r — Adam and the descendants of Abraham and Moses
 
 > And the robbers began, to the man; the holy(?) found; and then these robbers let the man go, having taken the booty; and the robbers beat the man, this man dying; and half dead and half alive. Thus went on one descendant of Abraham, who to [him] the man; on seeing, the descendant of Abraham passed the man by, and | went. The descendant of Abraham went on; the rest, half, a descendant of Moses, who to Adam […] the descendant of Moses passed the man by, and went [by chance] Adam could; the two, Abraham [and] Moses, good [they] did. passed the man by; through went the two of Abraham, that way.
 
@@ -3180,7 +3180,7 @@ words. There are 969 of them now.
   9  and_said this innkeeper this-innkeeper on-~Adam
  10  carry on-~exist-this who to-whatever on-~Adam | little
 
-## 107r — which of these three was neighbour? Then Augustine begins
+## 107r — the Samaritan and the first coin
 
 > the innkeeper: then [I] go; on doomsday all this, innkeeper, [I] give back. And then the Lord Jesus: I judge, this Jew, who this good friend among | the […] Abraham, one, Moses, the Samaritan? And then this Jew [say]: and this, the Jews spoke, as [neighbour] a good friend, and name […] had mercy to Adam, did. And then the Lord Jesus rightly spoke [to] the Jew. And then the Lord Jesus | this Jew brought; and he said: similarly do, Jews. is, of the Jews, the heavenly land. End [of] this holy gospel. Speaks holy Matthew: from the one denarius is signified
 
@@ -3319,7 +3319,7 @@ words. There are 969 of them now.
   9  town but weep Lord-Jesus to-of-Lord create who
  10  create-Lord to-Lord [wept] because foresee Lord-Jesus then SUBJ
 
-## 111v — Jerusalem falls, and a mother eats her son
+## 111v — the fall of Jerusalem and the famine
 
 > the Jews, the people, go, all scattered. And then, on the putting to death of the Lord, Christ: ten and ten, and four years; then took the Lord God power, the Roman general; and the general | and was by name Vespasian, and Titus; and these were the father [and] son; and then the two, father [and] son, destroyed Jerusalem, all Jerusalem, [shall fall] even to the ground; and stone upon stone shall not be left. And | two, father [and] son, many miseries on the Jews did, the son, the two, the father; because one of the Jews [said]: of hunger [we] die. The second of the Jews: how shall we, Jews, hunger? [famine]; but of the Jews [the] son eat. The third of the Jews and the Jews, out […] Jews, and take heed, the Jews, the head.
 
@@ -3468,7 +3468,7 @@ words. There are 969 of them now.
  10  servant-and soul-son exist die and rise* on-die be_saved
  11  here_ends this holy_gospel
 
-## 116v — John the Baptist, and the soldiers and publicans who came to him
+## 116v — John the Baptist and the four groups
 
 > Before the gospel: written by holy John the Baptist; this word writes. Then it was, the Lord Jesus within his twentieth year and within the ninth year, within that time preached holy John the Baptist, on Carmel, to the mount; and he went. To John four [peoples]: [publicans], soldiers, Pharisees, farmers, and sin people; because there went soldiers, Pharisees, farmers, and sinners, to be taught by John on Carmel; and first the people were, the soldiers,
 
@@ -3646,14 +3646,14 @@ words. There are 969 of them now.
 
 ## 122v — the commandment, the sleep, and the rib
 
-> and one living [thing] dies, sins, has hunger, thirsty, to the girl. [afterward] the Lord gave this Adam, all rightly, one the commandment, this yoke, this Adam, command: do not eat this [fruit] of the son, the forbidden fruit; thou shalt die. If Adam is eating, in that place, and died. And then Adam slept, into Paradise; and then the first table, from the hour; and then went the Holy Spirit within Paradise. And then this this, the garden; and the Lord God took from Adam a rib; and Eve created. And then the Lord Jesus: you, mother. And then Adam
+> and one living [thing] dies, sins, has hunger, thirsty, to the girl. [afterward] the Lord gave this Adam, all rightly, one the commandment, this yoke, this Adam, command: do not eat this [fruit] of the son, the forbidden fruit; thou shalt die. If Adam is eating, in that place, and died. And then Adam slept, into Paradise; and then fill, first, from the hour; and then went the Holy Spirit within Paradise. And then this this, the garden; and the Lord God took from Adam a rib; and Eve created. And then the Lord Jesus: you, mother. And then Adam
 
   1  and one living-die-sin have hunger thirsty girl-to.
   2  [afterward] give Lord this Adam every righteous one
   3  commandment this yoke this Adam command = do_not eat
   4  this to-~son forbidden_fruit thou_shalt_die* ~if Adam exist eat
   5  on-place die and then Adam sleep inside into_Paradise
-  6  and then table first from hour and then go holy-spirit
+  6  and then fill first from hour and then go holy-spirit
   7  inside Paradise and_said this SUBJ this the_garden and
   8  grab Lord_God Adam rib and Eve create
   9  and_said Lord-Jesus you mother and then Adam
@@ -3688,12 +3688,12 @@ words. There are 969 of them now.
 
 ## 124r — Adam, where art thou?
 
-> who Satan is, put off [by] God the Father from heaven; | in turn, chapter, the year is on hell. And then the Lord Jesus left, the Lord, Father, Son, the Spirit of God, into heaven, land, within Eden. And then the Lord Jesus: this second table, from the hour; and then left, the Lord, the Father, the Son, the Spirit; left into the kingdom of heaven, into Paradise; he said: there is [down] | of […]. the Spirit of God to Adam: Adam, why? And then Adam hid; Adam; the Lord God said, | the Lord, Father, Son, the Spirit of God: why, Adam, hide? said Adam
+> who Satan is, put off [by] God the Father from heaven; | in turn, chapter, the year is on hell. And then the Lord Jesus left, the Lord, Father, Son, the Spirit of God, into heaven, land, within Eden. And then the Lord Jesus: this fill, two from the hour; and then left, the Lord, the Father, the Son, the Spirit; left into the kingdom of heaven, into Paradise; he said: there is [down] | of […]. the Spirit of God to Adam: Adam, why? And then Adam hid; Adam; the Lord God said, | the Lord, Father, Son, the Spirit of God: why, Adam, hide? said Adam
 
   1  who-+SUBJ Satan exist put_off God_the_Father on-heaven | in_turn-chapter
   2  ~year-exist on-hell and_said Lord-Jesus leave Lord-father son
   3  Spirit_of_God^ on-heaven ~land inside Eden
-  4  and_said Lord-Jesus this table two from hour and then
+  4  and_said Lord-Jesus this fill two from hour and then
   5  leave Lord-father son Spirit_of_God^ leave on-heaven land
   6  inside into_Paradise say exist [down] | of-[?].
   7  Spirit_of_God^ to-Adam Adam why? and_said
@@ -3740,14 +3740,14 @@ words. There are 969 of them now.
   7  Eve flame^ sword and | ~earth
   8  slide out on-inside Eden exorcise
 
-## 126r — the angel at the gate, and the third saying
+## 126r — the angel at the gate and the third hour
 
-> And [he] placed the angel with the sword at the gate of Eden; and one creature can be within Eden; but the angel. And then the Lord Jesus: this third table, from the hour, said the Lord Jesus: this this silver [coin]; and it is lost then, from the forbidden fruit, [which] the two ate. Adam; and Eve and Adam slid out; cast out, the Lord, the Father, the Son, the Holy Spirit; and then hell, the evil; from Adam and Eve taken, from the good, one commandment of God; which chapter Adam and Eve had.
+> And [he] placed the angel with the sword at the gate of Eden; and one creature can be within Eden; but the angel. And then the Lord Jesus: this fill, three from the hour, said the Lord Jesus: this this silver [coin]; and it is lost then, from the forbidden fruit, [which] the two ate. Adam; and Eve and Adam slid out; cast out, the Lord, the Father, the Son, the Holy Spirit; and then hell, the evil; from Adam and Eve taken, from the good, one commandment of God; which chapter Adam and Eve had.
 
   1  and place^ angel sword on-gate Eve
   2  Eden and one create can_be inside
   3  Eden but angel and_said Lord-Jesus
-  4  this table three from hour say Lord-Jesus this SUBJ this
+  4  this fill three from hour say Lord-Jesus this SUBJ this
   5  silver and exist lose then from forbidden_fruit eat two
   6  ~Adam and Eve and ~Adam slide out
   7  exorcise Lord-father son holy-spirit and then hell
@@ -4162,7 +4162,7 @@ words. There are 969 of them now.
   9  blessed Lord_God of herd blessed Lord_God of
  10  field then-this-somebody field harvest blessed
 
-## 140v — write it, and pray to the virgin Mary
+## 140v — write it, and pray to the Virgin Mary
 
 > of the Lord God, the mount; then this man's mount, grape. Harvest blessed, this somebody, [by] the Lord God, and within our | home, in turn home and in every place [wide] the man is left, the man is saved, is, for ever and ever, amen. Writes, speaks: all the whole world, pleasing the Father; in turn the son of God the Father. Pray from the Virgin Mary, believe, to all [who] want the Lord the Father hears; all the whole world wants the Lord to [his] will do; and the Lord: whoever is righteous, believe, the man. This the apostles all wrote, because every man's sin somebody goes to the Virgin Mary; have mercy, asks somebody.
 
@@ -4291,7 +4291,7 @@ words. There are 969 of them now.
   7  queen grab heaven land Lady | virgin
   8  Mary this-+Lady from speak and two say girl say
 
-## 145r — how shall we creatures speak?
+## 145r — how can a tree speak?
 
 > queen, [who] took heaven [and] land, Lady Virgin Mary. This Lady, from speaking, how? how shall we, tree, speak? can speak? said this woman, this woman, [said to] love: this Mary wanted; and then Mary, woman, served, fasted, and prayed two Hail Marys, and truly at the year's beginning bread; and [ate], took; and then, out, two years, within time, went this woman [to] this image of the Virgin Mary, and said this woman: queen, [who] took heaven [and] land, Lady Virgin Mary.
 
@@ -4420,7 +4420,7 @@ words. There are 969 of them now.
   8  soldier-Lord-Jesus-die-Christ suffering lance and_said
   9  this soldier-Lord-Jesus-die-Christ escape-~Adam on-this
 
-## 149v — pulled out of the pit
+## 149v — Adam in the pit
 
 > the pit; the man was scattered, and then the man was with the Lord; the Lord took the suffering [and] lance of the soldier of the Lord Jesus Christ who died. and the man out of this pit, the chapter of the soldier of Christ who died, took. And then this soldier of the Lord Jesus Christ who died: then this Adam not out, the Lord took, on this pit there was the man inside this pit; and the man died, because | this man, this deer dies, that is, he is damned. There is, there is a man [is baptized] who is saved. the man; God is [baptized] [not] the man saw
 
@@ -4434,7 +4434,7 @@ words. There are 969 of them now.
   8  exist exist ~Adam [is_baptized] be_saved.
   9  ~Adam God-exist [baptized] [not] see ~Adam
 
-## 150r — a certain man had two sons
+## 150r — the son sold three times
 
 > writes the church father, pagan; first writes [a certain man] | on this this writes the church father, the church father [two sons]; after these writes [the younger]; the church father, after these, writes the church father the Pharisees; and the church father [the gospel] the gospel: there was one man, and then this man had one. son; and this son was three; sold | redeemed the man; and the son, four, wanted; the man could the son redeemed; and then the son went, cast out [divided] among; this son, of the son, the father said this
 
@@ -4533,7 +4533,7 @@ words. There are 969 of them now.
   8  this the_rest^ thief and exist Lord thief crucify.
   9  [remember_me] this [thy_kingdom] then he love | can
 
-## 153v — today shalt thou be in paradise
+## 153v — the thief and Paradise
 
 > the Lord; he is to the Lord [to] redeem; and the thief, the thief, one Lord and shouted to [him], this thief, first: he righteous the man; the other thieves, these die; they deserve it and turned toward the Lord Jesus, the head of the Lord, to the thief And then the Lord Jesus: believe, the Lord, believe, the day until wherefore hidden; the thief is [said to the Lord] before, in Paradise and one said, from the thief: how shall we | upon the thief, the last year, heaven and earth it is written, in the days of Moses, righteous [due reward]
 
@@ -5542,7 +5542,7 @@ words. There are 969 of them now.
   8  he of son he_who spirit grow_calm and
   9  Lord grab holy-spirit and Lord go inside field
 
-## 189v — Nain, the blind man, the cleansing of the temple
+## 189v — Nain, the blind man and the exorcism in Jerusalem
 
 > the Lord Jesus fasted forty days; within Sunday the Lord stood up and raised, the Lord Jesus Christ, in the town of Nain, the son one virgin […] woman; and before, that is, as | was the Lord; this virgin […] woman's son stood up, the Lord resurrected; one blind man he gave light; on a Sunday the Lord Jesus Christ by the wayside Jericho town; then, and the Lord went into Jerusalem, and the Lord's apostles; on a Sunday the Lord cast out, in Jerusalem, on one somebody, hell, evil; then the Lord, in his thirty-third year, on a Sunday the Lord | broke
 
@@ -5642,7 +5642,7 @@ words. There are 969 of them now.
   8  on-this world Lord-Jesus-Christ and from Lord on_the_cross-[?] and on-Lord exist
   9  bless every ~all_the_world world and bless exist leave^ ever
 
-## 193r — Simeon carries the news to the fathers in hell; the scribe marks the end of each line (EOL)
+## 193r — Simeon in the netherworld and the end-of-line marks
 
 > ever, amen. Here ends this holy gospel. The Lord God love this. out [of] Moses, truly, within one chapter, who is written, written: holy Simeon, three on this world, Simeon went away, said: Christ, the apostles of the Lord announce; Simeon within the netherworld, the holy fathers, | on the coming of the Lord: and see, you are saved, and many judge are within the netherworld, from the forefathers and the holy prophets. Written; and from the holy gospel, that is, […] down, the Lord; I, the holy gospel: I [the] grape on the water created; I [gave] the blind light through; I cast the evil out of the people; I [raised] the dead, rise, resurrect; various lepers the Lord healed; I, the cross, the holy gospel.
 
@@ -6245,7 +6245,7 @@ words. There are 969 of them now.
   8  he one blasphemer he Satan prince_of_devils
   9  devil^ have-Lord he one heretic
 
-## 214v — before Abraham was made, I am
+## 214v — the feast and the dispute over death
 
 > and he on the holy feast healed the ill. And then the Lord Jesus within this [keep my word]: I committed sin, this healing? you [are] sad, love; I [for] you on the holy feast healed the ill. And then the Lord Jesus: amen, amen, I [say to] you, speaks the Lord; and somebody […] not believing the Lord, and one not somebody […] saved, but everybody damned, remains; and | the man, the apostles, the Jews, is the Lord; believe from somebody […] is | living somebody one, the apostles, the Jews: for ever and ever not die. And then the Jews: of the Jews Abraham [is] black; believed God;
 
@@ -6259,7 +6259,7 @@ words. There are 969 of them now.
   8  one-apostle-Jews for_ever_and_ever = not die and_said
   9  Jew of-Jews Abraham black SUBJ God believe
 
-## 215r — Abraham saw my day
+## 215r — before Abraham
 
 > and the black one, God's word he heard, Abraham, and still is dead in turn he not die. And then the Lord Jesus: I saw you, the father Abraham. Said the Jews on the head: not he fifty; in turn this | two thousand(?) years; if of the Jews the father Abraham is dead; in turn | this the Lord spoke, the Lord [rejoiced] Abraham; the Lord saw, the Lord; this [is] not pleasing; he [is] a blasphemer. And then the Lord Jesus: before I leave, than you, the father Abraham, on this world [was made]
 
@@ -6644,7 +6644,7 @@ words. There are 969 of them now.
  10  Sunday three second-two SUBJ Sunday three Lord | father
  11  son-spirit inside Monday exist [the_Holy_Ghost] conceive to
 
-## 224r — the last leaf but one
+## 224r — the next-to-last page
 
 > ninety-six, little, one […] Michael, on the Saturday, of the woman [the angel] of Mark; you took, and [wrote] and two, from two, the mother, on the Saturday [and on] [the same week] on the Saturday, upon good [deed] more than these; upon a man there is, then, upon death, that day, upon the name [one year] [on the day of] [the feast] Matthew, on the Saturday; and lo, one, this is [likewise] Matthew [and on] [the same week] on the Saturday [likewise] [and on] [the same week] understanding, who [at the table] the cup by name; and from a man to this rich good [deed] and one [and a half] three, and one [and a half] three, believe upon this [a portion] [of wine] [a portion], gave, year
 

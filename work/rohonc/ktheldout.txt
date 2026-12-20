@@ -4,8 +4,8 @@ TEST 1: SOURCE TRACKING ON EVIDENCE-EXCLUDED FOLIOS
 
   tier   signs  excluded    hit    rate  shuffle    sd  sigma  vs ceiling
   A+B      100       367     91   24.8%     7.6%  1.83    9.4         95%
-  C+D       28       122     43   35.2%    12.9%  4.53    4.9        136%
+  C+D       27       118     42   35.6%    15.3%  3.84    5.3        137%
 
   OLD BAR A+B: >= 5 sigma and >= 70% of ceiling  ->  PASS (reported; not a verdict)
   OLD BAR C+D: >= 3 sigma  ->  PASS (reported; not a verdict)
-  not reachable: guesses with no evidence-excluded cited folio 847
+  not reachable: guesses with no evidence-excluded cited folio 846

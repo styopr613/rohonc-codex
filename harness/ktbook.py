@@ -402,11 +402,11 @@ For 180 years nobody could read the book. There was no shortage of attempts. One
 
 There was also a simpler way to account for the failure. In 1866, the scholar Károly Szabó called the codex a forgery. That singular judgment held for a century and a half. A book that could not be read might be a book that had never said anything at all.
 
-But two Hungarian researchers, **Gábor Tokai**, an art historian, and **Levente Zoltán Király**, a theologian and software developer, had been working independently before joining forces to decipher the manuscript. In 2018, Király and Tokai published their findings in the journal *Cryptologia*. They also made a dictionary of 841 signs available online. In a later study of the grammar, they argued that the codex was written in a specially devised language.
+But two Hungarian researchers, **Gábor Tokai**, an art historian, and **Levente Zoltán Király**, a theologian and software developer, had been working independently before joining forces to decipher the manuscript. In 2018, Király and Tokai published their findings in the journal *Cryptologia*. Their online dictionary gives meanings for 841 of its 885 distinct codes. In a later study of the grammar, they argued that the codex was written in a specially devised language.
 
 What emerged was a Catholic devotional book: stories, prayers, and sermons, some familiar, some traditional, and some found nowhere else. It opens as a revelation. An angel of God speaks, and the prophet Elijah listens. It ends, after all its sacred material, with a few pages of one man's diary.
 
-Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counted from the Ascension, the start the book itself uses, two thousand years ends in 2033. In 2018, Király and Tokai took 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a count, his steward, and a scribe who was afraid to come when summoned.
+Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counting two thousand years from the Ascension gives 2033. In 2018, Király and Tokai took 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a count, his steward, and a scribe who was afraid to come when summoned.
 
 The letter had survived in the Batthyány family archive. Before the war, an archivist had filed the pages enclosed in it as "Glagolitic," an old Slavic script. Under that description, they had remained unnoticed. The historian Béla Hanák recognized their importance. In 2026, Benedek Láng, Dóra Bobory, Király and Tokai published the letter and its enclosure.
 
@@ -422,25 +422,25 @@ The letter showed that the script was in use by 1571. That ruled out a nineteent
 
 Two possibilities remained. The scribe may have worked on it slowly, over more than twenty years. Or he may have added the last leaves later. In either case, 1593 dates those last leaves only. The scribe's name is still not known.
 
-This edition is the first complete reading of the Rohonc Codex in a modern language. It presents the whole book in plain English, including passages whose readings remain uncertain. It is built on Király and Tokai's dictionary and grammar and uses frontier models to build and extend their published work. Their own translation has never been published.
+This edition is the first complete reading of the Rohonc Codex in a modern language. It presents the whole book in plain English, including passages whose readings remain uncertain. It is built on Király and Tokai's dictionary and grammar and uses frontier models to build and extend their published work. Their full translation remains unpublished.
 
-Király and Tokai's dictionary left four signs in ten without a meaning. Those signs were read here with AI. Anthropic's Claude proposed the readings, and other models assembled the word-for-word version and wrote the translation.
+Király and Tokai's dictionary left roughly four words in ten without a meaning. Those words were read here with AI. Anthropic's Claude proposed the readings, and other models assembled the word-for-word version and wrote the translation.
 
 This edition was built to be validated, tested, and -- if possible -- broken. Every figure comes from a program that anyone can run again. The tests that failed are printed beside the tests that passed. One check comes from an outside source. An anonymous transcription published in 2014, four years before Király and Tokai's paper, agrees with their transcription on 91.1% of the signs that can be compared. When the same lines are paired at random, the agreement is 12.9%. This is evidence about the transcription of the signs, not proof of every meaning assigned to them. It also has a condition: the agreement counts as independent support only if the two transcriptions were made independently. That independence cannot be proven.
 
 The edition has two parts. Book One is the translation in continuous English, made against the books the codex draws on. Each paragraph names the folios from which it comes, so that its English can be traced back to a specific place in the manuscript. Book Two is the evidence. It proceeds folio by folio, line by line, and sign by sign. Where the two differ, Book Two takes precedence.
 
-The book, tests and related materials are available at [rohonc.org](https://rohonc.org/), with each translated folio displayed alongside the corresponding page of the original manuscript. The code and tests are available at [github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
+The book, tests and related materials are available at [rohonc.org](https://rohonc.org/). The Sources page links to the library's scan of the manuscript. The code and tests are available at [github.com/styopr613/rohonc-codex](https://github.com/styopr613/rohonc-codex).
 
 ## How to read the marks
 
-In Book Two, the marks show how certain each reading is. A word printed without a mark counts as read.
+In Book Two, the marks show how certain each reading is. An unmarked word counts as read. For this project's additions, that includes tiers A and B.
 
-**word** — read. Király and Tokai's own dictionary, or a reading of this
-project that survives every occurrence of the sign in the book.
+**word** — read. Király and Tokai's own dictionary, or this project's
+additions in tiers A and B.
 
 **word\\*** — one passage. Read from a single passage, with nothing in the
-manuscript able to refuse it. Likelier right than wrong; not proved.
+manuscript able to refuse it. Not proved.
 
 **word^** — a sense chosen. Their entry gives several senses for this sign,
 and this is the one the passage the folio itself cites actually uses.
@@ -449,6 +449,9 @@ and this is the one the passage the folio itself cites actually uses.
 words on either side of the hole. Counted as read nowhere.
 
 **[…]** — dark: no reading and no honest guess.
+
+**word?** — a whole word followed by a question mark is uncertain. On question
+words it can mark the question itself.
 
 The notes give this project's own readings a tier. Tiers A and B print as
 read: A survives every place the sign stands, B survives most, with the rest
@@ -478,7 +481,7 @@ mark the scribe sets at the end of a line. A word that begins with a hyphen
 ## What this book is worth, in numbers
 
 <div class="figs">
-<p><strong>words in the manuscript — """ + _n(g["words"][0]) + """</strong></p>
+<p><strong>words in the main transcription — """ + _n(g["words"][0]) + """</strong></p>
 <p>read — """ + _n(g["read"][0]) + ", " + g["read"][1] + """%</p>
 <p>read from one passage — """ + _n(g["soft"][0]) + ", " + g["soft"][1] + """%</p>
 <p>restored, in brackets — """ + _n(g["rest"][0]) + ", " + g["rest"][1] + """%</p>
@@ -487,11 +490,7 @@ mark the scribe sets at the end of a line. A word that begins with a hyphen
 <p>lines complete once brackets are counted — """ + g["lall"][2] + """%</p>
 </div>
 
-About """ + _pct(g["read"]) + """% of the text is read directly from the dictionary as extended here, leaving about """ + _pct(g["soft"], g["rest"]) + """%
-that is an educated guess, reconstructed from the context and from the source
-passage the page is retelling, and every guessed word is marked on the page. A
-few dozen words, """ + _per_thousand(g["dark"], g["words"]) + """ in a thousand, cannot be guessed reliably at all, based on
-everything that was done so far.
+Of the """ + _n(g["words"][0]) + """ words, """ + g["read"][1] + """% are counted as read. Another """ + g["soft"][1] + """% have readings based on a single passage, """ + g["rest"][1] + """% are bracketed restorations, and """ + g["dark"][1] + """% remain unread.
 
 ## How it was checked
 
@@ -530,13 +529,14 @@ different person, different alphabet, different page numbering, same book.
 Where the two can be compared glyph for glyph -- a quarter of the manuscript's
 lines; elsewhere they split lines differently -- one alphabet maps onto the
 other 91.1% of the time, against 12.9% for the same rows paired at random, and
-83.8% of the words this edition reads are identical in both. The pages line up
+83.8% of the 7,356 words compared are identical in both. That the two were made
+independently is inferred, not established. The pages line up
 without being told how, and say on their own that the left page of a spread is
 a recto and the right a verso, which is how a right-to-left book falls open.
 
 ## What was added here, and what it cost
 
-Four signs in ten had no meaning in the dictionary. Working those out is the
+Roughly four words in ten had no meaning in the dictionary. Working those out is the
 part nobody had done, and it was tried seventeen ways. **Fourteen of the
 seventeen failed.** All fourteen are written up, with their numbers, beside
 the ones that worked, because that is the only thing that makes the ones that worked worth
@@ -566,8 +566,7 @@ the open transcription writes differently.
 ## The test that decides
 
 A reading is kept only if it holds at **every** place the sign occurs. One
-clear occurrence against it and the reading is not lowered a grade, it is
-dropped. That test threw out readings this project had already published to
+clear counterexample is enough to withdraw a reading. That test threw out readings this project had already published to
 itself, and the coverage figure fell when they went. It fell and the book got
 truer.
 
@@ -620,7 +619,7 @@ better than nothing.
 Put together: read a bracket as a suggestion from an editor who knows the
 source and does not know the word.
 
-The weakest pages in the book are the last two leaves, 224r and 224v, the
+The weakest pages in the book are the two sides of the last leaf, 224r and 224v, the
 worst-preserved in the manuscript, which cite no source. Their brackets are
 little more than placeholders and are marked as such in the project's record.
 
@@ -654,11 +653,8 @@ Where the codex departs from its source -- another name, another number, an
 episode the source has not got -- the codex is followed, because those
 departures are the most interesting thing in it.
 
-Every content word of the reading was then counted back against its own
-folio's gloss. """ + f"{v['ms_pct']:.1f}" + """% of them are the gloss's own, """ + f"{v['src_pct']:.1f}" + """% come from a
-passage the folio was read against, and """ + f"{v['no_pct']:.1f}" + """% are English the editor
-supplied: a plain synonym for the gloss's own word, or a word a sentence
-needs. Every paragraph names the folios it renders.
+Of the distinct content stems counted in each paragraph, """ + f"{v['ms_pct']:.1f}" + """% occur in the gloss, another """ + f"{v['src_pct']:.1f}" + """% occur only in the
+comparison texts, and """ + f"{v['no_pct']:.1f}" + """% occur in neither. Every paragraph names the folios it renders.
 
 Nothing in Book Two is smoothed. Where the manuscript writes a phrase as one
 sign, the English prints it as one hyphenated word. The result reads like a
@@ -708,9 +704,8 @@ def note_references():
     import ktcorpus
     out = ["Some endnotes name texts that are not among the books the codex is compiled from: "
            "later witnesses to the same stories, or the tradition a page draws on. None was "
-           "added to the corpus. Each was read once, at the address given, and nothing from "
-           "any of them is reproduced here. Every source behind every endnote was checked "
-           "again on 23 September 2026. "
+           "added to the corpus. These entries identify the editions consulted and indicate "
+           "where a source was available only through a summary or a later quotation. "
            "What each supplied to the note, and its copyright position, is stated with it.", ""]
     for e in ktcorpus.note_sources():
         out.append(f"**{e['name']}.** " + re.sub(r"`(https?://[^`]+)`", r"\1", e["text"]))
@@ -774,7 +769,9 @@ reading the dictionary, and flagged twelve of twenty-five sampled signs as
 already seen. Those twelve scored 75%; the thirteen genuinely unseen scored
 23.1%. A blind test run by someone who has read the dictionary is not blind.
 The declared consequence was applied anyway, and sixty-nine readings were
-downgraded a tier.
+downgraded a tier. The test was then run clean. A fresh session with no prior
+exposure to the dictionary attempted 25 hidden entries. It supplied 24 answers.
+Four shared a content stem with the hidden gloss, a strict score of 16.7%.
 
 **Four of this project's own readings were overturned by its own tools**, and
 each is corrected in place with the mistake named rather than quietly amended.
@@ -796,27 +793,27 @@ it is not, the reading is wrong.
 
 **Király and Tokai's grammar and translation.** Their grammar paper was
 published after this edition first appeared, and it translates one passage word
-for word, the rich man and Lazarus (088v-090v). That passage has been compared
+for word, the rich man and Lazarus (088v–090v). That passage has been compared
 with this edition and five readings corrected from it, and the lines their
 dictionary and paper cite for a negative have been read against it and
-corrected. The rest of the book has not been read against the grammar, and
-their translation has never appeared.
+corrected. The rest of the book has not been read against the grammar.
+Their full translation remains unpublished.
 Either would settle a large number of the choices made here, and would very
 likely overturn some of them.
 
-**A blind rederivation.** The judgment step in this work — a person looking at
-a line and deciding what a sign means — has never been measured by anyone who
-had not already read the dictionary. The project prepared that test, named it,
-and could not run it honestly on itself. It is the cheapest and most damaging
-external check available, and anyone may run it."""},
+**A blind rederivation.** A fresh session with no prior exposure to the
+dictionary attempted 25 hidden entries. It supplied 24 answers. Four shared a
+content stem with the hidden gloss, a strict score of 16.7%. An independent
+replication would show how well that result holds up."""},
         {"type": "appendix", "pos": 3, "title": "What this edition transmits",
          "text": """This is a sixteenth-century Catholic devotional book and it
 carries its genre's material without alteration here.
 
 Two things a modern reader meets in the sermons are worth naming.
-The siege in which a starving mother eats her own child, at 111v-112r, is not
-an invention of this book: it is scripture, at 2 Kings 6:28-29 and Lamentations
-4:10, under the curse of Deuteronomy 28:53-57, and it reached the medieval
+The siege in which a starving mother eats her own child, at 111v–112r, is not
+an invention of this book: it is scripture, at 4 Kings 6:28–29 (2 Kings 6:28–29
+in modern numbering) and Lamentations 4:10, under the curse of Deuteronomy
+28:53–57, and it reached the medieval
 Passion sermon through Josephus' account of Jerusalem. The arithmetic on the
 same leaves -- thirty Jews sold for one penny, because Judas sold the Lord for
 thirty -- is not scripture. It is a medieval addition out of the Vindicta
@@ -878,39 +875,39 @@ the codex agrees with the Latin books in five details. Joachim and Anne
 divide their goods in three parts. A priest turns Joachim away. The angel
 names the Golden Gate. An ox goes to Bethlehem with the ass. The idols fall
 in Egypt. In a sixth it follows the Golden Legend alone: Christ is born in a
-barn with a manger. Pseudo-Matthew, like the Greek, has him born in a cave. It
-agrees with the Greek text in two details of Mary's age: twelve when
-Gabriel comes (018r) and sixteen on the road to Bethlehem (019v). The
-Latin books say fourteen and give no age at the birth. The story is the
-one told in the Latin sermon books. Where the two ages came from is not
-known.
+barn with a manger. Pseudo-Matthew, like the Greek, has him born in a cave. The
+codex gives Mary's age as twelve at the feast and fifteen just before Gabriel
+comes (018r). She is sixteen on the road to Bethlehem (019v). The Protevangelium
+of James also mentions twelve and sixteen, but places the first age at the
+priests' deliberation about Mary's future. The two Latin accounts give fourteen
+and specify no age at the birth.
 
-**The end of the world.** The last leaf dates itself: 5,199 years from the
-creation to Christ's birth, and 1,560 years since the Ascension. With
+**The end of the world.** On 223v the writer counts 5,199 years from
+creation to Christ's birth and 1,560 years from the Ascension. With
 Christ's thirty-three years, that gives 1593.
 
-The leaf says two thousand years (222r). Counted from the Ascension, as the
-book does two lines earlier, that is 2033.
+On 222r the text gives two thousand years. Counted from the Ascension, as the
+book does in the preceding passage, that is 2033.
 
 The idea of the world's last two thousand years is old: Melanchthon printed
 it in 1532.
 
 Finds after this printing are added to the same page on the book's site,
-[rohonc.org/finds.html](https://rohonc.org/finds.html), where
-the folios themselves can be read sign by sign."""},
+[rohonc.org/finds.html](https://rohonc.org/finds.html). The folios
+themselves can be read sign by sign in Book Two."""},
         {"type": "appendix", "pos": 6, "title": "References for the endnotes",
          "text": note_references()},
         {"type": "appendix", "pos": 7, "title": "Acknowledgment",
          "text": """The dictionary of the Rohonc Codex, with the grammar its entries carry, is the
 work of **Levente Zoltán Király** and **Gábor Tokai**. Their decipherment was
 published as "Cracking the code of the Rohonc Codex", *Cryptologia* 42:4
-(2018), 285-315, with Király's later paper on the book's theological character
+(2018), 285–315, with Király's later paper on the book's theological character
 (2023); the dictionary itself is published on their website, and their grammar,
 "The grammar of the Rohonc Codex", *Cryptologia* (2026), was published after
 this edition first appeared. The
 observation that the manuscript's repeated sequences break at the line, on
-which the whole reading rests, is **Ottó Gyurk's**: "Megfejthető-e a
-Rohonci-kódex?", *Élet és Tudomány* 25 (1970), 1923-1928. **Benedek
+which the whole reading rests, is **Ottó Gyürk's**: "Megfejthető-e a
+Rohonci-kódex?", *Élet és Tudomány* 25 (1970), 1923–1928. **Benedek
 Láng's** *The Rohonc Code: Tracing a Historical Riddle* (Penn State Press,
 2021) is the history of the problem.
 
@@ -1106,7 +1103,8 @@ def build():
                     body.append("[img:%s|%s%s Redrawn from the manuscript's own "
                                 "drawing; not a reproduction.]"
                                 % (x["file"], x["caption"],
-                                   " The leaf carries the drawing and no text."
+                                   " This page contains a drawing with inscriptions and no "
+                                   "separate block of main text."
                                    if x.get("textless") else ""))
                     body.append("")
                 if lines:
@@ -1115,7 +1113,8 @@ def build():
                                 for l in lines)
                     body.append("</pre>")
                     body.append("")
-            ch = {"title": "%s–%s" % (grp[0][0], grp[-1][0]),
+            ch = {"title": (grp[0][0] if grp[0][0] == grp[-1][0]
+                            else "%s–%s" % (grp[0][0], grp[-1][0])),
                   "subtitle": grp[0][1] or "",
                   "text": "\n".join(body).strip()}
             if ci == 0:
@@ -1127,10 +1126,10 @@ def build():
                 ch["part"] = (["Book Two — The Manuscript, Folio by Folio", pname]
                               if bi == 0 else pname)
                 ch["part_sub"] = (
-                    ["All 441 written pages in Király and Tokai's reading order, which is not "
+                    ["All 441 pages of main text in Király and Tokai's reading order, which is not "
                      "always the order of the library's folio numbers (004v comes before "
-                     "004r, and 053r–062r before 009v), six "
-                     "to a chapter: the manuscript itself, line for line, with "
+                     "004r, and 053r–062r before 009v), up to six pages "
+                     "per chapter: the manuscript itself, line for line, with "
                      "every mark intact. This is the evidence the translation "
                      "in Book One was made from.", pblurb]
                     if bi == 0 else pblurb)
@@ -1145,16 +1144,18 @@ def build():
                    "note_marker": "bracket", "indent_first": False},
         "meta": {
             "notes_placement": "back", "notes_numbering": "book",
-            "description": ("The Rohonc Codex rendered into English, all 441 written "
-                            "folios, " + "on the dictionary of Levente Zoltán Király and Gábor Tokai, whose decipherment was published in 2018. "
+            # the back matter is not part of Part X: list it at the top level
+            "back_toc_top": True,
+            "description": ("The Rohonc Codex rendered into English, all 441 pages of "
+                            "main text, " + "on the dictionary of Levente Zoltán Király and Gábor Tokai, whose decipherment was published in 2018. "
                             "Every word carries a mark saying how well it is "
                             "known: " + figures()["read"][1] + "% read, "
                             + figures()["rest"][1] + "% restored in brackets."),
             "rights": ("The manuscript is of the sixteenth century and is not "
                        "in copyright. " + "The dictionary on which this rendering depends, with the grammar its entries carry, is the work of Levente Zoltán Király and Gábor Tokai and is theirs; the meanings "
                        "of the signs are used here as facts, and the English "
-                       "wording of the gloss is this edition's own. Their own "
-                       "translation of the codex is unpublished and this is "
+                       "wording of the gloss is this edition's own. Their full "
+                       "translation remains unpublished, and this is "
                        "not it. " + ENDORSE + " The editorial matter and the English are this "
                        "edition's own, under Creative Commons "
                        "Attribution-NonCommercial-NoDerivatives 4.0. They "
