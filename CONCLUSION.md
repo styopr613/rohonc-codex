@@ -162,7 +162,7 @@ across the whole book.
 
 It is worth being exact about what a percentage of the book means, because
 there are three numbers and they mean very different things. **96.6% of the
-words have *a* reading; 81.9% of the lines have every word read; and 99.1% of
+words have *a* reading; 81.9% of the lines have every word read; and 99.2% of
 the lines are complete once bracketed guesses are counted.** The middle one is
 the one that matters, because a sentence with one unreadable word in it is not
 a sentence you can read. It stood at 2.8% before any of this, at 62.4% on the
@@ -465,7 +465,7 @@ A **tier G** word is a guess: chosen by reading the line, its source passage
 and its neighbours, marked in the text with a degree sign (`°word`), and
 counted separately everywhere. A line containing one is **not** counted as a
 line with every word read. That is why two figures are printed -- **81.9%
-read, 99.1% complete including guesses** -- and the gap between them, 17.2
+read, 99.2% complete including guesses** -- and the gap between them, 17.3
 points, is exactly how much of the book is being guessed at. It is a large
 gap and it is meant to be visible.
 

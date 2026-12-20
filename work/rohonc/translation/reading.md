@@ -454,7 +454,7 @@ Jesus answered, “Adam was a servant who had sinned against the Lord God and de
 
 “A Samaritan, a servant of the Lord, was on his way to Jerusalem when he found Adam and took pity on him. He poured wine on Adam’s wound and bound it with his own clothes. He lifted Adam onto his shoulder and carried him to an inn. There he entrusted Adam to the innkeeper and gave him two denarii. ‘Take care of Adam. See to whatever he needs, however little. I will repay you everything on doomsday.’” Then Jesus asked the scribe, “Judge for yourself: who was a good friend to Adam—the descendant of Abraham, the descendant of Moses, or the Samaritan?” The scribe answered, “The one who showed him mercy.” Jesus said, “You have answered rightly. Do the same, you Jews, for heaven’s land belongs to the Jews.” Here ends this holy gospel. (106v–107r)
 
-Saint Matthew says that one denarius signifies the Old Testament and the second signifies the birth and death of the Lord Christ. Saint Augustine the scribe says that the two coins stand for the Old and New Testaments. (107r–107v)
+Saint Matthew says that one denarius signifies the Old Testament and the second signifies the birth and death of the Lord Christ. Saint Augustine the church father says that the two coins stand for the Old and New Testaments. (107r–107v)
 
 Before this gospel, the Lord Jesus said to his apostles and the Jewish people, “Do what is good and pleasing.” Thanks be to the Lord God. (107v)
 
@@ -690,7 +690,7 @@ Then Jesus said to the apostles, “Children of the Lord, be righteous stewards 
 
 Holy Luke says, “Apostles and Jews, be righteous stewards and find a friend, so that when you die, you may rest at a friend’s side.” Learn this holy gospel. Let the Lord God be loved; the Lord God is mercy. (170r)
 
-Here begins this holy gospel. Holy Matthew writes in the fifth chapter, and holy Luke in the fourth. When Jesus was thirty-one years old, he went into the temple in Jerusalem. There he saw many who were joyful and many who were sad. Far away, holy John was baptizing. (170r–170v)
+Here begins this holy gospel. Holy Matthew writes in the fifth chapter, and holy Luke in the eighth. When Jesus was thirty-one years old, he went into the temple in Jerusalem. There he saw many who were joyful and many who were sad. Far away, holy John was baptizing. (170r–170v)
 
 When Jesus left, the apostles asked him, “Master, the Pharisees fast. Why do your apostles not fast?” Jesus said to them, “Rejoice now. You are to fast on the day I leave you.” (170v)
 

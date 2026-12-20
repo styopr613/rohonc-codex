@@ -265,6 +265,11 @@ def main(argv):
             lines.append((i, s))
             ks = ["one" if ph or ci else T.kind(t, gl, seg, var, prop) for t, ph, ci in
                   zip([x for r in ln for x in r], inphrase, cited)]
+            # a sign with no reading that a page-specific restoration fills
+            # (folio_restorations.json) is printed in brackets above and is a
+            # guess here too, not a dark word
+            ks = ["guess" if k == "none" and "%s|%s" % (p.page, K.hx(A.strip(t)[0])) in FOLIO
+                  else k for k, t in zip(ks, [x for r in ln for x in r])]
             n["lines"] += 1
             n["lread"] += all(k not in ("none", "guess") for k in ks)
             n["lall"] += all(k != "none" for k in ks)

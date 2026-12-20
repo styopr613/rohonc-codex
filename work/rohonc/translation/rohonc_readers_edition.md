@@ -89,7 +89,7 @@ brackets on each folio.
 
     lines with every word read         3579 of 4372 (81.9%)
     lines complete including
-      restorations                     4331 of 4372 (99.1%)
+      restorations                     4336 of 4372 (99.2%)
 
 The evidence for every single word is in `harness/proposals.json`, one entry
 per sign, with its tier and the argument in full. `harness/ktprov.py` prints
@@ -3336,7 +3336,7 @@ words. There are 969 of them now.
   9  hunger [famine] but of-Jews son eat third Jews
  10  Jews and-Jews out [?]-Jews and °take_heed-Jews head
 
-## 112r — thirty Jews for one penny, because Judas sold for thirty
+## 112r — thirty heads for one denarius, and Judas who sold
 
 > among the Jews captured, all the Jews on the cross put to death, but rather […] and is the head crucified [sold] the head; and the Jews could the head [a penny] on finding; on it the Jews put to death; the head […] sold, the head at thirty to one denarius; and the Jews | from sold the head, remitted, town until town, went. took the head; and the Jews, nine hundred to thirty denarii; and the head more took, than was. Judas; and the Jews sold. The fourth weeping, the writing speaks on Holy Tuesday: then Lazarus at the tomb called; not only the weeping,
 

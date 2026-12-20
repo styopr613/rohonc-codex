@@ -310,7 +310,7 @@ Augustine and the child emptying the sea into a hole is not in Augustine and
 is not in his early lives. It is a late-medieval story. Voragine's Latin does
 not have it; Caxton added it to the Golden Legend's chapter on Augustine in
 1483, from an altar-piece he had seen at the Black Friars in Antwerp, and
-says so in the text. The sixty years are the manuscript's count.
+says so in the text. The sixty years are the manuscript's count; Augustine lived from 354 to 430.
 source: 084r:2–4, 084r:9–14, 084v:1–9; Caxton's *Golden Legend* (1483), "Saint Augustine"
 
 ## anchor: «little»
@@ -557,7 +557,7 @@ two thousand, this is ... one day, and ... judgment year, because the new Son
 of God judges." "Two thousand" is a numeral by Király and Tokai's composition
 rule, two strokes and their thousand sign with the year ending. The same
 stem with another ending, which this edition reads from one passage (tier C),
-stands at 215r:4, "two thousand years since Abraham died", and at 075r:1. "Out" is the
+stands at 215r:4–5, "two thousand years since Abraham died", and at 075r:1. "Out" is the
 word 223v:1–2 uses for the 1,560 years run since the Ascension. "After" is
 this edition's, tier G, and the sign before "out" is unread; what the two
 thousand are counted from is not on the leaf. From the Nativity that is the
@@ -566,8 +566,9 @@ Talmud, Sanhedrin 97a, has the school of Elijah teach that the world lasts six
 thousand years: two thousand of chaos, two thousand of the Law, two thousand
 of the Messiah. Melanchthon put that scheme at the head of Carion's Chronicle
 in 1532. The book's own 5,199 years to the Nativity would put six thousand in
-the year 801, so its count is the last two thousand of the three.
-source: 222r:2–4, 223v:1–2, 223v:13, 215r:4; proposals.json 060060990990990971ae1 tier A, 531ae0b14ae0 tier G; Sanhedrin 97a; Melanchthon, Chronicon Carionis (1532)
+the year 801, so its two thousand cannot close a six-thousand-year count of
+its own; the two thousand years of the Messiah are a possible parallel.
+source: 222r:2–4, 223v:1–2, 223v:13, 215r:4–5; proposals.json 060060990990990971ae1 tier A, 531ae0b14ae0 tier G; Sanhedrin 97a; Melanchthon, Chronicon Carionis (1532)
 
 ## anchor: «thirty-three and a half» (188r)
 at: «At the Last Supper, when Jesus was thirty-three and a half»
@@ -862,7 +863,7 @@ source: 059v:2, 059v:4–8; Douay-Rheims Luke 24:13–35
 at: «Saint Luke writes in the seventeenth chapter»
 
 At 069r:8–9, the rubric names Luke and gives a numeral Király and Tokai read as seventeen, but the reading at 069r–070v concerns the vine and branches at the Last Supper, from John 15:1–6. This passage is not in Luke.
-source: 069r:8–9, 069r:10–14; Douay-Rheims John 15:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
+source: 069r:8–9, 069r:10–069v:4; Douay-Rheims John 15:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: «twenty-five chapters» (072r)
 at: «written by Saint Mark, in twenty-five chapters»
@@ -924,10 +925,28 @@ at: «Saint Matthew writes in the twenty-fifth chapter»
 The rubric at 199r:2–3 names Matthew and gives a numeral Király and Tokai read as twenty-five, but the reading at 199r–199v concerns a man with a vineyard and two sons, from Matthew 21:28–32.
 source: 199r:2–3, 199r:9–199v:5; Douay-Rheims Matthew 21:28–32; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 9
 
+## anchor: «fifth chapter … eighth» (170r)
+at: «Holy Matthew writes in the fifth chapter, and holy Luke in the eighth.»
+
+The rubric at 170r:8–10 gives three citations: Matthew, chapter five; Luke, with a numeral of eight strokes that Király and Tokai read as eight; and an unread name, with chapter nine. The reading at 171r–172v tells of the raising of Jairus's daughter and the healing of the woman who touched Jesus, episodes told in Matthew 9, Mark 5, and Luke 8.
+source: 170r:8–10, 171r:1–3, 171v:1–3; Douay-Rheims Matthew 9:18–26, Mark 5:21–43, Luke 8:40–56; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
+
+## anchor: «fifth chapter» (177v)
+at: «The fifth chapter tells how Jesus, at thirty-two»
+
+The rubric at 177v–178r:1 names Luke and gives chapter five, but the reading at 178r–178v is the ten lepers, from Luke 17:11–19.
+source: 177v, 178r:1, 178r:4–9; Douay-Rheims Luke 17:11–19
+
+## anchor: «three days» (112v)
+at: «had lain in the tomb for three days»
+
+At 112v:2, Lazarus has been in the tomb for three days, but John 11:17 and 11:39 give four days.
+source: 112v:2; Douay-Rheims John 11:17, 11:39
+
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
 at: «Three thousand five hundred and seventy years passed»
 
-From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written.
+From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written. The numbers are Király and Tokai's readings of the numerals; the gloss leaves part of each unread at 209r:3 and 218r:5.
 source: 005v:12–13, 209r:3–5, 218r:5–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: the five witnesses (023r)

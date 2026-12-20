@@ -166,7 +166,7 @@ supplied:
   Joost L. Hagen, "No Longer 'Slavonic' Only: 2 Enoch Attested in Coptic from
   Nubia", in Orlov and Boccaccini, eds., *New Perspectives on 2 Enoch*
   (Brill 2012) 7–34, `https://www.marquette.edu/maqom/new123.pdf`. The
-  dictation is read in R. H. Charles's 1913 translation, already on the shelf
+  dictation is read in the translation of N. Forbes and R. H. Charles (1913), already on the shelf
   (DATA_PROVENANCE.md, section 5; the angel is Pravuil there), and the manuscript count from
   Hagen; the Wikipedia summary, `https://en.wikipedia.org/wiki/2_Enoch`, was
   the first stop.
@@ -278,8 +278,10 @@ check:
   the womb; no harlot. English translation at
   `https://www.tha.de/~harsch/Chronologia/Lspost10/Adso/Letter%20of%20Adso%20to%20Queen%20Gerberga%20Concerning.htm`.
 - **Council of Trent, session 22 (1562).** The water mixed with the wine is
-  chapter 7 of the doctrine and canon 9. English at
-  `https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXII/Sacrifice_of_the_Mass`.
+  chapter 7 of the doctrine and canon 9: "It has been enjoined by the Church on
+  priests, to mix water with the wine". English at
+  `https://en.wikisource.org/wiki/Canons_and_Decrees_of_the_Council_of_Trent/Session_XXII/Sacrifice_of_the_Mass`
+  and `https://www.papalencyclicals.net/councils/trent/twenty-second-session.htm`.
 - **The Christmas proclamation of the Roman Martyrology.** "Anno a creatione
   mundi ... quinquies millesimo centesimo nonagesimo nono": 5,199 years from
   the creation to the Nativity, as the note on 223v says. Read in the
@@ -314,9 +316,6 @@ check:
   for an ass that he brought with him, and for an ox"), volumes 5 and 1 at
   Fordham. Neither Latin text gives Mary's age at the birth (searched for
   fifteen and sixteen). The finding is in What the sources turned up.
-- **Council of Trent, session 22, chapter 7 (1562).** "It has been enjoined
-  by the Church on priests, to mix water with the wine", read at
-  `https://www.papalencyclicals.net/councils/trent/twenty-second-session.htm`.
 - **Origen, *Against Celsus* 2.62 and 2.68.** Names the Emmaus pair "Simon and
   Cleopas", read at `https://www.newadvent.org/fathers/04162.htm`, public
   domain.

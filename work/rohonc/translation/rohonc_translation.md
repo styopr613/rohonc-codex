@@ -8091,7 +8091,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > forty-two years after the Passion, so the reading of the numeral does not
 > match the tradition and is left as it stands.
 
-## 112r — thirty Jews for one penny, because Judas sold for thirty
+## 112r — thirty heads for one denarius, and Judas who sold
 
 **1**  among the Jews captured, all the Jews on the cross put to death, but rather […] and
 `among Jews capture every Jews on_the_cross execute °but_rather-[?] and`

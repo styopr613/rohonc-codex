@@ -406,7 +406,7 @@ But two Hungarian researchers, **Gábor Tokai**, an art historian, and **Levente
 
 What emerged was a Catholic devotional book: stories, prayers, and sermons, some familiar, some traditional, and some found nowhere else. It opens as a revelation. An angel of God speaks, and the prophet Elijah listens. It ends, after all its sacred material, with a few pages of one man's diary.
 
-Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counting two thousand years from the Ascension gives 2033. In 2018, Király and Tokai took 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a count, his steward, and a scribe who was afraid to come when summoned.
+Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counting two thousand years from the Ascension gives 2033. In 2018, Király and Tokai proposed 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a count, his steward, and a scribe who was afraid to come when summoned.
 
 The letter had survived in the Batthyány family archive. Before the war, an archivist had filed the pages enclosed in it as "Glagolitic," an old Slavic script. Under that description, they had remained unnoticed. The historian Béla Hanák recognized their importance. In 2026, Benedek Láng, Dóra Bobory, Király and Tokai published the letter and its enclosure.
 
@@ -487,7 +487,7 @@ mark the scribe sets at the end of a line. A word that begins with a hyphen
 <p>read from one passage — """ + _n(g["soft"][0]) + ", " + g["soft"][1] + """%</p>
 <p>restored, in brackets — """ + _n(g["rest"][0]) + ", " + g["rest"][1] + """%</p>
 <p>dark — """ + _n(g["dark"][0]) + ", " + g["dark"][1] + """%</p>
-<p class="gap">lines with every word read — """ + g["lread"][2] + """%</p>
+<p class="gap">lines with every word read, one-passage readings included — """ + g["lread"][2] + """%</p>
 <p>lines complete once brackets are counted — """ + g["lall"][2] + """%</p>
 </div>
 
@@ -724,7 +724,7 @@ failed by.
 
 **The method, in one paragraph.** Guess a sign from one passage where the
 story is known, then look at every other place in the manuscript it occurs and
-keep the guess only if it survives all of them. That is Király and Tokai's own
+keep the guess only if none of them refuses it. That is Király and Tokai's own
 method, and it is the only thing here that produces a reading rather than an
 opinion. A sign that occurs once gets a guess and no test; a sign that occurs
 often gets a guess and a real test. The rule written over the whole of it is:
@@ -739,7 +739,8 @@ already scores 70.6% on that test, so reading like the Bible is nearly free.
 
 **What survives.** That the rendering reads like *the particular passage each
 folio cites* — not the Bible in general — at 18.6 sigma against a control
-where the folios are shuffled against their passages. That is the result the
+where the folios are shuffled against their passages, measured before the
+renderer began choosing senses from the cited passage. That is the result the
 whole book stands on.
 
 **The transcription itself, checked from outside.** The one thing no other test
@@ -764,7 +765,7 @@ in the book, and the one that actually resembles what is left. On it, the best
 passage candidate recovered their gloss 0.0% of the time. That number
 calibrates the brackets, and it is why no bracket is ever counted as a reading.
 It does not bear on the """ + g["read"][1] + """% that are read, which rest on the dictionary and
-on survival at every occurrence, not on any generator. A second form
+on the check at every occurrence, not on any generator. A second form
 of the test had to be thrown away: the reader running it had spent the day
 reading the dictionary, and flagged twelve of twenty-five sampled signs as
 already seen. Those twelve scored 75%; the thirteen genuinely unseen scored
@@ -790,7 +791,7 @@ none of them is in the project's own hands.
 of a passage that exists in print. Anyone with the Douay-Rheims, the Golden
 Legend, the Roman Missal and the mystery plays can take a folio, read the
 passage it cites, and say whether the rendering is that passage or not. Where
-it is not, the reading is wrong.
+it is not, and the signs do not account for the difference, the reading is wrong.
 
 **Király and Tokai's grammar and translation.** Their grammar paper was
 published after this edition first appeared, and it translates one passage word
@@ -872,10 +873,11 @@ fits a man writing from memory.
 It was compared with the Protevangelium of James, the Greek text behind
 all later tellings, and with the two Latin books that carried it west:
 the Gospel of Pseudo-Matthew and the Golden Legend. Where they differ,
-the codex agrees with the Latin books in five details. Joachim and Anne
+the codex agrees with the Latin books in four details. Joachim and Anne
 divide their goods in three parts. A priest turns Joachim away. The angel
-names the Golden Gate. An ox goes to Bethlehem with the ass. The idols fall
-in Egypt. In a sixth it follows the Golden Legend alone: Christ is born in a
+names the Golden Gate. The idols fall
+in Egypt. In two more it follows the Golden Legend alone: an ox goes to
+Bethlehem with the ass, and Christ is born in a
 barn with a manger. Pseudo-Matthew, like the Greek, has him born in a cave. The
 codex gives Mary's age as twelve at the feast and fifteen just before Gabriel
 comes (018r). She is sixteen on the road to Bethlehem (019v). The Protevangelium

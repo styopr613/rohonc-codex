@@ -724,7 +724,7 @@ def main():
           "96.6% of the" in conf and "81.9% of the lines" in conf
           and "826" in conf and "83.5%" in conf
           and "no route past the mid-eighties" in conf
-          and "99.1% complete including guesses" in conf
+          and "99.2% complete including guesses" in conf
           and "2.1% -- mean the same thing" in conf
           and "370 signs covering 577 words" in conf
           and "Three hundred and fifteen of the 441 written pages" in conf)
