@@ -839,8 +839,8 @@ source: 205v:4–5, 205v:7–10, 206r; Douay-Rheims Luke 19:1–10; Király and 
 ## anchor: «fifteenth chapter» (210r)
 at: «Saint Matthew writes in the fifteenth chapter»
 
-The rubric at 210r:2–3 names Matthew and gives chapter fifteen, but the reading at 210r–211r contains the dispute over the prince of devils and the unclean spirit returning with seven others, which Matthew tells in chapter 12 and Luke in chapter 11. The same numeral occurs at 066v:3, where it names John 15 and the reading that follows is from that chapter.
-source: 210r:2–3, 210r:7–9, 210v, 066v:3; Douay-Rheims Matthew 12:22–45, Luke 11:14–26, John 15:16
+The rubric at 210r:2–3 names Matthew and gives chapter fifteen, but the reading at 210r–211r contains the dispute over the prince of devils and the unclean spirit returning with seven others, which Matthew tells in chapter 12 and Luke in chapter 11.
+source: 210r:2–3, 210r:7–9, 210v; Douay-Rheims Matthew 12:22–45, Luke 11:14–26
 
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
 at: «Three thousand five hundred and seventy years passed»
