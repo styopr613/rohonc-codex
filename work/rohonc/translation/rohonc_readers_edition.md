@@ -2962,7 +2962,7 @@ words. There are 967 of them now.
 
 ## 099v — if a man say, I love God, and hateth his brother, he is a liar
 
-> the man, in turn, our father's son sees; somebody hateth man, [his] father's son, as the rich somebody himself; God land; hell [cannot] see the rich somebody | saved the rich somebody is, for ever and ever, amen. If the rich somebody is, the Lord, the apostles, love everybody as the rich somebody he is a liar; how does this man love God, in turn, of his brother hateth loves God [his brother] the Most High, this he sees. the man, in turn, our father's son sees; somebody hateth the son hateth the man loves; how does this man love God, this godfearing; in turn the rich somebody wants to love God; first love | of the rich man, [his] father's son, as the rich somebody himself; God and good; the rich somebody is loved […] heaven land; hell [cannot] see the rich somebody | saved the rich somebody is, for ever and ever, amen. If the rich somebody is, the Lord, the apostles, love everybody as the rich somebody
+> he is a liar; how does this man love God, in turn, of his brother hateth loves God [his brother] the Most High, this he sees. the man, in turn, our father's son sees; somebody hateth the son hateth the man loves; how does this man love God, this godfearing; in turn the rich somebody wants to love God; first love | of the rich man, [his] father's son, as the rich somebody himself; God and good; the rich somebody is loved […] heaven land; hell [cannot] see the rich somebody | saved the rich somebody is, for ever and ever, amen. If the rich somebody is, the Lord, the apostles, love everybody as the rich somebody
 
   1  first^ liar exist how? this man^ God love in_turn | of
   2  man^ father son hateth love God [his_brother] high-this see.
@@ -3835,7 +3835,7 @@ words. There are 967 of them now.
 
 ## 129r — receive ye the Holy Spirit, and go into all the world
 
-> and the apostles can, because the Lord Jesus, Christ, to, because not out, the Holy Spirit, mercy; and spake holy John: he breathed upon them, learning; and all the apostles took the Holy Spirit. And then the Lord Jesus, the Lord's apostles: you go, apostles, into the world, and be ye his apostles; preach the gospel. baptize somebody in the name of the Father and the Son and the Holy Spirit; everybody is saved; if, and somebody not
+> and the apostles can, because the Lord Jesus, Christ, to, because not out, the Holy Spirit, mercy; and spake holy John: he breathed upon them, learning; and all the apostles took the Holy Spirit. And then the Lord Jesus, the Lord's apostles: you go, apostles, into the world, and be ye his apostles; preach the gospel. and, apostles, baptize in the Lord's name; and somebody who believes in the Lord, and baptize somebody in the name of the Father and the Son and the Holy Spirit; everybody is saved; if, and somebody not
 
   1  and can apostle because* Lord-Jesus ~Christ-to because-not
   2  out holy-spirit have_mercy and speak holy-John | breathed
