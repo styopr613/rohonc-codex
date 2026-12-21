@@ -84,8 +84,8 @@ source: 223v:1–2, 222r:2–4; Király and Tokai, *Cryptologia* 42:4 (2018); L�
 
 The same number stands twice, each time before the word *devil*: at 028v:2
 and at 159r:5–6. Király and Tokai count it six thousand six hundred and
-sixty-six, reading the second sign at 159r:6 as thousand; Book One follows
-them. Leaving that sign out, it is six hundred, sixty and six, the number
+sixty-six, reading the third group on 159r:6 as six thousand; Book One
+follows them. Leaving that group out, it is six hundred, sixty and six, the number
 Apocalypse 13:18 gives the beast.
 source: 028v:2, 159r:5–6; Király and Tokai, dictionary, entry for six (6666
 devils, 159r05–06) and for thousand (159r06); Douay-Rheims Apocalypse 13:18
@@ -218,8 +218,9 @@ and Augustine at 107v:2. Book One assigns the second coin's association with
 Christ's birth and death to Matthew. The identification of the two coins with
 the Old and New Testaments is restored in the gloss. Augustine's own reading of
 the two pence, in his Questions on the Gospels 2.19, is the two commandments
-of love, or the promise of this life and the next.
-source: 105v:7–11, 106r, 107r:10, 107v:2–3; Augustine, *Quaestiones Evangeliorum* 2.19
+of love, or the promise of this life and the next. At 107v:4 the number thirty
+is written, with «years» restored; Book One leaves that line out.
+source: 105v:7–11, 106r, 107r:10, 107v:2–4; Augustine, *Quaestiones Evangeliorum* 2.19
 
 ## anchor: «carry» «the most beautiful robe»
 at: «the apostles, disciples and angels brought the finest clothes»
@@ -321,10 +322,12 @@ source: 084r:2–4, 084r:9–14, 084v:1–9; Caxton's *Golden Legend* (1483), "S
 
 Five signs on these folios had been read by this project as *child*. A sweep
 comparing every unread sign against every sign Király and Tokai read, one
-glyph at a time, found that all five are one glyph from their sign glossed
-"a little while; little", and that their spelling of it stands two lines above
-this edition's on the same folio at 084r:10. All five were changed.
-source: 084r:10, 084r:11, 084v:1; K&T entry glossed "a little while; little";
+glyph at a time, found that all five are their sign glossed
+"a little while; little". Three differ from the headword by one glyph and two by
+two, and their entry records variants at both ends. Their spelling stands at
+084r:10 and 084r:11, just before this edition's at 084v:1 and 084v:6. All five
+were changed.
+source: 084r:10, 084r:11, 084v:1, 084v:6; K&T entry glossed "a little while; little";
 proposals.json
 
 ## anchor: «[the right hand of God]» with «an army army angel»
@@ -388,7 +391,7 @@ at: «Those years stand for nine hours»
 The sign read as Moses at 223v:6 is this edition's reading, tier B, and the
 sign after it is unread. The line stands in a count of years that begins
 "from the beginning" at line 5, itself a tier G guess. Nothing has been
-changed.
+changed. Line 5 also has forty days, which Book One leaves out.
 source: 223v:5–7; proposals.json, tiers B and G
 
 ## anchor: «second chapter» (090v)
@@ -429,7 +432,7 @@ source: 008r:7–9, 006v:13–008r:1; Douay-Rheims Genesis 9:20–21; Király an
 ## anchor: «one sheep and one lamb» (005r)
 
 Genesis 22:13 has one ram caught by the horns in a thicket. The codex writes a
-sheep and a lamb, and the word this edition renders *ram* on this line is a
+sheep and a lamb, and the word this edition renders *ram* at 005r:5 is a
 restoration. The sheep and the lamb are named just after father and son set out;
 whether they went with them is not said, and in the second telling Isaac asks
 where they will get them (062r). Book One keeps the lamb in the bush.
@@ -462,8 +465,8 @@ source: 018r:5; *Protevangelium of James* 8, 12; *Gospel of Pseudo-Matthew* 8; *
 ## anchor: «have mercy, girl»
 at: «Hail, Virgin Mary, full of grace.»
 
-Luke 1:28 in the Douay-Rheims reads "Hail, full of grace." The codex writes
-its own greeting, and this edition has not changed it to Luke's.
+Luke 1:28 in the Douay-Rheims reads "Hail, full of grace." Király and Tokai
+read the greeting at 018r:10 the same way, with Mary named in it.
 source: 018r; Douay-Rheims Luke 1:28
 
 ## anchor: Mary sixteen years old (019v)
@@ -497,9 +500,10 @@ at: «the Lord called the twelve apostles»
 Király and Tokai read the codex's numerals as strokes followed by a sign for
 ten, hundred or thousand that multiplies them. Six and six written side by
 side is twelve. The pair stands in fifteen places by this edition's count,
-two of them split across a line end; Király and Tokai count sixteen. In seven
-it numbers apostles or disciples.
-source: 022r:10, 011r:2, 018r:5, 022r:4, 022r:8, 028r:10–11, 033r:3, 045v:8–9, 163r:9, 171r:4, 180v:1, 181r:4, 191r:2, 213r:7, 213r:9; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
+two of them split across a line end; Király and Tokai count sixteen. A
+drawing on 054v has one more pair in its inscription, which would make sixteen.
+In seven places it numbers apostles or disciples.
+source: 022r:10, 011r:2, 018r:5, 022r:4, 022r:8, 028r:10–11, 033r:3, 045v:8–9, 163r:9, 171r:4, 180v:1, 181r:4, 191r:2, 213r:7, 213r:9, 054v (drawing); Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: «Mount Carmel» rather than at the Jordan (024r)
 at: «who was baptizing on Mount Carmel»
@@ -599,13 +603,13 @@ source: 188r:6–7, 189v:9, 195v:8, 011r:1; K&T entry for half, "33 and a half" 
 ## anchor: «Judas he_who the_father die and mother» (035r)
 at: «Judas was among them.»
 
-The gloss of 035r:8 names Judas and goes on "he who, the father, die, and
+The gloss of 035r:7–8 names Judas and goes on "he who, the father, die, and
 mother, [while], sleep". Caxton's Golden Legend, in its chapter on Saint
 Matthias, tells of a Judas who killed his father and married his mother before
 he followed Christ, and calls that history "not authentic". No gospel has it.
 The signs do not settle whether 035r:8 tells that story or says only that his
 father had died; Book One leaves the line out of the story.
-source: 035r:8; Caxton's Golden Legend, Saint Matthias
+source: 035r:7–8; Caxton's Golden Legend, Saint Matthias
 
 ## anchor: «one woman and Lady» (147r)
 at: «Then the king led the woman away»
@@ -818,7 +822,7 @@ source: 103r:2–3
 
 ## anchor: a hundred sins (118r)
 
-118r:9 has «commandment God, hundred, [?], sin, be saved». The number and the sins stand together, without a verb.
+118r:9 has «commandment God ~exist-hundred-[?]-~sin be_saved sinners». The number and the sins stand together, without a verb.
 source: 118r:9
 
 ## anchor: the lost sheep (128r)
@@ -935,9 +939,9 @@ source: 015v:1–3, 019v:5, 021r:3–5; Douay-Rheims Luke 3:23–38
 ## anchor: «only one of them was in heaven» (195r)
 at: «but only one of them was in heaven»
 
-Three signs at 195r:3 are unread, and «only one of them» is this edition's
-reading across the gap. At 195r:5 the signs give «thirty day» and a gap, read
-here as thirty years and some days.
+Three parts of one group at 195r:3 are unread, and «only one of them» is this
+edition's reading of it. At 195r:5 the signs give «thirty day time» and a group
+with two unread parts, read here as thirty years and some days.
 source: 195r:1–6
 
 ## anchor: the years from David (015r)
@@ -1138,6 +1142,18 @@ at: «She believed, though her mother did not»
 157v:2 and 157v:5; whom it describes is not certain.
 source: 157v:2–6
 
+## anchor: the prayer in the garden (033v)
+at: «“Father, God of heaven, if it pleases you, let me bear this suffering.” He rose»
+
+All three prayers, at 033v:7, 034r:2 and 034r:9, have a sign Király and Tokai list as the negative of *take*. The codex asks the Father not to take this suffering away. Matthew 26:39 asks the opposite, "let this chalice pass from me."
+source: 033v:6–8, 034r:2–3, 034r:9–10; K&T entry for grab, take; Douay-Rheims Matthew 26:39
+
+## anchor: a number before Michael (224r)
+at: «On Saturday we remember Michael.»
+
+224r:1 has ninety, six, *little* and seven. Király and Tokai list a number ending in 96 here, with a question mark. No complete date can be made out, and Book One starts at line 2.
+source: 224r:1; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
+
 ## anchor: «sixth chapter» (088v)
 at: «Saint Luke writes in the sixth chapter that the Lord Jesus spoke»
 
@@ -1255,7 +1271,7 @@ source: 029v:7–9, 022r:10, 032r:1–4, 033r:3–4
 ## anchor: the promise at supper (068v)
 at: «I am leaving to die. If I do not die, the Holy Spirit will not come to you.»
 
-Book Two gives “Paraclete” in brackets at 068v:8. The next two lines name the Holy Spirit whom Jesus promises to send.
+Book Two gives “Paraclete” in brackets at 068v:8. Lines 10 and 11 name the Holy Spirit whom Jesus promises to send.
 source: 068v:8–11
 
 ## anchor: «eighteenth chapter» (071r)

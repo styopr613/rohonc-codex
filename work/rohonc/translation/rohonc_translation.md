@@ -3494,7 +3494,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `leave Virgin_Mary to-Lord-Jesus and | from`
 
 **2**  they loosed the first … the Lord's handcuffs. And then
-`[they_bound] of-exist-°first of-Lord handcuffs and_said`
+`they_loosed of-exist-°first of-Lord handcuffs and_said`
 
 **3**  the Lord Jesus, name […] of the Lord, have, the Jews
 `Lord-Jesus name-[?]-~exist of-Lord have Jews`
@@ -7108,21 +7108,6 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 099v — if a man say, I love God, and hateth his brother, he is a liar
 
-**3**  the man, in turn, our father's son sees; somebody hateth
-`man^ in_turn our father son see somebody hateth`
-
-**6**  man, [his] father's son, as the rich somebody himself; God
-`man^ father son as rich-somebody rich-+neighbour God`
-
-**8**  land; hell [cannot] see the rich somebody | saved
-`land hell [cannot] see-rich-somebody | be_saved`
-
-**9**  the rich somebody is, for ever and ever, amen.
-`rich-somebody exist for_ever_and_ever = amen.`
-
-**10**  If the rich somebody is, the Lord, the apostles, love everybody as the rich somebody
-`if-exist rich-somebody Lord apostle love everybody = as rich-somebody`
-
 > Corrected 2026-09-20: lines 2, 3 and 6 first read "the father, the son".
 > Király & Tokai's entry for *son* says the pair *father son* is the book's
 > word for brother, "my father's son", and cites these very lines. So
@@ -9313,6 +9298,12 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 **5**  into the world, and be ye his apostles; preach the gospel.
 `?into_the_world and exist-apostle <of>-Lord gospel preach`
+
+**6**  and, apostles, baptize in the Lord's name;
+`and exist-apostle baptize inside of-Lord name`
+
+**7**  and somebody who believes in the Lord, and
+`and somebody exist Lord believe and exist`
 
 **8**  baptize somebody in the name of the Father and the Son
 `baptize somebody inside name the_Father and son`
@@ -15311,7 +15302,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `one [laid_their_garments] colt^ to-donkey the_rest^ donkey`
 
 **4**  the ass; and then the apostles untied this ass, and
-`donkey and then-exist tie_up-apostle this donkey and`
+`donkey and then-exist loose-apostle this donkey and`
 
 **5**  [they did] this commandment; but [set him] and the Lord Jesus sat down
 `[?] this commandment a) [?] and sit down Lord-Jézus`

@@ -575,8 +575,8 @@ The strongest form of that check is the manuscript arguing with the editor.
 Five signs had been read as *child*, from a page about Saint Augustine and a
 boy on a beach. A mechanical sweep for signs one glyph away from a sign the
 dictionary already reads found that all five are Király and Tokai's own sign
-for *a little while; little* — and that their spelling of it stands two lines
-above this edition's on the same page. All five were wrong and all five were
+for *a little while; little* — and that their spelling of it stands at
+084r:10 and 084r:11, just before this edition's at 084v:1. All five were wrong and all five were
 changed. A
 story that fits is not evidence, and when the story and the dictionary
 disagree, the dictionary wins.
