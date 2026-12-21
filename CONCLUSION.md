@@ -297,9 +297,9 @@ apparatus every damaged classical text uses --
     [word]    restored: a guess from the folio's source and its neighbours
     [...]     dark
 
-    read                             28,562    95.2%
+    read                             28,563    95.2%
     read from one passage, marked *     428     1.4%
-    restored, in brackets               968     3.2%
+    restored, in brackets               967     3.2%
     dark, printed as an ellipsis         39     0.1%
 
 **39 words are still dark.** Every other word of the manuscript has an English

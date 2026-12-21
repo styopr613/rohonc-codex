@@ -68,7 +68,7 @@ source: 223v:9–10; *Martyrologium Romanum* (1846 printing), 25 December
 ## anchor: «thousand year, five hundred, and six ten year»
 at: «One thousand five hundred and sixty years have passed»
 
-Király and Tokai read this line as 1593. Their 2026 paper with Láng and Bobory
+Király and Tokai read the numeral as 1560, and date the line to 1593. Their 2026 paper with Láng and Bobory
 no longer takes it as the date of the whole book: comparing the pages enclosed
 in a letter of 28 June 1571 with the codex, the authors conclude that the
 codex was written at least as far as folio 65, and probably folio 161, by
@@ -100,7 +100,7 @@ from his side.
 source: 030v:7, 029r:4; Council of Trent, session 22, chapter 7 and canon 9 (1562); Douay-Rheims John 19:34
 
 ## anchor: «Lord exist inside Wednesday»
-at: «On Wednesday Judas, one of the apostles, had gone»
+at: «On Wednesday Judas, one of the apostles, had betrayed»
 
 Matthew 26:14–16 places the bargain with Judas after the anointing at Bethany
 without naming a day. Mark 14:1 sets the plot against Jesus when the pasch
@@ -148,6 +148,8 @@ Király and Tokai gloss the sign here *öl*, Hungarian for lap or bosom. The
 same sign stands at 089r:11 and 089v:4, where Lazarus is carried into the
 bosom of Abraham, as in Luke 16:22; this edition renders it *bosom* in all
 three places.
+Who holds whom at 054r:7 is not certain: the word order would also let Mary be the one
+who takes someone into her arms.
 source: 054r:7, 089r:11, 089v:4; K&T entry glossed "öl"; Douay-Rheims Luke 16:22
 
 ## anchor: «angel sit on left (side) direction»
@@ -196,13 +198,15 @@ Király and Tokai's own entry. **This edition**, tier G for both.
 source: 008v:6, 101r:7, 133v:10; proposals.json, tier G
 
 ## anchor: «[of a harlot] through be born»
-at: «The Antichrist, the evil son of Satan, will be born.»
+at: «The Antichrist, the evil son of Satan, will be born through two chief devils.»
 
 Antichrist fathered by the devil is the medieval Antichrist legend. Adso of
 Montier-en-Der's tenth-century letter, its standard Latin form, has him born
 of a Jewish father and mother of the tribe of Dan, with the devil filling the
 mother's womb; the harlot is not in Adso. Apocalypse 13 has no birth story.
-The harlot here is a bracketed guess, not a reading.
+The gloss
+prints *of a harlot* as a bracketed guess; Király and Tokai read the pair of signs at the
+birth as *two chief devils*, and Book One follows them.
 source: 101r:8, 134r:1; Adso of Montier-en-Der, *De ortu et tempore Antichristi*
 
 ## anchor: «this people chapter go on Egypt [out of] living servant»
@@ -218,7 +222,7 @@ of love, or the promise of this life and the next.
 source: 105v:7–11, 106r, 107r:10, 107v:2–3; Augustine, *Quaestiones Evangeliorum* 2.19
 
 ## anchor: «carry» «the most beautiful robe»
-at: «the angels brought the finest clothes»
+at: «the apostles, disciples and angels brought the finest clothes»
 
 Luke 15:22 has the father call for the first robe and says nothing about what
 it stands for. The three namings — love, mercy, righteousness — are the
@@ -409,7 +413,7 @@ On this folio the sign glossed as the name of the author stands beside the
 weekdays Monday, Thursday, Friday and Sunday and the verbs go, carry and
 grab. Most of the words around it, *on the holy day*, *I went*, *to the
 Lord's house*, *I fasted*, *wrote*, are this edition's guesses, tier G. *The Holy Spirit* at
-line 11 is also a restoration.
+line 11 is also a restoration. Király and Tokai list 222v:2 under *hay* or *straw*.
 source: 222v:1–11; proposals.json, tier G
 
 ## anchor: after the flood Noah is «drunken» (008r)
@@ -502,8 +506,9 @@ at: «who was baptizing on Mount Carmel»
 
 Matthew 3:13 and Mark 1:9 place the baptism at the Jordan. Carmel is Elijah's
 mountain in 3 Kings 18. The codex puts the baptism on Carmel here and at 189r,
-and has John preach there at 116v; at 195r:5–6 Jesus is again on Carmel, with
-no baptism named. The Catholic Encyclopedia's
+and has John preach there at 116v; at 195r:5–6 Jesus is again on Carmel. The
+sign beside the mountain is left unread in the gloss at 189r:6 and 195r:5; Király and
+Tokai list both places under *baptize*, and Book One follows them. The Catholic Encyclopedia's
 article on the Carmelite Order records that some authors made John the
 Baptist the reviver of the Sons of the Prophets, the company of Elijah and
 Elisha.
@@ -526,9 +531,10 @@ The Paradise story names three hours: first, 003r:8, Adam sleeps; second, 001v:1
 source: K&T entry 770 (2), “fill (in), fulfill”; 003r:8; 001v:1; 007v:3; 122v:6; 124r:4; 126r:4; Király and Tokai, Cryptologia 42:4 (2018); Dante, Paradiso 26.139–142
 
 ## anchor: «God made known that the mother of the Lord God would be born» (002r)
-at: «when God made known that she would be born»
+at: «when she was to be born»
 
-The same three signs stand at 004r:11, and Király and Tokai's entries for
+The leaf links Satan's envy with the birth of the Lord God's mother and does not
+say how he learned of it. The same three signs stand at 004r:11, and Király and Tokai's entries for
 *mother* and *be born* each cite that line. The Life of Adam and Eve, chapter
 14, has the angels ordered to worship Adam as the image of God, and Lucifer
 refuse. Many theologians held that the Incarnation was shown to the angels before
@@ -566,8 +572,8 @@ of God judges." "Two thousand" is a numeral by Király and Tokai's composition
 rule, two strokes and their thousand sign with the year ending. The same
 stem with another ending, which this edition reads from one passage (tier C),
 stands at 215r:4–5, "two thousand years since Abraham died", and at 075r:1. "Out" is the
-word 223v:1–2 uses for the 1,560 years run since the Ascension. "After" is
-this edition's, tier G, and the sign before "out" is unread; what the two
+word 223v:1–2 uses for the 1,560 years run since the Ascension. The first sign can also be
+*or*, as at 075r:1. "After" is this edition's, tier G, and the sign before "out" is unread; what the two
 thousand are counted from is not on the leaf. From the Nativity that is the
 year 2000; from the Ascension, the epoch 223v counts from, it is 2033. The
 Talmud, Sanhedrin 97a, has the school of Elijah teach that the world lasts six
@@ -581,7 +587,7 @@ source: 222r:2–4, 223v:1–2, 223v:13, 215r:4–5; proposals.json 060060990990
 ## anchor: «thirty-three and a half» (188r)
 at: «At the Last Supper, when Jesus was thirty-three and a half»
 
-The age is written thirty, half, three, with the sign for year or day, at
+The age is written thirty, half, three. The ending for year or day is joined to the three except at 189v:9 and 195v:8. It stands at
 188r:6–7, 189v:9, 190r:2, 190r:4–5, 195r:6, 195v:8, 199r:6, 202v:10, 210r:6,
 212r:2, 213v:10–11 and 011r:1. Király and Tokai's entry for half reads it "33
 and a half", with 189v:9 and 195v:8 as their examples, and the ending sign's
@@ -636,7 +642,7 @@ The age at the baptism is written thirty and one at 024r:5–6, and thirty at 02
 source: 024r:5–6, 024r:12; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: When Jesus was thirty years old, he entered Capharnaum (025r)
-at: «he went into a town and then into Capharnaum»
+at: «he went into the town of Capharnaum»
 
 Király and Tokai's index of numbers lists 025r02 under 31, but the signs on the line are thirty and the year sign alone, as at 102r:4, which their dictionary reads as the thirtieth year. At 023v:8, which they also count 31, a stroke for one stands before the year sign. This edition prints thirty here.
 source: 025r:2, 102r:4, 023v:8; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; K&T entry for thirty
@@ -716,7 +722,7 @@ The count at 133r:1–2 runs from Adam «until this»; Király and Tokai's index
 source: 133r:1–2; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: Noah and Elijah remain alive (101r)
-at: «Elijah lived in the days of Noah»
+at: «Noah and Elijah carry the sword against hell. One gate»
 
 At 101r:5 Elijah is taken up; at 133v:8 Elijah and Noah are taken up together. Both passages name Noah and Elijah beside the sword. The tradition the passage follows has Enoch and Elijah (Apocalypse of Elijah 4:7–19).
 source: 101r:5–6, 133v:8–10; Apocalypse of Elijah 4:7–19
@@ -757,7 +763,8 @@ source: 075r:10
 
 ## anchor: water and Peter (076v)
 
-076v:1 reads «stop on-water heaven [high] Peter Peter»; Book One opens with the words to Peter that follow.
+076v:1 reads «stop on-water heaven [high] Peter Peter»; Király and Tokai
+list the line under *cloud* and under *the high heavens*, and Book One follows them.
 source: 076v:1
 
 ## anchor: the firstborn and the bosom (079r)
@@ -767,10 +774,10 @@ at: «but Lazarus rests in the bosom»
 source: 079r:8–9, 089r:10–12
 
 ## anchor: a thief at the supper (094v)
-at: «There was a thief at the supper.»
+at: «The thief does not come to the supper.»
 
-094v:10–11 names a thief at the rich lord's supper; the verb that brings him there is not written.
-source: 094v:10–11
+The third guest, who refuses because he is to marry, is called a thief at 093v:9–094r:3. At 094v:10–11 the thief is named again after the words for «many» and «not go».
+source: 093v:9–094r:3, 094v:10–11
 
 ## anchor: who rises at the burial (058r)
 at: «At that hour God the Father in heaven came to Jesus through his angel.»
@@ -781,7 +788,8 @@ source: 058r:5–7, 103r:2–3, 059r:1
 ## anchor: Adam goes into Paradise (007v)
 at: «Then Adam became blind and went into Paradise.»
 
-007v:9 has Adam, blind, «go inside Paradise», after he has been cast out of Eden at 007v:4–5. The next line names his son, and on 006r Seth goes to the gate of Eden and brings back the branch. How the two lines join is not settled.
+007v:9 has Adam, blind, «go inside Paradise», after he has been cast out of Eden at 007v:4–5 and after 007v:1–2 says that no creature but
+the angels can be inside. The next line names his son, and on 006r Seth goes to the gate of Eden and brings back the branch. How the two lines join is not settled.
 source: 007v:4–5, 007v:9–11; 006r
 
 ## anchor: Saul and Stephen, apostles who believe (218v)
@@ -819,8 +827,8 @@ at: «Saint Paul says in his letter that he too prepared for his last day»
 128r:4 reads «brother go-this-somebody because lose [the sheep]»; «the sheep» is a restoration, and who goes is not said.
 source: 128r:4
 
-## anchor: a denarius was set before him (196r)
-at: «set a denarius before him»
+## anchor: the emperor's tax (196r)
+at: «one denarius from each person»
 
 The tax brought before Jesus at 196r:8–9 and 196v:1 is not followed up; the next words give Peter the keys.
 source: 196r:8–9, 196v:1–2
@@ -901,7 +909,7 @@ reading of them.
 source: 224v:10–13
 
 ## anchor: «the Red Sea» (212r)
-at: «he sat by the Red Sea.»
+at: «he went to sea on the Red Sea.»
 
 The gloss reads «the Red Sea» at 212r:3–4, as it does at 190r:3; «of Galilee»
 at 212r:3 is a restoration. John 6:1 has the sea of Galilee, which is that of
@@ -968,6 +976,8 @@ at: «all the Lord’s nine holy orders trembled»
 
 The signs at 046r:6–7 give «holy», «nine» and an unread name, then «quake».
 Book One takes them as the nine orders of angels, named at 120r:5.
+Király and Tokai read a sign at 046r:6 as *tooth*, and suggest with two question
+marks that the verb at 046r:7 is a tooth breaking.
 source: 046r:6–7, 120r:5
 
 ## anchor: Heraclius and the word daughter (183v)
@@ -976,6 +986,157 @@ at: «Heraclius, mark your arms with the Cross.»
 The sign for daughter stands after Heraclius's name at 183v:8. What it does
 there is not clear, and Book One leaves it out.
 source: 183v:8–9
+
+## anchor: the pigs' food (159v)
+at: «The devils within them begged to enter the pigs’ food.»
+
+Matthew 8:31 has the devils ask to go into the herd of swine. At 159v:5, 159v:7
+and 159v:8 the codex writes a phrase that Király and Tokai's entry gives as
+leftover food. The herd perishes in the sea at 160r:5.
+source: 159v:5–8, 160r:4–5; K&T entry for the food phrase at 159v05, 07, 08; Douay-Rheims Matthew 8:31
+
+## anchor: a brother, my father's son (099r)
+at: «Love your brother as yourself. A rich man»
+
+The codex writes «our father's son» for a brother, as Király and Tokai's
+entries for father and son both say. It stands here and at 099v:2–3, 099v:6,
+139v:5, 139v:8, 140r:8, 166v:8 and 170r:2–3.
+source: 099r:4, 099v:2–6, 139v:5–8, 140r:8, 166v:8, 170r:2–3; K&T entries for father and son
+
+## anchor: a sign after drinking (188v)
+at: «Whoever believes in the Lord, eats the holy host from the altar, and drinks, lives forever and ever.»
+
+After «eat and drink» at 188v:3 stands a sign read here, from this one passage,
+as «who believes not». How it joins the promise of life that follows is not
+settled, and Book One leaves it out.
+source: 188v:1–4
+
+## anchor: thirty years in Joachim's household (016v)
+at: «Joachim brought an offering to the temple.»
+
+Between Joachim's household and the offering, 016v:5 reads «be born thirty year». What
+the thirty years count is not settled, and Book One leaves them out.
+source: 016v:4–6
+
+## anchor: a count before the census (019v)
+at: «Emperor Augustus ordered everyone in the world»
+
+At 019v:6–7 two tens and two twos run across the line end before the sign for year or
+day. What is counted, and from when, is not clear, and Book One leaves it out.
+source: 019v:5–8
+
+## anchor: three before the angel speaks (021v)
+at: «At the birth of the Lord Jesus Christ there was a fast.»
+
+The line ends with the number three, just before Gabriel speaks. Three days and the five
+of 021v:7–8 would make the eighth day, when the son is circumcised.
+source: 021v:1–2, 021v:7–10
+
+## anchor: rise from prayer (061r)
+at: «Jesus told them that the Son of God was to die and rise»
+
+At 061r:1–4 and 062v:3–4 the sign after «rise» is read as «pray», as at 058r:7. At
+060v:9 the Lord stands up «from die». Book One gives the resurrection in each place.
+source: 058r:7, 060v:8–9, 061r:1–4, 062v:3–4
+
+## anchor: a count at the baptism (082v)
+at: «Three thousand people and forty-seven sons were baptized»
+
+Before the word for baptizing, 082v:1 has the number two with the sign for year or day.
+What it counts is not clear.
+source: 082v:1–3
+
+## anchor: fifty and thirty (100v)
+at: «Five hundred and thirty years passed from Adam»
+
+A separate fifty stands at 100v:7 and a separate thirty at 100v:9. How they join the five
+hundred and thirty years is not settled.
+source: 100v:7–10
+
+## anchor: heaven and hell (001r)
+at: «Satan had been commanded to bow»
+
+001r:8–9 has «from heaven» and then, as Király and Tokai read the sign, «hell», just
+before the seventh saying. How the two join is not settled.
+source: 001r:7–9, 004v:12
+
+## anchor: the title and the world (050r)
+at: «The Jews saw the inscription, and so did all the world»
+
+Király and Tokai mark the signs «good all the world» at 050r:5 with a question mark as
+*good will*, their reading at 036v:13. Book One follows the plain signs.
+source: 050r:5, 036v:13
+
+## anchor: two apostles and the news (060v)
+at: «A woman brought the news to two apostles»
+
+After the news, 060v:6–8 has the two apostles, «believe», and a sign Király and Tokai
+read as *rot* beside one they read as *blasphemy*. How the words join is not clear.
+source: 060v:5–9
+
+## anchor: «neither» (090v)
+at: «But they would be more ready to believe someone like Lazarus»
+
+«Neither» at 090v:2 is a restoration, and with it the rich man would be saying what
+Abraham answers. Book One leaves it out.
+source: 090v:1–5
+
+## anchor: three and four (150r)
+at: «and this son was sold three times»
+
+The number four stands at 150r:7, beside the question whether anyone can redeem the son.
+What it counts is not clear.
+source: 150r:5–8
+
+## anchor: faithless (204r)
+at: «give God what you owe God»
+
+At 204r:2–4 Jesus speaks again, of the faithless, the emperor and God. Too many signs
+are unread for Book One to give the saying.
+source: 204r:1–5
+
+## anchor: Paul and baptism (221r)
+at: «who is also called Paul, bowed»
+
+An unread group stands beside Paul's name at 221r:1. Király and Tokai list the line
+under *baptize*.
+source: 221r:1; Acts 9:18
+
+## anchor: «spirit» as a date (221v)
+at: «there was another earthquake»
+
+«Spirit» stands beside the weekdays at 221v:1–4, 221v:10 and 223r:2–3. Király and Tokai
+take it there as a name in the calendar, perhaps Pentecost.
+source: 221v:1–10, 223r:2–3
+
+## anchor: the true Son (005v)
+at: «Believe in the true Son of the living God»
+
+The gloss prints one word, *righteous*, for a sign that can also mean *true*. Király and
+Tokai read this set phrase as *the true Son of the living God*. Earlier printings had
+*righteous Son* here and in the places that repeat it.
+source: 005v:8, 042v:10; K&T entry for righteous, true
+
+## anchor: quake or rock (083v)
+at: «How is it that heaven and earth can quake?»
+
+Király and Tokai read the last word of the list at 083v:10 and 087r:11 as *rock*, with a
+question mark over the whole entry: heaven, earth and rock. Book One keeps *quake*.
+source: 083v:9–10, 087r:11
+
+## anchor: Satan and the silver (126v)
+at: «On the cross I long to find this silver»
+
+Between the silver and the next saying, 126v:8–9 has Adam and Eve, a sign for *leave* or
+*abandon*, and Satan. Who abandons whom is not clear.
+source: 126v:7–10
+
+## anchor: who did not believe (157v)
+at: «She believed, though her mother did not»
+
+*The mother* is a restoration at 157v:3 and 157v:5. Király and Tokai read *faithless* at
+157v:2 and 157v:5; whom it describes is not certain.
+source: 157v:2–6
 
 ## anchor: «sixth chapter» (088v)
 at: «Saint Luke writes in the sixth chapter that the Lord Jesus spoke»
@@ -1026,9 +1187,10 @@ The rubric at 199r:2–3 names Matthew and gives a numeral Király and Tokai rea
 source: 199r:2–3, 199r:9–199v:5; Douay-Rheims Matthew 21:28–32; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 9
 
 ## anchor: «fifth chapter … eighth» (170r)
-at: «Holy Matthew writes in the fifth chapter, and holy Luke in the eighth.»
+at: «Holy Matthew writes in the fifth chapter, holy Luke in the eighth»
 
-The rubric at 170r:8–10 gives three citations: Matthew, chapter five; Luke, with a numeral of eight strokes that Király and Tokai read as eight; and an unread name, with chapter nine. The reading at 171r–172v tells of the raising of Jairus's daughter and the healing of the woman who touched Jesus, episodes told in Matthew 9, Mark 5, and Luke 8.
+The rubric at 170r:8–10 gives three citations: Matthew, chapter five; Luke, with a numeral of eight strokes that Király and Tokai read as eight; and Mark, with chapter nine: Király and Tokai
+list the sign at 170r:10 under his name. The reading at 171r–172v tells of the raising of Jairus's daughter and the healing of the woman who touched Jesus, episodes told in Matthew 9, Mark 5, and Luke 8.
 source: 170r:8–10, 171r:1–3, 171v:1–3; Douay-Rheims Matthew 9:18–26, Mark 5:21–43, Luke 8:40–56; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: «fifth chapter» (177v)
@@ -1073,7 +1235,7 @@ Eight at 191r:1 and forty at 191r:3–4 and 191r:6–7 carry the year-or-day sig
 source: 191r:1–7; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 20:26, Acts 1:3
 
 ## anchor: the fallen angel (004v)
-at: «a brother named Satan»
+at: «an angel named Satan and two other angels»
 
 The angel called Lucifer in the chapter title is the one called Satan here. The account of Adam’s creation begins again at 002r, after the story of the throne.
 source: 004v:5–15, 002r:11–14, 002v
@@ -1085,7 +1247,7 @@ The wine and the loaves are told together before the fourth sign. The count brea
 source: 022v:1–5, 023r, 028r:10–12, 028v:1–5
 
 ## anchor: the apostles at supper (029v)
-at: «Titus, one of the seventy-seven apostles»
+at: «Titus, one of the seventy-seven disciples»
 
 The call at 022r names twelve apostles. Here the count is seventy and seven. After Judas goes to the Jewish leader, the account again counts twelve apostles at the brook.
 source: 029v:7–9, 022r:10, 032r:1–4, 033r:3–4
@@ -1109,15 +1271,15 @@ The traveller is called a Samaritan and a servant of the Lord. The next lines ca
 source: 106v:1–7, 107r
 
 ## anchor: the servant with ten talents (175r)
-at: «give it to the servant who has ten talents»
+at: «give it to the faithful servant who has ten talents»
 
 The three servants receive one, three and five talents at 173r:2–4. At the reckoning, at 174r:2 and 174r:9, a two written inside a ring stands before "five" and before "three". Király and Tokai read the ringed number as a multiplier: twice five gives the ten talents named at 175r:9; earlier versions of this edition read the sign as "receive". Király and Tokai's 2018 list gives the second servant two talents and marks the number "[sic!]", but the signs at 173r:3, 174r:6 and 174r:9 are three strokes.
 source: 173r:2–4, 174r:2, 174r:9, 175r:7–9; Király and Tokai, *Cryptologia* 42:4 (2018), p. 300; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
-## anchor: grapes and water (193r)
-at: «I made grapes on water.»
+## anchor: water into wine (193r)
+at: «I turned water into wine.»
 
-At 193r the words are “grape” and “water.” The account of the wedding at 189r has “water” and “wine.”
+One sign stands for grape and for wine. Király and Tokai's entry for *create* ties 193r:8 to the wedding at 189r:3–4 and 022v:1, where water is changed into wine.
 source: 193r:8, 189r:2–4
 
 ## anchor: the writings about Elijah (100v)

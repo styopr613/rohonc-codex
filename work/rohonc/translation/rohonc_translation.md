@@ -267,7 +267,7 @@ off God's throne.
 **10**  man was created of the aforesaid slime of the earth, and became a soul, one.
 `man^ ~exist create aforesaid slime_(of_the_earth)* and became* to-soul-+one`
 
-**11**  he created, breathed on Adam; and he became living, and
+**11**  he created, breathed on Adam; and he came to life, and
 `create breathe on-Adam and living leave and`
 
 **12**  the Lord God took the man, and led the man into
@@ -311,7 +311,7 @@ off God's throne.
 **10**  <subject marker> this the garden and the Lord God took Adam
 `[?] this [?] and grab Lord-<divine> Adam`
 
-**11**  rib, and Eve he created. The angel said to you:
+**11**  rib, and Eve he created. The angel said: your
 `rib and Eve create say angel you`
 
 **12**  mother. And then Adam, from laughter, said this |
@@ -462,7 +462,7 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 **8**  [my] body. Amen. This prayer has
 `somebody body amen this pray have`
 
-**9**  a hundred years of mercy. Hail Mary, name high, of mercy you are filled | the Lord God
+**9**  a hundred years of mercy. Hail Mary, name high, of grace you are filled | the Lord God
 `hundred-year have_mercy hail Mary name-high have_mercy filled-Mary | Lord_God`
 
 > Király and Tokai's published reading of line 3 is *sin, without, Jesus,
@@ -897,10 +897,10 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 **8**  the Jews; and this high priest said [to] Saint Joachim:
 `Jew and_said this high_priest = holy-Joachim`
 
-**9**  food, this Joachim, [the temple], who … Joachim goes
+**9**  eat, this Joachim, [the temple], who … Joachim goes
 `food this-Joachim [the_temple] who Joachim* go`
 
-**10**  among the neighbours; the food of the offering, [the temple], one [portion]
+**10**  among the neighbours; to eat of the offering, [the temple], one [portion]
 `among of neighbor food of offering [the_temple] one [portion]`
 
 **11**  and Joachim [is] cast out of this temple; and sorrowfully
@@ -1262,7 +1262,7 @@ without any dictionary at all.
 **6**  the shepherds saw; and from the sheep, the shepherd; and then
 `see the_shepherds and from sheep shepherd and then`
 
-**7**  at the star, a miracle. At that time the angel Gabriel said: great
+**7**  they marvelled at the star. At that time the angel Gabriel said: great
 `on-star miracle time say angel Gabriel great`
 
 **8**  joy! A king is born, a king <subject marker> born in
@@ -1449,10 +1449,10 @@ without any dictionary at all.
 **1**  a pagan; and within the girl was a devil; and the evil [one]
 `one pagan and inside girl exist devil = and evil^`
 
-**2**  the Lord drove out. The ninth sign the Lord Jesus showed in | …
+**2**  the Lord drove out. The ninth sign the Lord Jesus showed in | Capharnaum
 `out exorcise-Lord in_turn-nine can show Lord-Jesus inside | exist.`
 
-**3**  a proud man paralytic because the man […]
+**3**  a paralytic because the man […]
 `proud on-one [?] somebody because somebody [?]`
 
 **4**  did. The tenth sign the Lord Jesus showed in Galilee:
@@ -1578,7 +1578,7 @@ without any dictionary at all.
 
 ## 024v — the dove
 
-**1**  in the form of a dove, and said: He is of the Son.
+**1**  in the form of a dove, and said: This is my son.
 `inside ~form dove and_said he of son`
 
 **2**  he who the Spirit came to rest; and the Lord took
@@ -1598,10 +1598,10 @@ without any dictionary at all.
 **1**  the devils that the Lord Jesus is truly the Son of God. Because when
 `hell evil [?] Lord-Jézus righteous(ly) son God because exist`
 
-**2**  the Lord Jesus was thirty years old, at that time the Lord Jesus went into |
+**2**  the Lord Jesus was thirty years old, at that time the Lord Jesus went into the town |
 `Lord-Jézus inside thirty year time go Lord-Jézus inside | exist`
 
-**3**  [afterward] the town; and then he went into Capharnaum. At that time
+**3**  of Capharnaum; and then he went into Capharnaum. At that time
 `[afterward] town and then go inside Capharnaum time`
 
 **4**  a man knelt down before the Lord Jesus,
@@ -1653,7 +1653,7 @@ confessed him.
 **3**  the star; the shepherd saw it; and from the sheep, the shepherd.
 `exist star see shepherd and from sheep shepherd.`
 
-**4**  and then at the star, a miracle. At that time the angel said [shepherds]
+**4**  and then he marvelled at the star. At that time the angel said [shepherds]
 `and then-exist on-star miracle time say angel [?]`
 
 **5**  great joy! A king is born, a king <subject marker>
@@ -1671,7 +1671,7 @@ confessed him.
 **9**  the shepherd went [to] Bethlehem; and then
 `exist* shepherd go Bethlehem and then.`
 
-**10**  […] knelt down, and every one of them knelt | and
+**10**  the sheep knelt down, and every one of them knelt | and
 `[?] kneel_(down) and each,_every this ~exist kneel_(down) | ~exist`
 
 **11**  [and then] from the shepherd [hastened] to go another and
@@ -1862,7 +1862,7 @@ Family stayed twelve years in Egypt.
 **2**  the blessed Virgin Mary; and then Mary was, and from Mary.
 `happy Virgin_Mary and then-Mary exist and from Mary.`
 
-**3**  Mary's son, the Lord Jesus Christ, kissed [her]; and from Mary went away
+**3**  kissed Mary's son, the Lord Jesus Christ; and from Mary went away
 `kiss of-Mary son Lord-Jesus-Christ and from Mary go_away`
 
 **4**  the Lord Jesus Bethany the apostles in Jerusalem, because <subject marker> the apostles […]
@@ -1961,7 +1961,7 @@ Family stayed twelve years in Egypt.
 **1**  the apostles brought to the table; and the Lord Jesus said: brothers of the Lord, from
 `carry apostle on table and_said Lord-Jesus brother of-Lord from`
 
-**2**  the lamb, the Lord wants you to eat this Passover
+**2**  the lamb, the Lord wants with you to eat this Passover
 `lamb* want Lord to you eat this Passover.`
 
 **3**  lamb. Therefore the Lord asks you: do not, apostles,
@@ -2378,7 +2378,7 @@ Family stayed twelve years in Egypt.
 **7**  to the Lord Jesus; because the angel bore for the Lord all his suffering,
 `to-Lord-Jézus because Lord carry angel each,_every <of>-Lord suffering`
 
-**8**  written; and [spoken] righteously; fulfil, who, from the prophet.
+**8**  written; and [it] truly comes to pass, what the prophet
 `write and [spoken] righteous fulfil who from-prophet.`
 
 **9**  written. And the Lord went to the apostles, and the Lord Jesus said:
@@ -2803,10 +2803,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  the Son of God? And how dost thou truly preach? Jesus said
 `son God in_turn how? this righteous(ly) preach say Jézus`
 
-**8**  to Caiaphas, judge Caiaphas, from the Jews, to the Lord.
+**8**  to Caiaphas, ask, Caiaphas, of the Jews [who] to the Lord
 `to-Caiaphas from-judge-Caiaphas from Jews Lord-to.`
 
-**9**  hear my preaching [denied] truly […]
+**9**  heard the preaching; [denied] truly […]
 `hear preach [?] ~righteous(ly) [?]`
 
 **10**  And then Caiaphas, this Caiaphas, and [gathered] in the Lord new
@@ -2815,7 +2815,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **11**  Caiaphas that year, but rather he righteously the man, said Caiaphas.
 `Caiaphas-year but_rather* he righteously man^ say Caiaphas`
 
-**12**  […] field the Lord was brought to Pilate, to Caiaphas's brother.
+**12**  […] field the Lord was brought to Pilate, to Caiaphas's friend.
 `[?]-field Lord brought* to-~Pilate to-of-Caiaphas brother`
 
 > John 18:15–17: the maid at the door, the other disciple known to the high
@@ -2850,7 +2850,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  to Pilate. And then the Jews [said to] this Pilate: the Lord
 `to-Pilate and_said Jew this Pilate Jews Lord`
 
-**10**  lead, he, the heretic; and the Lord <subject marker> from | the apostles
+**10**  lead, he, the heretic; and the Lord <subject marker> from | Galilee
 `lead he heretic and Lord SUBJ from | apostle-exist`
 
 **11**  was food, bread, [for] all the people, on the Lord [manna]
@@ -2870,7 +2870,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  Peter wanted; [answered], said one Jew to [him]:
 `want Peter [answered] say one Jew to`
 
-**4**  Peter, this apostle, he half believes this Jesus.
+**4**  Peter, this apostle, of this heretic Jesus.
 `Peter this apostle he-~half-~believe this Jesus`
 
 **5**  Peter said, by God, this Peter does not know,
@@ -2891,7 +2891,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **10**  preach? The Lord Jesus said to Pilate; Pilate
 `preach say Lord-Jézus to-Pilate from-judge-Pilate`
 
-**11**  from the Jews, and the Jews; the Lord: hear my preaching [denied]
+**11**  [ask] of the Jews, and the Jews [who] the Lord heard preach; [denied]
 `from Jews and-Jews Lord-to hear preach [denied]`
 
 **12**  righteously preach. And Pilate [judged]; the Lord Jesus spoke
@@ -2934,7 +2934,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  [therefore] the Jews took the Lord; and the Lord was brought
 `[therefore] grab Lord Jews and Lord brought*`
 
-**10**  Herod, Pilate's brother; and then out, three.
+**10**  Herod, Pilate's friend; and then out, three.
 `~Herod of-Pilate ~brother and then ~out three.`
 
 **11**  the hour; and then the Lord was brought [to] Herod
@@ -2991,10 +2991,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  God. And then the false [witnesses] confessed, said the Lord, and
 `God and_said ~false °and_then-confess say Lord and`
 
-**3**  the man, this temple destroy | he wants,
+**3**  the man, will destroy this temple, |
 `man* this temple destroy | want`
 
-**4**  the Lord: I in three days all [shall] do.
+**4**  the Lord: I in three days all [of it] build up.
 `Lord I in three_days every ~do`
 
 > Matthew 26:61, the false witnesses: *This man said, I am able to destroy the
@@ -3045,7 +3045,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 043r — Herod hoped to see a miracle
 
-**1**  a vessel of water, and brought various
+**1**  a vessel of water, and brought various sick [people]
 `one vessel water and [?] various`
 
 **2**  [stood] before the Lord Jesus; and the Lord was asked
@@ -3134,7 +3134,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  clothes; understood, a purple robe; and the Lord
 `clothes understand-eat purple_robe and Lord`
 
-**4**  the crown of thorns on his head, the Jews [put].
+**4**  the crown of thorns into his head the Jews pierced.
 `thorn crown on-head conceive-Jews`
 
 **5**  and they set the Lord upon a seat; and
@@ -3462,7 +3462,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  down [to the ground], to the sick, the Lord Jesus; and collapsed | from
 `down [ground] to-°sick Lord-Jesus and collapse | from`
 
-**4**  fall down the Lord Jesus […]; and the Jews knelt
+**4**  fell the Lord Jesus under the cross; and the Jews knelt
 `[?] Lord-Jézus [?] and kneel_(down) Jew(ish)`
 
 **5**  before the Lord Jesus; and the Jews spoke: Hail,
@@ -3493,7 +3493,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  the Virgin Mary came to the Lord Jesus; and | from
 `leave Virgin_Mary to-Lord-Jesus and | from`
 
-**2**  [they bound] the first … the Lord's handcuffs. And then
+**2**  they loosed the first … the Lord's handcuffs. And then
 `[they_bound] of-exist-°first of-Lord handcuffs and_said`
 
 **3**  the Lord Jesus, name […] of the Lord, have, the Jews
@@ -3671,10 +3671,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  all […] home from [breast] [striking]
 `each,_every [?] home from [?] [?]`
 
-**9**  in turn the apostles were apart; every one returned to the apostles; [stood] | on
+**9**  in turn the apostles were apart; every one of the apostles returned | to
 `in_turn apostle exist apart return every to-apostle [stood] | on`
 
-**10**  […] and one, and […]
+**10**  Galilee, and one, and […]
 `[?] and one and understand-eat`
 
 ## 053v — Joseph and Nicodemus ask for the body
@@ -3706,7 +3706,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  Magdalene. Many people went out of Jerusalem, and
 `Magdalene go many people on-Jerusalem and ~through`
 
-**10**  were afraid, because the Jews wanted to the Lord, every Lord [take down], because
+**10**  were afraid, because [they] thought the Jews wanted to the Lord, every Lord [take down], because
 `startle because to Lord want Jew every Lord [take_down] because`
 
 ## 054r — taken down, and the tomb sealed
@@ -4185,7 +4185,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  [slow of heart] died, the brother's he said and this Jesus
 `[?] die <preposition_of_genitive>-brother [?] and this Jézus`
 
-**10**  died, the Lord's brother. And then the Lord Jesus, from Noah
+**10**  died of the Lord's countrymen. And then the Lord Jesus, from Noah
 `die of-Lord brother and_said Lord-Jesus from Noah`
 
 > Luke 24:25–27, *beginning at Moses and all the prophets, he expounded unto
@@ -4296,7 +4296,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  persuaded; and then the Lord was [there]; the two apostles persuaded, and | the two
 `persuade and then-Lord exist two-apostle persuade and | two`
 
-**9**  the Lord's apostles went, and then the Lord's two apostles into the room went
+**9**  the Lord's apostles went, and then the Lord's two apostles into the inn went
 `apostle-Lord go and then-exist two-apostle-Lord on-+room | go`
 
 **10**  the Lord's two apostles, and the two apostles sat the Lord at the table, and
@@ -4467,7 +4467,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 064r — the good shepherd and the hireling
 
-**1**  his sheep, and the Lord knows his sheep, and
+**1**  his sheep, and my sheep know me, and
 `<preposition_of_genitive>-Lord sheep and Lord ~know <preposition_of_genitive>-Lord sheep and`
 
 **2**  I know the Lord's sheep. And then the Lord Jesus: | then
@@ -4786,7 +4786,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  who wants, somebody, Paul, to be saved first; | somebody asks
 `who want-somebody-Paul be_saved first | ask-somebody`
 
-**4**  Paul: love the Lord God highest [above] all creation, and everybody as the neighbour
+**4**  Paul: love the Lord God highest [above] all creation, and everybody as himself
 `Paul love Lord_God highest all^ create and everybody = as neighbour`
 
 **5**  as the neighbour; and somebody is saved. The second has,
@@ -5012,7 +5012,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 071r — the great commandment, repeated
 
-**1**  somebody, Paul: love the Lord God, from the literal, [above] every creature, and everybody | how?
+**1**  somebody, Paul: love the Lord God, from the literal, [above] every creature, and everybody | as
 `somebody Paul love Lord_God from literal every create and everybody = | how?`
 
 **2**  the neighbour […] and the man shall be saved.
@@ -5337,10 +5337,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  year write, apostles, literally; in turn the second, figuratively. And then
 `year write apostle literal in_turn two metaphoric and then-exist`
 
-**4**  the gate of heaven before the Lord Jesus; and then
+**4**  heaven opened before the Lord Jesus; and then
 `heaven gate before Lord-Jesus and then`
 
-**5**  the Lord Jesus went into heaven's glory; and the Lord bright from
+**5**  the Lord Jesus went into the high heavens; and the Lord bright from
 `go Lord-Jesus heaven glory* and Lord bright from`
 
 **6**  left, because the Lord Jesus would like; then the Lord
@@ -5376,7 +5376,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  Galilee; and the Lord met the apostle somebody.
 `Galilee and Lord meet apostle-somebody.`
 
-**5**  And [gazing] they saw; the word was done by the two
+**5**  And [gazing]; disappeared the two
 `and [gazing] see word do two | angel`
 
 **6**  angels. Here ends this holy gospel. Love the Lord; the Lord God be loved.
@@ -5405,7 +5405,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  in the first chapter of his writing. At that time, then, the Lord Jesus Christ
 `inside one chapter of-write time then Lord-Jesus-Christ`
 
-**3**  at thirty years and three, and five months, and three [days], at
+**3**  at thirty years and three, and the fifth month, and the third [day], at
 `inside thirty year and +three_days and +five moon and +three_days inside`
 
 **4**  time, the apostles left, under the Lord Jesus; and then holy Peter:
@@ -5434,7 +5434,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 076v — the catalogue of sins
 
-**1**  stopped on the water of heaven [high] Peter, Peter, if, but rather
+**1**  stood on a cloud, in the high heavens: Peter, Peter, if, but rather
 `stop on-water heaven [high] Peter Peter if-°but_rather`
 
 **2**  a man among the apostles sins against you witness from
@@ -5485,7 +5485,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  the man [seventy times seven] heavenly in sin, to Lord Jesus Christ
 `somebody [?] [?] on-sin to Lord-Jézus-Christ`
 
-**6**  one sin, not saved; but every sinner is damned.
+**6**  not one sinner is saved, but all are damned.
 `one sin not be_saved but every sinner be_damned`
 
 **7**  said Lord Jesus Christ: Peter, Peter [if he hear thee not] that is [church]
@@ -5682,7 +5682,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 081r — the Spirit comes upon them
 
-**1**  holy Peter, the wife, to the apostles: Master, speak to the apostles; the Lord is
+**1**  holy Peter: Lady, to the apostles the Master spoke, to the apostles, [that] the Lord is
 `holy-Peter wife apostle-to Master speak to apostle exist-Lord`
 
 **2**  from the sky goes the Holy Spirit; and Peter […] year, this
@@ -5944,7 +5944,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  holy Augustine; and [he] can many this [understand] on writing [the Trinity],
 `holy-Augustine and can many this [understand] on-write [the_Trinity]`
 
-**10**  but believe truly, Christian, one God, | of
+**10**  but the true Christian believes one God, | of
 `than believe righteous Christian one God | of`
 
 **11**  the man, heaven and earth, that is, he has
@@ -5999,7 +5999,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **11**  the Lord redeemed from hell fire; [stay] somebody, many; stay
 `redeem-Lord from hell fire [stay] somebody many stay`
 
-**12**  the ten commandments; believe truly, Christian, one God
+**12**  the ten commandments; the true Christian believes one God
 `ten-commandment believe righteous Christian one God`
 
 > James 2:10, *whosoever shall keep the whole law, and yet offend in one
@@ -6063,13 +6063,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  the angel of God: Elijah, this signifies the Lord, the Lord of
 `God angel Elijah this exist symbolize Lord-<suffix_of_divine_name> Lord | <preposition_of_genitive>`
 
-**6**  angels. And then holy Elijah took a torch, and the torch
+**6**  angels. And then holy Elijah took a torch, and the torch [he]
 `angel and then-exist grab holy-Elijah torch ~and torch`
 
-**7**  light; in turn this [figure], flame, went to Elijah from | eight
+**7**  lit; in turn this [figure], flame, went to Elijah from | eight
 `light in_turn this [figure] flame* go to-Elijah from | two-two`
 
-**8**  peoples; and every one from the people, the torch gave light; in turn
+**8**  peoples; and every one from the people, a torch lit; in turn
 `two-two ~people and every from-~people torch light in_turn`
 
 > Corrected 2026-12-13: 8 across lines 7-8 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'four, four'.
@@ -6629,10 +6629,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  of the Lord God's dinner, said this first: I not.
 `of-Lord_God dinner say this first I not.`
 
-**7**  cannot, because [I have] bought a plough; | want
+**7**  cannot, because [I have] bought a field; | want
 `cannot because bought plough | want`
 
-**8**  the man <subject marker> go out, see; and want the plough [to prove them].
+**8**  the man <subject marker> go out, see; and want the field [to prove].
 `man* SUBJ go_out see and want plough [prove_them.]`
 
 **9**  asked this servant to speak, the man, before
@@ -6701,13 +6701,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  somebody, thief, [answered], said to speak; somebody, thief, before
 `somebody-thief [answered] say to-speak somebody-thief before`
 
-**5**  of […] the lord; and then, and one goes, the man
+**5**  of […] the lord; and then, and not one goes, the man
 `<preposition_of_genitive>-[?] Lord-<suffix_of_divine_name> and then-exist and one | go-somebody`
 
 **6**  the man on this dinner said this
 `man* on-this dinner say this`
 
-**7**  Lord God, that is, the people; and the people spoke of the Lord God's dinner
+**7**  Lord God, that is, the people; who have excused themselves from the Lord God's dinner
 `Lord_God that_is people and people speak of-Lord_God dinner`
 
 **8**  and the lord said to the living servant, go out into the roadside and the way
@@ -6746,7 +6746,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  shouted to: blessed from within the spirit poor, because
 `shout-to blessed^ from inside spirit poor because`
 
-**7**  the spirit of the poor, heaven's kingdom; and said | the Lord
+**7**  theirs is heaven's kingdom; and said | the Lord
 `spirit of_the_poor heaven kingdom^ and say | Lord`
 
 **8**  Jesus truly, speaking [to the] Jew, more than these, within the spirit heaven
@@ -6993,7 +6993,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 098r — the light of the body is the eye
 
-**1**  the Lord Jesus [preached] among the high priest, and the Lord's apostles
+**1**  the Lord Jesus in Bethany among the high priest, and the Lord's apostles
 `Lord-Jesus [preached] among high_priest = and of-Lord apostle`
 
 **2**  And then the Lord Jesus, the Lord's apostles and the Jews, the people: [the lamp of the body]
@@ -7062,7 +7062,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **11**  God; and the man who bears the living
 `God and somebody carry living`
 
-**12**  man upon this world, and the healthy man
+**12**  man upon this world, and is | saved
 `man^ on-this world and healthy_man^`
 
 > Luke 11:33, *no man, when he hath lighted a candle, putteth it in a secret
@@ -7070,7 +7070,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 099r — he that dwelleth in love dwelleth in God
 
-**1**  the man receives, and God receives the man [abideth] the man, God. | To
+**1**  the man; and God the man receives [abideth] the man, God. | To
 `man^ grab and God man^ grab [abideth] man^ God | to`
 
 **2**  this the man has: the Lord God, Jesus Christ, the Son of God;
@@ -7079,7 +7079,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  and the Lord, the Lord's head, heaven and earth;
 `and Lord ~head-Lord +heaven and earth`
 
-**4**  and love our father's son as the man [his] neighbour.
+**4**  and love our father's son as the man himself.
 `and love our father son as man^ neighbour`
 
 **5**  In turn [hath this world's goods] the rich man; the man has wealth, sees;
@@ -7088,7 +7088,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  trespass, the poor of God; and the man [seeth not] has God, the man
 `trespass blind God and somebody [?] have God somebody`
 
-**7**  <subject marker> loves the rich somebody as the man [his] neighbour; is | of
+**7**  <subject marker> loves the rich somebody as himself; is | of
 `SUBJ love-rich-somebody as man^ neighbour exist | of`
 
 **8**  somebody rich, one, the heavenly land, speaks holy Matthew; and
@@ -7111,7 +7111,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  the man, in turn, our father's son sees; somebody hateth
 `man^ in_turn our father son see somebody hateth`
 
-**6**  the man, father, son, as the rich somebody, the rich neighbour, God
+**6**  man, [his] father's son, as the rich somebody himself; God
 `man^ father son as rich-somebody rich-+neighbour God`
 
 **8**  land; hell [cannot] see the rich somebody | saved
@@ -7144,7 +7144,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  godfearing; in turn the rich somebody wants to love God; first love | of the rich
 `godfearing^ in_turn want-rich-somebody God love first love | of-rich`
 
-**6**  the man, father, son, as the rich somebody, the rich neighbour, God
+**6**  man, [his] father's son, as the rich somebody himself; God
 `man^ father son as rich-somebody rich-+neighbour God`
 
 **7**  and good; the rich somebody is loved […] heaven
@@ -7377,7 +7377,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  and before the moon darkened, the face of the earth quaked; the rock,
 `and before moon eclipse face-~Adam quake rock`
 
-**7**  the stone rent; and at the sun's darkening every
+**7**  the stone rent; and after the sun's darkening every
 `stone +rent and on-sun eclipse each,_every`
 
 **8**  tree in the world, this humbled itself, and all creation mourned.
@@ -7565,13 +7565,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  readest thou Moses? Rightly. And then this Jew, this reading:
 `read Moses righteous and_said this Jew this read`
 
-**8**  Moses writes: love the Lord God highest [above] every creature, all our
+**8**  Moses writes: love the Lord God most high, creator of all, [with] all our
 `Moses write love Lord_God highest ~every create all^ our`
 
 **9**  soul, all our might, all our heart; and | of
 `soul all^ our might all^ our heart and | of`
 
-**10**  somebody, brother, as somebody [his] neighbour, ours <subject marker>
+**10**  somebody, [thy] neighbour, as somebody himself, ours <subject marker>
 `somebody brother as somebody neighbour our SUBJ`
 
 **11**  the heavenly land. And then the Lord Jesus, rightly, spoke.
@@ -7587,7 +7587,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  the Jew: for whoever believes in one God, to […] literally,
 `Jew(ish) because and somebody believe one God to-cut_off-literal`
 
-**2**  love the man, our brother, as the man [his] neighbour;
+**2**  love the man, our neighbour, as the man himself;
 `love man^ our ~brother as man^ neighbour`
 
 **3**  of […] heaven, land; and the man's mouth
@@ -7596,7 +7596,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  left; and then […] proud, this Jew. And then
 `leave and then-[?] proud this Jew and_said`
 
-**5**  Master, who is of the Jews […]? said
+**5**  Master, who is [my] neighbour, of the Jews? said
 `Master who? exist of-Jews [?]-~year-~exist-DIV say`
 
 **6**  the Lord Jesus [answered] to the Jews: pray, who, Jews, Moses rightly
@@ -7700,10 +7700,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 107r — the Samaritan and the first coin
 
-**1**  the innkeeper: then [I] go; on doomsday all this, innkeeper, [I] give back.
+**1**  the innkeeper: then [I] return; on doomsday all this, innkeeper, [I] give back.
 `innkeeper then go doomsday every this-innkeeper give_back`
 
-**2**  And then the Lord Jesus: I judge, this Jew, who
+**2**  And then the Lord Jesus: I ask this Jew, who
 `and_said Lord-Jesus judge I this-Jew who?`
 
 **3**  <subject marker> this good friend among | the […] Abraham, one, Moses,
@@ -7837,7 +7837,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  the lamp, light, a man, to this [before men], light, who [is] the lamp
 `lamp light man^ to this [before_men] light who lamp`
 
-**8**  on a candlestick put; a man doth, a man, to the pit, year; but
+**8**  on a candlestick put; a man doth, a man, under a basket; but
 `on-candlestick put man^ do man^ to-pit-~year but`
 
 **9**  a lamp on a candlestick somebody puts, who releases
@@ -7852,7 +7852,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 109r — whosoever shall do and teach them
 
-**1**  the lamp of this world, that is: learn from the Lord Jesus and from the holy gospel.
+**1**  the lamp of this world, that is: teach from the Lord Jesus and from the holy gospel.
 `lamp this ?world that_is learn from Lord-Jézus and from holy-gospel`
 
 **2**  And then the Lord Jesus: great belief; there is a man [who] carries the people
@@ -7867,13 +7867,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  And then the Lord Jesus: and the man who is carrying, who, Moses
 `and_said Lord-Jesus and man^ exist carry who Moses`
 
-**6**  abound; and from the man is this righteous teaching;
+**6**  abound; and the man is justified by this teaching;
 `abound* and from man^ exist this righteous teaching`
 
 **7**  in turn, and the man is carrying, who, Moses abound
 `in_turn and man^ exist carry who Moses abound*`
 
-**8**  and from somebody is not this righteous learning. And then the Lord Jesus:
+**8**  and somebody is not justified by this learning. And then the Lord Jesus:
 `and from somebody is_not this righteous on-learn and_said Lord-Jesus`
 
 **9**  and the man is carrying, who, Moses writes, our
@@ -7991,13 +7991,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  cast out, the Lord. And then the Lord Jesus: this is [the house of] prayer
 `cast_out Lord and_said Lord-Jesus this_is prayer^`
 
-**8**  this house; make it pleasing to the Lord, of
+**8**  this house, made for the sake of the Lord, of
 `house this house +<subj> do, on-pleasing <of>-Lord from`
 
 **9**  God the Father; in turn you, the house, did, the Jews.
 `God_the_Father in_turn you house do-Jews`
 
-**10**  a den of thieves. And from thence the Lord Jesus, from
+**10**  a den of thieves. And the Lord Jesus stayed, from
 `one thief house and from-exist Lord-Jézus from`
 
 **11**  until Palm Sunday, until many […]. The end of this | holy
@@ -8218,10 +8218,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  took it of the Father; because the son of the soul rightly [substance] took of the Father this,
 `grab father-<divine> because soul-son righteous(ly) [?] grab father-<divine> this`
 
-**3**  of the soul's son, of the Father. And the son of the soul went far, into a | city
+**3**  of the soul's son, of the Father. And the son of the soul went into a far |
 `<of>-soul-son father-<divine> and go soul-son far inside | town`
 
-**4**  there was; and the son of the soul stayed in that land, and | began the soul's
+**4**  land; and the son of the soul left, and | began the soul's
 `exist and leave soul-son inside land and | begin-soul`
 
 **5**  son to waste it all; the son of the soul stayed in that land, because | began the soul's
@@ -8261,7 +8261,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  […] from, understood; and the soul-son began to speak: have | the Father
 `[?]-from understand and begin-soul-son speak have | the_father`
 
-**5**  God has labourers and servants, good, ascension,
+**5**  God has labourers and servants [who] eat their fill
 `DIV of-soul-son labourer and servant good ascension^`
 
 **6**  than this soul-son; ascension, and tasty bread [they] eat. Have mercy,
@@ -8489,7 +8489,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  the soldiers' clothes, begin to give, soldiers, to God, [content], the poor man of God.
 `soldier clothes on-begin donate soldier God [content] poor_man_of_God^`
 
-**7**  and be merciful, soldiers, and righteous, soldiers; that is,
+**7**  and be merciful, soldiers, and [you will be] justified, soldiers; that is,
 `and exist-soldier have_mercy-soldier and righteous(ly)-soldier exist ?is_he`
 
 **8**  yours is the heavenly land. At that time said the Pharisees,
@@ -8517,7 +8517,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  righteous people; preach, and teach the sinful; how is sin, from
 `righteous(ly) people preach and sin learn how? exist sin from`
 
-**3**  redeem; and be, Pharisees, merciful, Pharisees, and righteous, Pharisees; there is
+**3**  redeem; and be, Pharisees, merciful, Pharisees, and [you will be] justified, Pharisees; there is
 `redeem* and exist-Pharisee have_mercy-Pharisee and righteous-Pharisee exist`
 
 **4**  yours the kingdom of heaven. Then said the farmers,
@@ -8538,7 +8538,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **9**  living; and to the poor of God give alms; be ye farmers merciful, ye farmers,
 `living and God blind donate exist-farm have_mercy-farm`
 
-**10**  and righteous, ye farmers; yours is the kingdom of heaven.
+**10**  and [ye will be] justified, ye farmers; yours is the kingdom of heaven.
 `and righteous(ly)-farm exist you +heaven land`
 
 > Line 8 is Luke 3:13 turned into a farmer's rule, and line 9 repeats the
@@ -8566,10 +8566,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  might, all your heart; and your
 `might each,_every <of>-?sinners heart and <of>-?sinners`
 
-**7**  brother as somebody [his] neighbour; be, sinners, | merciful
+**7**  neighbour as somebody himself; be, sinners, | merciful
 `brother as somebody neighbour exist-?sinners | have_mercy`
 
-**8**  sinners, and righteous, sinners; and keep, sinners,
+**8**  sinners, and [you will be] justified, sinners; and keep, sinners,
 `?sinners and righteous(ly)-?sinners and carry ?sinners`
 
 **9**  the commandments of God; […] a hundred […] sins, and be saved, sinners,
@@ -8714,7 +8714,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  the Father God, [the tenth] from the order, in the place [shall stand empty] there is
 `father-<divine> [?] from order on-place [?] +<subj> exist`
 
-**7**  the Lord, the Lord bowed down, the Father of the Lord, on the heavenly land,
+**7**  the Lord, the Lord cast down, the Father of the Lord, on the heavenly land,
 `Lord bow-Lord the_Father of-Lord on-heaven land`
 
 **8**  on hell; then | went the Lord, God the Father, the Son, God, Jesus, the Holy Spirit,
@@ -8751,7 +8751,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  order, the order within the kingdom of heaven; because then
 `order order inside heaven land because then`
 
-**8**  bowed, the Father, heaven, on the Holy angels, on heaven.
+**8**  cast down, the Father, heaven, on the Holy angels, on heaven.
 `bow the_Father heaven on_Holy angel on-heaven.`
 
 **9**  land, on hell. And then the Lord Jesus said: there is
@@ -9164,7 +9164,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  the Lord God, this is, saith the Lord:
 `Lord-<divine> +this_is say-Lord`
 
-**5**  within three days, this | one
+**5**  after three days, this | one
 `until +three_days | this`
 
 **6**  shall die. And then
@@ -9269,7 +9269,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  another night; then appeared
 `[?] night time appear`
 
-**2**  the Lord's apostles, the gate. And then the Lord Jesus: the commandment | you, chapter
+**2**  the Lord's apostles, closed. And then the Lord Jesus: peace | to you
 `apostle of-Lord gate and_said Lord-Jesus commandment | ~you-chapter`
 
 **3**  [so] he is; and through, the apostles were startled, because
@@ -9742,7 +9742,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  but God's somebody took [him] into prison; and God's somebody,
 `but God-somebody take^ inside prison and God-somebody`
 
-**7**  until, from […] he bowed the head upon the scaffold; and
+**7**  until, from […] the head fell in the scaffold; and
 `until-from +bowed head inside scaffold and`
 
 **8**  saw this, sad, the other servant; this Lord God, the king, the angel, forgave.
@@ -9805,7 +9805,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  but God's somebody took [him] into prison; and God's somebody,
 `but God-somebody grab inside prison and God-somebody`
 
-**4**  from house to house, bowed his head upon the scaffold.
+**4**  from house to house, the head fell in the scaffold.
 `to-house-from +bowed ~head-chapter inside scaffold`
 
 **5**  This king, the Lord Christ, grew angry, and went upon this
@@ -10631,7 +10631,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **8**  which cried out to the man: the man is lost [in the well]
 `who-shout-to ~Adam +lose-~Adam [?]`
 
-**9**  if Adam goes up, this Adam, this | can
+**9**  if Adam goes up, this Adam, this | deer
 `if up go-~Adam this ~Adam this | can`
 
 > The apologue of the Man in the Well, from *Barlaam and Ioasaph*. The
@@ -10673,10 +10673,10 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **4**  Christ; one soldier of the Lord Jesus Christ who died [pierced the side]
 `Christ one soldier-Lord-Jesus-die-Christ [pierced_the_side]`
 
-**5**  [his] suffering; and this | can
+**5**  [his] suffering; and this | deer
 `[his] suffering and this | can`
 
-**6**  evil, on half, through [the death of the Lord Christ] and
+**6**  can [be] in half, through [the death of the Lord Christ] and
 `evil on-half through [the_death_of_the_Lord_Christ] and`
 
 **7**  the man took hold of this soldier of Christ who died, the chapter | of
@@ -10765,7 +10765,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 
 ## 150v — the father kissed him
 
-**1**  son; oh, of the son, the father: the father kissed the son on this
+**1**  the son: Oh, father of the son, kiss the son, father, on this
 `son oh of-son the_father kiss son father on-this`
 
 **2**  last year; and then the son, the father kissed; and cursed
@@ -10774,7 +10774,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **3**  [ran]. And then, that is, the father was [fell upon his neck]; darkness?
 `[ran] and_said that_is father exist [fell_upon_his_neck] darkness?`
 
-**4**  then this father was, father, son, apostle, on good, not
+**4**  then this father was, father; the son [he] taught good, not
 `then this-father exist father son apostle on-good not`
 
 **5**  this son upon this went, to the son, in love the son went, speaking, baptize
@@ -10789,7 +10789,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **8**  in the Lord Jesus Christ; somebody has this, ours.
 `inside Lord-Jesus-Christ have-somebody this our.`
 
-**9**  the son, on good, the apostle: how you, the good man.
+**9**  the son, on good, teach: how you, the good man.
 `son on-good apostle how? ~you good-somebody.`
 
 > Luke 15:20, *and his father saw him, and had compassion, and ran, and fell
@@ -10858,7 +10858,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **8**  and on the son, girl, [not] somebody is damned; if, and the son, girl,
 `and on-son girl [not] somebody be_damned if and son girl`
 
-**9**  not somebody, the apostle, on good; and on the son, girl, is damned | in turn
+**9**  somebody [does] not teach good; and on the son, girl, is damned | in turn
 `not somebody apostle on-good and on-son girl be_damned | in_turn`
 
 > The prodigal son applied, still: the sin of the son and the forgiveness of
@@ -10867,7 +10867,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 
 ## 152r — saved or damned, and the litany
 
-**1**  if the son, girl, is somebody, apostle, on good; is somebody
+**1**  if the son, girl, is taught good by somebody; is somebody
 `~if son girl exist somebody apostle on-good exist somebody`
 
 **2**  not saved, somebody; not somebody; is damned, somebody; the third
@@ -10888,7 +10888,7 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **7**  <subject marker> every our [with his whole heart] Lord God; <subject marker> every our virtue,
 `SUBJ every our [with_his_whole_heart] Lord_God SUBJ every our virtue^`
 
-**8**  the apostle, Lord God; <subject marker> our fast, Lord God; <subject marker> our
+**8**  learning, the Lord God; <subject marker> our fast, Lord God; <subject marker> our
 `apostle Lord_God SUBJ our fast Lord_God SUBJ our`
 
 **9**  repentance until carry, Lord God; <subject marker> our belief,
@@ -10947,10 +10947,10 @@ Europe, from *Barlaam and Ioasaph*, and the two mice are day and night.
 **3**  going on, who from the year, the Lord Jesus, in the place recognized that Lord Jesus
 `on-go who-from-~year Lord-Jesus on-place recognize that Lord-Jesus`
 
-**4**  righteous, the son of God, because he is; out, the thief, the Holy Spirit
+**4**  righteous, the son of God, because he is; the thief was filled [with] the Holy Spirit's
 `righteous(ly) son God because-exist ~out(ward) thief holy-spirit`
 
-**5**  find mercy; and shouted to [him] on the cross: Master | ask
+**5**  grace; and shouted to [him] on the cross: Master | ask
 `find_mercy^ and shout-to on_the_cross Master | ask`
 
 **6**  the thief; this thief: he, remember [him], on the thief.
@@ -11183,7 +11183,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 156v — the escape by night
 
-**1**  this believing daughter has the baptized son to wife
+**1**  this believing daughter the baptized son [will] take to wife
 `this-daughter-believe have to-of-baptize-son wife`
 
 **2**  and then this time; and then the believing daughter
@@ -11228,7 +11228,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  oh, of the world's king, to the baptized son, wish, from the world's king
 `oh of-+from-world-king to-baptize-son wish from-world-king`
 
-**5**  love went to the baptized son | judged from the world's king | this
+**5**  love went to the baptized son | asked, the world's king | this
 `SUBJ love go-+to-baptize-son | judge from-world-king | this`
 
 **6**  to the baptized son, as this virgin, the daughter, believes, said
@@ -11438,10 +11438,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  apostolic holy gospel. This holy gospel begins, written by holy Luke
 `apostle holy-gospel begins this holy-gospel write holy-Luke`
 
-**8**  in the fourth chapter of the writing; the time the Lord Jesus sat
+**8**  in the fourth chapter of the writing; the time the Lord Jesus went
 `inside two-two chapter of-write time sit Lord-Jesus`
 
-**9**  by the sea; then, in his thirty-second year
+**9**  to sea; then, in his thirty-second year
 `on-sea then-exist inside thirty two-year`
 
 > Matthew 8:32-34: *the whole herd of swine ran violently down a steep place
@@ -11452,7 +11452,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 160v — the Lord returns to Capharnaum
 
-**1**  Within, there was one of the Lord God, and through [preached] the Lord Jesus into
+**1**  Within, the Lord God was alone, and through [preached] the Lord Jesus into
 `inside one ~exist Lord-<divine> and through [?] Lord-Jézus inside`
 
 **2**  one land [Capharnaum] within one town
@@ -11503,10 +11503,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **6**  Among them: faith, love, hope, forgiveness; and | they could not
 `among believe love hope forgive^ and | can`
 
-**7**  the four bearers within, but rather up on the temple
+**7**  the four bearers within, but rather up on the house
 `the_four_bearers inside °but_rather-up on-temple`
 
-**8**  they went, the four bearers; and the temple
+**8**  they went, the four bearers; and the house
 `go the_four_bearers and temple`
 
 **9**  through pierced, the four bearers, to up
@@ -11569,10 +11569,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **3**  said the Lord Jesus rightly; <subject marker> spoke the Jew. And then | the Lord
 `say Lord-Jesus righteous SUBJ speak Jew and_said | Lord`
 
-**4**  Jesus took […] of the son | asking, love, hope,
+**4**  Jesus: take, son, | the stretcher
 `Jesus grab-[?] of-son | ~ask-love-hope`
 
-**5**  mercy, the year; and the stretcher
+**5**  and the stretcher
 `have_mercy-~year and stretcher`
 
 **6**  he took, and put the son on the stretcher,
@@ -11725,10 +11725,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  the Lord went; his descendant, to the pleasing of the Lord, the prophet foretold through this
 `go-Lord descendant to-pleasing-Lord prophet through predict this_is`
 
-**8**  went the Lord. And then the Lord Jesus took the son, of the son | believe
+**8**  went the Lord. And then the Lord Jesus : take, son, | the stretcher,
 `go-Lord and_said Lord-Jesus grab-~son of-son | believe`
 
-**9**  love, hope […]; and | faith, love, hope
+**9**  and | the stretcher
 `love-hope-[?] and | believe-love-hope`
 
 > Luke 7:14-16, Douay: *And he came near and touched the bier. And they that
@@ -11740,7 +11740,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 164v — and he gave him to his mother
 
-**1**  mercy, the day; and put the son, the stretcher, | on the
+**1**  and put the son, the stretcher, | on the
 `have_mercy day and put son stretcher | on-of`
 
 **2**  son's shoulder; and the son gave [himself] into the hands of the Lord Jesus; and
@@ -11764,7 +11764,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **8**  Written by holy Luke in the […] chapter of the writing.
 `write holy-Luke inside one-[?] chapter <of>-write`
 
-**9**  This woman signifies the mother, the temple, faith, baptize,
+**9**  This woman signifies the mother church of the Christian believers,
 `this woman symbolize mother temple believe ~baptize`
 
 > Luke 7:15: *and he gave him to his mother.* The last line turns the page
@@ -11824,7 +11824,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  holy Luke this example: not love the most high Lord God | from
 `holy-Luke this example* not love most_high Lord_God | from`
 
-**6**  the literal, every creature, than various creatures; love the son, and not who.
+**6**  the literal, every creature, than various creatures; the son worships, and not who.
 `literal every create than various create love-son and not who`
 
 **7**  Then the dead son goes to the son, and leaves; not love,
@@ -11894,10 +11894,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  soul, all our might, all our heart; and
 `soul all^ our might all^ our heart and`
 
-**8**  our father's son, as somebody [his] neighbour | of
+**8**  our father's son, as somebody himself | of
 `our the_father son as somebody neighbour | of`
 
-**9**  the man; heaven and earth. Here ends this holy gospel.
+**9**  the man; the land of heaven. Here ends this holy gospel.
 `somebody <subject> heaven land end this holy-gospel`
 
 > Deuteronomy 6:5 by way of Mark 12:30-31, Douay: *Thou shalt love the Lord thy
@@ -11923,7 +11923,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  to the apostles of the Lord, and to the Jewish
 `apostle <of>-Lord and Jew(ish)`
 
-**6**  people: there was a rich somebody, who left, from the rich [man's] sight,
+**6**  people: there was a rich somebody, who set over [his] riches, sight,
 `people exist one rich-somebody who leave-from-rich-see`
 
 **7**  a steward over the rich man's goods | — sight, speech, life, hearing,
@@ -12125,10 +12125,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  Here ends this holy gospel, spoken by holy Luke. Have | this:
 `end this holy-gospel speak holy-Luke have | this`
 
-**2**  the apostles, Jews, somebody, righteous stewards [of] our father,
+**2**  the apostles, Jews, somebody, righteous stewards; our father's
 `apostle-Jew-somebody righteous steward^ our father`
 
-**3**  the son; and among them the man has the son.
+**3**  son, and among them the man has the son.
 `son and among somebody son have somebody.`
 
 **4**  friend find, because then the dead are
@@ -12149,7 +12149,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **9**  the writing; by holy Luke within | four
 `write holy-Luke within^ | two-two`
 
-**10**  four chapter; the holy chapter of Jerusalem, within the ninth chapter:
+**10**  four chapter; holy Mark, within the ninth chapter:
 `two-two chapter holy-chapter-+one-Jerusalem within^ nine chapter`
 
 **11**  time; then the Lord Jesus within
@@ -12249,7 +12249,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  who, year, said the Lord Jesus: I [said to] this woman, the Lord healed; but
 `who-~year say Lord-Jesus I this-woman heal-Lord but`
 
-**3**  the Lord Jesus said to this woman: the woman's faith hath healing
+**3**  [but] the Lord Jesus said: this woman: the woman's faith hath healing
 `say Lord-Jézus this-woman <of>-woman believe healing`
 
 **4**  done. And | went the Lord, the head, the apostles, Jesus, the woman,
@@ -12323,7 +12323,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  This holy gospel begins,
 `begins this holy-gospel.`
 
-**5**  written by holy Stephen, the kingdom;
+**5**  written by holy Stephen the king;
 `write holy-Stephen kingdom^`
 
 **6**  this word, written, the chief;
@@ -12594,7 +12594,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  this; had; pagan man; and the heathen began, the Lord, | to say
 `this ~have pagan man and heathen begin-Lord | say`
 
-**3**  this: raise, heathen [woman], the place, do; if | do,
+**3**  this: raise, heathen [woman], marriage; if | do,
 `this-raise heathen place^ do ~if | do`
 
 **4**  pagan; divorce of the heathen. And then this heathen | on the
@@ -12628,7 +12628,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  this people, sit; one Lord at the well, and even more from the Lord,
 `this people sit one Lord to-well even_more from-Lord`
 
-**3**  to the pleasing of the Lord, the prophet foretold through; because the heathen's home
+**3**  to the pleasing of the Lord, the prophet foretold through; because the heathen's marriage
 `to-pleasing-Lord prophet through predict because of-heathen home`
 
 **4**  did; the heathen's love did; the heathen divorced;
@@ -12871,7 +12871,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 181r — Thomas was not with them
 
-**1**  [they platted] and a crown of thorns upon his head | conceived,
+**1**  [they platted] and a crown of thorns into his head | pierced,
 `[they_platted] and thorn crown on-head | conceive`
 
 **2**  the Jews; and [trodden down]; died the Lord Christ, and rose the Lord Christ, and appeared
@@ -13062,7 +13062,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  the Lord, thanks; the Lord God heard, the Lord God, the emperor's
 `Lord thanks Lord_God hear Lord_God of-~emperor.`
 
-**6**  prayer; and God's angel cried out upon the water;
+**6**  prayer; and God's angel cried out, a cloud;
 `as* and shout-to God angel on-water`
 
 **7**  Heraclius had it; the Lord God heard Heraclius's
@@ -13181,7 +13181,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 185v — the Cross comes back to Jerusalem
 
-**1**  [from the] the tower he pierced; and the tower, God, he took up,
+**1**  [from the] the tower he pulled down; and the tower, God, up, took,
 `[?] tower on-+pierce ~and tower God up grab`
 
 **2**  and [of Chosroes] [emperor] the son | from
@@ -13202,10 +13202,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  angel, gate, Jerusalem; and the angel shouted to Heraclius:
 `angel gate Jerusalem ~and shout-to angel Heraclius`
 
-**8**  thus the Lord Christ did not carry the tree of the Cross out to Jerusalem in pride,
+**8**  this, this [says] the Lord Christ: I did not carry the tree of the Cross out to Jerusalem in pride,
 `this-this Lord-Christ proud out(ward) on-Jerusalem carry cross tree`
 
-**9**  but carried it in humility; and then he sat down [upon an ass]
+**9**  but I carried it in humility; and then sat down [upon an ass]
 `but humble carry and then-exist sit down [?]`
 
 > The Golden Legend again: Heraclius, riding in triumph with the Cross,
@@ -13426,13 +13426,13 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  Jesus Christ [raised] the daughter of the first head in Jerusalem, within Sunday
 `Jesus-Christ daughter first^ head inside Jerusalem inside Sunday`
 
-**6**  the Lord […] upon Carmel, to the mount, and
+**6**  the Lord was baptized upon Carmel, to the mount, and
 `the_Lord from-[?]-[?] on-Carmel to-mount and`
 
 **7**  appeared the Holy Spirit within the form of a dove. And then
 `appear holy-spirit inside ~form dove and_said`
 
-**8**  he, of the son, he who the spirit grew calm, and
+**8**  this is my son; he who [is] the spirit grew calm, and
 `he of son he_who spirit grow_calm and`
 
 **9**  the Lord took the Holy Spirit; and the Lord went into the field
@@ -13709,7 +13709,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  Written; and from the holy gospel, that is, […] down, the Lord; I, the holy gospel:
 `write and from holy-gospel that_is [?]-°down Lord I holy-gospel EOL`
 
-**8**  I [the] grape on the water created; I [gave] the blind light through;
+**8**  I changed water into wine; I [gave] the blind light through;
 `I grape on-water create I blind through light EOL`
 
 **9**  I cast the evil out of the people; I [raised] the dead,
@@ -13741,10 +13741,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 > Corrected 2026-12-13: 31 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); the sign after 'thirty' is one plus the terminator, read before as 'years'.
 
-**6**  he preached in | there was
+**6**  he preached in |
 `preach inside | ~exist`
 
-**7**  afterward, one; and then the Lord Jesus [was] teaching in Capharnaum,
+**7**  Capharnaum; and then the Lord Jesus [was] teaching in Capharnaum,
 `°afterward-+one and then teaching Lord-Jesus inside Capharnaum`
 
 **8**  and left, down, on preaching; and [many] followed the Lord.
@@ -13841,7 +13841,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  but rather, then, at the coming of Christ into this world, and then, in his
 `but_rather-+one then coming* Christ on-this world* and then-exist inside`
 
-**5**  thirtieth day, the time […] the Lord Jesus upon Carmel,
+**5**  thirtieth day, the time, was baptized the Lord Jesus upon Carmel,
 `thirty day time from-[?]-[?] Lord-Jézus on-Carmel`
 
 **6**  the mount; and then out, thirty-three and a half [years]; at that time
@@ -14034,10 +14034,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  to damnation; everybody saved. And then the Lord Jesus: you
 `on-be_damned everybody = be_saved and_said Lord-Jesus you`
 
-**2**  not, Jews, every until this belief, Jews, who
+**2**  Jews, until now do not believe, Jews, what
 `not-Jews every until this-believe-Jews who`
 
-**3**  I you, preach the Lord, every until
+**3**  I preach to you, the Lord; until
 `I you preach-Lord every until`
 
 **4**  this [look upon]; the Jews see, go on this world, from prayer,
@@ -14180,7 +14180,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  the Lord's vinedresser, the vinedresser, the Lord's vineyard; and then
 `of-Lord vinedresser vinedresser^ of-Lord vineyard and then`
 
-**5**  the vineyard, the Jews, many years carried, the Jews, to the Jews to take, to release
+**5**  the Jews worked the vineyard, many years carried, the Jews, to the Jews to take, to release
 `vineyard-Jews many year carry-Jews to-Jews take^ release^`
 
 **6**  the vineyard lease. And then this rich Lord | of
@@ -14256,7 +14256,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **6**  king. And then, that is, the people; and excused [themselves], the people,
 `king and_said that_is people and excused people`
 
-**7**  of the Lord's table; in turn all the world, to dinner. And then the Lord Jesus: who did
+**7**  of the Lord's table; in turn all the world, to dinner. And then the Lord Jesus: what did
 `of-Lord table in_turn all_the_world dinner-to and_said Lord-Jesus who do`
 
 **8**  this king? He said to the Lord's servants: all, from the town,
@@ -14731,7 +14731,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  blind; and this Zacchaeus loves the Lord God most high, every creation,
 `blind and this Zacchaeus love Lord_God most_high every create`
 
-**8**  and everybody as somebody [his] neighbour; and this.
+**8**  and everybody as somebody himself; and this.
 `and everybody = as somebody neighbour* and this.`
 
 **9**  Zacchaeus is within the righteous commandment of the Lord God, that is, | carrying
@@ -14742,10 +14742,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  <subject marker> […] the commandment of God, which is given within the word of the Old Testament, | from
 `SUBJ-[?] commandment God who exist give inside Old_Testament word | from`
 
-**2**  father Abraham. The first commandment of God: believe, man, truly,
+**2**  father Abraham. The first commandment of God: believe, the true
 `father Abraham first God commandment believe somebody righteous(ly)`
 
-**3**  baptize; one God; somebody saved, many | not
+**3**  Christian, [in] one God; somebody saved, many | not
 `baptize one God be_saved somebody many | not`
 
 **4**  sufferings; ours <subject marker> heaven land. The rest commandment
@@ -14956,7 +14956,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  within the sixth chapter of the writing: at that time, then, the Lord Jesus
 `inside six chapter of-write time then Lord-Jesus`
 
-**2**  within thirty-three and a half [years]; at that time sat the Lord Jesus | on
+**2**  within thirty-three and a half [years]; at that time went the Lord Jesus | to sea on
 `inside thirty half-three time sit Lord-Jesus | on`
 
 **3**  the Red Sea [of Galilee]; and the Lord went through,
@@ -15034,7 +15034,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  people; and then the apostles, every apostle took his portion,
 `people and then-exist apostle each,_every apostle-[?] portion grab-apostle`
 
-**5**  and then the apostles […] to all the world, on eating. And then | the Lord
+**5**  and then the apostles […] as they wished, to eat. And then | the Lord
 `and then apostle-[?] to all_the_world on eat and_said | Lord`
 
 **6**  Jesus to the Lord's apostles: go, apostles, and take this, of the
@@ -15172,7 +15172,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  not he fifty; in turn <subject marker> this | two thousand(?)
 `not he fifty in_turn-+SUBJ this | two-?thousand`
 
-**5**  years; if of the Jews the father Abraham is dead; in turn | this
+**5**  years; since the Jews' father Abraham died; in turn | this
 `year ~if of-Jews the_father Abraham is_dead* in_turn | this`
 
 **6**  the Lord spoke, the Lord [rejoiced] Abraham; the Lord saw, the Lord; this [is] not pleasing;
@@ -15191,7 +15191,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 215v — then they took up stones
 
-**1**  And then the Jews: this [is] not pleasing; he [is] a blasphemer;
+**1**  And then the Jews: you [are] not pious; you [are] a blasphemer;
 `and_said Jew this not pleasing he one blasphemer`
 
 **2**  and the Jews carried stones, and would say: stone, stone this
@@ -15325,7 +15325,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **8**  from the donkey; and the Lord went into Jerusalem; and then.
 `from donkey and go-Lord inside Jerusalem and then.`
 
-**9**  the Lord was; the Lord went on the tasty to mount, highest, Jerusalem town
+**9**  the Lord was; the Lord went to the Mount of Olives, Jerusalem town
 `exist-Lord go-Lord on-tasty-to mount highest Jerusalem town`
 
 > Matthew 21:7: *And they brought the ass and the colt, and laid their
@@ -15495,7 +15495,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 013v — the three tables of Moses
 
-**1**  Three tablets Moses gave, and the Lord God wrote by the Lord's angel.
+**1**  Three tablets Moses received, and the Lord God wrote by the Lord's angel.
 `three tablet Moses give^ and write Lord_God on-angel of-Lord`
 
 > Exodus 31:18, Douay: *he gave to Moses... two tables of stone, written with
@@ -15507,10 +15507,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  the second, this holy man remits; the mother, the temple; let a man hear the preaching,
 `two holy-this-somebody remit mother temple preach hear-somebody`
 
-**2**  from the seeing; heaven and earth; and the time of prayer, the two
+**2**  from the seeing; heaven and earth; and at that time read two
 `<of>-from-see <subject> heaven land and time pray two`
 
-**3**  church fathers at Jerusalem; three chiselled on tables of stone, because the Lord God had Moses
+**3**  church fathers at Jerusalem; three chiselled on tables of stone, because the Lord God [gave] Moses
 `church_father on-Jerusalem three on-stone-tablet chisel because exist Lord-<divine> Moses`
 
 **4**  chisel three tables of stone by the Lord's angel, and wrote three commandments.
@@ -15519,7 +15519,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  Thanks to the Lord God. The time, then, from Adam, trespass, seventy and
 `to-Lord thanks Lord_God time then from ~Adam ~trespass seventy-year and`
 
-**6**  three thousand five hundred; and the time of these three tablets of Moses, prayer,
+**6**  three thousand five hundred; and the time of these three tablets of Moses read
 `half-+three_thousand and time this three tablet Moses pray`
 
 > Corrected 2026-12-13: 3,570 across lines 5-6, tens and thousands in reversed order, in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'seven […] and fifteen hundred'.
@@ -15628,7 +15628,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **8**  heaven; and then Stephen saw, Stephen, one king
 `heaven and then-Stephen see-Stephen one king`
 
-**9**  sitting on a throne, and [the right hand of God] an army, an army
+**9**  sitting on a throne, and [the right hand of God] legions of legions
 `inside throne sit and [?] an_army army`
 
 > Acts 7:54-55, Douay: *But he, being full of the Holy Ghost, looking up
@@ -15647,7 +15647,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **3**  king, crowned, sitting on a throne, and [the right hand of God]
 `king crown inside throne sit and [?]`
 
-**4**  an army, an army of angels. And then the Jews
+**4**  legions of legions of angels. And then the Jews
 `an_army army angel and_said Jew`
 
 **5**  this Stephen is a blasphemer, Stephen; and
@@ -15770,7 +15770,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **8**  and […] there was a light [fell to the earth] to the heavenly; he bowed,
 `and [...] exist light [fell_to_the_earth] on-+heavenly-to bow`
 
-**9**  and the Lord God cried out upon the water: Saul, Saul,
+**9**  and the Lord God cried out, a cloud: Saul, Saul,
 `and shout-to Lord-<divine> on-water Saul Saul`
 
 > Acts 9:3-4, Douay: *And as he went on his journey, it came to pass that he
@@ -15781,13 +15781,13 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 220r — I am Jesus of Nazareth
 
-**1**  why? the Lord through […]; and shouted to this | Saul,
+**1**  why do you persecute the Lord?; and shouted to this | Saul,
 `why? Lord through [...] and shout-to this | Saul`
 
 **2**  […] [Saul] lie; in turn the Lord [whom thou persecutest] he; and
 `[...] [Saul] lie in_turn Lord [whom_thou_persecutest] he and`
 
-**3**  shouted to the Lord God on the water: I, from Jesus of Nazareth,
+**3**  shouted the Lord God, a cloud: I, from Jesus of Nazareth,
 `shout-to Lord_God on-water I from Jesus Nazareth`
 
 **4**  the Lord, on the cross executed; and this Saul cried out:
@@ -15796,7 +15796,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  Lord, who, Saul, the Lord, did; and shouted to
 `Lord who Saul Lord ~do and shout-to`
 
-**6**  the Lord God on the water: […] into the town; from […] on learning, the man
+**6**  the Lord God, a cloud: […] into the town; from […] on learning, the man
 `Lord_God on-water [...] inside town from [...] on-learn man^`
 
 **7**  love; […] […], the time, the hour, from
