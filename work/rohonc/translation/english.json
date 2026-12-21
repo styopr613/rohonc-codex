@@ -803,14 +803,14 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-21: read against Kiraly and Tokai's grammar (Cryptologia 2026): fig. 13 negatives, p. 13, and their translation of the rich man and Lazarus, pp. 35-41."
  },
  "043v": {
-  "english": "[said to] Herod, \"Crucify?\" If the Lord, this, Pilate, if the Jews want the Lord, the Jews [wrote]: \"The emperor rightly crucifies.\" And Pilate said: \"... the soldier, carry, the soldier,\" Pilate: \"two [thieves] [with him].\" And then Pilate, the Jews carried two [thieves] [with him], and the Lord ... into the house, and Pilate took two soldiers to the Lord Jesus, and the Lord was whipped; and then two from the [pillar] flogged the Lord Jesus; the second [time] the Lord ... two Jews began to flog; and then two, and from two, the Jews from the [pillar] flogged the Lord Jesus Christ, and left. One soldier left to the Lord Jesus, and then from one Wednesday(?) the Lord Jesus, because the Lord was tied up many [times].",
+  "english": "[said to] Herod, \"Crucify?\" If the Lord, this, Pilate, if the Jews want the Lord, the Jews [wrote]: \"The emperor rightly crucifies.\" And Pilate said: \"... the soldier, carry, the soldier,\" Pilate: \"two [thieves] [with him].\" And then Pilate, the Jews carried two [thieves] [with him], and the Lord ... into the house, and Pilate took four soldiers to the Lord Jesus, and the Lord was whipped; and then two from the [pillar] flogged the Lord Jesus; the second [time] the Lord ... two Jews began to flog; and then two, and from two, the Jews from the [pillar] flogged the Lord Jesus Christ, and left. One soldier left to the Lord Jesus, and then from one Wednesday(?) the Lord Jesus, because the Lord was tied up many [times].",
   "leaks": [
    "began",
    "left",
    "tim",
    "took"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was.; 2026-12-21: Pilate took two soldiers to the Lord Jesus -> Pilate took four soldiers to the Lord Jesus"
  },
  "044v": {
   "english": "And then the Lord collapsed, the Lord Jesus, and the Lord [scourged]; the Jews raised him up, and the Lord [mocked]; the clothes ... a purple robe, and the Lord a crown of thorns on the head [put] the Jews; and the Lord sat on ... a chair; and then ... knelt before the Lord Jesus, and spoke: \"Hail, Jesus of Nazareth,\" and left [hail]. ... the soldiers that [gave] [blows] to the Lord Jesus; and [he sat] from the seat [of judgment], the Lord Jesus; and then the Lord collapsed, and the Lord the Jews took, and the Jews lead the Lord to Pilate into the house.",
@@ -1160,12 +1160,13 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
  },
  "063v": {
-  "english": "Here begins this holy gospel, written by holy John within the twentieth chapter of his writing. At that time the disciples meet within Jerusalem in one house, six, in the Lord's house, where the Lord Jesus [is] after the dinner. And then holy Thomas Didymus goes, one Saturday evening, to the apostles, and the apostles say: \"Thomas, apostle, we see the Lord.\" And holy Thomas says: \"I do not believe this, every [one] of this; if Thomas believes this, if not ... see, Thomas, the Lord's side, and Thomas does not put his finger within ...\"",
+  "english": "Here begins this holy gospel, written by holy John within the twentieth chapter of his writing. At that time the disciples meet within Jerusalem in one house, six, in the Lord's house, where the Lord Jesus had eaten the dinner. And then holy Thomas Didymus goes, one Saturday evening, to the apostles, and the apostles say: \"Thomas, apostle, we see the Lord.\" And holy Thomas says: \"I do not believe this, every [one] of this; if Thomas believes this, if not ... see, Thomas, the Lord's side, and Thomas does not put his finger within ...\"",
   "leaks": [
+   "eaten",
    "goe",
    "twenty"
   ],
-  "corrected": "2026-09-29: written by hand from the folio's gloss lines and nothing else; the model's English for this folio had been refused by the leak gate, and the site showed no English. Leak check run on the hand text and recorded here."
+  "corrected": "2026-09-29: written by hand from the folio's gloss lines and nothing else; the model's English for this folio had been refused by the leak gate, and the site showed no English. Leak check run on the hand text and recorded here.; 2026-12-21: where the Lord Jesus [is] after the dinner -> where the Lord Jesus had eaten the dinner"
  },
  "064r": {
   "english": "\"the Lord's sheep, and the Lord knows the Lord's sheep, and I know the Lord's sheep.\" And the Lord Jesus said: \"Then there was one king, and then he had two shepherds: one, who ... at home, the good shepherd; the second, a labourer shepherd. And then from the two shepherds ... from one, a herd of sheep, this king's. And then a wolf went to these sheep, and wanted these sheep to carry off; and this labourer shepherd, from shepherd, left these sheep. In turn this good shepherd at home, from shepherd, redeemed these sheep, and the sheep followed into the herd; and ... good before, gave, and one carried away; and",
@@ -3181,7 +3182,7 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-13 (flow review): the year/day sign read as days, as John 4:40 has (Király and Tokai, 'The grammar of the Rohonc Codex' (Cryptologia 2026), pp. 10, 18)."
  },
  "177v": {
-  "english": "And even more to the Lord Jesus: to go, Lord, inside Galilee, a town. Here ends this holy gospel, Lord, with all thy heart.* This holy gospel begins. Write, holy Luke, inside.",
+  "english": "And even more to the Lord Jesus; but the Lord goes into Galilee, a town. Here ends this holy gospel. The Lord God be loved. This holy gospel begins. Write, holy Luke, inside.",
   "leaks": [
    "even",
    "heart"

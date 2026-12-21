@@ -2640,10 +2640,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  whole. And from the Lord Jesus a miracle done on the pagan.
 `leave and from Lord-Jesus on-pagan miracle ~do`
 
-**8**  And the Jews believed in the Lord; but the Lord's clothes |
+**8**  And the Jews did not believe in the Lord; but the Lord's clothes |
 `and and Jews inside Lord believe but of-Lord clothes | on`
 
-**9**  the Lord take off; and one of the Jews fled,
+**9**  they took off the Lord; and one of the Jews fled,
 `Lord [?] and escape one Jew(ish)`
 
 **10**  to the Lord, believe the Lord Jesus; and from [fear] to the Lord [fled] the Lord Jesus
@@ -3102,10 +3102,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  the two [thieves] [with him]; and the Lord, the gate, within.
 `two [thieves] [with_him] and Lord gate inside.`
 
-**6**  understood, the house; and Pilate took | two
+**6**  understood, the house; and Pilate took | four
 `understand-eat house and grab Pilate | two`
 
-**7**  two soldiers to the Lord Jesus, and the Lord was scourged; and then
+**7**  soldiers to the Lord Jesus, and the Lord was scourged; and then
 `two soldier to Lord-Jézus and Lord exist whip and then-exist`
 
 **8**  two from the [pillar] flogged the Lord Jesus; second, the Lord
@@ -3540,7 +3540,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  Nazareth, king of the Jews. And then the Jews
 `Nazareth king Jew and_said Jew`
 
-**6**  write that the Lord said he is King of the Jews. But the Lord's writing,
+**6**  [do not] write that the Lord is King of the Jews, but, Lord, write
 `write Lord king Jew(ish) a) Lord write`
 
 **7**  Jesus of Nazareth. And then Pilate: I have written, <subject marker>
@@ -4369,7 +4369,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  in the Lord's house, where the Lord
 `inside Lord house where Lord-<suffix_of_divine_name>`
 
-**8**  Lord Jesus, after supper; and then holy Thomas went Didymus
+**8**  Jesus had eaten supper; and then holy Thomas went Didymus
 `Lord-Jézus dinner ?afterward and then-exist go holy-Thomas [?]`
 
 **9**  one Saturday evening, to the apostles; and the apostles said, Thomas, apostle,
@@ -5379,7 +5379,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  And [gazing] they saw; the word was done by the two
 `and [gazing] see word do two | angel`
 
-**6**  angels. Here ends this holy gospel. Love the Lord with all thy heart.
+**6**  angels. Here ends this holy gospel. Love the Lord; the Lord God be loved.
 `angel end this holy-gospel +the_Lord love Lord-<suffix_of_divine_name> ?with_all_thy_heart`
 
 **7**  The Lord spoke, the apostles, Lord Jesus Christ;
@@ -6578,7 +6578,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  somebody, Nicodemus; the light [he] loves, and every [one] | goes to the light
 `somebody-Nicodemus light love and every on-light | go`
 
-**4**  the man Nicodemus. Here ends this holy gospel. The Lord, with all thy heart, Lord.
+**4**  the man Nicodemus. Here ends this holy gospel. The Lord God be loved, Lord.
 `somebody-Nicodemus end this holy-gospel Lord-<suffix_of_divine_name> ?with_all_thy_heart Lord`
 
 **5**  Here begins this holy gospel
@@ -7044,7 +7044,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  the light; the lamp, a hundred, is light of the body of […]
 `light lamp hundred exist light of-[?] body`
 
-**6**  Here ends this holy gospel. The Lord with all thy heart; the Lord have mercy; and truly
+**6**  Here ends this holy gospel. The Lord God be loved; the Lord have mercy; and truly
 `end this holy-gospel Lord-<suffix_of_divine_name> ?with_all_thy_heart Lord-<suffix_of_divine_name> +<subject_marker> have_mercy and righteous(ly)`
 
 **7**  speaks holy John: God
@@ -10338,7 +10338,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  pray [to] the Virgin Mary; wanted somebody: good queen, [who] took heaven
 `pray Virgin_Mary want-somebody good queen grab heaven`
 
-**2**  and earth" — this Lady would, the Lady, pray.
+**2**  land" — this Lady would, the Lady, pray.
 `land this-+Lady want-+Lady pray`
 
 **3**  And she served one day; then Mary, every day,
@@ -12317,7 +12317,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  [the fame] not say; and the news went up [to] every sky.
 `[the_fame] not say ~and news ascension^ every sky`
 
-**3**  and earth. Here ends this holy gospel. The Lord God, with all thy heart.
+**3**  and earth. Here ends this holy gospel. The Lord God be loved.
 `earth end this holy-gospel Lord-<divine> ?with_all_thy_heart`
 
 **4**  This holy gospel begins,
@@ -12657,7 +12657,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  and even more to the Lord Jesus; but the Lord went into Galilee,
 `and even_more-to Lord-Jézus a) to-go-Lord inside Galilee`
 
-**2**  to the town. Here ends this holy gospel. The Lord God, with all thy heart.
+**2**  to the town. Here ends this holy gospel. The Lord God be loved.
 `town end this holy-gospel Lord-<divine> ?with_all_thy_heart.`
 
 **3**  This holy gospel begins,
@@ -12941,7 +12941,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 182r — the appearance at table, and the sending out
 
-**1**  The Lord God, with all thy heart. And this [upbraided] the man said, the Lord Jesus [hardness of heart]
+**1**  The Lord God be loved. And this [upbraided] the man said, the Lord Jesus [hardness of heart]
 `Lord-<divine> ?with_all_thy_heart and this [?] somebody say Lord-Jézus [?]`
 
 **2**  somebody, the Lord, not within, year […] somebody; and then
@@ -13592,7 +13592,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **3**  and the dead; this word <subject marker> from the Lord, the living Lord; and on this world | went away
 `and dead this word SUBJ from Lord living-Lord and on-this world | go_away`
 
-**4**  went into heaven, in turn […] the Lord, with all thy heart, the Lord God, with all thy heart, pleasing and thanks.
+**4**  went into heaven, in turn […] the Lord be loved, the Lord God be loved, pleasing and thanks.
 `Lord on-heaven in_turn-[?] Lord ?with_all_thy_heart Lord-<divine> ?with_all_thy_heart pleasing and thanks`
 
 **5**  This holy gospel begins,
@@ -14710,7 +14710,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 208r — what Zacchaeus signifies
 
-**1**  with all thy heart. This Zacchaeus is every chief among sinners,
+**1**  be loved. This Zacchaeus is every chief among sinners,
 `with_all_thy_heart* this Zacchaeus exist each,_every sin-somebody head`
 
 **2**  and every tax collector, and every man who takes from the sinner, in mercy,
@@ -14938,7 +14938,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **3**  let a man hear, and say, and let a man bear it. Here ends this
 `hear-somebody and say <subject> carry-somebody end this`
 
-**4**  holy gospel. The Lord God, with all thy heart.
+**4**  holy gospel. The Lord God be loved.
 `holy-gospel Lord-<divine> ?with_all_thy_heart*`
 
 **5**  This holy gospel begins,
@@ -15069,7 +15069,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  and a man could do this miracle; and he left, among
 `and somebody can this miracle do, and leave among`
 
-**5**  this people, the Lord Jesus. Here ends this holy gospel. The Lord God, with all thy heart.
+**5**  this people, the Lord Jesus. Here ends this holy gospel. The Lord God be loved.
 `this people Lord-Jézus end this holy-gospel Lord-<divine> ?with_all_thy_heart.`
 
 **6**  This holy gospel begins,
@@ -15203,7 +15203,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  the temple the Lord went, and the Lord's apostles. Here ends this holy gospel.
 `temple and go-Lord and <of>-Lord apostle end this holy-gospel`
 
-**5**  The Lord God, with all thy heart. Because it is written in Moses, truly, in turn [the law]
+**5**  The Lord God be loved. Because it is written in Moses, truly, in turn [the law]
 `Lord-<divine> ?with_all_thy_heart because-exist inside Moses righteous(ly) write in_turn [?]`
 
 **6**  among you half somebody, how? a blasphemer, and has
@@ -15443,7 +15443,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **4**  shouted to [son of David]: I [am] your, Jews, king.
 `shout-to [son_of_David] I you-Jews king`
 
-**5**  Here ends this holy gospel. The Lord God, with all thy heart. And then
+**5**  Here ends this holy gospel. The Lord God be loved. And then
 `end this holy-gospel Lord-<divine> ?with_all_thy_heart* and then-[?]`
 
 **6**  the commandment of the Jews; and the Jews, the Lord: take within this town Jerusalem

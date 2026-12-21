@@ -1079,7 +1079,7 @@ words. There are 968 of them now.
 
 ## 036v — Malchus, and the ear put back
 
-> Peter cut off with the sword the ear of one of the Jews, and the Jew's name was Malchus. And said the Lord Jesus: Peter, Peter, blind, cut off [with the] sword; because and the man Peter sword cut off from sword struck, somebody die. And the Lord Jesus gave [back] this ear and put it back in its place, and the ear was made whole. And from the Lord Jesus a miracle done on the pagan. And the Jews believed in the Lord; but the Lord's clothes | the Lord take off; and one of the Jews fled, to the Lord, believe the Lord Jesus; and from [fear] to the Lord [fled] the Lord Jesus all the Jews [forsook] [him]; to the Jews went; and then … from little [if] And then the Lord could have fled — the Lord did not flee, but good [will] to somebody, apostle, Jew, pagans, above on high.
+> Peter cut off with the sword the ear of one of the Jews, and the Jew's name was Malchus. And said the Lord Jesus: Peter, Peter, blind, cut off [with the] sword; because and the man Peter sword cut off from sword struck, somebody die. And the Lord Jesus gave [back] this ear and put it back in its place, and the ear was made whole. And from the Lord Jesus a miracle done on the pagan. And the Jews did not believe in the Lord; but the Lord's clothes | they took off the Lord; and one of the Jews fled, to the Lord, believe the Lord Jesus; and from [fear] to the Lord [fled] the Lord Jesus all the Jews [forsook] [him]; to the Jews went; and then … from little [if] And then the Lord could have fled — the Lord did not flee, but good [will] to somebody, apostle, Jew, pagans, above on high.
 
   1  cut_off Peter sword ear one Jew
   2  and name Jew exist Malchus and_said
@@ -1283,7 +1283,7 @@ words. There are 968 of them now.
 
 ## 043v — the scourging
 
-> Herod, crucify, if the Lord … this Pilate, if the Jews want. the Lord. The Jews [wrote]: the emperor truly crucifies. And then Pilate understood; the soldiers carried [him]; the soldiers, Pilate. the two [thieves] [with him]; and then Pilate: Jews, carry. the two [thieves] [with him]; and the Lord, the gate, within. understood, the house; and Pilate took | two two soldiers to the Lord Jesus, and the Lord was scourged; and then two from the [pillar] flogged the Lord Jesus; second, the Lord began; two Jews flogged; and then two, and from two Jews. […] flogged the Lord Jesus Christ; and | there came one soldier to the Lord Jesus; and then […] the Lord Jesus, because the Lord had many tie up
+> Herod, crucify, if the Lord … this Pilate, if the Jews want. the Lord. The Jews [wrote]: the emperor truly crucifies. And then Pilate understood; the soldiers carried [him]; the soldiers, Pilate. the two [thieves] [with him]; and then Pilate: Jews, carry. the two [thieves] [with him]; and the Lord, the gate, within. understood, the house; and Pilate took | four soldiers to the Lord Jesus, and the Lord was scourged; and then two from the [pillar] flogged the Lord Jesus; second, the Lord began; two Jews flogged; and then two, and from two Jews. […] flogged the Lord Jesus Christ; and | there came one soldier to the Lord Jesus; and then […] the Lord Jesus, because the Lord had many tie up
 
   1  Herod crucify if-Lord this Pilate if want Jew
   2  Lord Jews [wrote] ~emperor righteous crucify
@@ -1473,7 +1473,7 @@ words. There are 968 of them now.
 
 ## 050v — the title, and the ninth hour
 
-> take, and the foot the Jews drew with the chain. and they pierced the feet; and all the Lord's [title]; and | of the Lord [three tongues] in the Lord, to, trench, to, trench, in the Lord Jesus Christ. And Pilate wrote upon a tablet: Jesus Nazareth, king of the Jews. And then the Jews write that the Lord said he is King of the Jews. But the Lord's writing, Jesus of Nazareth. And then Pilate: I have written, Pilate has written. And the two thieves; with the Lord they nailed them on the cross; and the Lord called two thieves, one […] the Jews; and this was out [at] the ninth hour. And then the Lord Jesus on the cross asked the Father, the Lord God of heaven.
+> take, and the foot the Jews drew with the chain. and they pierced the feet; and all the Lord's [title]; and | of the Lord [three tongues] in the Lord, to, trench, to, trench, in the Lord Jesus Christ. And Pilate wrote upon a tablet: Jesus Nazareth, king of the Jews. And then the Jews [do not] write that the Lord is King of the Jews, but, Lord, write Jesus of Nazareth. And then Pilate: I have written, Pilate has written. And the two thieves; with the Lord they nailed them on the cross; and the Lord called two thieves, one […] the Jews; and this was out [at] the ninth hour. And then the Lord Jesus on the cross asked the Father, the Lord God of heaven.
 
   1  take* ~and foot chain-draw-Jews
   2  and foot pierce and every of-Lord [title] and | of
@@ -1832,7 +1832,7 @@ words. There are 968 of them now.
 
 ## 063v — Thomas was not with them
 
-> Here begins this holy gospel written by holy John within the twentieth chapter of his writing. At that time the disciples met within Jerusalem in one house, six in the Lord's house, where the Lord Lord Jesus, after supper; and then holy Thomas went Didymus one Saturday evening, to the apostles; and the apostles said, Thomas, apostle, we have seen the Lord. And holy Thomas said, I do not believe this every [one]; if this, if Thomas believes this, if not | see Thomas, the Lord's side; and unless Thomas puts his finger within | of
+> Here begins this holy gospel written by holy John within the twentieth chapter of his writing. At that time the disciples met within Jerusalem in one house, six in the Lord's house, where the Lord Jesus had eaten supper; and then holy Thomas went Didymus one Saturday evening, to the apostles; and the apostles said, Thomas, apostle, we have seen the Lord. And holy Thomas said, I do not believe this every [one]; if this, if Thomas believes this, if not | see Thomas, the Lord's side; and unless Thomas puts his finger within | of
 
   1  here_begins this holy_gospel
   2  write holy-John
@@ -2246,7 +2246,7 @@ words. There are 968 of them now.
 
 ## 075v — he shall so come, to judge the quick and the dead
 
-> left from heaven, land, this joy. the Lord would like to go on doomsday, to judge the living and the dead. the man. And the two said, these two angels, go, apostles, into Galilee; and the Lord met the apostle somebody. And [gazing] they saw; the word was done by the two angels. Here ends this holy gospel. Love the Lord with all thy heart. The Lord spoke, the apostles, Lord Jesus Christ; then the apostles prayed, his son, this Our Father
+> left from heaven, land, this joy. the Lord would like to go on doomsday, to judge the living and the dead. the man. And the two said, these two angels, go, apostles, into Galilee; and the Lord met the apostle somebody. And [gazing] they saw; the word was done by the two angels. Here ends this holy gospel. Love the Lord; the Lord God be loved. The Lord spoke, the apostles, Lord Jesus Christ; then the apostles prayed, his son, this Our Father
 
   1  ~leave from_heaven* land this joy
   2  would_like^ Lord go on_doomsday judge living and die
@@ -2740,7 +2740,7 @@ words. There are 968 of them now.
 
 ## 092v — men loved darkness rather than light
 
-> from the man Nicodemus who will not come to the light, but loves the darkness, somebody, Nicodemus; said the Lord Jesus: and practises righteousness from somebody, Nicodemus; the light [he] loves, and every [one] | goes to the light the man Nicodemus. Here ends this holy gospel. The Lord, with all thy heart, Lord. Here begins this holy gospel written by holy Luke in the fourteenth […] in his writing. At that time Lord Jesus said to his apostles and to the Jewish people: | then a rich lord made, one rich man, many dinner
+> from the man Nicodemus who will not come to the light, but loves the darkness, somebody, Nicodemus; said the Lord Jesus: and practises righteousness from somebody, Nicodemus; the light [he] loves, and every [one] | goes to the light the man Nicodemus. Here ends this holy gospel. The Lord God be loved, Lord. Here begins this holy gospel written by holy Luke in the fourteenth […] in his writing. At that time Lord Jesus said to his apostles and to the Jewish people: | then a rich lord made, one rich man, many dinner
 
   1  from somebody-Nicodemus not_want on-light go but darkness love
   2  somebody-Nicodemus say Lord-Jesus and SUBJ practise_righteousness from
@@ -2930,7 +2930,7 @@ words. There are 968 of them now.
 
 ## 098v — a candle set on a candlestick
 
-> the Lord's flogging, various, from the donkey. And then the Lord Jesus: if [it] is within the body of […], the whole heart is clean, all the body of […] bright. And then the Lord Jesus: how then […] the lamp gives light, to the light; the lamp, a hundred, is light of the body of […] Here ends this holy gospel. The Lord with all thy heart; the Lord have mercy; and truly speaks holy John: God can bear the sky and the earth; to this speaks holy John, the Lord God; and the man who bears the living man upon this world, and the healthy man
+> the Lord's flogging, various, from the donkey. And then the Lord Jesus: if [it] is within the body of […], the whole heart is clean, all the body of […] bright. And then the Lord Jesus: how then […] the lamp gives light, to the light; the lamp, a hundred, is light of the body of […] Here ends this holy gospel. The Lord God be loved; the Lord have mercy; and truly speaks holy John: God can bear the sky and the earth; to this speaks holy John, the Lord God; and the man who bears the living man upon this world, and the healthy man
 
   1  of-Lord flog various from-donkey and_said Lord-Jesus if
   2  exist inside of-[?] body all^ heart clean exist
@@ -4284,7 +4284,7 @@ words. There are 968 of them now.
 
 ## 144v — thou who holdest heaven and earth
 
-> pray [to] the Virgin Mary; wanted somebody: good queen, [who] took heaven and earth" — this Lady would, the Lady, pray. And she served one day; then Mary, every day, took bread, and [ate] truly, half year. then, the year out, within time, went this woman [to] this image of the Virgin Mary, and said this woman: | Lord, […] thou who holdest heaven and earth, Lady, | virgin Mary." This Lady spoke from thence; and two said; the girl said:
+> pray [to] the Virgin Mary; wanted somebody: good queen, [who] took heaven land" — this Lady would, the Lady, pray. And she served one day; then Mary, every day, took bread, and [ate] truly, half year. then, the year out, within time, went this woman [to] this image of the Virgin Mary, and said this woman: | Lord, […] thou who holdest heaven and earth, Lady, | virgin Mary." This Lady spoke from thence; and two said; the girl said:
 
   1  pray Virgin_Mary want-somebody good queen grab heaven
   2  land this-+Lady want-+Lady pray
@@ -5079,7 +5079,7 @@ words. There are 968 of them now.
 
 ## 172v — the fame of it went abroad, and the talents begin
 
-> drink; and the daughter ate. And then the Lord Jesus, this moon, [the fame] not say; and the news went up [to] every sky. and earth. Here ends this holy gospel. The Lord God, with all thy heart. This holy gospel begins, written by holy Stephen, the kingdom; this word, written, the chief; this world, the Lord, the priest; and the high Magdalene year, the kingdom, all the Lord, baptize; and the farm, the people; this word he speaks, king; there was a rich lord going a long way; and | then the Lord had three living servants; and then the servants
+> drink; and the daughter ate. And then the Lord Jesus, this moon, [the fame] not say; and the news went up [to] every sky. and earth. Here ends this holy gospel. The Lord God be loved. This holy gospel begins, written by holy Stephen, the kingdom; this word, written, the chief; this world, the Lord, the priest; and the high Magdalene year, the kingdom, all the Lord, baptize; and the farm, the people; this word he speaks, king; there was a rich lord going a long way; and | then the Lord had three living servants; and then the servants
 
   1  drink and ~eat-daughter and_said Lord-Jesus this moon
   2  [the_fame] not say ~and news ascension^ every sky
@@ -5218,7 +5218,7 @@ words. There are 968 of them now.
 
 ## 177v — the gospel ends, and another begins
 
-> and even more to the Lord Jesus; but the Lord went into Galilee, to the town. Here ends this holy gospel. The Lord God, with all thy heart. This holy gospel begins, written by holy Luke, in
+> and even more to the Lord Jesus; but the Lord went into Galilee, to the town. Here ends this holy gospel. The Lord God be loved. This holy gospel begins, written by holy Luke, in
 
   1  and still_more-to Lord-Jesus but to-go-Lord inside Galilee
   2  town here_ends this holy_gospel Lord_God be_loved.
@@ -5339,7 +5339,7 @@ words. There are 968 of them now.
 
 ## 182r — the appearance at table, and the sending out
 
-> The Lord God, with all thy heart. And this [upbraided] the man said, the Lord Jesus [hardness of heart] somebody, the Lord, not within, year […] somebody; and then forty days after the Lord Christ was executed, in the time the apostles sat at table in Jerusalem, in the Lord's house, | at the place where the Lord God, the Lord Jesus, had made the supper; the time the Lord Jesus appeared [to] the Lord's apostles within the body, somebody; and he sat with the apostles, outside, and began to upbraid them | for their belief; and the Lord Jesus said: go, apostles, | into the world; and is one woman baptized in the Lord's, is […]
+> The Lord God be loved. And this [upbraided] the man said, the Lord Jesus [hardness of heart] somebody, the Lord, not within, year […] somebody; and then forty days after the Lord Christ was executed, in the time the apostles sat at table in Jerusalem, in the Lord's house, | at the place where the Lord God, the Lord Jesus, had made the supper; the time the Lord Jesus appeared [to] the Lord's apostles within the body, somebody; and he sat with the apostles, outside, and began to upbraid them | for their belief; and the Lord Jesus said: go, apostles, | into the world; and is one woman baptized in the Lord's, is […]
 
   1  Lord_God be_loved and this [upbraided] somebody say Lord-Jesus [hardness_of_heart]
   2  somebody Lord not inside-~year-[?] somebody and then
@@ -5605,7 +5605,7 @@ words. There are 968 of them now.
 
 ## 191v — why stand you looking up to heaven?
 
-> men, how? the Lord's joy see [so shall he come]; left on heaven | town before this joy wants the Lord [shall come] on the year of judgment, to judge the living and the dead; this word from the Lord, the living Lord; and on this world | went away went into heaven, in turn […] the Lord, with all thy heart, the Lord God, with all thy heart, pleasing and thanks. This holy gospel begins, written by holy Luke in the second chapter of the writing: the time, because the time the Virgin Mary, on the birth of the Lord Jesus | forty
+> men, how? the Lord's joy see [so shall he come]; left on heaven | town before this joy wants the Lord [shall come] on the year of judgment, to judge the living and the dead; this word from the Lord, the living Lord; and on this world | went away went into heaven, in turn […] the Lord be loved, the Lord God be loved, pleasing and thanks. This holy gospel begins, written by holy Luke in the second chapter of the writing: the time, because the time the Virgin Mary, on the birth of the Lord Jesus | forty
 
   1  man how? Lord joy see [so_shall_he_come] leave on-heaven | town
   2  before this joy want-Lord [shall_come] on-+judge-year judge the_living
@@ -6074,7 +6074,7 @@ words. There are 968 of them now.
 
 ## 208r — what Zacchaeus signifies
 
-> with all thy heart. This Zacchaeus is every chief among sinners, and every tax collector, and every man who takes from the sinner, in mercy, the Lord God; and every sinful man, and the sinner in love, the Lord God; and every sinful man truly, and the sinner in truth, the Lord God, that is; and somebody, sin, carries the commandment of God; this is the righteous commandment of the Lord God; and this Zacchaeus is mercy to God's poor in blind; and this Zacchaeus loves the Lord God most high, every creation, and everybody as somebody [his] neighbour; and this. Zacchaeus is within the righteous commandment of the Lord God, that is, | carrying
+> be loved. This Zacchaeus is every chief among sinners, and every tax collector, and every man who takes from the sinner, in mercy, the Lord God; and every sinful man, and the sinner in love, the Lord God; and every sinful man truly, and the sinner in truth, the Lord God, that is; and somebody, sin, carries the commandment of God; this is the righteous commandment of the Lord God; and this Zacchaeus is mercy to God's poor in blind; and this Zacchaeus loves the Lord God most high, every creation, and everybody as somebody [his] neighbour; and this. Zacchaeus is within the righteous commandment of the Lord God, that is, | carrying
 
   1  be_loved this Zacchaeus exist every sin-somebody head
   2  and every publican and everybody = from-grab somebody-sin inside have_mercy.
@@ -6168,7 +6168,7 @@ words. There are 968 of them now.
 
 ## 211v — rather, blessed are they that hear the word of God
 
-> the Virgin Mary, which carried the Lord; and blessed from the breasts which did nurse the Lord; and even more blessed are the people, and God said: let a man hear, and say, and let a man bear it. Here ends this holy gospel. The Lord God, with all thy heart. This holy gospel begins, written by holy John
+> the Virgin Mary, which carried the Lord; and blessed from the breasts which did nurse the Lord; and even more blessed are the people, and God said: let a man hear, and say, and let a man bear it. Here ends this holy gospel. The Lord God be loved. This holy gospel begins, written by holy John
 
   1  Virgin_Mary which-+SUBJ to-Lord carry and blessed from breast which
   2  to-Lord nurse still_more and blessed from people and God say.
@@ -6221,7 +6221,7 @@ words. There are 968 of them now.
 
 ## 213v — this is of a truth the prophet
 
-> among this people, many; and saw this many people the power of the Lord Jesus. and all the people gave the Lord thanks; and this word they cried out, thanks: there is God, most high, highest; and the Lord took somebody, by name, one, can, and a man could do this miracle; and he left, among this people, the Lord Jesus. Here ends this holy gospel. The Lord God, with all thy heart. This holy gospel begins, written by holy John, in the eighth chapter of the writing: the time, then, the Lord Jesus within thirty | [and a] half three [years], the time.
+> among this people, many; and saw this many people the power of the Lord Jesus. and all the people gave the Lord thanks; and this word they cried out, thanks: there is God, most high, highest; and the Lord took somebody, by name, one, can, and a man could do this miracle; and he left, among this people, the Lord Jesus. Here ends this holy gospel. The Lord God be loved. This holy gospel begins, written by holy John, in the eighth chapter of the writing: the time, then, the Lord Jesus within thirty | [and a] half three [years], the time.
 
   1  among this people many and see this many people power Lord-Jesus
   2  and Lord every people give_thanks = and this word who-shout-to
@@ -6278,7 +6278,7 @@ words. There are 968 of them now.
 
 ## 215v — then they took up stones
 
-> And then the Jews: this [is] not pleasing; he [is] a blasphemer; and the Jews carried stones, and would say: stone, stone this Lord Jesus; and left among the Jews the Lord Jesus, and out | on the temple the Lord went, and the Lord's apostles. Here ends this holy gospel. The Lord God, with all thy heart. Because it is written in Moses, truly, in turn [the law] among you half somebody, how? a blasphemer, and has somebody stone, stone this; and among the Jews out [out of the temple] [passing through] spoke holy Elijah the prophet and holy Moses; not he said the Jews can, because of […] the Lord created, the Lord God, of the Jews
+> And then the Jews: this [is] not pleasing; he [is] a blasphemer; and the Jews carried stones, and would say: stone, stone this Lord Jesus; and left among the Jews the Lord Jesus, and out | on the temple the Lord went, and the Lord's apostles. Here ends this holy gospel. The Lord God be loved. Because it is written in Moses, truly, in turn [the law] among you half somebody, how? a blasphemer, and has somebody stone, stone this; and among the Jews out [out of the temple] [passing through] spoke holy Elijah the prophet and holy Moses; not he said the Jews can, because of […] the Lord created, the Lord God, of the Jews
 
   1  and_said Jew this not pleasing he one blasphemer
   2  and carry-Jews stone and would_say* stone-stone-this
@@ -6383,7 +6383,7 @@ words. There are 968 of them now.
 
 ## 010v — out of the mouth of infants
 
-> little son speaks, the son [Hosanna]: he [is] the Jews' king. And then the Lord Jesus: then this every, this little son not | speak the son, then, the earth is, and the rock and stone, all are, shouted to [son of David]: I [am] your, Jews, king. Here ends this holy gospel. The Lord God, with all thy heart. And then the commandment of the Jews; and the Jews, the Lord: take within this town Jerusalem one cup, but rather the Jews, are, the Jews can cup this, they would, the chief, take; and then the Lord cannot the lodging find, the Creator Lord, heaven and earth, Lord of every lord,
+> little son speaks, the son [Hosanna]: he [is] the Jews' king. And then the Lord Jesus: then this every, this little son not | speak the son, then, the earth is, and the rock and stone, all are, shouted to [son of David]: I [am] your, Jews, king. Here ends this holy gospel. The Lord God be loved. And then the commandment of the Jews; and the Jews, the Lord: take within this town Jerusalem one cup, but rather the Jews, are, the Jews can cup this, they would, the chief, take; and then the Lord cannot the lodging find, the Creator Lord, heaven and earth, Lord of every lord,
 
   1  little son speak-~son [Hosanna] he of-Jews king and_said
   2  Lord-Jesus then this every this little son not | speak

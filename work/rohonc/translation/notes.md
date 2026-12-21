@@ -35,8 +35,8 @@ source: 004v:1, 008v:6, 132v, 133v; 2 Enoch 22–23; Apocalypse of Elijah 1:1, 4
 at: «He had commanded Satan to bow to every angel»
 
 In the Latin *Life of Adam and Eve*, chapters 12 to 16, the angels are told to
-worship Adam after he is made, and Satan refuses. Here the angels bow on 002r
-and Adam is made on 002v, after it, and the signs have Lucifer bow; that he
+worship Adam after he is made, and Satan refuses. Here Satan is told to bow to
+every angel on 002r, and Adam is made on 002v, after it; that he
 refused is supplied.
 source: *Vita Adae et Evae* 12–16; the folios are 002r, 002v, 004v
 
@@ -93,14 +93,14 @@ devils, 159r05–06) and for thousand (159r06); Douay-Rheims Apocalypse 13:18
 ## anchor: «water inside cup pour»
 
 Mixing water into the wine at the offertory is not described by Matthew or
-John, the two evangelists this folio's own heading names. The Council of
+John, the two evangelists the heading at 029r:4 names. The Council of
 Trent, in 1562, speaks of it as already "enjoined by the Church on priests,"
 because Christ is believed to have done it and because blood and water came
 from his side.
-source: 030v:7; Council of Trent, session 22, chapter 7 and canon 9 (1562); Douay-Rheims John 19:34
+source: 030v:7, 029r:4; Council of Trent, session 22, chapter 7 and canon 9 (1562); Douay-Rheims John 19:34
 
 ## anchor: «Lord exist inside Wednesday»
-at: «On Wednesday, while Jesus was in Jerusalem»
+at: «On Wednesday Judas, one of the apostles, had gone»
 
 Matthew 26:14–16 places the bargain with Judas after the anointing at Bethany
 without naming a day. Mark 14:1 sets the plot against Jesus when the pasch
@@ -242,7 +242,7 @@ purgatorial punishments and does not name fire; the Greek delegates there
 disputed the fire, and the fire on this line is the preachers' image, not the
 councils' word. The Greek churches did not receive Florence, and the
 Protestant confessions reject purgatory.
-source: 088r:10; Council of Florence, *Laetentur caeli* (1439), "penis purgatoriis"; Council of Trent, session 25 (1563)
+source: 088r:10; Council of Florence, *Laetentur caeli* (1439), "poenis purgatoriis"; Council of Trent, session 25 (1563)
 
 ## anchor: «one say hunger die», and another asks «how shall we» and eats «of son»
 
@@ -406,7 +406,7 @@ source: 137v, 138r, 222v; K&T entry glossed "the name of the author"
 at: «I went to the house. On Friday»
 
 On this folio the sign glossed as the name of the author stands beside the
-weekdays Monday, Friday and Sunday and the verbs go, carry and
+weekdays Monday, Thursday, Friday and Sunday and the verbs go, carry and
 grab. Most of the words around it, *on the holy day*, *I went*, *to the
 Lord's house*, *I fasted*, *wrote*, are this edition's guesses, tier G. *The Holy Spirit* at
 line 11 is also a restoration.
@@ -614,7 +614,7 @@ back. No prison and no hostage can be read in the codex.
 source: 147r:1–7, 144r:5–8, 146r:4, 147v:1–2; Caxton's Golden Legend, The Nativity of Our Lady
 
 ## anchor: «A new story begins: a robber captured a baptized son» (154v)
-at: «robbers captured a baptized son of the king of the world»
+at: «a robber captured a baptized son of the king of the world»
 
 The Gesta Romanorum is a Latin book of moral tales compiled about 1300 and
 printed many times before 1500. The story that starts here and runs to 158v is
@@ -702,8 +702,8 @@ source: 110r:10
 
 ## anchor: The serpent plucked the fruit and [beguiled] Eve (123v)
 
-Folios 121v–126r tell 002v–007r again, with Jesus as the speaker, and both tellings give the taking of the fruit after the eating (001r:1–3, 123v:1–5). At 123v:9 Lucifer is named beside the Father, Son and Spirit; the line does not say what he does.
-source: 001r:1–3, 123v:1–9
+Folios 121v–126r tell 002v–007r again, with Jesus as the speaker, and both tellings give the taking of the fruit after the eating (001r:1–3, 123v:1–5). At 123v:8–124r:2 Jesus names Satan beside this sin, and God the Father puts him out of heaven.
+source: 001r:1–3, 123v:1–9, 124r:1–2
 
 ## anchor: I will lengthen your life (127r)
 
@@ -814,7 +814,7 @@ source: 103r:2–3
 source: 118r:9
 
 ## anchor: the lost sheep (128r)
-at: «Paul too prepared for his last day»
+at: «Saint Paul says in his letter that he too prepared for his last day»
 
 128r:4 reads «brother go-this-somebody because lose [the sheep]»; «the sheep» is a restoration, and who goes is not said.
 source: 128r:4
@@ -931,6 +931,51 @@ Three signs at 195r:3 are unread, and «only one of them» is this edition's
 reading across the gap. At 195r:5 the signs give «thirty day» and a gap, read
 here as thirty years and some days.
 source: 195r:1–6
+
+## anchor: the years from David (015r)
+at: «Then the angel departed from King David.»
+
+At 015r:9–12 the codex counts the years from King David to the birth of the
+Virgin Mary. Part of the number is unread, and Király and Tokai's index gives
+955 with a question mark. Book One leaves the count out.
+source: 015r:9–12; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
+
+## anchor: «fourth chapter» (158v)
+at: «Saint Luke writes in the fourth chapter that when the Lord Jesus was thirty-two years old, he went to the shore.»
+
+The rubrics at 158v:7 and 160r:8 both name Luke and give chapter four. Luke
+tells of the devils and the swine in chapter 8 and of the man sick of the
+palsy in chapter 5.
+source: 158v:7, 160r:8; Douay-Rheims Luke 5:18–25, 8:26–33
+
+## anchor: the man named Judas (220v)
+at: «Saul stayed in the house for three days.»
+
+A man named Judas stands at 220v:7–8, beside the house. In Acts 9:11 the house
+where Saul stays is Judas's. The signs do not say what he does here, and Book
+One leaves him out.
+source: 220v:6–8; Douay-Rheims Acts 9:11
+
+## anchor: do not write King of the Jews (050v)
+at: «Do not write ‘King of the Jews.’ Write ‘Jesus of Nazareth.’»
+
+No negative is written at 050v:6; «but» on the same line calls for one, and
+John 19:21 has it: "Write not: The King of the Jews."
+source: 050v:5–7; Douay-Rheims John 19:21
+
+## anchor: the Lord's nine holy orders (046r)
+at: «all the Lord’s nine holy orders trembled»
+
+The signs at 046r:6–7 give «holy», «nine» and an unread name, then «quake».
+Book One takes them as the nine orders of angels, named at 120r:5.
+source: 046r:6–7, 120r:5
+
+## anchor: Heraclius and the word daughter (183v)
+at: «Heraclius, mark your arms with the Cross.»
+
+The sign for daughter stands after Heraclius's name at 183v:8. What it does
+there is not clear, and Book One leaves it out.
+source: 183v:8–9
 
 ## anchor: «sixth chapter» (088v)
 at: «Saint Luke writes in the sixth chapter that the Lord Jesus spoke»
