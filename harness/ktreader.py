@@ -64,8 +64,9 @@ The script is undeciphered. The dictionary that makes this possible is
 another {ktfollow:.0f}% follow directly from theirs: their signs read in combination,
 or a spelling their own apparatus files as a variant. The rest were read here,
 by their method and from their signs. Their grammar paper was published after
-this edition first appeared. Nothing here chooses between
-the senses of a word that has several; the first sense is printed. This is not
+this edition first appeared. Where a word has several senses
+the first is printed, unless `^` marks the sense chosen to fit the passage
+the folio cites. This is not
 their translation, which has never been published.
 
 The English wording of the gloss is this edition's own. Which sign means which
@@ -90,6 +91,7 @@ transcription splits in two.
 | `[word]` | **restored** -- a guess from the folio's source and its neighbours |
 | `[...]` | dark: no reading, and no honest guess |
 | `=` | this sign belongs to the phrase just before it: Király and Tokai read the signs together |
+| `word^` | one sense of several in their entry, chosen to fit the passage the folio cites |
 
 The notes give this project's own readings a tier. Tiers A and B print as
 read: A survives every place the sign stands, B survives most, with the rest

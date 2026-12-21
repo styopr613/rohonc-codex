@@ -130,7 +130,7 @@ K&T's dictionary quotes 172 example sentences from the codex with their own
 English and a folio cite. Those sentences contain signs they never glossed
 on their own, so their translation says what each such sign means there, in
 their words, before this project existed. Every reading whose evidence so
-much as mentions them is excluded as circular — 624 of them. Control:
+much as mentions them is excluded as circular — 625 of them. Control:
 glosses shuffled among the tested signs, twenty times. Ceiling: K&T's own
 headwords standing in the same sentences.
 
@@ -700,27 +700,28 @@ and given a tier. Then the key was found. This is the one place where an
 outside answer arrived after the reading was committed, and until now nobody
 had scored it. It is a census: all 51 are scored, agreeing or not. Strict
 rule: this project's gloss and theirs share a content stem. Control: their
-51 glosses shuffled among the 51 signs, 2,000 times.
+glosses shuffled among the signs, 2,000 times. Four more were added on
+21 December, when their 2018 and 2026 translations were read against ours.
 
-    51 signs, 928 words of the manuscript
+    55 signs, 941 words of the manuscript
 
     group                     signs with the same stem
-    all                          15 / 51    29.4%
+    all                          15 / 55    27.3%
     tier A                        4 / 13    30.8%
     tier B                        2 / 13    15.4%
-    tier C                        5 / 13    38.5%
-    tier D                        4 / 12    33.3%
+    tier C                        5 / 15    33.3%
+    tier D                        4 / 14    28.6%
     A+B, printed as read          6 / 26    23.1%
-    C+D, printed word*            9 / 25    36.0%
-    theirs a function word        0 / 13     0.0%
-    theirs a content word        15 / 38    39.5%
+    C+D, printed word*            9 / 29    31.0%
+    theirs a function word        0 / 14     0.0%
+    theirs a content word        15 / 41    36.6%
 
-    shuffled   mean 0.52 of 51 (sd 0.71)    20.4 sigma
+    shuffled   mean 0.51 of 55 (sd 0.71)    20.4 sigma
 
 Four of the fifteen share a stem with the sense reversed: this project read
 *take*, *know* and *be damned* where they read *not take*, *not know* and
-*not damned*. With those taken out, 11 of 51 agree. Their reading begins
-with *not* on nine of the signs, and this project's carried the negative on
+*not damned*. With those taken out, 11 of 55 agree. Their reading begins
+with *not* on ten of the signs, and this project's carried the negative on
 one. The largest single miss is *and then* for their *and said*, 337 places.
 
 There is no bar, and there could not honestly be one: the pairs were looked
@@ -1217,6 +1218,21 @@ rows are not a result, because its instrument fails on Király and Tokai's own
 words. Test 13's counts and its FAIL did not move. The seed spread was run on
 the readings of 6 December and has not been rerun.
 
+## Two runs rerun — 2026-12-21
+
+Readings were put back to Király and Tokai's own printed translations on
+20 and 21 December, and four more of this project's readings were marked
+superseded. That moved two saved runs. Each was rerun with the same seeds,
+and the diff of each was read before this was written.
+
+    test   figure                              20 December        21 December
+    5      readings excluded as circular       624                625
+    19     signs / same stem / rate            51 / 15 / 29.4%    55 / 15 / 27.3%
+
+The four added to Test 19 are receive (theirs twice), today (onto Olivet),
+among the people (onto [the] world) and penance (not). None shares a stem.
+No verdict changed.
+
 ## Four runs rerun — 2026-12-20
 
 Readings were corrected on 11 and 13 December, and those corrections moved
@@ -1262,7 +1278,7 @@ fails on Király and Tokai's own words.
     Test 15 | passage identification, outside reader | chapter level 9 of 20 against 0 of 20 shuffled; p 0.002 | PASS
     Test 17 | memory check on Test 15's reader | Given only folio numbers, the reader recalled 0 of 20 chapters and declined 19. The threshold for showing memory was at least 3 correct answers and p < 0.01. | NO MEMORY SHOWN
     Test 18 | two blind models, reader and judge | K&T's known words transfer to another chapter 46.5% against 33.3% chance, p 0.015, short of the declared 0.01; the reader lands on the project's word 12.7% of the time and on K&T's 14.1% | NO VERDICT
-    Test 19 | readings Király and Tokai turned out to have read themselves | 51 signs scored against their entries, found after the readings were made: 15 share a stem, 29.4%, against 0.52 of 51 shuffled, 20.4 sigma; 11 agree once four reversed senses are taken out; tiers A and B 23.1%, C and D 36.0%; no bar, the pairs were seen first | reported, not a verdict
+    Test 19 | readings Király and Tokai turned out to have read themselves | 55 signs scored against their entries, found after the readings were made: 15 share a stem, 27.3%, against 0.51 of 55 shuffled, 20.4 sigma; 11 agree once four reversed senses are taken out; tiers A and B 23.1%, C and D 31.0%; no bar, the pairs were seen first | reported, not a verdict
     Test 20 | a source found from the reading, judged blind | two outside models, shown the story of 154v–158v as published on 22 September and twenty tales of the Gesta Romanorum, each name tale 5 in 5 of 5 trials, and in 0 of 5 on control pages; chance is 1 in 20 | PASS
 
     Proposed by Torsten Timm (2026), run by this edition with bars declared before each run:
@@ -1293,7 +1309,7 @@ translations, which were available while the readings were made. The loop
 run blind on rotated pages (Test 14) produced nothing when handed the wrong
 passage. The guesses are measured by Test 3: one in six strict, one in
 three lenient. The one outside key that arrived after the readings were
-made (Test 19) agreed with them about one time in four on the 51 signs it
+made (Test 19) agreed with them about one time in four on the 55 signs it
 covers.
 
 Also on record, from earlier the same day: K&T's own citations land on the

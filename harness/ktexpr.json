@@ -63,7 +63,7 @@
  "2b0 520b78":           {"slots": ["peak", "of the mountain"], "kt": "mountain peak, 033v11"},
  "a3b 5202e7":           {"slots": ["a stone's throw", "="], "kt": "a stone's throw, 033v05"},
  "460460460460 ae0 460460460460 2c5a101a0ae0540": {"slots": ["forty", "days", "forty", "nights"], "kt": "40 days and 40 nights, 004v11"},
- "4a7 a10003a10060 7b4 370670": {"slots": ["lead", "us", "into", "temptation"], "kt": "do [not] lead us into temptation, 074v07"},
+ "4a7 a10003a10060 7b4 370670": {"slots": ["lead_not", "us", "into", "temptation"], "kt": "do [not] lead us into temptation, 074v07"},
  "5202c1 060060060ae0":  {"slots": ["in", "three days"], "kt": "in three days, 042r04"},
  "5202c1a57520100":      {"slots": ["behead"], "kt": "behead, 185r08"},
  "5202c1a57520 4a04b0":  {"slots": ["high priest", "="], "kt": "(high) priest, 016v07-08"},

@@ -297,12 +297,12 @@ apparatus every damaged classical text uses --
     [word]    restored: a guess from the folio's source and its neighbours
     [...]     dark
 
-    read                             28,544    95.2%
-    read from one passage, marked *     443     1.5%
-    restored, in brackets               969     3.2%
-    dark, printed as an ellipsis         41     0.1%
+    read                             28,562    95.2%
+    read from one passage, marked *     428     1.4%
+    restored, in brackets               968     3.2%
+    dark, printed as an ellipsis         39     0.1%
 
-**41 words are still dark.** Every other word of the manuscript has an English
+**39 words are still dark.** Every other word of the manuscript has an English
 word against it. That is emphatically not the same as every word being read:
 3.2% are brackets and the brackets are the weakest thing in the edition. They
 were printed because a reader asked for the book completed rather than left in

@@ -10,8 +10,9 @@ The script is undeciphered. The dictionary that makes this possible is
 another 23% follow directly from theirs: their signs read in combination,
 or a spelling their own apparatus files as a variant. The rest were read here,
 by their method and from their signs. Their grammar paper was published after
-this edition first appeared. Nothing here chooses between
-the senses of a word that has several; the first sense is printed. This is not
+this edition first appeared. Where a word has several senses
+the first is printed, unless `^` marks the sense chosen to fit the passage
+the folio cites. This is not
 their translation, which has never been published.
 
 The English wording of the gloss is this edition's own. Which sign means which
@@ -36,6 +37,7 @@ transcription splits in two.
 | `[word]` | **restored** -- a guess from the folio's source and its neighbours |
 | `[...]` | dark: no reading, and no honest guess |
 | `=` | this sign belongs to the phrase just before it: Király and Tokai read the signs together |
+| `word^` | one sense of several in their entry, chosen to fit the passage the folio cites |
 
 The notes give this project's own readings a tier. Tiers A and B print as
 read: A survives every place the sign stands, B survives most, with the rest
@@ -64,7 +66,7 @@ in the verse the folio cites, which is the only part of this that can be
 checked from inside the book. Read a bracket as a suggestion by an editor who
 knows the source and does not know the word.
 
-**41 words are still dark.** Every other word of the manuscript has an
+**39 words are still dark.** Every other word of the manuscript has an
 English word against it. That is not the same as every word being read: 3.2%
 of them are in brackets, and the brackets are the weakest thing in this
 edition. The weakest of the weak are the last two leaves, 224r and 224v, which
@@ -82,14 +84,14 @@ brackets on each folio.
 ## What this edition is worth, in numbers
 
     words in the manuscript            29997
-    read                               28544 (95.2%)
-    read from one passage, marked *    443 (1.5%)
-    restored, in brackets              969 (3.2%)
-    dark, printed as an ellipsis       41 (0.1%)
+    read                               28562 (95.2%)
+    read from one passage, marked *    428 (1.4%)
+    restored, in brackets              968 (3.2%)
+    dark, printed as an ellipsis       39 (0.1%)
 
-    lines with every word read         3579 of 4372 (81.9%)
+    lines with every word read         3581 of 4372 (81.9%)
     lines complete including
-      restorations                     4336 of 4372 (99.2%)
+      restorations                     4337 of 4372 (99.2%)
 
 The evidence for every single word is in `harness/proposals.json`, one entry
 per sign, with its tier and the argument in full. `harness/ktprov.py` prints
@@ -99,7 +101,7 @@ including the two that failed.
 
 **Brackets are the measure of what is left to do.** Every time a source text
 enters the corpus, or a formula turns up twice, some of them become plain
-words. There are 969 of them now.
+words. There are 968 of them now.
 
 ---
 
@@ -332,10 +334,10 @@ words. There are 969 of them now.
 
 ## 008v — from Noah to Abraham
 
-> the people were, until Abraham the forefather were pagans believed. From Noah it was, until Abraham, seven … And said the angel of God to Elijah the prophet: Elijah, among these believe. One man was saved in that time. The angel departed from before Elijah the prophet; and these said Elijah the prophet wrote; and [holy Enoch] […] within one chapter Elijah of the writing.
+> the people were, until Abraham the forefather were pagans believed. From Noah it was, until Abraham, seventy years. And said the angel of God to Elijah the prophet: Elijah, among these believe. One man was saved in that time. The angel departed from before Elijah the prophet; and these said Elijah the prophet wrote; and [holy Enoch] […] within one chapter Elijah of the writing.
 
   1  people exist until Abraham forefather were_pagans* believe
-  2  from Noah exist until Abraham seven-[?] and_said
+  2  from Noah exist until Abraham seventy-year and_said
   3  God angel to-Elijah prophet Elijah inside these
   4  believe one somebody ~be_saved inside time
   5  leave angel before Elijah prophet and these say
@@ -362,14 +364,14 @@ words. There are 969 of them now.
  14  understand-eat ~lamb
  15  on-understand-eat bush
 
-## 005v — the ram, and a prophecy of Christ
+## 005v — the lamb, and a prophecy of Christ
 
-> And then, from the lamb sacrifice, the Lord God said from the cloud, from the angel of the Lord, to Abraham: born within of Isaac one holy Mary; from the Virgin Mary a son born, to whom The son is the body, Jesus; and the Lord went among the people He preached the gospel, did many various miracles, and the Lord suffered crucified; and on the third day rose from the dead. And the Lord God said, from the angel, to Abraham: and from seeing, the Lord's chapter is believe truly [in] the Son of the living God; every man is saved […] One man […]; but every man is saved [from] the yoke; and man […] the Lord […] believes; and one […] […] but every man was damned, from Adam, trespass, table, until Abraham, a hundred years and twenty years; from Abraham [until] Moses three thousand five hundred and fifty from Abraham until
+> And then, from the lamb sacrifice, the Lord God said from the cloud, from the angel of the Lord, to Abraham: born within of Isaac one holy Mary; from the Virgin Mary a son born, to whom The son is the body, Jesus; and the Lord went into the world He preached the gospel, did many various miracles, and the Lord suffered crucified; and on the third day rose from the dead. And the Lord God said, from the angel, to Abraham: and from seeing, the Lord's chapter is believe truly [in] the Son of the living God; every man is saved […] One man […]; but every man is saved [from] the yoke; and man […] the Lord […] believes; and one […] […] but every man was damned, from Adam, trespass, table, until Abraham, a hundred years and twenty years; from Abraham [until] Moses three thousand five hundred and fifty from Abraham until
 
   1  and then from lamb sacrifice and_said Lord_God on-cloud
   2  on-angel of-Lord Abraham say ~be_born inside of Isaac
   3  one holy-Mary from virgin-Mary on-be_born son to_whom
-  4  son exist ~body Jesus and go Lord among_the_people*
+  4  son exist ~body Jesus and go Lord on-world
   5  exist gospel preach many various miracle ~do
   6  and suffer Lord crucified and on_the_third_day from die stand_up-Lord
   7  and_said Lord_God on-angel Abraham and from-and-see chapter-Lord exist
@@ -442,7 +444,7 @@ words. There are 969 of them now.
   6  gate this Joachim leave of-Joachim wife Anne and conceived*
   7  one Virgin_Mary and then ~be_born and [shall_conceive]
   8  Virgin_Mary exist Mary and remit Mary on-be_born son whose.
-  9  son exist ~name Jesus and go-Lord among_the_people.*
+  9  son exist ~name Jesus and go-Lord on-world.
  10  exist gospel preach many various miracle do and suffer
  11  Lord crucified and on_the_third_day from die stand_up-Lord and ascend* be_saved
  12  every all_the_world world and somebody Lord exist believe and leave angel
@@ -450,14 +452,14 @@ words. There are 969 of them now.
 
 ## 017v — the golden gate, and Mary carried nine months
 
-> the angel of God [to] Saint Anne: […] this Anne, […] the Lord God has had mercy, has heard the Lord God, Anne's prayer. Go home, Anne; and at the golden gate Anne left the Lord's Joachim, and conceived one: the Virgin Mary. And then was born the body, the Virgin Mary — she is Mary; and Mary remits, bears a son, to whom the son is, and the body, Jesus; and the Lord went among the people; he preached the gospel, [did] many various miracles; and the Lord suffered crucified; and on the third day from death the Lord rose; and ascended; saved every one in all the world; and the man who is the Lord's believes. And the angel departed from before Saint Anne; and she conceived the blessed Virgin Mary. And Mary carried the child nine months, in turn ten, the child was born; and this out, two months; and on out, five; and at six years out, from Adam's trespass until the Virgin Mary was conceived and born: five thousand and one hundred and fifty and
+> the angel of God [to] Saint Anne: […] this Anne, […] the Lord God has had mercy, has heard the Lord God, Anne's prayer. Go home, Anne; and at the golden gate Anne left the Lord's Joachim, and conceived one: the Virgin Mary. And then was born the body, the Virgin Mary — she is Mary; and Mary remits, bears a son, to whom the son is, and the body, Jesus; and the Lord went into the world; he preached the gospel, [did] many various miracles; and the Lord suffered crucified; and on the third day from death the Lord rose; and ascended; saved every one in all the world; and the man who is the Lord's believes. And the angel departed from before Saint Anne; and she conceived the blessed Virgin Mary. And Mary carried the child nine months, in turn ten, the child was born; and this out, two months; and on out, five; and at six years out, from Adam's trespass until the Virgin Mary was conceived and born: five thousand and one hundred and fifty and
 
   1  God angel holy-Anne have this Anne SUBJ Lord_God have_mercy hear
   2  Lord_God of-Anne ~pray go Anne to home and
   3  on-golden gate leave Anne of-Lord Joachim and conceive one
   4  Virgin_Mary and then be_born body Virgin_Mary exist Mary
   5  and remit Mary be_born son to_whom son exist and-body
-  6  Jesus and go Lord among_the_people* exist gospel preach many various
+  6  Jesus and go Lord on-world exist gospel preach many various
   7  miracle do and suffer Lord crucified and on_the_third_day from die
   8  stand_up-Lord and ascend* be_saved every all_the_world world and somebody Lord exist
   9  believe and leave ~angel before holy-Anne and conceive happy
@@ -504,7 +506,7 @@ words. There are 969 of them now.
 
 ## 019r — Joseph
 
-> various miracles done; and the Lord suffered; the Jews crucified [him]; and the man who believes in the Lord, that [he is] the righteous the Son of the living God — every man be saved; and one man is damned; and the Lord not believe; and one be saved but who believes not a man is damned. Here ends this holy gospel. And at that time the angel was appear; the angel of God aged Joseph; and the angel of God said: aged Joseph. Go, aged one Joseph in the temple, Joachim, the girl Mary, and this aged Joseph was [already] aged […] of the son, well-pleasing, from Mary, on being born; and then the son shall be born and the body; the son is Jesus; and from the Lord went among the people; is the gospel preached, various miracles done, and the Lord suffered [death]
+> various miracles done; and the Lord suffered; the Jews crucified [him]; and the man who believes in the Lord, that [he is] the righteous the Son of the living God — every man be saved; and one man is damned; and the Lord not believe; and one be saved but who believes not a man is damned. Here ends this holy gospel. And at that time the angel was appear; the angel of God aged Joseph; and the angel of God said: aged Joseph. Go, aged one Joseph in the temple, Joachim, the girl Mary, and this aged Joseph was [already] aged […] of the son, well-pleasing, from Mary, on being born; and then the son shall be born and the body; the son is Jesus; and from the Lord went into the world; is the gospel preached, various miracles done, and the Lord suffered [death]
 
   1  various miracle ~do and suffer Lord Jew
   2  crucified and somebody to-Lord exist believe that righteous
@@ -517,7 +519,7 @@ words. There are 969 of them now.
   9  inside temple Joachim* girl Mary and this aged.
  10  Joseph exist [already] aged Joseph-+cross-girl-+mouth
  11  from son to-pleasing from Mary on-~be_born and then ~son on-be_born
- 12  and-~body ~son exist Jesus and from Lord go among_the_people* exist
+ 12  and-~body ~son exist Jesus and from Lord go on-world exist
  13  gospel preach various miracle do and suffer Lord [death]
 
 ## 019v — the census of Augustus
@@ -880,11 +882,11 @@ words. There are 969 of them now.
 
 ## 030v — the bread, and the cup with water and wine
 
-> The Lord Jesus sat at table with the apostles; and the Lord Jesus said: see, apostles, the Lord; see how I you pray, from rather and you understand, eat; two; pray; and took the Lord Jesus [took] in his hands one baked cake, and blessed the Lord Jesus this bread and bread the Lord set it before them; and the Lord Jesus took wine in a cup, and poured water into the cup; and blessed the Lord Jesus, the wine and the water; and the wine and water the Lord Jesus set before them; and the Lord Jesus said: and somebody whoever eats of this […], that man shall be | the the Lord's body eats; and somebody [who does] not this bread
+> The Lord Jesus sat at table with the apostles; and the Lord Jesus said: see, apostles, the Lord; see how I you pray, from rather and you one another; pray; and took the Lord Jesus [took] in his hands one baked cake, and blessed the Lord Jesus this bread and bread the Lord set it before them; and the Lord Jesus took wine in a cup, and poured water into the cup; and blessed the Lord Jesus, the wine and the water; and the wine and water the Lord Jesus set before them; and the Lord Jesus said: and somebody whoever eats of this […], that man shall be | the the Lord's body eats; and somebody [who does] not this bread
 
   1  sit Lord-Jesus to-throne to-apostle and_said Lord-Jesus see SUBJ apostle
   2  to-Lord see how? I you pray from rather*
-  3  and you understand-eat two pray and grab
+  3  and you one_another = pray and grab
   4  Lord-Jesus inside hands one baked cake
   5  and blessed Lord-Jesus this bread and bread
   6  before Lord put Lord-Jesus and grab Lord-Jesus
@@ -1264,12 +1266,12 @@ words. There are 969 of them now.
 
 ## 043r — Herod hoped to see a miracle
 
-> a vessel of water, and brought various [stood] before the Lord Jesus; and the Lord was asked Herod: then the Lord before [him], a miracle do. and they set a yoke before the Lord Jesus, and […] to do a miracle, because when [hoped] before Herod he did no miracle, though the Lord took […] crucify! but Herod said: bring this Lord [questioned] Pilate [became] Herod's friend; understand, understand, who, who [he answered nothing], because on the Lord Pilate did. And the Lord brought before Pilate, many judge And this was out, the sixth hour; and the Lord [was] brought before Pilate. And then the Jews [said to] Pilate; he said, Pilate
+> a vessel of water, and brought various [stood] before the Lord Jesus; and the Lord was asked Herod: then the Lord before [him], a miracle do. and they set a yoke before the Lord Jesus, and [not] one to do a miracle, because when [hoped] before Herod he did no miracle, though the Lord took […] crucify! but Herod said: bring this Lord [questioned] Pilate [became] Herod's friend; understand, understand, who, who [he answered nothing], because on the Lord Pilate did. And the Lord brought before Pilate, many judge And this was out, the sixth hour; and the Lord [was] brought before Pilate. And then the Jews [said to] Pilate; he said, Pilate
 
   1  one vessel water and brought* various
   2  [stood] before Lord-Jesus and Lord ~ask
   3  Herod then-Lord before miracle do
-  4  and yoke Lord-Jesus before and understand-eat
+  4  and yoke Lord-Jesus before and one
   5  miracle do because then [hoped] before
   6  Herod miracle do why?-Lord grab Herod.
   7  crucify but say Herod brought* this Lord [questioned]
@@ -1298,7 +1300,7 @@ words. There are 969 of them now.
 
 ## 044v — the purple robe and the crown of thorns
 
-> And then the Lord collapsed, the Lord Jesus; and the Lord [scourged]; they raised him up; and the Lord [mocked] clothes; understood, a purple robe; and the Lord the crown of thorns on his head, the Jews [put]. and they set the Lord upon a seat; and […] knelt before the Lord Jesus, and spoke: Healing, Jesus of Nazareth! And they left [hail]. understood, the soldiers, that [gave] [blows] [to] the Lord Jesus; and [sat] seat [judgment] the Lord Jesus; and then the Lord collapsed; and the Jews took the Lord, and the Jews led the Lord to Pilate, into the house.
+> And then the Lord collapsed, the Lord Jesus; and the Lord [scourged]; they raised him up; and the Lord [mocked] clothes; understood, a purple robe; and the Lord the crown of thorns on his head, the Jews [put]. and they set the Lord upon a seat; and […] knelt before the Lord Jesus, and spoke: Hail, Jesus of Nazareth! And they left [hail]. understood, the soldiers, that [gave] [blows] [to] the Lord Jesus; and [sat] seat [judgment] the Lord Jesus; and then the Lord collapsed; and the Jews took the Lord, and the Jews led the Lord to Pilate, into the house.
 
   1  and then Lord collapse = Lord-Jesus and
   2  Lord [scourged] up raise-Jews and Lord [mocked]
@@ -1306,7 +1308,7 @@ words. There are 969 of them now.
   4  thorn crown on-head conceive-Jews
   5  and Lord sit on-understand-eat chair and
   6  then-[?] kneel before Lord-Jesus and
-  7  speak healing Jesus Nazareth and leave [hail]
+  7  speak hail Jesus Nazareth and leave [hail]
   8  understand-eat soldier that* [gave] [blows] Lord-Jesus and
   9  [sat] from seat [judgment] Lord-Jesus and then
  10  Lord collapse = and Lord grab Jew
@@ -1439,13 +1441,13 @@ words. There are 969 of them now.
 
 ## 049v — over the Kidron, and Simon carries it
 
-> I go, the Jews were [at] the Kidron; and then the Lord went the Jews, over the Kidron; and then down [to the ground], to the sick, the Lord Jesus; and collapsed | from fall down the Lord Jesus […]; and the Jews knelt before the Lord Jesus; and the Jews spoke: healthy man, Jesus of Nazareth! And there came to the Lord | the Virgin Mary; and Simon carried it for the Lord; and | when the Jews […] cross […] within Eden and the Jews put the cross on the earth, and took off [his clothes]; believe on the Lord Jesus; food [garments] [they parted] the Lord; the Jews took off the Lord Jesus [his clothes], and
+> I go, the Jews were [at] the Kidron; and then the Lord went the Jews, over the Kidron; and then down [to the ground], to the sick, the Lord Jesus; and collapsed | from fall down the Lord Jesus […]; and the Jews knelt before the Lord Jesus; and the Jews spoke: Hail, Jesus of Nazareth! And there came to the Lord | the Virgin Mary; and Simon carried it for the Lord; and | when the Jews […] cross […] within Eden and the Jews put the cross on the earth, and took off [his clothes]; believe on the Lord Jesus; food [garments] [they parted] the Lord; the Jews took off the Lord Jesus [his clothes], and
 
   1  go I Jews exist Kidron and then go Lord
   2  Jews over Kidron and then
   3  down [ground] to-°sick Lord-Jesus and collapse | from
   4  fall Lord-Jesus to-+cross and kneel Jew
-  5  before Lord-Jesus and speak-Jews healthy_man^
+  5  before Lord-Jesus and speak-Jews hail
   6  Jesus Nazareth and leave to-Lord | virgin
   7  Mary and Lord Simon cross carry and | then
   8  exist Jew [?]-+cross-[?] inside ~Eden
@@ -1510,11 +1512,11 @@ words. There are 969 of them now.
 
 ## 052v — the earthquake, and Longinus
 
-> And then the Lord Jesus, his soul, gave up the ghost on the cross; the earth quaked, the rocks and the stones rent; the sun and the moon this eclipse; and every tree among the people humbled itself; and all creation mourned, when Christ the Lord was crucified. And the Jews went. one soldier to Jerusalem, blind; and the soldier's name was Longinus; and the Jew's spear pierced the side the Lord Jesus Christ; and [pierced] the spear side of the Lord Jesus Christ; how the soldier [thieves] splash[ed] the Lord Jesus's blood on the place; through [it] he saw, and the soldier was healed; and the soldier believed in the Lord Jesus Christ, and the soldier saw, baptized, and saw, Jew
+> And then the Lord Jesus, his soul, gave up the ghost on the cross; the earth quaked, the rocks and the stones rent; the sun and the moon this eclipse; and every tree in the world humbled itself; and all creation mourned, when Christ the Lord was crucified. And the Jews went. one soldier to Jerusalem, blind; and the soldier's name was Longinus; and the Jew's spear pierced the side the Lord Jesus Christ; and [pierced] the spear side of the Lord Jesus Christ; how the soldier [thieves] splash[ed] the Lord Jesus's blood on the place; through [it] he saw, and the soldier was healed; and the soldier believed in the Lord Jesus Christ, and the soldier saw, baptized, and saw, Jew
 
   1  and then Lord-Jesus of-Lord soul give_up_the_ghost on_the_cross earth
   2  quake rock stone rent sun and moon
-  3  this eclipse and every tree among_the_people* this humble ~and every
+  3  this eclipse and every tree on-world this humble ~and every
   4  create mourn then Christ crucified Lord and go Jews.
   5  one soldier on-Jerusalem blind and name soldier
   6  exist Longinus and pierce Jew spear side
@@ -1679,7 +1681,7 @@ words. There are 969 of them now.
   7  rise* from ~pray in_turn angel inside tomb stay
   8  in_turn to-Lord go-Lord on-hell and hell destroy and who
   9  people die inside one hundred-year and inside | five
- 10  sit-~year and inside nine-[?] and nine-~year every prophet
+ 10  thousand-year and inside ninety-year and nine-~year every prophet
  11  go on-netherworld and [brought_out] three soul every out go Lord
  12  in_turn three soul inside hell stay Lord | speak.
 
@@ -1707,7 +1709,7 @@ words. There are 969 of them now.
 
 ## 059v — the road to Emmaus
 
-> Here begins this holy gospel, written by Saint Luke, in the first [chapter] of his writing: at that time, when there went two apostles out of Jerusalem into a town; and | was, the chapter year, by name, was Emmaus; and then the two apostles found [him] from the living Lord Jesus; and then the two talked of how the Lord, he was truly somebody, truly the Lord, preaching various [things] miracles he did [spoke of]; the two apostles; the Jews' chief crucified him. At that time there appeared to the two apostles the Lord Jesus, in the form of a traveller; and then
+> Here begins this holy gospel, written by Saint Luke, in the first [chapter] of his writing: at that time, when there went two apostles out of Jerusalem into a town; and | was, the chapter year, by name, was Emmaus; and then the two apostles [knew] not of the living Lord Jesus; and then the two talked of how the Lord, he was truly somebody, truly the Lord, preaching various [things] miracles he did [spoke of]; the two apostles; the Jews' chief crucified him. At that time there appeared to the two apostles the Lord Jesus, in the form of a traveller; and then
 
   1  here_begins this holy_gospel
   2  write holy-Luke one
@@ -1715,7 +1717,7 @@ words. There are 969 of them now.
   4  then go two
   5  apostle Jerusalem inside one
   6  town and | exist-chapter
-  7  ~year-+name exist Emmaus and then find-two-apostle from living
+  7  ~year-+name exist Emmaus and then not-two-apostle from living
   8  Lord-Jesus and then two talk^ how?-Lord he
   9  exist righteous somebody righteous Lord ~preach various
  10  wonder^ do [spoke_of] of-two-apostle Jew
@@ -1783,7 +1785,7 @@ words. There are 969 of them now.
   9  tie_up faggot on-+Isaac in_turn Abraham
  10  take^ sword who Isaac want slay
 
-## 062r — the mount, the ram, and the angel
+## 062r — the mount, the sheep and the lamb, and the angel
 
 > And then he went on this, to the mount […] wanted a sacrifice. And then Isaac: O, my father donkey and went far […] and a, and the ram, and a the lamb, who? Isaac's father, sacrifice; and said the father Abraham: from whom the Lord God [gives] the ox. offering and then tie up bundle of wood of Isaac, sheep, living, the Lord wanted to slay, and the Lord God shouted in the cloud to the angel: stop! Abraham, to the whole wide world, the Lord's love, this is
 
@@ -2135,25 +2137,25 @@ words. There are 969 of them now.
 
 ## 072r — after the crucifixion, they sit at meat in Jerusalem
 
-> Here begins this holy gospel, written by holy Mark, within | the other twenty-fifth chapter of his writing. At that time, then, after the crucifixion of Lord Christ […] at that time then the apostles sat at table in Jerusalem, in the Lord's house, where the Lord Lord Jesus made the supper; at that time he appeared, the Lord Jesus, to his apostles, within, by name, somebody; and. he sat with the apostles at table and began to rebuke their unbelief
+> Here begins this holy gospel, written by holy Mark, in the | twenty- fifth chapter of his writing. At that time, then, after the crucifixion the Lord Christ, forty days, at that time then the apostles sat at table in Jerusalem, in the Lord's house, where the Lord Lord Jesus made the supper; at that time he appeared, the Lord Jesus, to his apostles, in a human body; and. he sat with the apostles at table and began to rebuke their unbelief
 
   1  begins this
   2  holy-gospel write
-  3  holy_Mark inside | the_rest^
+  3  holy_Mark inside | two
   4  ten-ten five chapter
   5  of-write time
   6  then on-execute
-  7  Lord-Christ [?]-~year time then
+  7  Lord-Christ forty-day time then
   8  sit apostle at_table inside Jerusalem inside Lord house where Lord_God
   9  Lord-Jesus dinner do time appear | Lord
- 10  Jesus apostle of-Lord inside ~brother-+name somebody and.
+ 10  Jesus apostle of-Lord inside body human and.
  11  sit to-apostle at_table and begin-admonish on-believe
 
 ## 072v — go ye into all the world, he that believeth and is baptized
 
-> and Lord Jesus said, go ye, apostles, among the people, and is baptized in the Lord's name; and somebody who is baptized in the name of the Father and the Son and the Holy Spirit, and believes in the Lord, every such man shall be saved; and one is damned [but] [but] and somebody [is] not baptized, and is [for] the Lord believes, and one is not saved, but every man is damned [but] [but]; and the man who believes in the Lord shall do many miracles, all in the Lord's name; the man in the Lord's […] […] name: the blind through light; the dead, somebody resurrects, rise.
+> and Lord Jesus said, go ye into the world, and is baptized in the Lord's name; and somebody who is baptized in the name of the Father and the Son and the Holy Spirit, and believes in the Lord, every such man shall be saved; and one is damned [but] [but] and somebody [is] not baptized, and is [for] the Lord believes, and one is not saved, but every man is damned [but] [but]; and the man who believes in the Lord shall do many miracles, all in the Lord's name; the man in the Lord's | name the blind through light; the dead, somebody resurrects, rise.
 
-  1  and say Lord-Jesus you go teach^ among_the_people* and
+  1  and say Lord-Jesus you go = on-world and
   2  exist baptize inside of-Lord name and somebody
   3  exist baptize inside name God_the_Father and son
   4  and holy-spirit and exist Lord-to believe
@@ -2162,40 +2164,40 @@ words. There are 969 of them now.
   7  believe and one not_be_saved but everybody =
   8  be_damned [but] [-but] and somebody exist Lord-to believe
   9  from exist many miracle do every inside of-Lord
- 10  name exist somebody inside of-Lord | and-exist
- 11  [?]-+name ~blind through light die somebody resurrect rise^
+ 10  name exist somebody inside of-Lord | name
+ 11  = ~blind through light die somebody resurrect rise^
 
 ## 073r — and these signs shall follow them that believe
 
-> the man in the Lord's name, the evil in the man casts out; he carries serpents in the hand, is somebody not bitten; is somebody in the Lord's name deadly poison drink and whatever who, somebody, is well; is somebody within the Lord's name, on the cup […] year, our hands put this, sat, is somebody healed, all in the Lord's name; the man does many miracles, and The Lord Jesus said: I go to the Lord's Father, to you the Lord, and the Lord God the Lord goes, and I go to you, the Lord the Holy Spirit; and the apostles are new, new tongues.
+> the man in the Lord's name, the evil in the man casts out; he carries serpents in the hand, is somebody not bitten; is somebody in the Lord's name deadly poison drink and whatever who, somebody, is well; is somebody within the Lord's name, on the ill his hands put this, sat, is somebody healed, all in the Lord's | name the man does many miracles, and The Lord Jesus said: I go to the Lord's Father, to you the Lord, and the Lord God the Lord goes, and I go to you, the Lord the Holy Spirit; and the apostles are new, new tongues.
 
   1  exist somebody inside of-Lord name evil inside
   2  somebody exorcise exist serpent carry inside
   3  hand ~exist somebody not bite exist somebody inside
   4  of-Lord name poison drink and what-to
   5  who somebody ~exist well exist somebody inside of-Lord
-  6  name on-cup-[?]-~year our hands put
-  7  this-°sat-+SUBJ exist somebody heal every inside of-Lord | and-exist-from
-  8  ~year-+name exist somebody many miracle do and
+  6  name on-ill his hands put
+  7  this-°sat-+SUBJ exist somebody heal every inside of-Lord | name
+  8  = exist somebody many miracle do and
   9  say Lord-Jesus I go to-of-Lord the_Father to-you
  10  Lord and Lord_God SUBJ Lord go and I you go-Lord
  11  holy-spirit and exist apostle new new language
 
 ## 073v — he went on the way, and each time he said the same
 
-> say and Lord Jesus said to his apostles, go, apostles today the mount; I want, the Lord, out truly, and all the world, the Lord's | from God the Father; and not far [?] the Lord went from the apostles; in turn the apostles to the Lord went, the apostles and then, from seeing, the Lord [said to the] learners, and said, the Lord: peace [be] you and then not far [?] the Lord went [on] the way; and a second time, from seeing, the Lord [said to the] learners and said, the Lord: peace [be] you; and then not far [?] the Lord went | on the way; in turn the apostles to the Lord, on Monday, the apostles; and a third time, from seeing, the Lord [said to the] learners and said, the Lord: peace [be] you; and then not far [?] the Lord went the way; and a fourth time, from seeing, the Lord [said to the] learners, and said, the Lord: peace | you […] and then not far [?] the Lord went on the way; and a fifth time seeing, the Lord [said to the] learners, and said, the Lord: I [give] you peace; the eye
+> say and Lord Jesus said to his apostles, go, apostles, onto Olivet Mount; I am going to fulfil the truth and the will of my | Father God; and not far [?] I go from you; in turn you come to me, apostles and then I look at you and I say: peace [be to] you and then not far [?] I go [on] the way; and a second time I look at you and I say: peace [be to] you; and then not far [?] I go | on the way; in turn you to me, on Monday, apostles; and a third time I look at you and I say: peace [be to] you; and then not far [?] I go the way; and a fourth time I look at you and I say: peace | [be to] you and then not far [?] I go on the way; and a fifth time | I look at you and I say: I [give] you peace; the eye
 
-  1  say and say Lord-Jesus apostle of-Lord go-apostle today*
-  2  mount I want-Lord ~out righteous and all_the_world of-Lord | from
-  3  God_the_Father and not_far? go-Lord from apostle in_turn apostle to Lord go apostle
-  4  and then from-see-Lord learn and say-Lord peace you
-  5  and then not_far? go-Lord ~way and two from-see-Lord learn
+  1  say and say Lord-Jesus apostle of-Lord go-apostle on-Olivet
+  2  mount I want-Lord fulfill truth and will of-Lord | the_Father
+  3  = and not_far? go-Lord from apostle in_turn apostle to Lord go apostle
+  4  and then look-Lord on-apostle and say-Lord peace you
+  5  and then not_far? go-Lord ~way and two look-Lord on-apostle
   6  and say-Lord peace you and then not_far? go-Lord | on
-  7  ~way in_turn apostle to Lord Monday-apostle and three from-see-Lord learn
+  7  ~way in_turn apostle to Lord Monday-apostle and three look-Lord on-apostle
   8  and say-Lord peace you and then not_far? go-Lord
-  9  ~way and two-two from-see-Lord learn and say-Lord peace | ~you
- 10  yours and then not_far? go-Lord ~way and five | from
- 11  see-Lord learn and say-Lord I you peace eye
+  9  ~way and two-two look-Lord on-apostle and say-Lord peace | you
+ 10  = and then not_far? go-Lord ~way and five | look-Lord
+ 11  = on-apostle and say-Lord I you peace eye
 
 ## 074r — he was received up into glory
 
@@ -2214,15 +2216,15 @@ words. There are 969 of them now.
 
 ## 074v — the Lord's Prayer
 
-> the Lord Jesus, this the Lord's son: pray, God the Father, ours and the Lord in heaven, hallowed [be] the name of God the Father; the man goes into the Father's kingdom; the whole wide world is the Lord's, as in heaven this, and on earth, our bread every day the Lord takes, man, today's day [for] us; trespass forgive, as the man forgives our debtors. lead us into temptation; redeem from evil. Amen. Written by holy Matthew in his gospel. And the second time said holy Peter: Master, Lord, when shall be pass the year of judgment? Lord Jesus Christ said or out and out
+> the Lord Jesus, this the Lord's son: pray, God the Father, ours who are in heaven, Lord; hallowed [be] the name of God the Father; the man goes into the Father's kingdom; the Lord's will be, as in heaven this, and on earth, our bread every day the Lord takes, man, today's day [for] us; trespass forgive, as the man forgives our debtors. lead us not into temptation; redeem from evil. Amen. Written by holy Matthew in his gospel. And the second time said holy Peter: Master, Lord, when shall be pass the year of judgment? Lord Jesus Christ said or out and out
 
   1  Lord-Jesus this of-Lord son pray God_the_Father our
-  2  and-Lord inside heaven be_hallowed^ name of-God_the_Father go man^
-  3  inside kingdom^ of-God_the_Father exist all_the_world of-Lord how? heaven
+  2  who-Lord inside heaven be_hallowed^ name of-God_the_Father go man^
+  3  inside kingdom^ of-God_the_Father exist will of-Lord as heaven
   4  this and ~earth bread our every day^
   5  grab-Lord man^ today’s day^ us trespass
   6  forgive^ as man^ forgive^ our debtors
-  7  lead us into temptation redeem from evil amen
+  7  lead_not us into temptation redeem from evil amen
   8  write holy-Matthew inside of gospel and two say
   9  holy-Peter Master Lord when? exist pass
  10  judge-year say Lord-Jesus-Christ or out-out
@@ -2289,14 +2291,14 @@ words. There are 969 of them now.
 
 ## 077r — one sin, and whosoever sins is damned
 
-> Adam the man penance have mercy; the man in turn from riches [forgiven] the man in turn penance truly; the man, or the man judges of whom holy Paul speaks apostolic letter said Lord Jesus Christ, this [forgive] the man sins one sin penance he is saved; and he who hides the man [seventy times seven] heavenly in sin, to Lord Jesus Christ one sin, penance, saved; but every sinner is damned. said Lord Jesus Christ: Peter, Peter [if he hear thee not] that is [church] a sinner, not an apostle, this sinner, from a heathen witness publican, the man, of […] leaves [as the heathen] the man [with one] voice [two or three]; who is the man, says the man, this
+> Adam, the man: no mercy; the man in turn from riches [forgiven] the man in turn not truly; the man, or the man judges of whom holy Paul speaks apostolic letter said Lord Jesus Christ, this [forgive] the man sins one sin, he is not saved; and he who hides the man [seventy times seven] heavenly in sin, to Lord Jesus Christ one sin, not saved; but every sinner is damned. said Lord Jesus Christ: Peter, Peter [if he hear thee not] that is [church] a sinner, not an apostle, this sinner, from a heathen witness publican, the man, of […] leaves [as the heathen] the man [with one] voice [two or three]; who is the man, says the man, this
 
-  1  Adam man^ penance* have_mercy man^ in_turn from-rich-from [forgiven]
-  2  man^ in_turn penance* true^ man^ or ~judge man^
+  1  Adam man^ not have_mercy man^ in_turn from-rich-from [forgiven]
+  2  man^ in_turn not true^ man^ or ~judge man^
   3  who speak holy-Paul apostolic_letter say Lord-Jesus-Christ this [forgive]
-  4  man^ sin one sin penance* be_saved and who-hide
+  4  man^ sin one sin not be_saved and who-hide
   5  man^ [seventy_times_seven] heavenly* on-sin to Lord-Jesus-Christ
-  6  one sin penance* be_saved but every sinner be_damned
+  6  one sin not be_saved but every sinner be_damned
   7  say Lord-Jesus-Christ Peter Peter [if_he_hear_thee_not] that_is [church]
   8  sinner not apostle-this-sinner from heathen* witness*
   9  publican* man^ of-[?] leave [as_the_heathen]
@@ -2427,7 +2429,7 @@ words. There are 969 of them now.
 
   1  somebody-Jew-apostle-Mary grab holy-spirit and two-year ~baptize from
   2  Jew [received] and [baptized] ~baptize three_thousand and
-  3  one-[?]-[?] ~son seven ~son and from ~son grab | holy
+  3  forty ~son seven ~son and from ~son grab | holy
   4  soul^ proceed* on-spirit holy-spirit every | somebody-Jew
   5  ~son-[?] grab holy-spirit and believe | Lord
   6  Jesus-Christ proceed* on-believe somebody want one-can heaven
@@ -2499,7 +2501,7 @@ words. There are 969 of them now.
   3  face to-Lord thanks Lord_God because and somebody one
   4  transgress how? then all^ commandment ~transgress somebody | because
   5  SUBJ exist Lord_God give on-angel of-Lord inside Old_Testament
-  6  word father Abraham seventy and one-[?] commandment
+  6  word father Abraham seventy and seven commandment
   7  [guilty_of_all] this more_than_these* go be_saved among somebody divine_one^
   8  Jew Jesus apostle-pagan above-high serpent son living God
   9  Lord-Jesus-Christ and to-somebody from face and to-somebody soul
@@ -2625,7 +2627,7 @@ words. There are 969 of them now.
 
 ## 089r — the dogs licked his sores, and angels carried him
 
-> alms; and to the poor man alms the rich [man] did not give; [desired] but the poor man he chased out; and then this [one] lay, the poor man, out at the rich man's gate, alone, because the poor man was [full of sores] was [laid]; and then the poor man wanted [what] passed from the crumbs on the rich man's table [fell from]; to the poor man [he] did not give; and then | have the rich man had many dogs, and the dogs came, this Lazarus and the dogs licked Lazarus' wounds; who, Lazarus, more had of mercy from the dogs, this Lazarus, than from the rich man mercy; believe, Lazarus; lame; have mercy; and then this Lazarus died; an angel was sent, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus the angels took, and carried Lazarus into the bosom of Abraham. the forefather. And then this rich man saw this miracle, of this Lazarus
+> alms; and to the poor man alms the rich [man] did not give; [desired] but the poor man he chased out; and then this [one] lay, the poor man, out at the rich man's gate, alone, because the poor man was [full of sores] was [laid]; and then the poor man wanted [what] passed from the crumbs on the rich man's table [fell from]; to the poor man [he] did not give; and then | have the rich man had many dogs, and the dogs came, this Lazarus and the dogs licked Lazarus' wounds; who, Lazarus, more had of mercy from the dogs, this Lazarus, than from the rich man mercy; believe, Lazarus; lame; have mercy; and then this Lazarus died; an angel was sent, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus the angel took, and carried Lazarus into the bosom of Abraham. the forefather. And then this rich man saw this miracle, of this Lazarus
 
   1  alms and poor_man alms not_give rich [desired]
   2  but poor_man out chase and then lie this
@@ -2657,9 +2659,9 @@ words. There are 969 of them now.
  11  rich ~blind [lifted_up_his_eyes] this-~rich give-Lazarus trespass from crumbs
  12  crumbs [?]-~rich table ~rich give [fell_from] ~rich Lazarus not_give
 
-## 090r — the great gulf, the prophet and the teacher
+## 090r — the great gulf, the prophets and the teachers
 
-> said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, from the deep of hell, on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, send Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man brethren, so that to the brethren Lazarus may say, about the rich man, how in [here] I, the rich man, suffer because these brethren, the man sins, from [repent] then is damned the man, as the rich man, I, the rich man, am damned. Said father Abraham, they have brothers; up [there] this prophet and teacher, in order that this prophet [and] teacher hear, somebody, brother, not damned; and a third [time] who shouts, this
+> said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, from the deep of hell, on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, send Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man brethren, so that to the brethren Lazarus may say, about the rich man, how in [here] I, the rich man, suffer because these brethren, the man sins, from [repent] then is damned the man, as the rich man, I, the rich man, am damned. Said father Abraham, they have brothers; up [there] these prophets and teachers, in order that these prophets [and] teachers hear, somebody, brother, not damned; and a third [time] who shouts, this
 
   1  say father Abraham grab-Lazarus [send] up world and_said
   2  father Abraham great^ chasm among-~rich-[?] or [pass_over]
@@ -2675,7 +2677,7 @@ words. There are 969 of them now.
 
 ## 090v — neither will they be persuaded, though one rose from the dead
 
-> the rich man; our father Abraham, [they] do not want to believe the prophet [and] teacher [neither] good; somebody, Lazarus; believe, brother who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the teacher and good from somebody, Lazarus, dead, not; the brother believes; and the body rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
+> the rich man; our father Abraham, [they] do not want to believe the prophets [and] teachers [neither] better; somebody, Lazarus; believe, brother who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the teacher and good from somebody, Lazarus, dead, not; the brother believes; and the body rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
 
   1  rich our_father Abraham not_want prophet teacher believe [fell_from]
   2  [neither] good somebody-Lazarus believe-brother
@@ -2707,7 +2709,7 @@ words. There are 969 of them now.
 
 ## 091v — born of water and of the Spirit, and God so loved the world
 
-> this, that this Nicodemus again is born from Nicodemus's mother; but I speak: then a second [time] born, somebody, Nicodemus, from water and of the Holy Spirit, that one man Nicodemus is saved; but every man Nicodemus is damned. Said Lord Jesus, Nicodemus, in turn then I [have] begun to you, the Lord, to preach from heaven and earth, how you from […] left, Nicodemus the man; then can this world, Nicodemus, the man enter leave, who, I, to you the Lord preached, said | the Lord Jesus, Nicodemus: so did you love the Father, his God of heaven but the Father's only begotten Son, Jesus, that is, to the Lord, so did you love the Father, said Lord Jesus; and not, and the man, the Lord
+> this, that this Nicodemus again is born from Nicodemus's mother; but I speak: then a second [time] born, somebody, Nicodemus, from water and of the Holy Spirit, that one man Nicodemus is saved; but every man Nicodemus is damned. Said Lord Jesus, Nicodemus, in turn then I [have] begun to you, the Lord, to preach from heaven and earth, how you from […] left, Nicodemus the man; then can this world, Nicodemus, the man enter leave, who, I, to you the Lord preached, said | the Lord Jesus, Nicodemus: not [so] did you love the Father, his God of heaven but the Father's only begotten Son, Jesus, that is, to the Lord, not did you love the Father, said Lord Jesus; and not, and the man, the Lord
 
   1  this that this-Nicodemus again be_born from of-Nicodemus mother but
   2  I speak then second^ be_born-somebody-Nicodemus from water and
@@ -2717,8 +2719,8 @@ words. There are 969 of them now.
   6  kingdom^ how? you from enter* | leave-Nicodemus
   7  man^ then this world can Nicodemus-somebody enter*
   8  leave who I you preach-Lord say | Lord
-  9  Jesus Nicodemus [?]-+one you love father of-Lord God heaven
- 10  but of-God_the_Father only son Jesus that_is to-Lord [?]-+one
+  9  Jesus Nicodemus not you love father of-Lord God heaven
+ 10  but of-God_the_Father only son Jesus that_is to-Lord not
  11  you love God_the_Father say Lord-Jesus and not and man^ Lord
 
 ## 092r — that whosoever believeth should not perish
@@ -3802,7 +3804,7 @@ words. There are 969 of them now.
   8  servant speak holy-Paul apostolic_letter [writeth] brother of-Paul
   9  ~have-[?] and Paul prepare of-Paul last day^
 
-## 128r — Paul's one only Son, and a new reading begins
+## 128r — Paul prepares to meet the Lord, and a new reading begins
 
 > as is prepared, Hezekiah, holy Hezekiah the prophet; this [foretold] has; and Paul, somebody, prepared, to the Lord Jesus, the Son of God, of Paul, the man, the one only, brother went, this somebody, because [he] lost [the sheep] Begins this | holy gospel, written | by holy Luke, in the first chapter, in his writing. Then, then on crucifying, the Lord Christ, three days
 
@@ -3921,7 +3923,7 @@ words. There are 969 of them now.
 
 ## 132r — the signs that shall follow them that believe
 
-> is damned. And then the Lord Jesus: and somebody is believing the Lord shall do many miracles, all in the Lord's name; | and there is […]; at that time the apostles saw [him] bow on heaven, land, light. And then the apostles: Master, [we] saw the apostles, the light, bowed on heaven; land; said the Lord Jesus: lo, bowed, could Satan. And then the Lord Jesus: go ye, apostles, into the world; be ye apostles to the ass; heal ye, apostles; be ye apostles; the evil | upon the people cast ye out, apostles; the blind eyes, through light, apostles; the dead stand up, resurrect, apostles, all in the Lord's name.
+> is damned. And then the Lord Jesus: and somebody is believing the Lord shall do many miracles, all in the Lord's name; | and there is […]; at that time the apostles saw [him] bow on heaven, land, light. And then the apostles: Master, [we] saw the apostles, the light, bowed on heaven; land; said the Lord Jesus: lo, bowed, could Satan. And then the Lord Jesus: go ye, apostles, into the world; be ye apostles to the sick; heal ye, apostles; be ye apostles; the evil | upon the people cast ye out, apostles; the blind eyes, through light, apostles; the dead stand up, resurrect, apostles, all in the Lord's name.
 
   1  be_damned and_said Lord-Jesus and somebody exist Lord believe
   2  exist many miracle do every inside of-Lord | and
@@ -3930,7 +3932,7 @@ words. There are 969 of them now.
   5  apostle light bow on-heaven ~land say
   6  Lord-Jesus lo bow can Satan and_said
   7  Lord-Jesus you-apostle go into_the_world* exist-apostle
-  8  to-from-donkey heal-apostle exist-apostle evil | on
+  8  to-sick heal-apostle exist-apostle evil | on
   9  people ~exorcise-apostle eye-blind through light-apostle
  10  the_dead stand_up resurrect-apostle every inside of-Lord name
 
@@ -4022,9 +4024,9 @@ words. There are 969 of them now.
 
 ## 135v — the fellowservant cast into prison
 
-> of the debt; and rather love he took; in turn he knelt down, the man of God, before this heavenly servant; and the servant began, prayed, [fellowservant] [a hundred pence], have the commandment | to the man of God; the man of God would, this man, the heavenly servant, have compassion forgive the debt; and the man of God release but God's somebody took [him] into prison; and God's somebody, until, from […] he bowed the head upon the scaffold; and saw this, sad, the other servant; this Lord God, the king, the angel, forgave. the one only Lord God; and the angel went, sorrowing, the angel, this this Lord God the king; and the Lord God the king said to the angel
+> of the debt; and he could not give; in turn he knelt down, the man of God, before this heavenly servant; and the servant began, prayed, [fellowservant] [a hundred pence], have the commandment | to the man of God; the man of God would, this man, the heavenly servant, have compassion forgive the debt; and the man of God release but God's somebody took [him] into prison; and God's somebody, until, from […] he bowed the head upon the scaffold; and saw this, sad, the other servant; this Lord God, the king, the angel, forgave. the one only Lord God; and the angel went, sorrowing, the angel, this this Lord God the king; and the Lord God the king said to the angel
 
-  1  of-indebted and rather-love take^ but kneel God-somebody
+  1  of-indebted and can_not take^ but kneel God-somebody
   2  before this heavenly servant and somebody-servant
   3  begin ~pray [fellowservant] [a_hundred_pence] have commandment | to
   4  God-somebody want-God-somebody this somebody heavenly servant
@@ -4037,7 +4039,7 @@ words. There are 969 of them now.
 
 ## 136r — the parable told a second time
 
-> the Father of heaven, he who [is] king of all heaven [and] land, and on earth king of all. And then from forgiving, the servant believes in the Lord God, the one only Lord God [besought] This Lord God forgave. The Lord: ten thousand(?) talents appeared. One of God's somebody; and somebody was in debt a hundred denarii; and the man of God began to ask | for the debt, and rather with love he took him; in turn he knelt down, the man of God, before this heavenly servant; and the servant began, prayed, [fellowservant] [a hundred pence], have the commandment to God's somebody.
+> the Father of heaven, he who [is] king of all heaven [and] land, and on earth king of all. And then from forgiving, the servant believes in the Lord God, the one only Lord God [besought] This Lord God forgave. The Lord: ten thousand(?) talents appeared. One of God's somebody; and somebody was in debt a hundred denarii; and the man of God began to ask | for the debt, and he could not give; in turn he knelt down, the man of God, before this heavenly servant; and the servant began, prayed, [fellowservant] [a hundred pence], have the commandment to God's somebody.
 
   1  the_father heaven he_who king every heaven land
   2  and on-earth every king and_said from forgive^ ~servant
@@ -4045,7 +4047,7 @@ words. There are 969 of them now.
   4  this Lord_God forgive^ Lord ten-?thousand talent appear.
   5  one God-somebody and somebody exist debt^ hundred
   6  denarius and God-somebody begin ask | of
-  7  debt^ and rather-love take^
+  7  debt^ and can_not take^
   8  but kneel-God-somebody before this
   9  heavenly servant and somebody-servant begin ~pray
  10  [fellowservant] [a_hundred_pence] have commandment to God-somebody
@@ -4080,25 +4082,25 @@ words. There are 969 of them now.
 
 ## 137v — a prayer to the Virgin, with the author's colophon
 
-> Hail, O Virgin. Through holy Mary, mother of God, gate into Paradise Queen Mary, heaven, wife, world; Mary ascends | this Mary, the one only Virgin Mary, you conceived Jesus without sin. Born of Mary, the Creator Lord; and from the Lord, the Redeemer, within the Lord | this N. [the author] we do not doubt, [author]; we […] | I, [author], somebody, you pray to, sin, | of N. [the author] that then our soul ascends, remitted | of N. [the author] somebody, the body. Amen. This prayer have. a hundred years, have mercy; healing, Mary; name high, have mercy; out, Mary | Lord
+> Hail, O Virgin. Through holy Mary, mother of God, gate into Paradise Queen of heaven, lady of the world; Mary, you ascend | you the one only Virgin Mary, you conceived Jesus without sin. Mary, you gave birth to the Creator Lord; and from the Lord, the Redeemer, within the Lord | this N. [the author] I, [author], do not doubt; I believe | I, [author], you pray for sin | of N. [the author] when the soul ascends from | of N. [the author] [my] body. Amen. This prayer has a hundred years of mercy. Hail Mary, name high, of mercy you are filled | the Lord God
 
-  1  healing-girl through holy-Mary mother God gate into_Paradise
-  2  king-Mary heaven wife world ascend-Mary | this
-  3  Mary one only Virgin_Mary you ~conceive Jesus without sin
-  4  be_born-Mary Creator_Lord and from Lord-redeemer inside Lord | this-NAME.author
+  1  hail-girl through holy-Mary mother God gate into_Paradise
+  2  queen heaven lady world ascend-Mary | you
+  3  = one only Virgin_Mary you ~conceive Jesus without sin
+  4  give_birth-Mary Creator_Lord and from Lord-redeemer inside Lord | this-NAME.author
   5  somebody doubt_not-NAME.author-somebody believe | this-NAME.author
   6  somebody you pray to-~sin | of-NAME.author
-  7  somebody then ascend soul remit | of-NAME.author
+  7  somebody then ascend soul from | of-NAME.author
   8  somebody body amen this pray have
-  9  hundred-year have_mercy healing Mary name-high have_mercy ~out-Mary | Lord
+  9  hundred-year have_mercy hail Mary name-high have_mercy filled-Mary | Lord_God
 
 ## 138r — the Hail Mary, twice
 
-> … the divine one, you, divine one, blessed Mary, you among women; blessed Mary's son, he who went, the Lord, | from up, Mary's body. Jesus Christ. Amen. Healing, girl, through holy Mary, from, took the Virgin Mary. (An earlier printing read this as "Hail, maiden"; the signs read healing and girl here.) believe, this N. [the author], somebody, you are; N. [the author], somebody, through the mercy of the Virgin Mary; and is N. [the author], somebody [blessed art thou] [among women] this […] name, Mary; and within every hour; and | redeem Mary; N. [the author], somebody, in the year of wrath of Mary, through the year of wrath, through, wish, the son of Mary, our Lord Jesus Christ.
+> is with you; blessed are you, Mary, among women; blessed is your son, he who comes, the Lord, | from your body, Mary: Jesus Christ. Amen. Healing, girl, through holy Mary, from, took the Virgin Mary. (An earlier printing read this as "Hail, maiden"; the signs read healing and girl here.) believe, this N. [the author], somebody, you are; N. [the author], somebody, through the mercy of the Virgin Mary; and is N. [the author], somebody [blessed art thou] [among women] this […] name, Mary; and within every hour; and | redeem Mary; N. [the author], somebody, in the year of wrath of Mary, through the year of wrath, through, wish, the son of Mary, our Lord Jesus Christ.
 
-  1  DIV you-DIV blessed-Mary you ~among
+  1  = with-you blessed-Mary you ~among
   2  woman blessed-+SUBJ of-Mary son he_who go-Lord | from
-  3  up of-Mary body Jesus Christ amen
+  3  = of-Mary body Jesus Christ amen
   4  healing-girl through holy-Mary from grab-Virgin_Mary
   5  believe this-NAME.author-somebody you exist NAME.author-somebody
   6  through have_mercy-Virgin_Mary and exist NAME.author-somebody [blessed_art_thou]
@@ -4108,9 +4110,9 @@ words. There are 969 of them now.
 
 ## 138v — Saint Augustine and the three Hail Marys
 
-> Amen. This prayer has from [three] mercy. speaks the holy father, the church father, of the happy Virgin Mary, who [is] up: you are; ask Mary, from Mary the son, from the Lord Jesus Christ. Everyone who would take hold, says holy Augustine the church father. Saint Augustine prays this: three prayers [to] the happy Virgin Mary, on pleasing, on thanks. not; Saint Augustine: somebody has lost, ever ever; and on the cloud destroyed; and on three prayers many sins of a man are taken away, the sins of a man, in heaven
+> Amen. This prayer has forty years of mercy. speaks the holy father, the church father, of the happy Virgin Mary, who [is] up: you are; ask Mary, from Mary the son, from the Lord Jesus Christ. Everyone who would take hold, says holy Augustine the church father. Saint Augustine prays this: three prayers [to] the happy Virgin Mary, on pleasing, on thanks. not; Saint Augustine: somebody has lost, ever ever; and on the cloud destroyed; and on three prayers many sins of a man are taken away, the sins of a man, in heaven
 
-  1  amen this pray have from [three] have_mercy
+  1  amen this pray have from forty-year have_mercy
   2  speak holy-NAME.father church_father from happy Virgin_Mary who up
   3  exist you exist ~ask-Mary from of-Mary
   4  son from Lord-Jesus-Christ every want grab speak
@@ -4960,7 +4962,7 @@ words. There are 969 of them now.
 
 ## 168v — sit down quickly, and write fifty
 
-> down, and write fifty; in turn five, rich, ten | have mercy somebody, down [another] this, and this [thy bill] of the manager's Lord God, rich somebody. And then these two, the steward | have mercy the man [a hundred] [quarters of wheat] divided into two parts, the steward of mercy, and among these, the steward, these two debtors | alms, the man; and this said, the steward: how much alms dost thou owe, to the manager's Lord, rich somebody? And then the indebted, alms: a hundred measures of wheat. And then this steward | sat the alms-somebody down, and write from | five
+> down, and write fifty; in turn five, rich, ten | have mercy somebody, down [another] this, and this [thy bill] of the manager's Lord God, rich somebody. And then these two, the steward | have mercy the man [a hundred] [quarters of wheat] divided into two parts, the steward of mercy, and among these, the steward, these two debtors | alms, the man; and this said, the steward: how much alms dost thou owe, to the manager's Lord, rich somebody? And then the indebted, alms: a hundred measures of wheat. And then this steward | sat the alms-somebody down, and write from | eighty
 
   1  down and write fifty in_turn five-rich-ten | have_mercy
   2  somebody down [another] this and this [thy_bill] of-manager
@@ -4970,13 +4972,13 @@ words. There are 969 of them now.
   6  somebody and say this steward^ how_much? alms indebted
   7  of-manager Lord-rich-somebody and_said indebted alms
   8  hundred measure wheat and_said this steward^ | sit
-  9  alms-somebody down and write from | five
+  9  alms-somebody down and write from | eighty
 
 ## 169r — the lord commended the unjust steward
 
-> thirty; in turn twenty, rich, alms-somebody, down [another] this, and these two [eighty] [thy bill] of the steward's rich Lord God; and in turn unjust steward he took, this, the steward's rich Lord God, because the steward found a friend. And then this steward these two, the steward's men of alms [a hundred] [quarters of wheat] | divided, two managers, alms-somebody. And then the Lord Jesus: O, of the Lord, son; have, apostles, truly: the steward was have, apostles, friend find; because the Lord, I, this rich Lord God, the man; the Lord took to you many riches,
+> in turn twenty, rich, alms-somebody, down [another] this, and these two [eighty] [thy bill] of the steward's rich Lord God; and in turn unjust steward he took, this, the steward's rich Lord God, because the steward found a friend. And then this steward these two, the steward's men of alms [a hundred] [quarters of wheat] | divided, two managers, alms-somebody. And then the Lord Jesus: O, of the Lord, son; have, apostles, truly: the steward was have, apostles, friend find; because the Lord, I, this rich Lord God, the man; the Lord took to you many riches,
 
-  1  thirty in_turn two-ten-rich alms-somebody down [another]
+  1  = in_turn two-ten-rich alms-somebody down [another]
   2  this and this two [eighty] [thy_bill] of-manager Lord_God-rich-somebody
   3  in_turn [unjust_steward] take^ this of-manager Lord_God-rich-somebody
   4  because steward^ friend find and_said this steward^
@@ -5122,17 +5124,17 @@ words. There are 969 of them now.
 
 ## 174r — well done, good and faithful servant
 
-> of the rich Lord? This servant said: how shall the man be pleasing to the Lord God? And received the aforesaid five gold talents. And then this rich Lord: go, servant, into the Lord's house, to the Lord's Father, and to God the Father; somebody is a joy-somebody ever ever, amen. And then called this second, to whom the Lord had given three talents of gold; And then this rich Lord reckoned with the servant: how shall we, somebody | of the rich Lord? This servant said: how shall the man be pleasing to the Lord God? And [he] received the aforesaid three gold talents. And then this rich Lord:
+> of the rich Lord? This servant said: how shall the man be pleasing to the Lord God? And twice the aforesaid five gold talents. And then this rich Lord: go, servant, into the Lord's house, to the Lord's Father, and to God the Father; somebody is a joy-somebody ever ever, amen. And then called this second, to whom the Lord had given three talents of gold; And then this rich Lord reckoned with the servant: how shall we, somebody | of the rich Lord? This servant said: how shall the man be pleasing to the Lord God? And twice the aforesaid three gold talents. And then this rich Lord:
 
   1  of-Lord rich say this servant how_shall_we-somebody to-pleasing Lord_God and
-  2  receive* five gold* aforesaid talent and_said this rich Lord
+  2  twice five gold* aforesaid talent and_said this rich Lord
   3  go-servant inside of-Lord house to-of-Lord the_Father and
   4  to-God_the_Father somebody exist joy-somebody ever
   5  ever amen and then called this two
   6  to_whom SUBJ exist-Lord ~grab-Lord three gold* talent
   7  and_said this rich-Lord reckon_with* servant how_shall_we-somebody | of
   8  Lord rich say this servant how_shall_we-somebody to-pleasing Lord_God
-  9  and receive* three gold* aforesaid talent and_said this rich Lord
+  9  and twice three gold* aforesaid talent and_said this rich Lord
 
 ## 174v — the third servant
 
@@ -5164,12 +5166,12 @@ words. There are 969 of them now.
 
 ## 175v — the Lord goes from town to town
 
-> This holy gospel begins, written by holy Luke in the sixth chapter of the writing: the time, then the Lord Jesus within thirty-one years; the time the Lord Jesus went among the people, and the Lord's apostles, from town until town; from temple until temple; from village until village; and the Lord's apostles; and went
+> This holy gospel begins, written by holy Luke in the sixth chapter of the writing: the time, then the Lord Jesus within thirty-one years; the time the Lord Jesus went into the world, and the Lord's apostles, from town until town; from temple until temple; from village until village; and the Lord's apostles; and went
 
   1  here_begins this holy_gospel write holy-Luke
   2  inside six chapter of-write time
   3  then Lord-Jesus inside thirty one*
-  4  time go Lord-Jesus among_the_people* and of-Lord apostle from town
+  4  time go Lord-Jesus on-world and of-Lord apostle from town
   5  until town from temple until temple from
   6  village until village and of-Lord apostle and go
 
@@ -5227,8 +5229,8 @@ words. There are 969 of them now.
 
 > the fifth chapter of the writing: at that time, then, the Lord Jesus, within thirty | one and one year, thirty-two years in all: at that time the Lord Jesus went into Jerusalem; and went to the Lord and many people; and then the Lord Jesus went, the people, into the field, and left, stood far away, ten leper people; and began the ten lepers began to cry out: son of David, king, have mercy — the ten lepers, son; and they cried to the Lord Jesus; go, ten lepers, and let the ten shew themselves to the priest; and the priest took the ten lepers, from all that was [shew yourselves] the commandment of Moses; and then the ten lepers went | from
 
-  1  five chapter of-write time then Lord-Jesus inside thirty | one
-  2  one* time go Lord-Jesus inside Jerusalem and go to Lord
+  1  five chapter of-write time then Lord-Jesus inside thirty | two-year
+  2  = time go Lord-Jesus inside Jerusalem and go to Lord
   3  many people and then go Lord-Jesus people on-~field-+one and
   4  leave stood far_away ten leper people and begin ten
   5  leper shout-to son David king have_mercy
@@ -5337,11 +5339,11 @@ words. There are 969 of them now.
 
 ## 182r — the appearance at table, and the sending out
 
-> The Lord God, with all thy heart. And this [upbraided] the man said, the Lord Jesus [hardness of heart] somebody, the Lord, not within, year […] somebody; and then after the Lord Christ was executed, in the […] year, the time the apostles sat at table in Jerusalem, in the Lord's house, | at the place where the Lord God, the Lord Jesus, had made the supper; the time the Lord Jesus appeared [to] the Lord's apostles within the body, somebody; and he sat with the apostles, outside, and began to upbraid them | for their belief; and the Lord Jesus said: go, apostles, | into the world; and is one woman baptized in the Lord's, is […]
+> The Lord God, with all thy heart. And this [upbraided] the man said, the Lord Jesus [hardness of heart] somebody, the Lord, not within, year […] somebody; and then forty days after the Lord Christ was executed, in the time the apostles sat at table in Jerusalem, in the Lord's house, | at the place where the Lord God, the Lord Jesus, had made the supper; the time the Lord Jesus appeared [to] the Lord's apostles within the body, somebody; and he sat with the apostles, outside, and began to upbraid them | for their belief; and the Lord Jesus said: go, apostles, | into the world; and is one woman baptized in the Lord's, is […]
 
   1  Lord_God be_loved and this [upbraided] somebody say Lord-Jesus [hardness_of_heart]
   2  somebody Lord not inside-~year-[?] somebody and then
-  3  on-execute Lord-Christ [?]-year inside
+  3  on-execute Lord-Christ forty-year inside
   4  time sit apostle to-table inside Jerusalem inside Lord house | to
   5  [where] Lord_God Lord-Jesus dinner do time
   6  appear Lord-Jesus apostle of-Lord inside body somebody
@@ -5574,12 +5576,12 @@ words. There are 969 of them now.
 
 ## 190v — the five appearances, and Emmaus
 
-> the Lord destroyed; on the Sunday the Lord rose from the dead; and to the apostles the Lord appeared. First the Lord appeared in Bethany | to the virgin Mary; second, the Lord appeared at the tomb [to] Mary Magdalene; third the Lord appeared on the way […] the people at Jerusalem; fourth, the Lord appeared [to] two apostles; then the two apostles, and went, within Sunday, at Jerusalem, into one town; and the name of the town was Emmaus; in turn the apostles | and is, chapter, by name of the year were Luke and Cleopas; and was I one apostle; bread and grape and water; blessed the Lord Jesus; on the Sunday the Lord appeared a fifth time, in Jerusalem, to the ten apostles | of
+> the Lord destroyed; on the Sunday the Lord rose from the dead; and to the apostles the Lord appeared. First the Lord appeared in Bethany | to the virgin Mary; second, the Lord appeared at the tomb [to] Mary Magdalene; third the Lord appeared on the way to forty people at Jerusalem; fourth, the Lord appeared [to] two apostles; then the two apostles, and went, within Sunday, at Jerusalem, into one town; and the name of the town was Emmaus; in turn the apostles | and is, chapter, by name of the year were Luke and Cleopas; and was I one apostle; bread and grape and water; blessed the Lord Jesus; on the Sunday the Lord appeared a fifth time, in Jerusalem, to the ten apostles | of
 
   1  SUBJ destroy-Lord inside Sunday the_Lord rise on-die and apostle the_Lord
   2  appear-Lord first the_Lord appear inside Bethany | virgin
   3  Mary second the_Lord appear to-tomb Mary Magdalene third
-  4  the_Lord appear on-way [?]-[?] people
+  4  the_Lord appear on-way forty people
   5  on-Jerusalem second-two the_Lord appear two apostle then two
   6  apostle and go inside Sunday on-Jerusalem inside one town and
   7  ~brother-+name town exist Emmaus in_turn apostle | and-exist-chapter
@@ -5593,17 +5595,17 @@ words. There are 969 of them now.
 
   1  Lord gate and then on-execute Lord-Christ six-two-year time
   2  appear Lord-Jesus inside Sunday inside Jerusalem six-six apostle of-Lord
-  3  to-all_the_world Thomas and then on-execute Lord-Christ | one-ten-+one-ten
-  4  [?]-year time sit apostle at_table inside Jerusalem inside Lord house
+  3  to-all_the_world Thomas and then on-execute Lord-Christ | forty-year
+  4  = time sit apostle at_table inside Jerusalem inside Lord house
   5  where Lord_God Lord-Jesus dinner do time appear
-  6  two-?from execute Lord-Christ until | [?]-[?]
+  6  two-?from execute Lord-Christ until | forty
   7  year and to-leave to-of-Lord the_Father from_heaven* town-chapter-in_turn
   8  and two appear two angel-angel white clothes
   9  and_said two angel-angel you Galilee
 
 ## 191v — why stand you looking up to heaven?
 
-> men, how? the Lord's joy see [so shall he come]; left on heaven | town before this joy wants the Lord [shall come] on the year of judgment, to judge the living and the dead; this word from the Lord, the living Lord; and on this world | went away went into heaven, in turn […] the Lord, with all thy heart, the Lord God, with all thy heart, pleasing and thanks. This holy gospel begins, written by holy Luke in the second chapter of the writing: the time, because the time the Virgin Mary, on the birth of the Lord Jesus | […]
+> men, how? the Lord's joy see [so shall he come]; left on heaven | town before this joy wants the Lord [shall come] on the year of judgment, to judge the living and the dead; this word from the Lord, the living Lord; and on this world | went away went into heaven, in turn […] the Lord, with all thy heart, the Lord God, with all thy heart, pleasing and thanks. This holy gospel begins, written by holy Luke in the second chapter of the writing: the time, because the time the Virgin Mary, on the birth of the Lord Jesus | forty
 
   1  man how? Lord joy see [so_shall_he_come] leave on-heaven | town
   2  before this joy want-Lord [shall_come] on-+judge-year judge the_living
@@ -5614,7 +5616,7 @@ words. There are 969 of them now.
   7  within^ two chapter of-write
   8  time because time
   9  Virgin_Mary on-~be_born
- 10  Lord-Jesus | [?]-[?]
+ 10  Lord-Jesus | forty
 
 ## 192r — Simeon in the temple
 
@@ -5632,11 +5634,11 @@ words. There are 969 of them now.
 
 ## 192v — mine eyes have seen thy salvation
 
-> Simeon, because see two, Simeon's eyes, saved | of Simeon; and holy Simeon blessed the Lord Jesus; and Simeon's Simeon the Lord had mercy; and the Lord took [him] within [his] bosom and the Lord carried him into the temple at Jerusalem; and then into the temple went the Lord, Simeon and Mary; and Simeon raised the Lord Jesus within Simeon's hands. And then Simeon: lo, from the Lamb; and the Lord went upon heaven and earth, on this world the Lord Jesus Christ; and from the Lord, on the cross […]; and on the Lord is blessing, all the whole world; and blessing is; left ever
+> Simeon, because see two, Simeon's eyes, saved | of Simeon; and the Lord Jesus blessed holy Simeon; and the sin of Simeon the Lord forgave; and the Lord took [him] within [his] bosom and the Lord carried him into the temple at Jerusalem; and then into the temple went the Lord, Simeon and Mary; and Simeon raised the Lord Jesus within Simeon's hands. And then Simeon: lo, from the Lamb; and the Lord went upon heaven and earth, on this world the Lord Jesus Christ; and from the Lord, on the cross […]; and on the Lord is blessing, all the whole world; and blessing is; left ever
 
   1  Simeon because see two of-Simeon eyes be_saved | of
   2  Simeon and bless Lord-Jesus holy-Simeon and sin
-  3  Simeon have_mercy-Lord and Lord take^ inside bosom
+  3  Simeon forgive-Lord and Lord take^ inside bosom
   4  and Lord carry inside Jerusalem temple and then inside temple
   5  go-Lord-Simeon-Mary and raise Simeon Lord-Jesus
   6  inside of-Simeon hands and_said Simeon ~lo from
@@ -6104,7 +6106,7 @@ words. There are 969 of them now.
 
   1  heaven land and this three commandment confirm Lord_God Moses
   2  on-angel of-Lord time then from ~Adam ~trespass.
-  3  until Abraham one hundred-year and [?]-year from
+  3  until Abraham one hundred-year and twenty-year from
   4  Abraham SUBJ ~out until Moses half-+three_thousand
   5  and fifty from Abraham until Moses time
   6  first confirm Lord_God Moses on-angel of-Lord and say
@@ -6263,7 +6265,7 @@ words. There are 969 of them now.
 
 ## 215r — before Abraham
 
-> and the black one, God's word he heard, Abraham, and still is dead in turn he not die. And then the Lord Jesus: I saw you, the father Abraham. Said the Jews on the head: not he fifty; in turn this | two thousand(?) years; if of the Jews the father Abraham is dead; in turn | this the Lord spoke, the Lord [rejoiced] Abraham; the Lord saw, the Lord; this [is] not pleasing; he [is] a blasphemer. And then the Lord Jesus: before I leave, than you, the father Abraham, on this world [was made]
+> and the black one, God's word he heard, Abraham, and still is dead in turn he not die. And then the Lord Jesus: I saw you, the father Abraham. Said the Jews on the head: not he fifty; in turn this | two thousand(?) years; if of the Jews the father Abraham is dead; in turn | this the Lord spoke, the Lord [rejoiced] Abraham; the Lord saw, the Lord; this [is] not pleasing; he [is] a blasphemer. And then the Lord Jesus: before I became, than you, the father Abraham, on this world [was made]
 
   1  and black SUBJ God say hear Abraham and still SUBJ is_dead*
   2  in_turn he not die and_said Lord-Jesus I see
@@ -6271,7 +6273,7 @@ words. There are 969 of them now.
   4  not he fifty in_turn-+SUBJ this | two-?thousand
   5  year ~if of-Jews the_father Abraham is_dead* in_turn | this
   6  Lord speak-Lord [rejoiced] Abraham Lord see-Lord this not pleasing
-  7  he blasphemer and_said Lord-Jesus before I leave than
+  7  he blasphemer and_said Lord-Jesus before I become than
   8  you the_father Abraham on-this world [was_made]
 
 ## 215v — then they took up stones
@@ -6421,7 +6423,7 @@ words. There are 969 of them now.
   2  of-from-see SUBJ heaven land and time pray two
   3  church_father on-Jerusalem three on-stone-tablet chisel because exist Lord_God Moses
   4  three stone-tablet chisel on-angel of-Lord and write three commandment
-  5  to-Lord thanks Lord_God time then from ~Adam ~trespass seven-[?] and
+  5  to-Lord thanks Lord_God time then from ~Adam ~trespass seventy-year and
   6  half-+three_thousand and time this three tablet Moses pray
   7  two church_father two high_priest-high_priest on-Jerusalem Gamaliel high_priest and Nicodemus
   8  high_priest and then two servant hire_out learn this two high_priest-high_priest
@@ -6540,16 +6542,16 @@ words. There are 969 of them now.
   8  [...] and [led_him_by_the_hand] and [...] exist
   9  grab of-Saul servant and Saul take_away
 
-## 220v — the house of Judas, and Ananias
+## 220v — Saul's three days in the house, and Ananias
 
-> Saul, servant, into the town; and Saul put, servant, one man, Ananias; and a man, Ananias, was born, Gamaliel, town; and this Saul, trespass, […] at the birth; and […] there was this Saul, this Ananias put Saul, the servants, into one house; and […] three […], this Saul, within this house, this Ananias, the man; and this man's name was Judas; and then one man within this town can, the man said, find, understand; in turn, and by name, brother, the man was
+> Saul, servant, into the town; and Saul put, servant, one man, Ananias; and a man, Ananias, was born, Gamaliel, town; and this Saul, trespass, […] at the birth; and […] there was this Saul, this Ananias put Saul, the servants, into one house; and then Saul lay three days, this Saul, within this house, this Ananias, the man; and this man's name was Judas; and then one man within this town can, the man said, find, understand; in turn, and by name, brother, the man was
 
   1  Saul servant inside town and Saul put servant
   2  one man* Ananias* and man^ Ananias* exist ~be_born
   3  Gamaliel town and this Saul trespass [...]
   4  on-~be_born and [...] exist this Saul this
   5  Ananias* put of-Saul servant inside one house
-  6  and [...] three [...] this Saul inside
+  6  and then-Saul three-day lie-Saul this Saul inside
   7  this house this Ananias* man^ and this man^ and-~brother-+name
   8  exist Judas and then one man^ inside this town
   9  can man^ say find-understand in_turn and-~brother-+name man^ exist
@@ -6648,9 +6650,9 @@ words. There are 969 of them now.
 
 ## 224r — the next-to-last page
 
-> ninety-six, little, one […] Michael, on the Saturday, of the woman [the angel] of Mark; you took, and [wrote] and two, from two, the mother, on the Saturday [and on] [the same week] on the Saturday, upon good [deed] more than these; upon a man there is, then, upon death, that day, upon the name [one year] [on the day of] [the feast] Matthew, on the Saturday; and lo, one, this is [likewise] Matthew [and on] [the same week] on the Saturday [likewise] [and on] [the same week] understanding, who [at the table] the cup by name; and from a man to this rich good [deed] and one [and a half] three, and one [and a half] three, believe upon this [a portion] [of wine] [a portion], gave, year
+> ninety-six, little, seven Michael, on the Saturday, of the woman [the angel] of Mark; you took, and [wrote] and two, from two, the mother, on the Saturday [and on] [the same week] on the Saturday, upon good [deed] more than these; upon a man there is, then, upon death, that day, upon the name [one year] [on the day of] [the feast] Matthew, on the Saturday; and lo, one, this is [likewise] Matthew [and on] [the same week] on the Saturday [likewise] [and on] [the same week] understanding, who [at the table] the cup by name; and from a man to this rich good [deed] and one [and a half] three, and one [and a half] three, believe upon this [a portion] [of wine] [a portion], gave, year
 
-  1  nine-ten six little one-[?]
+  1  nine-ten six little seven
   2  Michael on-Saturday of-woman [the_angel]
   3  of Mark ~you grab and [wrote] and two from two mother
   4  on-Saturday [and_on] [the_same_week] on-Saturday

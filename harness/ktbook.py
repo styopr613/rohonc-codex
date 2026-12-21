@@ -79,7 +79,7 @@ PARTS = [
      "The book does not open with a gospel. It opens with the apocryphal "
      "Life of Adam and Eve. It begins with the fall of Lucifer: the mother of "
      "the Lord God is announced, the angels bow, and Lucifer is sent from the "
-     "throne, all before Adam is made."),
+     "throne."),
     ("008r", "II. From the Flood to the House of David",
      "Noah, Abraham and Isaac, and the count of the years down to David."),
     ("016r", "III. Joachim and Anne, and the Birth of Christ",
@@ -112,8 +112,8 @@ PARTS = [
      "A table of portents by weekday; two dates, one of them the age of the "
      "world at the Nativity as the older Roman Martyrology gives it; and on 222v "
      "a calendar in which the sign Király and Tokai gloss as 'the name of "
-     "the author' stands seven times. It is the only page in the book about "
-     "the man who made it."),
+     "the author' stands seven times. The same sign stands in the prayers "
+     "to the Virgin at 137v and 138r."),
 ]
 PER_CHAPTER = 6
 
@@ -398,9 +398,9 @@ def _intro_all():
 
 The pictures offered a way in. There were crucifixions and gospel scenes. But the script ran from right to left, and its several hundred signs did not behave like the letters of a familiar alphabet. Most stood for whole words.
 
-For 180 years nobody could read the book. There was no shortage of attempts. One reader found Sumerian in it. Another took it for a chronicle of the Vlachs. Another read it as Hindi written in Brahmi script. None of these readings matched the pictures.
+For 180 years nobody could read the book. There was no shortage of attempts. One reader found Sumerian in it. Another took it for a chronicle of the Vlachs. Another read it as Sanskrit in a Brahmi alphabet.
 
-There was also a simpler way to account for the failure. In 1866, the scholar Károly Szabó called the codex a forgery. That singular judgment held for a century and a half. A book that could not be read might be a book that had never said anything at all.
+There was also a simpler way to account for the failure. In 1866, the scholar Károly Szabó called the codex a forgery. The suspicion lingered for a century and a half. A book that could not be read might be a book that had never said anything at all.
 
 But two Hungarian researchers, **Gábor Tokai**, an art historian, and **Levente Zoltán Király**, a theologian and software developer, had been working independently before joining forces to decipher the manuscript. In 2018, Király and Tokai published their findings in the journal *Cryptologia*. Their online dictionary gives meanings for 841 of its 885 distinct codes. In a later study of the grammar, they argued that the codex was written in a specially devised language.
 
@@ -408,7 +408,7 @@ What emerged was a Catholic devotional book: stories, prayers, and sermons, some
 
 Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counting two thousand years from the Ascension gives 2033. In 2018, Király and Tokai proposed 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a count, his steward, and a scribe who was afraid to come when summoned.
 
-The letter had survived in the Batthyány family archive. Before the war, an archivist had filed the pages enclosed in it as "Glagolitic," an old Slavic script. Under that description, they had remained unnoticed. The historian Béla Hanák recognized their importance. In 2026, Benedek Láng, Dóra Bobory, Király and Tokai published the letter and its enclosure.
+The letter had survived in the Batthyány family archive. Before the war, an archivist had described the pages enclosed in it as "Glagolitic," an old Slavic script. Under that description, they had remained unnoticed. The Hungarian researcher Béla Hanák recognized their importance. In 2026, Benedek Láng, Dóra Bobory, Király and Tokai published the letter and its enclosure.
 
 It was written on 28 June 1571 by Farkas Porhócs, steward at Torony, a Batthyány estate near Rohonc. Porhócs was writing to his lord, Count Boldizsár Batthyány. The count wanted a certain scribe sent to him. The scribe refused.
 
@@ -626,14 +626,16 @@ little more than placeholders and are marked as such in the project's record.
 
 ## A known crux, named rather than tidied away
 
-One formula runs through the whole manuscript like a drone: *every man is
-saved; and one man is damned*. It comes out of the gloss with its polarity
-reversed from folio to folio -- sometimes every man is saved, sometimes every
-man is damned. It is almost certainly a fixed creedal tag whose word order
-this rendering is not capturing, and not a book that repeatedly damns
-everybody. Book Two leaves it exactly as the gloss produces it rather than
-quietly straightening it; Book One gives it in one form throughout. Anyone who solves the word
-order of that formula will improve several hundred lines at once.
+One formula runs through the whole manuscript: *every man is saved; and one
+man is damned*. In the gloss it comes out reversed from folio to folio:
+sometimes every man is saved, sometimes every man is damned. Király and
+Tokai's grammar of the codex, published after this edition first appeared,
+explains it. The script often leaves the negative unwritten. In a negative
+clause the sign for "one" means "none". So at 072v:5, of those who believe and
+are baptized, none is damned, everyone is saved. And at 129r:9–129v:2, of those who
+are not baptized, everyone is damned, none is saved. Book Two prints the signs
+as they stand, with "one"; Book One gives the sense. These examples do not
+settle every occurrence. Each one is read from its own sentence.
 
 ## A note on the English
 
@@ -787,7 +789,7 @@ word repeating a word already standing beside it in the line."""},
          "text": """Three things could falsify large parts of this book, and
 none of them is in the project's own hands.
 
-**The source texts.** Half of the manuscript's sentences are close paraphrase
+**The source texts.** Much of the manuscript is close paraphrase
 of a passage that exists in print. Anyone with the Douay-Rheims, the Golden
 Legend, the Roman Missal and the mystery plays can take a folio, read the
 passage it cites, and say whether the rendering is that passage or not. Where
@@ -809,7 +811,7 @@ content stem with the hidden gloss, a strict score of 16.7%. An independent
 replication would show how well that result holds up."""},
         {"type": "appendix", "pos": 3, "title": "What this edition transmits",
          "text": """This is a sixteenth-century Catholic devotional book and it
-carries its genre's material without alteration here.
+carries its genre's material, which this edition does not soften.
 
 Two things a modern reader meets in the sermons are worth naming.
 The siege in which the starving eat their own sons, at 111v–112r, is not
@@ -848,7 +850,7 @@ Seth comes back with the branch and finds Adam dead.
 In the Teleki codex, Hungarian, 1525 to 1531, Adam is still
 alive. On 006r he is alive and more: his eyes are opened.
 
-No source has the healing. It is the book's own.
+None of the accounts compared here has the healing.
 
 **Elijah at the fall of the angels.** An angel tells Elijah of Lucifer's fall
 (004v to 008v). The book keeps Elijah and a companion alive to come back and
@@ -860,8 +862,10 @@ In the 1890s, villages near Szeged told of Elijah throwing down the fallen
 angels with lightning. Whether the book is an early witness to that belief,
 or one of its sources, is not known.
 
-**The author cites what he was taught.** At 107v he credits Augustine with a
-reading of the Samaritan's two pence that is not Augustine's.
+**The author cites what he was taught.** At 107v he names Augustine beside the
+Samaritan's two pence. The words that make the coins the two Testaments are
+restored; Augustine's own reading is the two commandments of love, or this life
+and the next.
 
 At 084r he tells of Augustine and the child emptying the sea into a hole, a
 story Caxton added to the Golden Legend in 1483.
@@ -890,7 +894,7 @@ creation to Christ's birth and 1,560 years from the Ascension. With
 Christ's thirty-three years, that gives 1593.
 
 On 222r the text gives two thousand years. Counted from the Ascension, as the
-book does in the preceding passage, that is 2033.
+book counts on 223v, that is 2033.
 
 The idea of the world's last two thousand years is old: Melanchthon printed
 it in 1532.
@@ -1059,8 +1063,8 @@ def build():
                 "Week, Josephus, the English play cycles -- are described at the "
                 "back, under The corpus; most of what the compiler wrote fits "
                 "inside them. It is a free translation: it says what the folios mean, and leaves out "
-                "what cannot be read. Book Two marks every restoration in brackets. Where the two books "
-                "differ, Book Two takes precedence.")
+                "what cannot be read. Book Two marks every restoration in brackets. Where Book One "
+                "departs from Book Two, the notes give the reason for the larger choices.")
             first = False
         chapters.append(ch)
 

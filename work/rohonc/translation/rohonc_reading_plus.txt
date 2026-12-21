@@ -1880,7 +1880,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  4  this and ~earth +bread our every year
  5  grab-Lord somebody today’s year us trespass
  6  remit as somebody remit our joy
- 7  lead us into temptation +redeem from evil amen
+ 7  lead_not us into temptation +redeem from evil amen
  8  write holy-Matthew inside of gospel and two say
  9  holy-Peter Master Lord when? exist +pass
 10  judge-year say Lord-Jesus-Christ +or out-out

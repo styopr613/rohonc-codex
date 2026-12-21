@@ -38,7 +38,7 @@ In the Latin *Life of Adam and Eve*, chapters 12 to 16, the angels are told to
 worship Adam after he is made, and Satan refuses. Here the angels bow on 002r
 and Adam is made on 002v, after it, and the signs have Lucifer bow; that he
 refused is supplied.
-source: *Vita Adae et Evae* 12–16; the folios are 002r, 004v
+source: *Vita Adae et Evae* 12–16; the folios are 002r, 002v, 004v
 
 ## anchor: «bone bone, in turn two soul one»
 at: «Bone of bone—two souls, yet one.»
@@ -191,8 +191,7 @@ source: 133r:5–10, 133v:2–5; Douay-Rheims 3 Kings 19:4–8
 
 Two different signs are read as Enoch, and both are restorations: one at
 008v:6, where the line names Elijah and a second prophet, and one that stands
-twice, at 101r:7 and 133v:10, where the same sentence is written out in both
-places. Neither is read anywhere in the manuscript, and Elijah beside them is
+twice, at 101r:7 and 133v:10, in similar passages. Neither is read anywhere in the manuscript, and Elijah beside them is
 Király and Tokai's own entry. **This edition**, tier G for both.
 source: 008v:6, 101r:7, 133v:10; proposals.json, tier G
 
@@ -259,8 +258,9 @@ Titus, son of the emperor Vespasian, took Jerusalem in AD 70. The *Golden
 Legend*, in its chapter on Saint James the Less, has Vespasian made emperor
 and leave Titus at the siege, and joins the fall of the city to the Passion:
 as the Jews bought the Lord for thirty pence, Titus sold thirty Jews for a
-penny. These folios join them too.
-source: 110v:1–2, 111v:3–5; Josephus, *Jewish War* 6; *Golden Legend*, "Saint
+penny. These folios join them too. The twenty-four years after the
+crucifixion at 111v:2 are the codex's own count, not the date of the siege.
+source: 110v:1–2, 111v:2–5; Josephus, *Jewish War* 6; *Golden Legend*, "Saint
 James the Less"
 
 ## anchor: «go two mouse, one black, in turn two white»
@@ -325,10 +325,10 @@ proposals.json
 
 ## anchor: «[the right hand of God]» with «an army army angel»
 
-Acts 7:55–56 has Stephen see the heavens opened and the Son of man standing at
+Acts 7:55 has Stephen see the heavens opened and the Son of man standing at
 the right hand of God. The codex writes a king crowned on a throne with an
 army of angels.
-source: 216r:1–4, 217v:8–9; Douay-Rheims Acts 7:55–56
+source: 216r:1–4, 217v:8–9; Douay-Rheims Acts 7:55
 
 ## anchor: «and this son exist this Saul»
 
@@ -354,8 +354,10 @@ Király and Tokai's dictionary carries entries for Chosroes and for
 Ctesiphon. The *Golden Legend*, in its chapter on the Exaltation of the
 Cross, sets the year at 615: Cosdroe, king of the Persians, carries off the
 part of the Cross that Helena had left in Jerusalem, and the emperor
-Heraclius defeats his son and brings the Cross back into the city.
-source: 183r:3, 183r:6; K&T entries for Chosroes and Ctesiphon; *Golden Legend*, "The Exaltation of the Holy Cross"
+Heraclius defeats his son and brings the Cross back into the city. Persian
+forces took Jerusalem in 614. The twenty-six years after the crucifixion at
+182v:9–183r:1 are the codex's own count.
+source: 183r:1, 183r:3, 183r:6; K&T entries for Chosroes and Ctesiphon; *Golden Legend*, "The Exaltation of the Holy Cross"
 
 ## anchor: setting first: «sit apostle at table inside Jerusalem»
 
@@ -370,10 +372,10 @@ source: 072r:8, 072r:11, 182r:4, 191r:4; K&T entry glossed "table"; Douay-Rheims
 ## anchor: «two ten ten five hour» and then «thirty … six hour»
 at: «Twenty-five hours passed, then thirty-six.»
 
-The hours are counted twice on this folio: «two ten ten five hour» at line 10
-and «thirty [?] six hour» at line 11. Király and Tokai's index of numbers
-(Cryptologia 2026, Figure 5) reads them 25 and 36; this note said before that
-a sign at line 11 was unread. Neither count has been changed to match the other.
+The hours are counted twice: «two ten ten five» at the end of line 10, with
+its «hour» at the start of line 11, and «thirty [?] six hour» later on line 11.
+Király and Tokai's index of numbers (Cryptologia 2026, Figure 5) reads them 25
+and 36. The gloss still marks one piece of the second count as unread.
 source: 058v:10–11
 
 ## anchor: «son Moses»
@@ -406,15 +408,19 @@ at: «I went to the house. On Friday»
 On this folio the sign glossed as the name of the author stands beside the
 weekdays Monday, Friday and Sunday and the verbs go, carry and
 grab. Most of the words around it, *on the holy day*, *I went*, *to the
-Lord's house*, *I fasted*, *wrote*, are this edition's guesses, tier G.
-source: 222v:1–9; proposals.json, tier G
+Lord's house*, *I fasted*, *wrote*, are this edition's guesses, tier G. *The Holy Spirit* at
+line 11 is also a restoration.
+source: 222v:1–11; proposals.json, tier G
 
 ## anchor: after the flood Noah is «drunken» (008r)
 at: «Noah came before the Lord God with the creatures two by two.»
 
 Genesis 9:20–21 has Noah plant a vineyard, drink the wine and lie uncovered in
-his tent.
-source: 008r:9; Douay-Rheims Genesis 9:20–21
+his tent, after the flood. Here «drunken» at 008r:9 and «dove» at 008r:7 are
+restorations; the words «I» and «Noah» on line 7 make Noah the speaker. The
+forty-seven years before God appears run across 006v:13–008r:1, as Király and
+Tokai's index of numbers reads them.
+source: 008r:7–9, 006v:13–008r:1; Douay-Rheims Genesis 9:20–21; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: «one sheep and one lamb» (005r)
 
@@ -486,16 +492,18 @@ at: «the Lord called the twelve apostles»
 
 Király and Tokai read the codex's numerals as strokes followed by a sign for
 ten, hundred or thousand that multiplies them. Six and six written side by
-side is twelve, and the phrase stands on thirteen lines; nine of them name the
-apostles.
-source: 022r:10; K&T grammar, the numeral system
+side is twelve. The pair stands in fifteen places by this edition's count,
+two of them split across a line end; Király and Tokai count sixteen. In seven
+it numbers apostles or disciples.
+source: 022r:10, 011r:2, 018r:5, 022r:4, 022r:8, 028r:10–11, 033r:3, 045v:8–9, 163r:9, 171r:4, 180v:1, 181r:4, 191r:2, 213r:7, 213r:9; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: «Mount Carmel» rather than at the Jordan (024r)
 at: «who was baptizing on Mount Carmel»
 
 Matthew 3:13 and Mark 1:9 place the baptism at the Jordan. Carmel is Elijah's
-mountain in 3 Kings 18. The codex puts the baptism on Carmel here and again at
-189r and 195r, and has John preach there at 116v. The Catholic Encyclopedia's
+mountain in 3 Kings 18. The codex puts the baptism on Carmel here and at 189r,
+and has John preach there at 116v; at 195r:5–6 Jesus is again on Carmel, with
+no baptism named. The Catholic Encyclopedia's
 article on the Carmelite Order records that some authors made John the
 Baptist the reviver of the Sons of the Prophets, the company of Elijah and
 Elisha.
@@ -678,7 +686,7 @@ source: 080v:6–9, 081r:5; Király and Tokai, *Cryptologia* (2026), "The gramma
 ## anchor: The baptized received the Holy Spirit (082v)
 at: «forty-seven sons were baptized»
 
-Király and Tokai's index of numbers reads 082v03 as forty-seven, before the word for son. Whose sons are counted is not said. Book Two prints «one-[?]-[?] ~son seven ~son»; Book One follows the published numeral index here.
+Király and Tokai's index of numbers reads 082v03 as forty-seven, before the word for son. Whose sons are counted is not said. Book Two prints «forty ~son seven ~son».
 source: 082v:3; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: From Adam five hundred and thirty [years] are counted (100v)
@@ -699,8 +707,8 @@ source: 001r:1–3, 123v:1–9
 
 ## anchor: I will lengthen your life (127r)
 
-The years added to Hezekiah's life, at 127r:12 and 127v:1, are written in a numeral Király and Tokai list as undeciphered. Isaiah 38:5 gives fifteen years.
-source: 127r:12, 127v:1; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8; Douay-Rheims Isaiah 38:5
+The years added to Hezekiah's life, at 127r:12 and 127v:1, are written in a numeral Király and Tokai list as undeciphered. Isaiah 38:5 gives fifteen years. Király and Tokai gloss the name sign on these leaves as Hezekiah the king or Isaiah the prophet, and their grammar prints Isaiah at 128r:1–2; Book One prints Hezekiah, whose story it is in Isaiah 38.
+source: 127r:12, 127v:1, 128r:1–2; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", pp. 8, 16; K&T entry for the name sign, "Hezekiah (king) or Isaiah (prophet)"; Douay-Rheims Isaiah 38:1–5
 
 ## anchor: Five hundred and thirty-six years had passed (133r)
 
@@ -710,8 +718,8 @@ source: 133r:1–2; Király and Tokai, *Cryptologia* (2026), "The grammar of the
 ## anchor: Noah and Elijah remain alive (101r)
 at: «Elijah lived in the days of Noah»
 
-At 101r:6–7 and again at 133v:9–10 the two who are taken up and will return with the sword are Noah and Elijah. The tradition the passage follows has Enoch and Elijah (Apocalypse of Elijah 4:7–19).
-source: 101r:6–7, 133v:9–10; Apocalypse of Elijah 4:7–19
+At 101r:5 Elijah is taken up; at 133v:8 Elijah and Noah are taken up together. Both passages name Noah and Elijah beside the sword. The tradition the passage follows has Enoch and Elijah (Apocalypse of Elijah 4:7–19).
+source: 101r:5–6, 133v:8–10; Apocalypse of Elijah 4:7–19
 
 ## anchor: [A broken passage on Herod] (042v)
 
@@ -736,7 +744,7 @@ source: 046v:1, 046v:7–8, 047r:3–4
 source: 063r:4, 063r:7
 
 ## anchor: Monday (073v)
-at: «when they saw him a third time»
+at: «A third time I look at you»
 
 A sign read as Monday stands with the apostles at 073v:7; the sense of the clause is not settled.
 source: 073v:7
@@ -779,7 +787,7 @@ source: 007v:4–5, 007v:9–11; 006r
 ## anchor: Saul and Stephen, apostles who believe (218v)
 at: «are remembered here as apostles and believers in Christ»
 
-218v:2–4 calls both servants apostles, from Damascus, believing in Christ, before the stoning of Stephen and the road to Damascus. Stephen is called the first martyr at 218v:1, before his death, so the lines read as looking back over both men.
+218v:2–4 calls both servants apostles, from Damascus (a restoration), believing in Christ, before the stoning of Stephen and the road to Damascus. Stephen is called the first martyr at 218v:1, before his death, so the lines read as looking back over both men.
 source: 218v:1–4
 
 ## anchor: Pilate and the emperor (041r)
@@ -865,17 +873,64 @@ at: «Saint Luke writes in the seventeenth chapter»
 At 069r:8–9, the rubric names Luke and gives a numeral Király and Tokai read as seventeen, but the reading at 069r–070v concerns the vine and branches at the Last Supper, from John 15:1–6. This passage is not in Luke.
 source: 069r:8–9, 069r:10–069v:4; Douay-Rheims John 15:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
-## anchor: «twenty-five chapters» (072r)
-at: «written by Saint Mark, in twenty-five chapters»
+## anchor: «twenty-fifth chapter» (072r)
+at: «written by Saint Mark, in the twenty-fifth chapter»
 
 The rubric at 072r:3–4 names Mark and gives a numeral Király and Tokai read as twenty-five, although Mark has sixteen chapters. The reading at 072r describes Jesus appearing to the apostles at table, from Mark 16:14.
 source: 072r:3–4, 072r:8–10; Douay-Rheims Mark 16:14; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 9
+
+## anchor: «the sufferer» (074r)
+at: «To the sufferer, to the Lord and the Lord’s Father»
+
+Király and Tokai state that the text ends abruptly at 073v:11, that the leaves that followed were cut out, and that 074r carries a fragment of a different text. The last word on 073v is "eye", which they mark as uncertain.
+source: 073v:11, 074r:1; Király and Tokai, *Cryptologia* 42:4 (2018), p. 314
 
 ## anchor: «second chapter» (080v)
 at: «Saint Luke writes in the second chapter of his book. Forty days»
 
 The rubric at 080v:5 names Luke and gives chapter two, but the reading at 080v–081v describes the apostles at prayer and the promise of the Holy Spirit for the fiftieth day. This is Pentecost, which Luke tells in Acts 2, not in his gospel.
 source: 080v:5, 080v:6–9, 081r; Douay-Rheims Acts 2:1–4
+
+## anchor: «Amen, forever» (224v)
+at: «The soul enters heaven, and in the end riches are lost.»
+
+«Into heaven», «at the last», «amen» and «for ever» at 224v:10–11 are
+restorations. Two more lines follow at 224v:12–13, «day this why and
+understand somebody woman» and «this world righteous two»; Book One gives no
+reading of them.
+source: 224v:10–13
+
+## anchor: «the Red Sea» (212r)
+at: «he sat by the Red Sea.»
+
+The gloss reads «the Red Sea» at 212r:3–4, as it does at 190r:3; «of Galilee»
+at 212r:3 is a restoration. John 6:1 has the sea of Galilee, which is that of
+Tiberias.
+source: 212r:3–4, 190r:3; Douay-Rheims John 6:1
+
+## anchor: Saul «did not agree» (217r)
+at: «though he did not agree with the crowd»
+
+At 217r:5 the negative is written and «consenting» is a restoration. Acts 7:59
+has Saul consenting to Stephen's death.
+source: 217r:5; Douay-Rheims Acts 7:59
+
+## anchor: the years to Christ's birth (021r)
+at: «five thousand one hundred and sixty-six years passed from Adam’s trespass»
+
+At 015v:1–3 the years from Adam's trespass to Mary's birth come to 5,158
+(5,150, then four and four). Here the count to Christ's birth is 5,166, eight
+years later, yet Mary is sixteen at 019v:5. The figures are printed as written.
+Luke gives a genealogy back to Adam at 3:23–38 but no total of years.
+source: 015v:1–3, 019v:5, 021r:3–5; Douay-Rheims Luke 3:23–38
+
+## anchor: «only one of them was in heaven» (195r)
+at: «but only one of them was in heaven»
+
+Three signs at 195r:3 are unread, and «only one of them» is this edition's
+reading across the gap. At 195r:5 the signs give «thirty day» and a gap, read
+here as thirty years and some days.
+source: 195r:1–6
 
 ## anchor: «sixth chapter» (088v)
 at: «Saint Luke writes in the sixth chapter that the Lord Jesus spoke»
@@ -946,7 +1001,7 @@ source: 112v:2; Douay-Rheims John 11:17, 11:39
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
 at: «Three thousand five hundred and seventy years passed»
 
-From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written. The numbers are Király and Tokai's readings of the numerals; the gloss leaves part of each unread at 209r:3 and 218r:5.
+From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written. The numbers are Király and Tokai's readings of the numerals.
 source: 005v:12–13, 209r:3–5, 218r:5–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
 
 ## anchor: the five witnesses (023r)
@@ -969,8 +1024,8 @@ source: 177r:8; Király and Tokai, *Cryptologia* (2026), "The grammar of the Roh
 ## anchor: On the eighth day after Christ's death (191r)
 at: «Eight days after Christ’s crucifixion»
 
-Eight at 191r:1 and forty at 191r:3–4 and 191r:6 carry the year-or-day sign; read as days they agree with John 20:26 and Acts 1:3.
-source: 191r:1–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 20:26, Acts 1:3
+Eight at 191r:1 and forty at 191r:3–4 and 191r:6–7 carry the year-or-day sign; read as days the numbers match John 20:26 and Acts 1:3, though here both are counted from the crucifixion.
+source: 191r:1–7; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 20:26, Acts 1:3
 
 ## anchor: the fallen angel (004v)
 at: «a brother named Satan»
@@ -1011,8 +1066,8 @@ source: 106v:1–7, 107r
 ## anchor: the servant with ten talents (175r)
 at: «give it to the servant who has ten talents»
 
-The three servants receive one, three and five talents. The first mention of ten comes in the order to give the single talent away. The account leaves out how the servant came to have ten.
-source: 175r:7–9, 173r:1–4, 173v–174v
+The three servants receive one, three and five talents at 173r:2–4. At the reckoning, at 174r:2 and 174r:9, a two written inside a ring stands before "five" and before "three". Király and Tokai read the ringed number as a multiplier: twice five gives the ten talents named at 175r:9; earlier versions of this edition read the sign as "receive". Király and Tokai's 2018 list gives the second servant two talents and marks the number "[sic!]", but the signs at 173r:3, 174r:6 and 174r:9 are three strokes.
+source: 173r:2–4, 174r:2, 174r:9, 175r:7–9; Király and Tokai, *Cryptologia* 42:4 (2018), p. 300; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", p. 8
 
 ## anchor: grapes and water (193r)
 at: «I made grapes on water.»
