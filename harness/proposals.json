@@ -6291,7 +6291,7 @@
   "tier": "A"
  },
  "630060060443371": {
-  "evidence": "Found by ktnear.py: one glyph from a sign already read. One glyph from 630060060443520, which this project already reads as 'from the eternal'. Occurrence(s): 002v:8 'table <<[x]>> in_turn-brother on-this world and +out to'",
+  "evidence": "SUPERSEDED 2026-12-22: Király and Tokai read this spelling as 'heaven' (002v08, listed in their entry for heaven); the published pages print their reading (glossfix.json). This reading is kept here as tested. Found by ktnear.py: one glyph from a sign already read. One glyph from 630060060443520, which this project already reads as 'from the eternal'. Occurrence(s): 002v:8 'table <<[x]>> in_turn-brother on-this world and +out to'",
   "gloss": "from_the_eternal",
   "n": 1,
   "tier": "C"

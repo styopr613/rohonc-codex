@@ -105,26 +105,26 @@ every creature into the ark.
 **6**  The Father [and] Adam the Lord created.
 `the_father ~Adam create Lord`
 
-**7**  God on the sky, in heaven; and the brethren.
-`God on-on-sky heaven in_turn-brother`
+**7**  God on the sky, in the kingdom of heaven.
+`God on-on-sky heaven kingdom`
 
 **8**  Many angels upon angels; and they were to the Father, God, holy angels.
 `many ~angel on-~angel and exist to-the_father God on_Holy angel`
 
-**9**  Upon the angels two hundred and fifty years and seven, before he created us.
-`on-angel two-half-hundred-year seven before create our`
+**9**  Upon the angels one hundred and fifty years and seven, before he created us.
+`on-angel other-half-hundred-year seven before create our`
 
 **10**  The Father, Adam, and an angel, a brother, named — he was Satan — and two angels.
 `the_father ~Adam and angel brother-+name exist Satan and two ~angel`
 
-**11**  And the angel Satan prayed, forty days [and] forty nights
-`and angel Satan pray and forty days forty nights`
+**11**  And the angel Satan besought, forty days [and] forty nights
+`and angel Satan beg and forty days forty nights`
 
-**12**  which Satan to Satan: upon one heaven, upon, in turn, a brother, upon hell.
-`which Satan to Satan on-+one-heaven on-in_turn-brother on-hell`
+**12**  which Satan for Satan: over heaven, over the kingdom, over hell.
+`which Satan to Satan on-heaven on-kingdom on-hell`
 
-**13**  And the second, said the angel to Elijah: Elijah, and then pray
-`and two say angel to-Elijah Elijah and then pray`
+**13**  And the second, said the angel to Elijah: Elijah, and then besought
+`and two say angel to-Elijah Elijah and then beg`
 
 **14**  Lucifer, who did [this] — Lucifer, when he was
 `hide_oneself-angel who do, hide_oneself-angel then-exist`
@@ -258,8 +258,8 @@ off God's throne.
 **7**  Elijah the prophet, when there were Father, Son and Spirit, going forth
 `prophet Elijah then-exist father son spirit to-go`
 
-**8**  […] […] and the brethren, in this world, and […] |
-`table [?] in_turn-brother on-this world and [?] | to`
+**8**  the table, in the kingdom of heaven, in this world, and out |
+`table on-heaven kingdom on-this world and out | to`
 
 **9**  to Paradise the Lord God created man of the slime of the earth; and then
 `Paradise Lord_God man^ create slime_(of_the_earth)* and then`
@@ -386,8 +386,8 @@ off God's throne.
 **8**  the Father of heaven, whom Satan should bow down to | Father
 `the_father heaven who-+SUBJ Satan exist bow | father`
 
-**9**  God from heaven, and the brethren, hell; and seven said
-`DIV from_heaven* in_turn-brother hell* and seven say`
+**9**  God from the kingdom of heaven, hell; and seven said
+`DIV from_heaven* kingdom hell* and seven say`
 
 **10**  the angel of God to Elijah the prophet: Elijah, the Lord God departed
 `God angel to-Elijah prophet Elijah leave Lord-<divine>`
@@ -8669,8 +8669,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  upon the angel whose name is Lucifer, and the second
 `on angel +name exist hide_oneself-angel and two`
 
-**9**  angel, and Lucifer prayed; and forty years
-`angel and Satan ~pray and ten-ten-ten-ten-year`
+**9**  angel, and Lucifer besought; and forty years
+`angel and Satan beg and ten-ten-ten-ten-year`
 
 > The ninety-nine sheep left in the wilderness are read as the nine orders
 > of angels, the one lost sheep as mankind: the standard exposition of Luke
@@ -8681,7 +8681,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 120v — the fall of Lucifer, and the order left empty
 
-**1**  and forty, and night, which Lucifer, to Lucifer,
+**1**  and forty, and night, which Lucifer, for Lucifer,
 `and ten-ten-ten-ten and night which-Satan to-Satan`
 
 **2**  on the heavenly land, on hell, redeem <subject marker> one

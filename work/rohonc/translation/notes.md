@@ -1256,6 +1256,18 @@ at: «an angel named Satan and two other angels»
 The angel called Lucifer in the chapter title is the one called Satan here. The account of Adam’s creation begins again at 002r, after the story of the throne.
 source: 004v:5–15, 002r:11–14, 002v
 
+## anchor: the count of years before Adam (004v)
+at: «one hundred and fifty-seven years»
+
+At 004v:9, the number is written as two, half, hundred, then seven strokes, with the year sign after each part. Király and Tokai's sign for “two” also means “other”. Hungarian másfél means “other half”, or one and a half, so másfél száz gives 150, and the seven makes 157, this edition's reading. Király and Tokai read “two and a half hundred, and seven”, and their grammar paper indexes 257 here. This is the book's only number with half after “two”. The unit sign means year or day, and this edition reads years. The count stands between the angels and Adam's making, measuring the angels' time with the Father before Adam or dating Satan's act. No other text read for this edition gives such a count.
+source: 004v:9; Király and Tokai, “The grammar of the Rohonc Codex,” Cryptologia (2026), Figure 5; K&T entries for “two” and “year”
+
+## anchor: what Satan besought (004v)
+at: «to be over heaven, over the kingdom, over hell»
+
+At 004v:11, Király and Tokai give the sign as “pray” and “beg.” This edition prints “besought,” as at 135r:3. “Forty days and forty nights” is their reading. The next line reads “which / Satan / to / Satan / on heaven / on kingdom / on hell.” “For himself” renders “which Satan to Satan,” since “to” also means “for.” “To be” is supplied. At 004v:7, they combine heaven and kingdom as “kingdom of heaven.” The retelling at 120r to 120v repeats Satan’s prayer, forty and forty nights, “which Satan to Satan,” heaven’s land and hell. The throne follows three lines later, at 004v:15.
+source: 004v:7, 004v:11–15; 120r:8–120v:2; 135r:3; K&T entries for “pray”, “night”, “heaven” and “land or kingdom”
+
 ## anchor: the count of the signs (022v)
 at: «Among his first signs»
 

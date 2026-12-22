@@ -1,5 +1,5 @@
 THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
-  55 signs, 941 words of the manuscript
+  56 signs, 942 words of the manuscript
 
   tier  words  ours                          theirs                 strict
   A       38  law                           commandment            -
@@ -42,6 +42,7 @@ THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
   C        2  receive                       twice                  -
   C        1  that                          Herod                  -
   C        1  whosoever_liveth              the living             -
+  C        1  from_the_eternal              heaven                 -
   C        1  today                         onto Olivet            -
   D       36  world                         world                  same
   D       21  he is                         as                     -
@@ -59,22 +60,22 @@ THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
   D        3  the Pharisees                 Pharisee               same
 
   group              signs same        words same
-  all                    15 / 55   27.3%    119 /  941   12.6%
+  all                    15 / 56   26.8%    119 /  942   12.6%
   tier A                  4 / 13   30.8%      5 /   65    7.7%
   tier B                  2 / 13   15.4%     14 /  599    2.3%
-  tier C                  5 / 15   33.3%     45 /  112   40.2%
+  tier C                  5 / 16   31.2%     45 /  113   39.8%
   tier D                  4 / 14   28.6%     55 /  165   33.3%
   A+B, printed as read    6 / 26   23.1%     19 /  664    2.9%
-  C+D, printed word*      9 / 29   31.0%    100 /  277   36.1%
+  C+D, printed word*      9 / 30   30.0%    100 /  278   36.0%
   theirs a function word  0 / 14    0.0%      0 /  456    0.0%
-  theirs a content word  15 / 41   36.6%    119 /  485   24.5%
+  theirs a content word  15 / 42   35.7%    119 /  486   24.5%
 
   CONTROL  their glosses shuffled among the signs, 2,000 times
-    observed 15 of 55   shuffled mean 0.51 (sd 0.71)   20.4 sigma
+    observed 15 of 56   shuffled mean 0.54 (sd 0.72)   20.0 sigma
 
   their reading begins with 'not': 10 signs, 26 words; ours carried the negative in 1
   (added after the first run, 2026-11-13: the strict rule counts 'take' and
    'not take' as the same stem. 4 of the 15 strict hits are such a pair, with
-   the sense reversed; with those taken out, 11 of 55 signs agree.)
+   the sense reversed; with those taken out, 11 of 56 signs agree.)
 
   NO BAR: a measurement, not a gate. The pairs were seen before this was written.

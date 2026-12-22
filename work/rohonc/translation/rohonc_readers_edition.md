@@ -84,8 +84,8 @@ brackets on each folio.
 ## What this edition is worth, in numbers
 
     words in the manuscript            29997
-    read                               28563 (95.2%)
-    read from one passage, marked *    428 (1.4%)
+    read                               28564 (95.2%)
+    read from one passage, marked *    427 (1.4%)
     restored, in brackets              967 (3.2%)
     dark, printed as an ellipsis       39 (0.1%)
 
@@ -108,7 +108,7 @@ words. There are 967 of them now.
 
 ## 004v — the beginning: heaven, the angels, Lucifer
 
-> In the beginning there was the Lord God. created one [thing] on the sky, and the earth. The sun and the moon, [as] the scripture(?) [says]. Elijah the prophet. The angel of God said: [the forefather], before he created us. The Father [and] Adam the Lord created. God on the sky, in heaven; and the brethren. Many angels upon angels; and they were to the Father, God, holy angels. Upon the angels two hundred and fifty years and seven, before he created us. The Father, Adam, and an angel, a brother, named — he was Satan — and two angels. And the angel Satan prayed, forty days [and] forty nights which Satan to Satan: upon one heaven, upon, in turn, a brother, upon hell. And the second, said the angel to Elijah: Elijah, and then pray Lucifer, who did [this] — Lucifer, when he was the day he sat on the throne of the Father God; he went to the Father God.
+> In the beginning there was the Lord God. created one [thing] on the sky, and the earth. The sun and the moon, [as] the scripture(?) [says]. Elijah the prophet. The angel of God said: [the forefather], before he created us. The Father [and] Adam the Lord created. God on the sky, in the kingdom of heaven. Many angels upon angels; and they were to the Father, God, holy angels. Upon the angels one hundred and fifty years and seven, before he created us. The Father, Adam, and an angel, a brother, named — he was Satan — and two angels. And the angel Satan besought, forty days [and] forty nights which Satan for Satan: over heaven, over the kingdom, over hell. And the second, said the angel to Elijah: Elijah, and then besought Lucifer, who did [this] — Lucifer, when he was the day he sat on the throne of the Father God; he went to the Father God.
 
   1  time then Lord God
   2  create one-on-sky and ~earth
@@ -116,13 +116,13 @@ words. There are 967 of them now.
   4  Elijah prophet say angel God
   5  [forefather] before create our
   6  the_father ~Adam create Lord
-  7  God on-on-sky heaven in_turn-brother
+  7  God on-on-sky heaven kingdom
   8  many ~angel on-~angel and exist to-the_father God on_Holy angel
-  9  on-angel two-half-hundred-year seven before create our
+  9  on-angel other-half-hundred-year seven before create our
  10  the_father ~Adam and angel brother-+name exist Satan and two ~angel
- 11  and angel Satan pray and forty days forty nights
- 12  which Satan to Satan on-+one-heaven on-in_turn-brother on-hell
- 13  and two say angel to-Elijah Elijah and then pray
+ 11  and angel Satan beg and forty days forty nights
+ 12  which Satan to Satan on-heaven on-kingdom on-hell
+ 13  and two say angel to-Elijah Elijah and then beg
  14  Satan who do Satan then
  15  day sit on throne the_father God go the_father God
 
@@ -165,7 +165,7 @@ words. There are 967 of them now.
 
 ## 002v — the Trinity, and the making of Adam
 
-> The Son, the Spirit, created; and the Son said: in the form, in the Lord. he created [a likeness]: man is, all one, to the Father, the Son, the Spirit. Father, Son and Spirit took man, and every living thing [creature] The soul heard. The man saw the living, truly, not many | Father and Son — not many; the Holy Spirit; but this Lord is all, one God. And God said, the angel, to Elijah the prophet. Elijah the prophet, when there were Father, Son and Spirit, going forth […] […] and the brethren, in this world, and […] | to Paradise the Lord God created man of the slime of the earth; and then man was created of the aforesaid slime of the earth, and became a soul, one. he created, breathed on Adam; and he came to life, and the Lord God took the man, and led the man into Eden; and all [things] he created before man.
+> The Son, the Spirit, created; and the Son said: in the form, in the Lord. he created [a likeness]: man is, all one, to the Father, the Son, the Spirit. Father, Son and Spirit took man, and every living thing [creature] The soul heard. The man saw the living, truly, not many | Father and Son — not many; the Holy Spirit; but this Lord is all, one God. And God said, the angel, to Elijah the prophet. Elijah the prophet, when there were Father, Son and Spirit, going forth the table, in the kingdom of heaven, in this world, and out | to Paradise the Lord God created man of the slime of the earth; and then man was created of the aforesaid slime of the earth, and became a soul, one. he created, breathed on Adam; and he came to life, and the Lord God took the man, and led the man into Eden; and all [things] he created before man.
 
   1  son spirit create and_said son on-of form on-Lord
   2  create [likeness] exist man^ all^ one to-father son
@@ -174,7 +174,7 @@ words. There are 967 of them now.
   5  father from son not many holy-spirit but this Lord all^
   6  one God and_said God angel Elijah prophet
   7  prophet Elijah then father son spirit to-go
-  8  table from_the_eternal* in_turn-brother on-this world and out | to
+  8  table on-heaven kingdom on-this world and out | to
   9  Paradise Lord_God man^ create slime_(of_the_earth)* and then
  10  man^ ~exist create aforesaid slime_(of_the_earth)* and became* to-soul-+one
  11  create breathe on-Adam and living leave and
@@ -217,7 +217,7 @@ words. There are 967 of them now.
 
 ## 001r — good and evil, shame, and back to Elijah
 
-> evil and good, as the Lord God knows. And then plucked the serpent, this fruit, this serpent; and | then the day Eve took; in turn Eve took the fruit. Adam. And then were opened immediately; Adam naked. Eve saw Adam; and then Eve [and] Adam was ashamed. And [chapter] six: the angel of God said to Elijah […] Elijah; and this [deadly sin] did Lucifer, the Father of heaven, whom Satan should bow down to | Father God from heaven, and the brethren, hell; and seven said the angel of God to Elijah the prophet: Elijah, the Lord God departed from heaven, land, within Eden, saying
+> evil and good, as the Lord God knows. And then plucked the serpent, this fruit, this serpent; and | then the day Eve took; in turn Eve took the fruit. Adam. And then were opened immediately; Adam naked. Eve saw Adam; and then Eve [and] Adam was ashamed. And [chapter] six: the angel of God said to Elijah […] Elijah; and this [deadly sin] did Lucifer, the Father of heaven, whom Satan should bow down to | Father God from the kingdom of heaven, hell; and seven said the angel of God to Elijah the prophet: Elijah, the Lord God departed from heaven, land, within Eden, saying
 
   1  evil and good as Lord-God know and then pluck
   2  serpent this fruit this serpent and | then
@@ -227,7 +227,7 @@ words. There are 967 of them now.
   6  be_ashamed and six say God angel to-Elijah prophet.
   7  Elijah and this [deadly_sin] ~do Satan
   8  the_father heaven who-+SUBJ Satan exist bow | father
-  9  DIV from_heaven* in_turn-brother hell* and seven say
+  9  DIV from_heaven* kingdom hell* and seven say
  10  God angel to-Elijah prophet Elijah leave Lord_God
  11  from_heaven* ~land inside Eden say
 
@@ -3580,7 +3580,7 @@ words. There are 967 of them now.
 
 ## 120r — the ninety-nine, and the nine orders of angels
 
-> Eve rejoices, than on food nine drachmas; commandment. End [of] this holy gospel. Then the Lord [telleth], the Lord Jesus [until] the sufferer. The gospel: said the Lord Jesus [to] the Lord's apostles and the Jews, the people: I one Lord, this sheep; because to the Lord, I | abandon the Lord, the nine orders of angels within the kingdom of heaven. And then the Lord Jesus: then the Lord created, the Father, heaven; on the heavenly land, on the Holy angels, upon the angel whose name is Lucifer, and the second angel, and Lucifer prayed; and forty years
+> Eve rejoices, than on food nine drachmas; commandment. End [of] this holy gospel. Then the Lord [telleth], the Lord Jesus [until] the sufferer. The gospel: said the Lord Jesus [to] the Lord's apostles and the Jews, the people: I one Lord, this sheep; because to the Lord, I | abandon the Lord, the nine orders of angels within the kingdom of heaven. And then the Lord Jesus: then the Lord created, the Father, heaven; on the heavenly land, on the Holy angels, upon the angel whose name is Lucifer, and the second angel, and Lucifer besought; and forty years
 
   1  Eve rejoice^ than on-food nine drachma commandment end
   2  this holy-gospel then-Lord [telleth] Lord-Jesus [until] sufferer
@@ -3590,11 +3590,11 @@ words. There are 967 of them now.
   6  and_said Lord-Jesus then-Lord create the_Father
   7  heaven on-heaven land on_Holy angel
   8  on angel name exist Satan and two
-  9  angel and Satan ~pray and ten-ten-ten-ten-year
+  9  angel and Satan beg and ten-ten-ten-ten-year
 
 ## 120v — the fall of Lucifer, and the order left empty
 
-> and forty, and night, which Lucifer, to Lucifer, on the heavenly land, on hell, redeem one order, the year, the chapter, from; and then I went, the Lord, the Father, of the Lord; from I, the Lord wanted [the tenth] half order of angels; and from the ascension of the Lord until the year of judgment wanted the Lord, of the Lord | from the Father God, [the tenth] from the order, in the place [shall stand empty] there is the Lord, the Lord cast down, the Father of the Lord, on the heavenly land, on hell; then | went the Lord, God the Father, the Son, God, Jesus, the Holy Spirit, Mary, Christ, the apostles, the angels judge living, and dying redeem [shall fill it]
+> and forty, and night, which Lucifer, for Lucifer, on the heavenly land, on hell, redeem one order, the year, the chapter, from; and then I went, the Lord, the Father, of the Lord; from I, the Lord wanted [the tenth] half order of angels; and from the ascension of the Lord until the year of judgment wanted the Lord, of the Lord | from the Father God, [the tenth] from the order, in the place [shall stand empty] there is the Lord, the Lord cast down, the Father of the Lord, on the heavenly land, on hell; then | went the Lord, God the Father, the Son, God, Jesus, the Holy Spirit, Mary, Christ, the apostles, the angels judge living, and dying redeem [shall fill it]
 
   1  and ten-ten-ten-ten and night which-Satan to-Satan
   2  on-heaven land on-hell redeem* SUBJ one
