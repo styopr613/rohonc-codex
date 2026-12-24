@@ -75,7 +75,7 @@
  "630454 918":           {"slots": ["on Good Friday", "="], "kt": "on Good Friday, 112v04"},
  "630454 ab1":           {"slots": ["on Maundy Thursday", "="], "kt": "Maundy Thursday, 027v07"},
  "461ab1":               {"slots": ["Holy Thursday"], "kt": "Holy Thursday, Ascension Day, 028v04"},
- "060a75 5202f2 a13 5201515201c2270540": {"slots": ["morning", "evening", "noon", "Sunday"], "kt": "morning, evening, noon Sun, 084r09"},
+ "060a75 5202f2 a13 5201515201c2270540": {"slots": ["morning", "evening", "noon", "Sun"], "kt": "morning, evening, noon Sun, 084r09"},
 
  "6a6": {"slots": ["create"], "kt": "create, 004v02, 105r08"},
  "810670ae0": {"slots": ["then"], "kt": "then, their entry for this spelling"},

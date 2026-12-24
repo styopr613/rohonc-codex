@@ -1,6 +1,6 @@
 {
  "overview_words_t": "How much the edition reads",
- "overview_words_c": "Of all 29,997 words, 95.2% are read and another 1.4% are read from one passage only; 3.2% are restored in brackets and 0.1% remain dark. Every word is read in 81.9% of lines, one-passage readings included; 99.2% are complete once bracketed guesses are counted.",
+ "overview_words_c": "Of all 29,997 words, 95.3% are read and another 1.4% are read from one passage only; 3.2% are restored in brackets and 0.1% remain dark. Every word is read in 82.1% of lines, one-passage readings included; 99.2% are complete once bracketed guesses are counted.",
  "tests_sigma_t": "Each test's distance from chance",
  "tests_sigma_c": "The bar was 5 times the noise, set before each run. Bars are coloured by verdict; a long bar is not a pass if the test failed another clause.",
  "tests_pair_t": "Six tests beside their controls",
@@ -11,7 +11,7 @@
   "The Rohonc Codex is a small sixteenth-century paper book kept at the Library of the Hungarian Academy of Sciences in Budapest.",
   "For almost two hundred years, nobody could read it, and in 1866 it was called a forgery.",
   "Levente Zoltán Király and Gábor Tokai published their decipherment in 2018, with a dictionary of 841 signs.",
-  "This edition reads 95.2% of the words, building on their dictionary: a full reading, published to be checked.",
+  "This edition reads 95.3% of the words, building on their dictionary: a full reading, published to be checked.",
   "An angel speaks to Elijah through stories of Adam and Eve, Christ's Passion, sermons and parables, with a man's diary at the end.",
   "This project checked the transcription against an independent copy and tested readings against source passages, shuffled controls and outside readers."
  ],

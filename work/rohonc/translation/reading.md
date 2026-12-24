@@ -22,7 +22,7 @@ Outside Paradise, the Lord God formed man from the slime of the earth, and man b
 
 Adam slept in Paradise. When the first hour was over, the Holy Spirit entered Paradise and said, “This is the garden.” There the Lord God took Adam’s rib and made Eve. The angel called Eve “your mother.” Then Adam laughed and said, “Bone of bone—two souls, yet one.” (003r–003v)
 
-The fifth time the angel spoke, he said that the Lord God had left heaven before the appointed day. That day Eve went through Eden and came to a tree. What tree was it? The one the Lord God had pointed out when he gave his command. A serpent was on that tree. “Eat this fruit,” the serpent told Eve. “We must not eat it,” Eve answered. “The Master told Adam and me not to.” The serpent spoke to her again of eating, she and Adam. Eve ate, and Adam ate of the same fruit. They knew evil and good, as the Lord God knows. The serpent had plucked the fruit, and Eve had taken it. At once their eyes were opened. Eve saw that Adam was naked, and both were ashamed. (003v, 001r)
+The fifth time the angel spoke, he said that the Lord God had left heaven before the appointed day. That day Eve went through Eden and came to a tree. What tree was it? The one the Lord God had pointed out when he gave his command. A serpent was on that tree. “Eat this fruit,” the serpent told Eve. “We must not eat it,” Eve answered. “The Master told Adam and me not to.” Again the serpent urged her to eat, and Adam with her. Eve ate, and Adam ate of the same fruit. They knew evil and good, as the Lord God knows. The serpent had plucked the fruit, and Eve had taken it. At once their eyes were opened. Eve saw that Adam was naked, and both were ashamed. (003v, 001r)
 
 The sixth time God’s angel spoke to Elijah the prophet, he said, “Elijah, Satan committed this deadly sin.” Satan had been commanded to bow before the Father of heaven, the Lord from heaven. The seventh time, the angel said to Elijah, “The Lord God came down from heaven into the land of Eden.” (001r)
 
@@ -196,7 +196,7 @@ Pilate asked Jesus, “You say you are the Son of God. How is your preaching rig
 
 Pilate said, “You say you are King of the Jews.” Jesus answered, “Those are your words, Pilate. I am the true Son of the living God.” (041r)
 
-Pilate said, “This is a righteous man.” But the Jews shouted, “Crucify the Lord, Pilate! Put this accursed man on the cross!” There was talk of the emperor and of crucifixion. Then Pilate said, “Take him.” (041r)
+Pilate said, “This is a righteous man.” But the Jews shouted, “Crucify the Lord, Pilate! Put this accursed man on the cross!” They warned Pilate of the emperor if he released the Lord, and demanded that the righteous man be crucified. Then Pilate said, “Take him.” (041r)
 
 At the third hour, Jesus was brought before King Herod, Pilate’s friend. (041r)
 
@@ -204,7 +204,7 @@ Shouts rose from every direction as they accused Jesus: “He is a heretic and a
 
 Herod mocked Jesus. “Is this the Son of God?” he asked. Someone said, “Speak, Lord Jesus, and answer Herod.” Herod went on mocking him. Jesus said to him, “I am the true Son of the living God. I am going to my Father, and on the day of judgment I will judge the living and the dead.” Herod brought a stone and a vessel of water. Various sick people were brought before Jesus. He asked Jesus to perform a miracle, but Jesus did not perform a single one. Herod had hoped to see a miracle, and he questioned him. (042v–043r)
 
-Herod had Jesus brought to his friend Pilate. No answer was given. Jesus was brought back before Pilate at the sixth hour, and many sat in judgment on him. The Jews asked Pilate whether Herod would crucify him. The Jews wrote of the emperor and demanded the crucifixion of the righteous man. Pilate ordered the soldiers to bring two thieves with Jesus. (043r–043v)
+Herod had Jesus brought to his friend Pilate. No answer was given. Jesus was brought back before Pilate at the sixth hour, and many sat in judgment on him. The Jews asked Pilate whether Herod would crucify him. The Jews invoked the emperor and demanded the crucifixion of the righteous man. Pilate ordered the soldiers to bring two thieves with Jesus. (043r–043v)
 
 Jesus was shut inside the house, where Pilate sent four soldiers to him. They whipped him, and then two men flogged him at the pillar. The second time, two Jews began to flog him. The Jews flogged the Lord Jesus Christ in pairs, then left. One soldier remained with Jesus. Jesus had been bound tightly. (043v)
 
@@ -236,7 +236,7 @@ They laid Jesus on the cross and nailed down one hand. Then they pulled on his h
 
 The inscription concerning Jesus Christ was written in three languages. On a tablet Pilate wrote, “Jesus of Nazareth, King of the Jews.” The Jews said, “Do not write ‘King of the Jews.’ Write ‘Jesus of Nazareth.’” Pilate answered, “I, Pilate, have written what I have written.” (050v)
 
-The two thieves were crucified beside the Lord, and he called to them. At the ninth hour, on the cross, Jesus called on his Father, the God of heaven. Mary’s anguish was greater than the pain of the Lord’s three long nails. Jesus said, “I thirst.” His apostles bought sweet wine for him to drink, but the high priests took it and did not give it to the Lord. The drink was for the Jews. The Jews brought vinegar and hyssop. They wiped his face with a sponge that held wine, and a little wine reached his mouth. (050v, 051v)
+The two thieves were crucified beside the Lord, and he called to them. At the ninth hour, on the cross, Jesus called on his Father, the God of heaven. Mary’s anguish was greater than the pain of the Lord’s three long nails. Jesus said, “I thirst.” His apostles bought sweet wine for him to drink, but the high priests took it and did not give it to the Lord. They gave it to the Jews to drink instead. Then the Jews brought the Lord vinegar and hyssop. They wiped his face with a sponge that held wine, and a little wine reached his mouth. (050v, 051v)
 
 Then Jesus prayed from the cross, “Father, God of heaven, I offer my soul into your hands.” Jesus surrendered his soul and breathed his last. Here ends the Passion, the suffering of the Lord Jesus. (051v–052r)
 
@@ -256,7 +256,7 @@ The two Marys came to the people gathered there and brought Nicodemus. Jesus was
 
 Here begins this holy gospel, written by Saint Mark. In the seventh chapter, the three Marys bought spices and went to Christ’s tomb to anoint Jesus. They were Mary Salome, Mary the mother of James, and Mary Magdalene. They were going to lift the stone from the tomb, but when they arrived, they found it rolled away. They went in and did not see Jesus, but they saw an angel in the form of a young man sitting on the left. One of the women was startled, thinking he was a ghost. “Do not be afraid,” the angel said to the three Marys. Startled, they rose, mourning for the Lord. The angel went on, “You seek Jesus who was crucified. He has risen from the dead. Go into Galilee and tell the Lord’s disciples and Peter.” Here ends this holy gospel. (054v–055v)
 
-The women left the tomb, but Mary Magdalene returned. The Lord Jesus appeared to her in the form of a gardener and spoke to her as she mourned and sought the crucified Jesus. There was talk of a shepherd and of a light seen in heaven. Mary stooped and bowed down into the tomb, where a light shone. The Lord Jesus stood before her. Mary turned and at once recognized her Master and Lord. He told her to go to his apostles. Mary went to the other two women and wanted to tell them that she had seen the Master in the form of a gardener. (055v–057r)
+The women left the tomb, but Mary Magdalene returned. The Lord Jesus appeared to her in the form of a gardener and spoke to her as she mourned and sought the crucified Jesus. A shepherd said he had seen a light in heaven. Mary stooped and bowed down into the tomb, where a light shone. The Lord Jesus stood before her. Mary turned and at once recognized her Master and Lord. He told her to go to his apostles. Mary went to the other two women and wanted to tell them that she had seen the Master in the form of a gardener. (055v–057r)
 
 The Lord Jesus Christ stood alive among the three Marys, these sisters from Jerusalem. He said, “This is God’s commandment to you: the Lord shows mercy, so believe in the Lord and in what is his, from God the Father, forever and ever. Amen.” The Lord Jesus spoke of the three Marys, who had looked into the tomb. Mary Magdalene said that she had seen the Lord risen from the dead. Then Jesus Christ left the three Marys. Here ends this holy gospel. (057r)
 
@@ -274,9 +274,9 @@ Here begins this holy gospel. In the first chapter, Saint Luke writes that two a
 
 The two apostles drew near to Jesus, and he joined their conversation. “Brothers, you two apostles of the Lord, what are you discussing with one another?” Luke answered, “How can you not know about the miracles in Jerusalem or how the leaders of the Jews crucified this righteous Jesus? He came into the world, preached, and performed many miracles. There was light for blind eyes, and the dead were raised. The lame were healed, and so were those possessed by evil. On the third day the Lord rose from the dead. A woman brought the news to two apostles: ‘The Lord has risen from the dead.’” (060r–060v)
 
-Jesus told them that the Son of God was to die and rise from the dead through God the Father in heaven. He explained the scriptures, beginning with Adam’s trespass. Cleopas said to Luke, “The Lord wants to say something good to us, foolish as we are.” Then Jesus said, “Abel symbolizes Jesus crucified. How slow of heart you are! Abel died at his brother’s hand, and Jesus died at the hands of his own countrymen. Noah foreshadows Jesus crucified. Just as Noah redeemed every world through wood, so Jesus, crucified, saved all of Adam’s line.” (061r–061v)
+Jesus told them that the Son of God was to die and rise in glory through God the Father in heaven. He explained the scriptures, beginning with Adam’s trespass. Cleopas said to Luke, “The Lord wants to say something good to us, foolish as we are.” Then Jesus said, “Abel symbolizes Jesus crucified. How slow of heart you are! Abel died at his brother’s hand, and Jesus died at the hands of his own countrymen. Noah foreshadows Jesus crucified. Just as Noah redeemed every world through wood, so Jesus, crucified, saved all of Adam’s line.” (061r–061v)
 
-Jesus also spoke of Abraham as a figure of himself crucified. Through his angel, the Lord God had said, “Abraham, take your son Isaac and sacrifice him to the Lord.” Abraham tied the bundle of wood onto Isaac and took the sword, intending to kill his son. They went on to the mountain for the sacrifice. Isaac asked, “Father, we have the donkey and a long way to go, but where will we get the sheep and the lamb?” Abraham answered, “The ox for the offering comes from the Lord God.” Abraham tied the bundle of wood again and was about to kill Isaac as an offering to the Lord. Then the Lord God called from the cloud through his angel: “Stop, Abraham! This is the Lord’s love for all the world. Peace from the Lord.” Then Jesus said, “Just as Isaac was to be offered by his father, so the crucified Jesus was offered by God the Father and rose from the dead through the Father in heaven.” (061v–062v)
+Jesus also spoke of Abraham as a figure of himself crucified. Through his angel, the Lord God had said, “Abraham, take your son Isaac and sacrifice him to the Lord.” Abraham tied the bundle of wood onto Isaac and took the sword, intending to kill his son. They went on to the mountain for the sacrifice. Isaac asked, “Father, we have the donkey and a long way to go, but where will we get the sheep and the lamb?” Abraham answered, “The ox for the offering comes from the Lord God.” Abraham tied the bundle of wood again and was about to kill Isaac as an offering to the Lord. Then the Lord God called from the cloud through his angel: “Stop, Abraham! This is the Lord’s love for all the world. Peace from the Lord.” Then Jesus said, “Just as Isaac was to be offered by his father, so the crucified Jesus was offered by God the Father and rose in glory through the Father in heaven.” (061v–062v)
 
 When Jesus and the two apostles reached Emmaus, he told them, “Go on, for I have a long way to travel.” But the two apostles persuaded him to stay with them. Together they went into an inn and sat at the table. The apostles brought a cup, water, and wine. Jesus took one cup and blessed it. There was a cloud as he blessed the bread and wine. The two apostles ate and drank, and immediately, in the Holy Spirit, they recognized him as the true Son of God, the Lord Jesus. The two apostles saw the Lord Jesus Christ vanish. Here ends this holy gospel. (062v–063r)
 
@@ -350,13 +350,13 @@ The Holy Spirit goes out from the Father, and the Son comes forth from him as we
 
 How is it that heaven and earth can quake? (083v)
 
-Sixty years after the crucifixion of the Lord Jesus Christ, Saint Augustine went to the seashore. He wanted to understand how Father, Son, and Spirit could be three and yet one God. The account speaks of the sun at morning, evening and noon. Then Augustine found a little son of the Lord God sitting by the sea. The boy had dug a pit in the sand and was scooping seawater into it with a spoon. “What are you trying to do?” Augustine asked. “Scoop this sea into this pit,” the boy answered. Augustine said, “How could you possibly do that?” The little son of the Lord God replied, “I can scoop this sea into this pit sooner than you can understand how the three are one God.” With those words, the boy vanished from Augustine’s sight. (084r–084v)
+Sixty years after the crucifixion of the Lord Jesus Christ, Saint Augustine went to the seashore. He wanted to understand how Father, Son, and Spirit could be three and yet one God. The same sun shines at morning, evening and noon. Then Augustine found a little son of the Lord God sitting by the sea. The boy had dug a pit in the sand and was scooping seawater into it with a spoon. “What are you trying to do?” Augustine asked. “Scoop this sea into this pit,” the boy answered. Augustine said, “How could you possibly do that?” The little son of the Lord God replied, “I can scoop this sea into this pit sooner than you can understand how the three are one God.” With those words, the boy vanished from Augustine’s sight. (084r–084v)
 
 Augustine could understand many things, but he had to take the Trinity on faith. The true Christian believes in one God. Whoever keeps God’s commandments and does not sin is saved and has the land of heaven. Those who are not saved suffer forever and ever. Amen. (084v)
 
 Saint James says in his apostolic letter, “Whoever breaks one commandment stands guilty of all before the Lord.” How can breaking one mean breaking them all? Because it is the Lord God who gives them. In the Old Testament, God gave Father Abraham seventy-seven commandments through his angel. (084v–085r)
 
-The Lord Jesus Christ is the Son of the living God. He shed his blood for others. The Lord redeems some from the fire of hell, but many remain. The ten commandments are named. The true Christian believes in one God. (085r)
+The Lord Jesus Christ is the Son of the living God. He shed his blood for others. The Lord redeems some from the fire of hell, but many remain. By the ten commandments the true Christian believes in one God. (085r)
 
 Whoever keeps God’s commandments and does not sin is saved and has the land of heaven. Those who are not saved suffer forever and ever. Amen. Saint Augustine says that many believe God can be present in the bread we take into our mouths. (085v)
 
@@ -370,7 +370,7 @@ In the eighteenth chapter of his gospel, Saint Matthew says that whoever does no
 
 Here begins this holy gospel. Saint Luke writes in the sixth chapter that the Lord Jesus spoke to his apostles and the Jewish people. There was a rich man who dressed in linen and purple and feasted day after day. A man named Lazarus came to his house, covered with wounds from head to foot. The rich man seated lords, ladies, kings, emperors, and lords of many kinds at his table. Lazarus asked for alms, but the rich man gave him nothing and drove him away. (088v–089r)
 
-Covered with sores, Lazarus lay outside the gate, longing for the crumbs that fell from the rich man’s table, but he was given none. The rich man had many dogs, and they came and licked Lazarus’s wounds. Lazarus, who was lame, found more mercy in the dogs than in the rich man, yet he still believed in mercy. Then Lazarus died. God the Father, the Most High, sent an angel from the glory of heaven, and the angel carried Lazarus into the bosom of Abraham the forefather. The rich man saw what the angel of the heavenly Father had done for Lazarus. (089r–089v)
+Covered with sores, Lazarus lay outside the gate, longing for the crumbs from the rich man’s table, but he was given none. The rich man had many dogs, and they came and licked Lazarus’s wounds. Lazarus found more mercy in the dogs than in the rich man, yet he still believed in mercy. Then Lazarus died. God the Father, the Most High, sent an angel from the glory of heaven, and the angel carried Lazarus into the bosom of Abraham the forefather. The rich man saw what the angel of the heavenly Father had done for Lazarus. (089r–089v)
 
 Then the rich man died and was buried in hell. In his suffering, he saw Lazarus in Father Abraham’s bosom and cried out, “Father Abraham, tell Lazarus to dip his little finger in water and cool my tongue! Cool the flame in my soul, and remember my body!” (089v)
 
@@ -394,7 +394,7 @@ Here begins this holy gospel. Saint Luke writes in the fourteenth chapter of his
 
 “Their answers were reported to the Lord God. Not one of them came to the dinner. The Lord God said, ‘These people have excused themselves from the Lord God’s dinner.’ He told his servant, ‘Go along the roads and roadsides, through the town and to the town gate. Find the poor in spirit, the lame, and those who hunger and thirst in spirit.’ The servant found them, and everyone went into the Lord God’s house, and the angel too. The angel, the servant, told the Lord that it was done. Then the master told the angel to go out again, to one place and another.” (094r–094v)
 
-Then a Jew rose at the table and cried, “Blessed are the poor in spirit, for theirs is the kingdom of heaven!” The Lord Jesus said, “The Jew speaks rightly about the poor in spirit and the kingdom of heaven. The rich man, the Lord God, prepared a supper and invited many. Many do not come to our rich Lord God’s dinner. The thief does not come to the supper.” Here ends this holy gospel. (094v)
+Then a Jew rose at the table and cried, “Blessed are the poor in spirit, for theirs is the kingdom of heaven!” The Lord Jesus said, “The Jew speaks rightly about the poor in spirit and the kingdom of heaven. The rich man, the Lord God, prepared a supper and invited many. Many do not come to our rich Lord God’s dinner: the proud man, the man ruled by his senses, and the thief.” Here ends this holy gospel. (094v)
 
 Here begins this holy gospel. Saint John writes in the sixth chapter of his book: the Lord Jesus said to his apostles and the Jewish people, “You are to eat the Lord’s body and drink the Lord’s blood.” (095r)
 
@@ -420,9 +420,9 @@ If the rich man wants to love God, let him first love his brother as himself. It
 
 Let the rich man, with the Lord’s apostles, love everyone as himself. The rich man who does so inherits heaven and is taken up to God the Father, the Son, and the Holy Spirit. (099v–100r)
 
-The prophet Elijah carried fire up to heaven. He worked many miracles: the blind received sight, the dead were raised up, and the lame and those possessed by evil were healed. (100r)
+The prophet Elijah was taken up to heaven by fire. He worked many miracles: the blind received sight, the dead were raised up, and the lame and those possessed by evil were healed. (100r)
 
-Church fathers and pagans wrote about Elijah. Among those who wrote of him were a pagan church father, a scholar, another pagan church father, another scholar, and pagan Pharisees. Three church fathers wrote, and Saint Augustine also wrote of Elijah. (100r–100v)
+Church fathers and pagans wrote about Elijah. Among those who wrote of him were a church father, a scholar and a pagan; after these another pagan, church father and scholar; and after these a scholar and the pagan Pharisees. Three church fathers wrote, and Saint Augustine also wrote of Elijah. (100r–100v)
 
 The Lord God, the Creator, came before the sun and moon, and Elijah is still alive. Five hundred and thirty years passed from Adam to the time when the Lord God destroyed five towns. Another forty-six years passed after that destruction. (100v)
 
@@ -466,7 +466,7 @@ Love the Lord God. (109v)
 
 Here begins this holy gospel. Saint Luke writes in the ninth chapter: Jesus went to Jerusalem, then to the Mount of Olives opposite the city. The Son of God looked down toward Jerusalem and cried out, “Jerusalem, Jerusalem! Great misery will come upon you. Who believes the faith I preach? I, the Son of God, weep for Jerusalem. There will be a trench and an army at Jerusalem. Your enemies will surround you and hem you in. Every Jew will be taken captive and crucified, and many Jews will die of hunger. Great misery will come upon Jerusalem.” The Roman general Vespasian and his son Titus would later destroy Jerusalem, leaving no stone upon another. (109v–110v)
 
-Jesus entered the temple in Jerusalem and found merchants there, including sellers of doves. He made a whip of cords and drove out all the Jews. “This is a house of prayer, built for God the Father, but you Jews have made it a house of thieves.” Jesus stayed there from Palm Sunday to Wednesday. Here ends this holy gospel. (110v)
+Jesus entered the temple in Jerusalem and found merchants there, including sellers of doves. He made a whip of cords and drove out all the Jews. “This is a house of prayer, built for God the Father, but you Jews have made it a house of thieves.” Jesus stayed there from Palm Sunday until Great Wednesday. Here ends this holy gospel. (110v)
 
 The Son of God wept five times. The first was when the Lord God destroyed five towns: the Son of God did not merely shed tears, but grieved deeply. The second was at his birth in Bethlehem, when Jesus foresaw the suffering that lay ahead. The third was on Palm Sunday, as he sat looking at Jerusalem. He wept not only for its houses and tall buildings, but for those he had created, for he foresaw what would happen to them. (111r)
 
@@ -476,9 +476,9 @@ The fourth time Jesus wept was on Holy Tuesday, when he called Lazarus from the 
 
 The fifth time Jesus wept was on Good Friday, when he was crucified. Jesus did not merely shed tears: he grieved deeply for the people, groaning and troubled, because they did not believe in the Lord. He foresaw that the Jewish people would all be scattered and would not have the heavenly Jerusalem. Here ends this apostle’s holy gospel. (112v)
 
-In the year of judgment, the angels will separate the evil angels. The firstborn sheep and the younger sheep are separated. In the year of judgment, one gate leads to hell and the other to heaven, where there is great joy. (112v–113r)
+In the year of judgment, the angels will separate the evil angels. The firstborn sheep and the younger sheep are separated. Then one gate leads to hell and the other to heaven, where there is great joy. (112v–113r)
 
-Here begins this holy gospel. Saint Matthew writes in the first chapter that Jesus said to his apostles and the Jewish people, “There is one rich Lord God, and he has two sons.” The younger son said to his Father, “Father God, give me my share.” The son received great riches from God the Father, taking what was rightfully his. He went away to a far land and began to squander everything in reckless living. Many years passed, and hunger came upon him. “What am I going to eat?” he asked. His riches from God the Father were the five senses: sight, speech, hearing, love, mercy, faith, and righteousness. (113r–113v)
+Here begins this holy gospel. Saint Matthew writes in the first chapter that Jesus said to his apostles and the Jewish people, “There is one rich Lord God, and he has two sons, the angel and the soul.” The younger son, the soul, said to his Father, “Father God, give me my share.” The son received great riches from God the Father, taking what was rightfully his. He went away to a far land and began to squander everything in reckless living. Many years passed, and hunger came upon him. “What am I going to eat?” he asked. His riches from God the Father were the five senses: sight, speech, hearing, love, mercy, faith, and righteousness. (113r–113v)
 
 The son went to an evil swineherd and tended his pigs. Hungry, he turned to the pigs’ husks for food. “My Father God’s labourers and servants eat their fill of tasty bread. They have more to eat than I do. Lord God, have mercy! I will go to my Father in humility and ask to be one of his hired servants.” (113v–114r)
 
@@ -520,7 +520,7 @@ Jesus said, “The Father, the God of heaven, gave Adam every good thing and spa
 
 Adam slept in Paradise. When the first hour ended, the Holy Spirit entered and said, “This is the garden.” The Lord God took Adam’s rib and created Eve. Jesus called Eve “your mother.” Adam laughed and said, “This is bone of bones. We are two souls, yet we are one.” (122v–123r)
 
-The Lord—Father, Son, and Spirit—left the land of heaven. Eve went to a tree in Eden. What tree? The one the Lord God’s commandment was about. There she saw a serpent, who said, “Eve, eat this fruit.” Eve answered, “We won’t eat it. The Master told us not to.” The serpent spoke to her again of eating, she and Adam. Eve ate, and so did Adam. They came to know good and evil as the Lord God knew them. The serpent had plucked the fruit, and Eve had taken it and given it to Adam. Their eyes opened at once. Eve saw that Adam was naked, and both were ashamed. Jesus said that this sin was the work of Satan, whom God the Father had put out of heaven into hell. (123r–124r)
+The Lord—Father, Son, and Spirit—left the land of heaven. Eve went to a tree in Eden. What tree? The one the Lord God’s commandment was about. There she saw a serpent, who said, “Eve, eat this fruit.” Eve answered, “We won’t eat it. The Master told us not to.” Again the serpent urged her to eat, and Adam with her. Eve ate, and so did Adam. They came to know good and evil as the Lord God knew them. The serpent had plucked the fruit, and Eve had taken it and given it to Adam. Their eyes opened at once. Eve saw that Adam was naked, and both were ashamed. Jesus said that this sin was the work of Satan, whom God the Father had put out of heaven into hell. (123r–124r)
 
 When the second hour ended, the Lord—Father, Son, and Spirit—came from heaven into Eden. “Adam, where are you?” the Lord God asked. Adam said that he was hiding. “Why are you hiding, Adam?” “Because I am naked,” Adam said. “Why are you naked, Adam?” Adam answered, “Eve gave me food to eat.” Then the Lord asked, “Where are you, Eve?” Eve answered him. “Why?” he asked. “Because I am naked,” Eve said. “Why are you naked, Eve?” She answered, “The serpent gave me food.” (124r–124v)
 
@@ -604,7 +604,7 @@ The Virgin Mary went up to the king. He received her and knew who she was. Then 
 
 In time the blessed Virgin Mary appeared in the image to the baptized woman, in full sight of all the people. She said, “Love this woman. The Lady is good and is not to be mocked.” The blessed Virgin Mary departed. May the people be forgiven. (147v–148r)
 
-The account tells of a man named Adam who travelled by way of Jerusalem to the town of Jericho. As Adam crossed a field, a deer came, and he fell among deer in the field. Adam fled across the field and went down into a pit. He caught hold of a tree that grew out into it and hung there. (148r–148v)
+A man named Adam travelled by way of Jerusalem to the town of Jericho. As Adam crossed a field, a deer came, and he fell among deer in the field. Adam fled across the field and went down into a pit. He caught hold of a tree that grew out into it and hung there. (148r–148v)
 
 Two mice, one black and one white, gnawed halfway through the tree. Then Adam saw a dragon, which cried out to him. Adam was in danger whether he climbed up to the deer or hung on to the tree. If he bent down, the dragon would tear him apart. He was blinded by terror. (148v–149r)
 
@@ -630,7 +630,7 @@ In the gospel the Lord Christ, the Son of the Lord, tells of a man who went into
 
 Let everyone say, “Thanks be to the Lord God for his holy mercy.” Those who fear the Lord and repent of their sins find mercy and give thanks. (152v–153r)
 
-Saint John tells of the thief crucified with Christ. The thief recognized at once that Jesus was the true Son of God. He was filled with the grace of the Holy Spirit and cried out from his cross, “Master, remember me when you go into the Lord’s kingdom.” The other thief also asked the crucified Lord to remember him in his kingdom. The first thief cried, “He is a righteous man. The rest of us, the thieves, deserve to die.” The Lord Jesus turned his head toward the thief and said, “Believe in the Lord. Believe.” The thief had spoken to Jesus before entering Paradise. (153r–153v)
+Saint John tells of the thief crucified with Christ. The thief recognized at once that Jesus was the true Son of God. He was filled with the grace of the Holy Spirit and cried out from his cross, “Master, remember me when you go into the Lord’s kingdom.” The other thief, crucified beside the Lord, challenged him to save them if he could. The first thief cried, “He is a righteous man. The rest of us, the thieves, deserve to die.” The Lord Jesus turned his head toward the thief and said, “Believe in the Lord. Believe. This day you will be with me in Paradise.” (153r–153v)
 
 Moses writes that the righteous receive the reward they deserve. The fire of purification is not the torment of hell. The soul that comes out of purification rejoices, for it goes before the face of the Lord Jesus Christ. Here ends this holy gospel. (153v–154r)
 
@@ -676,7 +676,7 @@ Love the Lord. The woman in Saint Luke’s gospel is the mother Church of the Ch
 
 Saint Luke tells how four men carried the dead son. They are the four ways that lead the soul to death: not loving the Lord God, thievery, lack of humility, and living without God. As the widow’s son was carried out, so the soul is cast out without repentance or confession. (165r–165v)
 
-Saint Luke gives this example in the gospel: instead of loving the Most High Lord God above all creation, the son worships created things. On the first way, the dead son goes without love for God. On the second way, the dead son goes as a thief who has not repented. On the third way, the dead son goes without humility before God. On the fourth way, the dead son goes without God in anything he does. Whoever sins dies. Like the four bearers, these four ways carry the dead soul out through the town gate, into hell and everlasting condemnation. (165v–166v)
+Saint Luke gives this example in the gospel: instead of loving the Lord God Most High, Creator of all, the son worships created things. On the first way, the dead son goes without love for God. On the second way, the dead son goes as a thief who has not repented. On the third way, the dead son goes without humility before God. On the fourth way, the dead son goes without God in anything he does. Whoever sins dies. Like the four bearers, these four ways carry the dead soul out through the town gate, into hell and everlasting condemnation. (165v–166v)
 
 Moses truly writes: love the Lord God Most High, Creator of all, with all your soul, all your might, and all your heart. And love your brother as yourself, for the land of heaven is yours. Here ends this holy gospel. (166v)
 
@@ -702,9 +702,9 @@ Jesus did not say, “I healed this woman.” He said, “This woman’s faith h
 
 Jesus told her father and mother, “Bring wine and bread. Give her something to eat and drink.” She walked, and she ate and drank. Jesus told them not to spread the news, yet it reached all heaven and earth. Here ends this holy gospel. (172r–172v)
 
-Let the Lord God be loved. Here begins this holy gospel. Saint Stephen the king writes. The heads of this world, a priest, the baptized and the farming people are named. A rich lord went on a long journey. He had three servants: to the first he gave one gold talent, to the second three gold talents, and to the third five gold talents. (172v–173r)
+Let the Lord God be loved. Here begins this holy gospel. Saint Stephen the king writes this word to the heads of this world: to lord and priest, to the wise king, to every baptized lord and to the people who farm the land. A rich lord went on a long journey. He had three servants: to the first he gave one gold talent, to the second three gold talents, and to the third five gold talents. (172v–173r)
 
-The Lord gave us the five senses. Each of us, according to our ability, should seek mercy, pray, give alms, and believe. One servant spoke of baptism and being saved, and asked, “What are we servants to do?” A priest, a king and the farming people are named, and then the soul, four times. Here ends this holy gospel. Love the Lord. (173r)
+The Lord gave us the five senses. Each of us, according to our ability, should seek mercy, pray, give alms, and believe. One servant spoke of baptism and being saved, and asked, “What are we servants to do?” The priest, the wise king, the baptized lord and the farming man: a soul, a soul, a soul, a soul. Here ends this holy gospel. Love the Lord. (173r)
 
 Many years later, the rich lord returned and called his three servants to account. He called first the one who had received five gold talents. “Give an account, servant,” he said. “This is how I have done what pleases the Lord God,” the servant answered. “Twice five gold talents.” “Go, servant, into the Lord’s house,” said the rich lord, “to the Lord’s Father, to God the Father, where there is joy forever and ever. Amen.” (173v–174r)
 
@@ -754,7 +754,7 @@ Heraclius then went straight to Ctesiphon to find Chosroes, who lived in a tower
 
 Heraclius entered the tower and told Chosroes to believe in the God of Heraclius, threatening him with death. Then Heraclius beheaded him. Heraclius had the tower pulled down. Heraclius left Chosroes’s son and a woman there, took the wood of the Cross, and carried it back toward Jerusalem with his army. (185r–185v)
 
-At the city gate, God’s angel called out to him in the words of the Lord Christ: “I carried the wood of the Cross out of Jerusalem in humility, not in pride.” The angel spoke of sitting upon an ass. Heraclius took off his purple robes and shoes and bowed his head, and carried the wood of the Cross to Jerusalem. Then God’s angel opened the city gate. (185v–186r)
+At the city gate, God’s angel called out to him in the words of the Lord Christ: “I carried the wood of the Cross out of Jerusalem in humility, not in pride, and I sat upon an ass.” Heraclius took off his purple robes and shoes and bowed his head, and carried the wood of the Cross to Jerusalem. Then God’s angel opened the city gate. (185v–186r)
 
 The emperor placed the wood of the Cross in the temple and thanked the Lord God in prayer. The holy Cross was to be raised, and its feast was to be observed throughout the world. The wood of the holy Cross brings us healing and miracles, and it bears witness against the devil. The Lord God stands against the devil. (186r–186v)
 
@@ -774,11 +774,11 @@ On a Sunday Jesus was baptized on Mount Carmel, where the Holy Spirit appeared i
 
 On a Sunday Jesus raised a widow’s son from the dead in Nain. Before that, on a Sunday, he gave sight to a blind man beside the road at Jericho. He went into Jerusalem with his apostles, and on a Sunday he drove an evil spirit out of someone there. At thirty-three and a half, he broke five baked loaves for five thousand people on a Sunday. (189v–190r)
 
-At thirty-three and a half, the Lord went from Galilee across the Red Sea to a mountain. On Sunday he entered Jerusalem to suffer. He was thirty-three and a half. On Monday he preached about many miracles. On Tuesday he raised Lazarus from the dead. On Wednesday Judas sold him for thirty pieces of silver. On Thursday he held the supper and was taken captive. On Friday he was crucified, and the evil one was bound. On Saturday he was in hell and destroyed it. (190r–190v)
+At thirty-three and a half, the Lord went from Galilee across the Red Sea to a mountain. On Sunday he entered Jerusalem to suffer. On Monday he preached about many miracles. On Tuesday he raised Lazarus from the dead. On Wednesday Judas sold him for thirty pieces of silver. On Thursday he held the supper and was taken captive. On Friday he was crucified, and the evil one was bound. On Saturday he was in hell and destroyed it. (190r–190v)
 
-On Sunday the Lord rose from the dead and appeared to his apostles. He appeared first to the Virgin Mary in Bethany, then to Mary Magdalene at the tomb, and a third time to forty people on the road to Jerusalem. He also appeared to two apostles, Luke and Cleopas, who were travelling on Sunday from Jerusalem to a town called Emmaus. There they recognized him, and the Lord Jesus blessed bread, wine, and water. His fifth appearance was on Sunday in Jerusalem, to ten apostles. (190v)
+On Sunday the Lord rose from the dead and appeared to his apostles. He appeared first to the Virgin Mary in Bethany, then to Mary Magdalene at the tomb, and a third time to forty people on the road to Jerusalem. He also appeared to two apostles, Luke and Cleopas, who were travelling on Sunday from Jerusalem to a town called Emmaus. There they recognized him, and the Lord Jesus blessed bread, wine, and water. His fifth appearance was on Sunday in Jerusalem, to ten apostles behind closed doors. (190v–191r)
 
-The apostles were behind the gate. Eight days after Christ’s crucifixion, the Lord Jesus appeared on a Sunday in Jerusalem to the twelve apostles, Thomas among them, and to all the world. (191r)
+Eight days after Christ’s crucifixion, the Lord Jesus appeared on a Sunday in Jerusalem to the twelve apostles, Thomas among them, and to all the world. (191r)
 
 Forty days after the crucifixion, the apostles were sitting at table in Jerusalem, in the house where Jesus had held the supper. The crucified Lord appeared to them before leaving for his Father in heaven. Two angels in white clothes appeared and said, “You men of Galilee, why do you look upon the Lord with joy as he leaves for heaven’s town? He will come again in the year of judgment to judge the living, who are saved, and the dead, who are damned.” These are the words of the living Lord, who left this world for heaven’s land. May the Lord God be loved; praise and thanks be given to him. (191r–191v)
 
@@ -786,7 +786,7 @@ Here begins this holy gospel. Saint Luke writes in the second chapter: Forty day
 
 The Lord Jesus blessed holy Simeon, and the Lord forgave Simeon’s sin. Simeon took the Lord to his breast and carried him into the Jerusalem temple, and Mary went in with them. There Simeon raised Jesus in his hands and spoke of the Lamb, of the Lord Jesus Christ in this world and in heaven’s land, and of the cross. Through the Lord, blessing would reach the whole world, forever and ever. Amen. Here ends this holy gospel. (192v–193r)
 
-The Lord God is love. A chapter of righteous Moses is cited here. Simeon left this world and announced to the holy fathers, the forefathers and the prophets in the netherworld, “The Lord is born. See, you are saved, and many others.” (193r)
+The Lord God is love. Righteous Moses writes of it in one chapter. Simeon left this world and announced to the holy fathers, the forefathers and the prophets in the netherworld, “The Lord is born. See, you are saved, and many others.” (193r)
 
 In the holy gospel the Lord says, “I am the holy gospel. I turned water into wine. I brought light to the blind, drove evil out of people, raised the dead, and healed lepers. I take up the cross.” (193r)
 
@@ -804,7 +804,7 @@ Jesus told his disciples, “Whoever among you is holy before the Lord is the se
 
 Here begins this holy gospel. Saint Matthew writes that Jesus said to his apostles and the Jewish people, “Whoever wants to go to the Lord must renounce this whole world of ours. Let us take our cross on our shoulder and go to the Lord. What does a person gain by winning the world’s riches if he gives up his soul for them? What can anyone give in exchange for his soul? Each person will be judged according to his deeds, and saved or damned accordingly.” (197r–197v)
 
-Jesus said to the Jews, “Until now you have not believed what I preach to you. In the year of judgment you will see the glorified Son of God in the body.” Then Jesus spoke of Peter, one of them, and of the apostles seeing the glorified Son of God. Here ends this holy gospel. (198r)
+Jesus said to the Jews, “Until now you have not believed what I preach to you. In the year of judgment you will see the glorified Son of God in the body.” Then Jesus answered Peter, “One among you apostles will see the glorified Son of God.” Here ends this holy gospel. (198r)
 
 A holy prophet was taken up, and so was Elijah the prophet. Whoever keeps God’s commandment does not commit sin. Many who keep God’s commandment are saved and suffer no pain, forever and ever. Amen. The names of our people are written in heaven’s house. At death they are there, body and soul, forever and ever. Amen. (198v)
 
@@ -874,15 +874,15 @@ As Jesus entered Jerusalem, the Jews shouted with great joy, “You are the son 
 
 Jesus entered the temple in Jerusalem and drove out the moneychangers and the dove sellers. “This temple is a house of prayer, but you have made it a den of thieves.” A little boy cried out that Jesus was the king of the Jews. One of the Jews said, “Master, listen to what this child is saying: ‘Hosanna! He is the king of the Jews!’” Jesus said, “If this little boy did not speak, the earth, the rocks, and every stone would cry out to me, ‘Son of David, king of the Jews!’” Here ends this holy gospel. (010r–010v)
 
-May the Lord God be loved. The Jews wanted to seize the Lord in Jerusalem. There was talk of a cup, and of taking a head. He could find nowhere to stay in Jerusalem, though he was the Creator, Lord of heaven and earth, Lord of lords and King of kings. The holy prophets had foretold that he would find no lodging. (010v, 013r)
+May the Lord God be loved. The Jews wanted to seize the Lord in Jerusalem. He could find nowhere to stay in Jerusalem, though he was the Creator, Lord of heaven and earth, Lord of lords and King of kings. The holy prophets had foretold that he would find no lodging. (010v, 013r)
 
 Jesus went to Bethany and stayed there, giving many thanks. When he returned in the morning, many were sad. (013r)
 
 Moses receives three tablets, and the Lord God writes on them through his angel. (013v)
 
-In Jerusalem, two church fathers read those three chiselled stone tablets. The Lord God had given them to Moses through his angel and written three commandments on them. Thanks be to the Lord God. Three thousand five hundred and seventy years passed from Adam’s trespass to the giving of the tablets to Moses. (218r)
+In Jerusalem, two scribes read those three chiselled stone tablets. The Lord God had given them to Moses through his angel and written three commandments on them. Thanks be to the Lord God. Three thousand five hundred and seventy years passed from Adam’s trespass to the giving of the tablets to Moses. (218r)
 
-The two church fathers who read Moses’s tablets were also high priests: Gamaliel and Nicodemus. Two servants came to learn from them. One was a man named Saul; the other was Saint Stephen, the first martyr. The two servants, Saul and Stephen, are remembered here as apostles and believers in Christ, both from Damascus. (218r–218v)
+The two scribes who read Moses’s tablets were also high priests: Gamaliel and Nicodemus. Two servants came to learn from them. One was a man named Saul; the other was Saint Stephen, the first martyr. The two servants, Saul and Stephen, are remembered here as apostles and believers in Christ, both from Damascus. (218r–218v)
 
 This was at the time when the Lord Christ was crucified. The Jewish leaders sought to wipe out faith in Christ, and those who bore his name suffered, even in distant countries. Holy Stephen cried out in a loud voice and confessed the name of Christ. (218v, 217r)
 
@@ -922,6 +922,6 @@ Lord, have mercy on me for my sins. Have mercy on my soul. I fasted on Friday. I
 
 On Saturday we remember Michael. Mark is named too. We remember Matthew on the feast day, the Saturday of that week. (224r)
 
-Jesus Christ, the Lord of all the world, saves. I pray to you, Son. A living woman, Matthew and a Saturday are named. Lord, have mercy. Christ, through this offering, have mercy. Have mercy on the woman and on the saints. (224v)
+Jesus Christ, the Lord of all the world, saves. I pray to you, Son. Lord, have mercy. Christ, through this offering, have mercy. Have mercy on the woman and on the saints. (224v)
 
 The soul enters heaven, and in the end riches are lost. Amen, forever. (224v)

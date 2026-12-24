@@ -287,7 +287,7 @@ reading.
 source: 149v:7–8
 
 ## anchor: the opening of the Jericho account (148r)
-at: «The account tells of a man named Adam»
+at: «A man named Adam travelled»
 
 The four short lines at 148r:3–6 read «write Adam», «son Seth», «and this word», «write go-Adam». The speaker and kinship are uncertain.
 source: 148r:3–6
@@ -777,16 +777,16 @@ at: «but Lazarus rests in the bosom»
 079r:8–9 has «firstborn» and «be damned», a restored «bosom» beside a sign read as Lazarus, and a restored «torment everlasting fire». The division is not settled. At 089r an angel carries Lazarus into Abraham’s bosom.
 source: 079r:8–9, 089r:10–12
 
-## anchor: a thief at the supper (094v)
-at: «The thief does not come to the supper.»
+## anchor: the three guests named again (094v)
+at: «the man ruled by his senses, and the thief»
 
-The third guest, who refuses because he is to marry, is called a thief at 093v:9–094r:3. At 094v:10–11 the thief is named again after the words for «many» and «not go».
+The third guest, who refuses because he is to marry, is called a thief at 093v:9–094r:3. At 094v:10–11 all three guests are named again after the words for «many» and «not go»: one sign holds «somebody-proud», «somebody-sense» and «somebody», and «thief» follows on the next line.
 source: 093v:9–094r:3, 094v:10–11
 
 ## anchor: who rises at the burial (058r)
 at: «At that hour God the Father in heaven came to Jesus through his angel.»
 
-058r:6–7 has the Father's angel go to the Lord Jesus and «rise from pray», as 103r:2–3 does; who rises is not settled. Book One gives the resurrection on the third day, at 059r:1.
+058r:6–7 has the Father's angel go to the Lord Jesus and «rise the Glorified», as 103r:2–3 does; who rises is not settled. Book One gives the resurrection on the third day, at 059r:1.
 source: 058r:5–7, 103r:2–3, 059r:1
 
 ## anchor: Adam goes into Paradise (007v)
@@ -803,7 +803,7 @@ at: «are remembered here as apostles and believers in Christ»
 source: 218v:1–4
 
 ## anchor: Pilate and the emperor (041r)
-at: «There was talk of the emperor and of crucifixion.»
+at: «They warned Pilate of the emperor if he released the Lord»
 
 041r:7 reads «Pilate if want Jews Lord Jews [release]», and the last word is a restoration; 041r:8 reads «emperor righteous crucify». Who says either is not written. The exchange may concern releasing Jesus.
 source: 041r:6–9
@@ -814,10 +814,10 @@ at: «The Lord God spoke from the cloud.»
 143v:1–2 reads «I from Jesus | and-Lord SUBJ crucified». How the words fit together, and where the speech ends, are not settled.
 source: 143v:1–2
 
-## anchor: he rose after prayer (103r)
+## anchor: who rises at the tomb (103r)
 at: «and the soul entered the Lord Jesus»
 
-103r:2–3 has an angel, the soul, Jesus and «rise from pray»; who rises is not settled.
+103r:2–3 has an angel, the soul, Jesus and «rise the Glorified»; who rises is not settled.
 source: 103r:2–3
 
 ## anchor: a hundred sins (118r)
@@ -1036,11 +1036,11 @@ The line ends with the number three, just before Gabriel speaks. Three days and 
 of 021v:7–8 would make the eighth day, when the son is circumcised.
 source: 021v:1–2, 021v:7–10
 
-## anchor: rise from prayer (061r)
+## anchor: rise in glory (061r)
 at: «Jesus told them that the Son of God was to die and rise»
 
-At 061r:1–4 and 062v:3–4 the sign after «rise» is read as «pray», as at 058r:7. At
-060v:9 the Lord stands up «from die». Book One gives the resurrection in each place.
+At 061r:1–4 and 062v:3–4 the two signs after «rise» are read as «the Glorified», a name of the risen Jesus, as at 058r:7 and 198r:4–5. The second sign alone is «pray». At
+060v:9 the Lord stands up «from die». Book One gives the rising in glory in each place.
 source: 058r:7, 060v:8–9, 061r:1–4, 062v:3–4
 
 ## anchor: a count at the baptism (082v)
