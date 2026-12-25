@@ -252,8 +252,10 @@ off God's throne.
 **5**  Father and Son — not many; the Holy Spirit; but this Lord is all,
 `father from son not many holy-spirit a) this Lord each,_every`
 
-**6**  one God. And God said, the angel, to Elijah the prophet.
+**6**  one God. And God said, the angel, to Elijah.
 `one God and_said God angel Elijah prophet`
+
+> Line 6: the last word, «prophet», is struck out on the page.
 
 **7**  Elijah the prophet, when there were Father, Son and Spirit, going forth
 `prophet Elijah then-exist father son spirit to-go`
@@ -522,6 +524,8 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 
 **1**  at the gate of Eden; and one creature
 `on-~gate Eve? Eden and one create`
+
+> Line 1: the word after «gate», read «Eve?», is struck out on the page.
 
 > Corrected 2026-12-13: the 'Eve'-like mark is the scribe's false start, as Király and Tokai explain (Cryptologia 2026, p. 20); printed before as 'at the gate Eve, Eden'.
 
@@ -840,8 +844,12 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 **10**  … out, half … and … hundred years, and one hundred years
 `~out-half-to-[?] and [?]-hundred-~year and one hundred-~year`
 
+> Line 10 is struck out on the page; the count begins again on line 11.
+
 **11**  out, nine hundred and one hundred years | two, two, two
 `~out nine_hundred and one hundred-~year | two-two-two`
+
+> Line 11: one stroke of the first numeral is struck out on the page.
 
 **12**  ten years and five, from David the king until the Virgin Mary
 `ten-~year and five from David king until Virgin_Mary`
@@ -857,8 +865,8 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 > Lines 1 and 2 first read as blanks. The sign now read Adam is one Király &
 > Tokai's own entry lists as a spelling of Adam at 100v; the numerals are
 > five strokes + thousand and five strokes + ten. So the book dates the
-> Virgin's birth from Adam at 5,158 years, and the birth of Christ on 021r
-> follows the same formula (2026-09-20).
+> Virgin's birth from Adam at 5,150 years, and the birth of Christ on 021r
+> follows the same formula (2026-09-20). Line 3 is struck out on the page.
 
 **3**  and four years, and four years.
 `and two-two-year and two-two-year`
@@ -991,6 +999,8 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 
 **11**  out, two months; and on out, five; and at six years
 `out two moon and on-out five and on-six-year-to`
+
+> Line 11 is struck out on the page.
 
 **12**  out, from Adam's trespass until the Virgin Mary was conceived and born:
 `~out from Adam ~trespass until Virgin_Mary conceive and on-be_born.`
@@ -1178,8 +1188,10 @@ without any dictionary at all.
 **7**  years; and on the birth, the first day, the Lord Jesus Christ; and.
 `two-year and on-~be_born first^ day^ Lord-Jesus-Christ and.`
 
-**8**  At that time Augustus the emperor commanded that
+**8**  At that time the emperor commanded that
 `time command Augustus emperor that`
+
+> Line 8: «Augustus» is blotted out on the page; the name stands on line 9.
 
 **9**  all the world should be enrolled. And then the commandment of Augustus
 `all^ world exist enrol and then commandment Augustus`
@@ -1291,8 +1303,10 @@ without any dictionary at all.
 **1**  gave thanks, and gave thanks. Here ends this holy gospel [amen]
 `thanks and thanks grab end this holy-gospel [?]`
 
-**2**  Saint Luke writes, in one [then] of his writing, chapter [of the book] [the reading]
+**2**  Saint Luke writes, in one [then] of his writing,
 `write holy-Luke inside [?] [?] <of>-write chapter [?] [?]`
+
+> Line 2: the last three words, «chapter» and two unread, are struck out on the page.
 
 **3**  out, from Adam's trespass, until the birth of the Lord Jesus Christ.
 `out from Adam ~trespass until be_born Lord-Jesus-Christ.`
@@ -1713,8 +1727,10 @@ Family stayed twelve years in Egypt.
 
 ## 026r — the earth quakes
 
-**1**  and the earth, to the Lord […] and the moon, because
+**1**  and the earth, to the Lord […] and the moon,
 `and earth to-Lord-year and moon because`
+
+> Line 1: the last word, «because», is struck out on the page.
 
 **2**  because when the Lord Christ crucified
 `because then-exist Lord-Christ [?]`
@@ -1903,8 +1919,10 @@ Family stayed twelve years in Egypt.
 **3**  and the two men healed, did; the fourteenth sign showed
 `and two somebody healing ~do fourteen can show`
 
-**4**  the Lord Jesus; then Holy Thursday; then [he] left to the Lord's God the Father | on
+**4**  the Lord Jesus; Holy Thursday; then [he] left to the Lord's God the Father | on
 `Lord-Jesus then Holy_Thursday then leave to-of-Lord God_the_Father | on`
+
+> Line 4: the first «then» is struck out on the page.
 
 **5**  heaven's land, to sit, the Lord; the Father God, on the right.
 `heaven ~land from-sit-Lord the_Father God on-right`
@@ -2705,8 +2723,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  [bound] they bound the Lord Jesus Christ; and then the Lord
 `[?] who-chain-to Lord-Jézus-Christ and then-exist Lord`
 
-**2**  … and dragged out, out, [away]. Our mercy,
+**2**  dragged out, out, [away]. Our mercy,
 `exist and out-out draw [away] our have_mercy`
+
+> Line 2: the first two words, «exist and», are struck out on the page.
 
 **3**  the Lord Jesus Christ! And the Jews said: where does the Lord want [to go]?
 `Lord-Jesus-Christ and_said Jew where? Lord want`
@@ -2755,8 +2775,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  the Jews led the Lord before Caiaphas, and shouted
 `Jews to-Lord lead before Caiaphas and shout`
 
-**6**  the Jews, this Caiaphas, the Jews: [it is expedient] [he] go; this believe,
+**6**  the Jews, this Caiaphas, the Jews: [it is expedient] [he] go;
 `Jew this-Caiaphas-Jews [expedient] go this believe`
+
+> Line 6: the last two words, «this believe», are struck out on the page.
 
 **7**  this heretic Lord; and the Lord is from Galilee;
 `this heretic Lord and to-Lord SUBJ from Galilee`
@@ -2902,6 +2924,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  but the Lord said to this Pilate, <subject marker> with his mouth, and the Lord: I
 `but say Lord this-~Pilate SUBJ mouth and-Lord I`
 
+> Lines 1 and 2 are painted over by the picture; the same words stand at 041r:2–3.
+
 **2**  truly the Son of the living God.
 `righteous(ly) son living God`
 
@@ -2990,6 +3014,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 **2**  God. And then the false [witnesses] confessed, said the Lord, and
 `God and_said ~false °and_then-confess say Lord and`
+
+> Line 2: the «and then» before «confess» is struck out on the page.
 
 **3**  the man, will destroy this temple, |
 `man* this temple destroy | want`
@@ -3301,8 +3327,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  [Behold], he, the king of the Jews, he.
 `[Behold] he king Jew he.`
 
-**9**  half [said]: one, the Lord; [half]: heretic, one.
+**9**  one, the Lord; [half]: heretic, one.
 `half one Lord heretic one`
+
+> Line 9: the first word, «half», is struck out on the page.
 
 **10**  the Lord blasphemeth. And Pilate cried, Pilate,
 `blasphemer-Lord and shout Pilate this Pilate`
@@ -4984,8 +5012,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  [must] you first say: love the Lord, whatever | you
 `[must] you first say Lord love whatever | ~you`
 
-**4**  [ye] shall ask the Father, from the Lord's Father, in
+**4**  [ye] shall ask, from the Lord's Father, in
 `exist ~ask the_Father from of-Lord the_Father inside`
+
+> Line 4: the first «the Father» is struck out on the page.
 
 **5**  the Lord's name, ye shall all receive it saved.
 `<preposition_of_genitive>-Lord +name each,_every you be_saved grab`
@@ -5058,8 +5088,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  for the Lord's name. And then you
 `to-<preposition_of_genitive>-Lord +name and then-exist you`
 
-**3**  they want to chase, the apostles say; this is it: out, who, apostle [by] apostle
+**3**  they want to chase, the apostles say; this is it: out, who, apostle
 `chase want apostle say this_is ~out who apostle-apostle`
+
+> Line 3: the last word, a second «apostle», is struck out on the page.
 
 **4**  Master spoke and the Lord, the Jews put to death; and you
 `Master [?] and Lord Jew(ish) die and you`
@@ -6040,8 +6072,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **11**  the earth; there was fire in one place, and flame | from
 `earth exist fire inside one place and flame* | from`
 
-**12**  piercing [give account], girl, Lord God, within water; on this the destroying was three
+**12**  piercing [give account], girl, Lord God, within water; on this the destroying was
 `pierce [give_account] girl Lord_God inside water on-this destroy exist three`
+
+> Line 12: the last word, «three», is struck out on the page.
 
 > 1 Kings 18:36–38, Elijah at Carmel, the water poured over the altar and the
 > fire of the Lord falling.
@@ -6074,8 +6108,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 > Corrected 2026-12-13: 8 across lines 7-8 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5); printed before as 'four, four'.
 
-**9**  holy Elijah [chariot] little and in Elijah, until
+**9**  holy Elijah [chariot] little and in Elijah,
 `holy-Elijah [?] [?] and inside Elijah from-until`
+
+> Line 9: the last word, «from-until», is struck out on the page.
 
 **10**  stay. And then holy Elijah, then | two, two, two, two
 `stay and_said holy-Elijah then | two-two-two-two`
@@ -6365,8 +6401,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **11**  rich blind [lifted up his eyes] this rich man, [to] give Lazarus [what] passed from the crumbs
 `rich ~blind [lifted_up_his_eyes] this-~rich give-Lazarus trespass from crumbs`
 
-**12**  […] the rich man's table; the rich man [to] give, but the rich man to Lazarus did not give.
+**12**  […] the rich man's table; but the rich man to Lazarus did not give.
 `crumbs [?]-~rich table ~rich give [fell_from] ~rich Lazarus not_give`
+
+> Line 12: «rich give», before «but», is struck out on the page.
 
 > Luke 16:23–25, *in hell he lift up his eyes... send Lazarus, that he may
 > dip the tip of his finger in water, and cool my tongue... Son, remember
@@ -6431,8 +6469,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  and good from somebody, Lazarus, dead, not; the brother believes; and the body
 `and good from somebody-Lazarus-die not brother believe and body`
 
-**6**  rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel.
+**6**  rose from the dead, the man Lazarus […].
 `from die stand_up-somebody-Lazarus [?]-this-holy-+day end this holy-gospel`
+
+> Line 6: «this holy day, end this holy gospel» is struck out on the page; the unread word left before it is the sign for «end» with a prefix.
 
 **7**  Here begins this holy gospel, written by
 `begins this holy-gospel write`
@@ -6498,8 +6538,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  this, that this Nicodemus again is born from Nicodemus's mother; but
 `this that this-Nicodemus again be_born from of-Nicodemus mother but`
 
-**2**  I speak: then a second [time] born, somebody, Nicodemus, from water and
+**2**  I speak: a second [time] born, somebody, Nicodemus, from water and
 `I speak then second^ be_born-somebody-Nicodemus from water and`
+
+> Line 2: «then» is struck out on the page.
 
 **3**  of the Holy Spirit, that one man Nicodemus is saved; but
 `from holy-spirit one somebody-Nicodemus be_saved a)`
@@ -6791,8 +6833,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  eat, and the Lord's blood
 `eat and of-Lord blood`
 
-**9**  drink. And then the Lord Jesus, the Lord's apostles, to the last dinner, this
+**9**  drink. And then the Lord Jesus, the Lord's apostles,
 `drink and_said Lord-Jesus apostle of-Lord last dinner-to this`
+
+> Line 9: the last three words, «last dinner-to this», are struck out on the page; line 10 begins again.
 
 **10**  at the Last Supper; and the Lord Jesus took within [his] hands one baked
 `at_the_Last_Supper = and grab Lord-Jesus inside hands one baked`
@@ -7120,8 +7164,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  his brother hateth loves God [his brother] the Most High, this he sees.
 `somebody father son [?] love God [?] high-this see.`
 
-**3**  the man, in turn, our father's son sees; somebody hateth
+**3**  the man, in turn, our father's son sees; somebody
 `man^ in_turn our father son see somebody hateth`
+
+> Line 3: the last word, «hateth», is struck out on the page.
 
 **4**  the son hateth the man loves; how does this man love God, this
 `son [?] love-somebody how? this-somebody God love this`
@@ -7215,18 +7261,19 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  Adam; the Creator Lord fifty; and on this somebody [and six] seven
 `Adam Creator_Lord fifty and on-this somebody [and_six] seven`
 
-**8**  people. At that time was this somebody five hundred and
-`people time exist this somebody five_hundred and`
+**8**  generation. At that time was this somebody five hundred and
+`generation time exist this somebody five_hundred and`
 
-**9**  thirty. In the thirtieth year, then: "destroy", the Lord; five
+**9**  thirty years. At that time: "destroy", the Lord; five
 `thirty thirty-+day time destroy Lord-<divine> +five`
 
 **10**  towns; and then on this: "destroy", forty and six years.
 `town and then on-this destroy forty and six-year`
 
 > Lines 9-10 are John 2:19-20, "Destroy this temple ... Forty and six years
-> was this temple in building", set in the thirtieth year of Jesus, which is
-> the sense Király & Tokai give this *thirty* sign. Saint Augustine is named
+> was this temple in building". The first *thirty* on line 9 is struck out on
+> the page; the second closes the count of five hundred and thirty, as Király
+> & Tokai's index of numbers has it. Saint Augustine is named
 > on line 4 by their own entry. The sign rendered *heart-Lord* on lines 5
 > and 7 is a cut, heart + Lord, and it does not read; it stands three times
 > where "made" would stand (the Lord made first ... the sun and moon; Adam
@@ -7299,6 +7346,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 **9**  because many holy fathers wanted to see the Lord Jesus Christ [consolation of Israel]
 `because because many holy-father want see Lord-Jézus-Christ [?]`
+
+> Line 9: the first «because» is struck out on the page.
 
 **10**  The Lord's chapter: many; how shall we see? In turn, Simeon; one, Simeon.
 `Lord-chapter many ?how_shall_we see a) Simeon one-Simeon`
@@ -8062,8 +8111,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  because one of the Jews [said]: of hunger [we] die. The second of the Jews: how shall we, Jews,
 `because one Jews hunger die second Jews how_shall_we-Jews`
 
-**9**  hunger? [famine]; but of the Jews [the] son eat. The third of the Jews
+**9**  hunger? [famine]; but of the Jews [the] son eat. The third
 `hunger [famine] but of-Jews son eat third Jews`
+
+> Line 9: the last word, «Jews», is struck out on the page.
 
 **10**  and the Jews, out […] Jews, and take heed, the Jews, the head.
 `Jews and-Jews out [?]-Jews and °take_heed-Jews head`
@@ -8128,8 +8179,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **4**  speaks on Good Friday: then Christ crucified, because to the high Lord
 `speak on_Good_Friday = then Christ crucified because to-°high-Lord`
 
-**5**  [not only] somebody, the Lord died; not only the weeping of the eye of the Lord Jesus, but highest sad,
+**5**  [not only] somebody, the Lord died; not only the weeping of the eye of the Lord Jesus, but highest,
 `[not_only] somebody die-Lord not_only weep eye Lord-Jesus but highest sad`
+
+> Line 5: the last word, «sad», is struck out on the page.
 
 **6**  sad for the people [groaned] in the Lord [troubled] believe; because foresaw | the Lord
 `sad to people [groaned] inside-Lord [troubled] believe because foresee | Lord`
@@ -8172,6 +8225,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 **6**  the writing, the holy gospel,
 `write holy-gospel`
+
+> Line 6 is struck out on the page; line 7 begins again.
 
 **7**  written by holy Matthew, in the first chapter
 `write holy-Matthew inside +one chapter`
@@ -8342,8 +8397,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **1**  joy for ever and ever, amen. And | among this.
 `joy for_ever_and_ever = amen and | among-this.`
 
-**2**  The father of the soul-son, the Father, all of God the Father's [elder son] [in the field]
+**2**  The father of the soul-son, the Father, all of God the Father's [elder son]
 `father of-soul-son the_Father every of-God_the_Father [elder_son] [in_the_field]`
+
+> Line 2: the last word, «[in_the_field]», is struck out on the page.
 
 **3**  friend; and began […] joy, the apostles, God the Father, learning, the angel.
 `friend and begin-[?] ~joy apostle-God_the_Father-learn-angel`
@@ -8733,8 +8790,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **6**  Eve lost one; Eve, one silver [coin], one
 `Eve loseth_one-Eve one silver one`
 
-**7**  order, the order within the kingdom of heaven; because then
+**7**  the order within the kingdom of heaven; because then
 `order order inside heaven land because then`
+
+> Line 7: the first «order» is struck out on the page.
 
 **8**  cast down, the Father, heaven, on the Holy angels, on heaven.
 `bow the_Father heaven on_Holy angel on-heaven.`
@@ -8861,8 +8920,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  the Son, the Spirit, into the kingdom of heaven; and there went
 `son spirit on-heaven land and go`
 
-**4**  Eve in Eden; and then Eve,
+**4**  Eve in Eden; and then
 `Eve on-Eden and then Eve`
+
+> Line 4: the last word, «Eve», is struck out on the page.
 
 **5**  Eve went to this tree, what tree;
 `Eve go to this tree what tree`
@@ -11647,8 +11708,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **9**  and then to the Lord the seventy and the twelve apostles, and | then
 `and then-exist to-Lord seventy and six-six apostle and | then`
 
-**10**  then the Lord Jesus kept going to this town, and then
+**10**  the Lord Jesus kept going to this town, and then
 `then-exist keep_going Lord-Jézus this town and then-exist`
+
+> Line 10: the «then» of the first word is struck out on the page.
 
 **11**  there died in this town the son of one widow woman.
 `die inside this town son one virgin-woman`
@@ -12205,8 +12268,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **3**  among this people one woman, which
 `among this people one woman = which`
 
-**4**  a woman [who] was nine years, twelve years, within blood ill;
+**4**  a woman [who] was twelve years within blood ill;
 `woman = exist nine-year-six-six-year inside blood ill`
+
+> Line 4: «nine years» is blotted out on the page and «twelve years» written above it.
 
 **5**  And then this woman, then Christian:
 `and_said this woman = then Christian`
@@ -12786,8 +12851,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **7**  this holy gospel. The Lord God's love. Three things must be believed
 `this holy-gospel Lord-<divine> <subject> love three believe have`
 
-**8**  from the world: first <subject marker> believe above, high; and then the pagans, and the Jews
+**8**  from the world: first <subject marker> believe above, high; the pagans, and the Jews
 `from world first SUBJ believe above-high and °and_then-pagans and Jew`
+
+> Line 8: the «and then» before «pagans» is struck out on the page.
 
 **9**  believe within these; believe one somebody
 `believe inside these believe one somebody`

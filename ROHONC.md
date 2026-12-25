@@ -1287,7 +1287,7 @@ lines where it was unread; their *lame* and *resurrect* are cited on the
 miracle list of 100r; a negated *go* is cited on both lines of John 16:7,
 which is *if I go not away*; and a spelling of *Adam* is cited at 100v:7,
 which turned three blank chronology lines into *from Adam until the Virgin
-Mary was born, 5,158 years*. Each of those is graded A because it is their
+Mary was born, 5,150 years*. Each of those is graded A because it is their
 reading, checked at every occurrence, not this project's guess.
 
 **One reading was wrong and is corrected in place.** The sign that was read as Enoch

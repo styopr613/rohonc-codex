@@ -165,7 +165,7 @@ words. There are 961 of them now.
 
 ## 002v — the Trinity, and the making of Adam
 
-> The Son, the Spirit, created; and the Son said: in the form, in the Lord. he created [a likeness]: man is, all one, to the Father, the Son, the Spirit. Father, Son and Spirit took man, and every living thing [creature] The soul heard. The man saw the living, truly, not many | Father and Son — not many; the Holy Spirit; but this Lord is all, one God. And God said, the angel, to Elijah the prophet. Elijah the prophet, when there were Father, Son and Spirit, going forth the table, in the kingdom of heaven, in this world, and out | to Paradise the Lord God created man of the slime of the earth; and then man was created of the aforesaid slime of the earth, and became a soul, one. he created, breathed on Adam; and he came to life, and the Lord God took the man, and led the man into Eden; and all [things] he created before man.
+> The Son, the Spirit, created; and the Son said: in the form, in the Lord. he created [a likeness]: man is, all one, to the Father, the Son, the Spirit. Father, Son and Spirit took man, and every living thing [creature] The soul heard. The man saw the living, truly, not many | Father and Son — not many; the Holy Spirit; but this Lord is all, one God. And God said, the angel, to Elijah. Elijah the prophet, when there were Father, Son and Spirit, going forth the table, in the kingdom of heaven, in this world, and out | to Paradise the Lord God created man of the slime of the earth; and then man was created of the aforesaid slime of the earth, and became a soul, one. he created, breathed on Adam; and he came to life, and the Lord God took the man, and led the man into Eden; and all [things] he created before man.
 
   1  son spirit create and_said son on-of form on-Lord
   2  create [likeness] exist man^ all^ one to-father son
@@ -524,7 +524,7 @@ words. There are 961 of them now.
 
 ## 019v — the census of Augustus
 
-> the Jews crucified; and the man who believes in the Lord, that truly the Son of the living God — every man is saved; and the first man is damned; and the Lord not believes; and the first be saved but who believes not a man is damned. Here ends this holy gospel. And then out, the blessed Virgin Mary was sixteen years, at that time. There was a decree, before […] the Lord Jesus Christ, twenty and | two years; and on the birth, the first day, the Lord Jesus Christ; and. At that time Augustus the emperor commanded that all the world should be enrolled. And then the commandment of Augustus the emperor: all the world go back, the commandment, to the town. And | then it was, the two of them, Mary and aged Joseph, went | home And then the two, Mary and aged Joseph, took the first ox and the first
+> the Jews crucified; and the man who believes in the Lord, that truly the Son of the living God — every man is saved; and the first man is damned; and the Lord not believes; and the first be saved but who believes not a man is damned. Here ends this holy gospel. And then out, the blessed Virgin Mary was sixteen years, at that time. There was a decree, before […] the Lord Jesus Christ, twenty and | two years; and on the birth, the first day, the Lord Jesus Christ; and. At that time the emperor commanded that all the world should be enrolled. And then the commandment of Augustus the emperor: all the world go back, the commandment, to the town. And | then it was, the two of them, Mary and aged Joseph, went | home And then the two, Mary and aged Joseph, took the first ox and the first
 
   1  Jew crucified and somebody to-Lord exist ~believe that.
   2  righteous son living God everybody = be_saved and first^
@@ -578,7 +578,7 @@ words. There are 961 of them now.
 
 ## 021r — the reckoning of years
 
-> gave thanks, and gave thanks. Here ends this holy gospel [amen] Saint Luke writes, in one [then] of his writing, chapter [of the book] [the reading] out, from Adam's trespass, until the birth of the Lord Jesus Christ. five thousand and one hundred years and sixty years and six years, until the birth of the Lord Jesus Christ.
+> gave thanks, and gave thanks. Here ends this holy gospel [amen] Saint Luke writes, in one [then] of his writing, out, from Adam's trespass, until the birth of the Lord Jesus Christ. five thousand and one hundred years and sixty years and six years, until the birth of the Lord Jesus Christ.
 
   1  thanks and give_thanks = here_ends this holy_gospel [amen]
   2  write holy-Luke inside one [then] of-write chapter [of_the_book] [the_reading]
@@ -740,7 +740,7 @@ words. There are 961 of them now.
 
 ## 026r — the earth quakes
 
-> and the earth, to the Lord […] and the moon, because because when the Lord Christ crucified the earth quaked, the rocks and the stones split.
+> and the earth, to the Lord […] and the moon, because when the Lord Christ crucified the earth quaked, the rocks and the stones split.
 
   1  and earth to-Lord-year and moon because
   2  because then Lord-Christ crucified.
@@ -820,7 +820,7 @@ words. There are 961 of them now.
 
 ## 028v — the Ascension
 
-> then [among] [one another]; one mount; two men and two men drove out six hundred and six thousand and sixty and six devils and the two men healed, did; the fourteenth sign showed the Lord Jesus; then Holy Thursday; then [he] left to the Lord's God the Father | on heaven's land, to sit, the Lord; the Father God, on the right.
+> then [among] [one another]; one mount; two men and two men drove out six hundred and six thousand and sixty and six devils and the two men healed, did; the fourteenth sign showed the Lord Jesus; Holy Thursday; then [he] left to the Lord's God the Father | on heaven's land, to sit, the Lord; the Father God, on the right.
 
   1  then [among] [one_another] one mount two somebody and two somebody
   2  exorcise six-hundred and six-?thousand and six-ten and six devil =
@@ -1114,7 +1114,7 @@ words. There are 961 of them now.
 
 ## 038r — bound before Caiaphas
 
-> [bound] they bound the Lord Jesus Christ; and then the Lord … and dragged out, out, [away]. Our mercy, the Lord Jesus Christ! And the Jews said: where does the Lord want [to go]? the Jews went, the Jews said: one brought the Lord | to Pilate. The second said: bring the Lord to Caiaphas. And | then the Lord was brought to Caiaphas the high priest. And said the Jews […] accused the Lord; and then the Lord […] before the high priest's house; and | when the Lord was [there]; the Jews … brought the Lord [to] this high priest. and then the Lord […] into a house; and | when the Lord, from every one, one [answered], the hour | of the suffering. The Jews, the Lord Jesus Christ. And Peter said, one
+> [bound] they bound the Lord Jesus Christ; and then the Lord dragged out, out, [away]. Our mercy, the Lord Jesus Christ! And the Jews said: where does the Lord want [to go]? the Jews went, the Jews said: one brought the Lord | to Pilate. The second said: bring the Lord to Caiaphas. And | then the Lord was brought to Caiaphas the high priest. And said the Jews […] accused the Lord; and then the Lord […] before the high priest's house; and | when the Lord was [there]; the Jews … brought the Lord [to] this high priest. and then the Lord […] into a house; and | when the Lord, from every one, one [answered], the hour | of the suffering. The Jews, the Lord Jesus Christ. And Peter said, one
 
   1  [bound] who-chain-to Lord-Jesus-Christ and then Lord
   2  exist and out-out draw [away] our have_mercy
@@ -1131,7 +1131,7 @@ words. There are 961 of them now.
 
 ## 038v — the first denial, and Caiaphas's counsel
 
-> of the Jews, this Malchus whose ear was cut off […] Peter [then], this Peter knew not, Peter; and this was from the first denial of the Lord Jesus, because Peter said: I know not the Lord. And […] the Lord Jesus [was brought] to Caiaphas the high priest; and | when the Jews led the Lord before Caiaphas, and shouted the Jews, this Caiaphas, the Jews: [it is expedient] [he] go; this believe, this heretic Lord; and the Lord is from Galilee; he fed with bread all the people, the Lord, [manna] | in turn the second, the Jews said, said: the Son of God; the third, the Jews said: the king. Caiaphas said: it is written, it is good that one man should die, rather than all the world perish. And then … the Jews, [the nation]. the high priest […] in the house, among the apostles Christ [counsel]
+> of the Jews, this Malchus whose ear was cut off […] Peter [then], this Peter knew not, Peter; and this was from the first denial of the Lord Jesus, because Peter said: I know not the Lord. And […] the Lord Jesus [was brought] to Caiaphas the high priest; and | when the Jews led the Lord before Caiaphas, and shouted the Jews, this Caiaphas, the Jews: [it is expedient] [he] go; this heretic Lord; and the Lord is from Galilee; he fed with bread all the people, the Lord, [manna] | in turn the second, the Jews said, said: the Son of God; the third, the Jews said: the king. Caiaphas said: it is written, it is good that one man should die, rather than all the world perish. And then … the Jews, [the nation]. the high priest […] in the house, among the apostles Christ [counsel]
 
   1  Jew this Malchus ear cut_off say.
   2  Peter [then] this-Peter not_know-Peter and this from
@@ -1365,7 +1365,7 @@ words. There are 961 of them now.
 
 ## 047r — the third time, and Caesar
 
-> into the house. And a third time the Lord did [so], went into the house, and Pilate cried: Behold Jesus Nazareth the King of the Jews! [Caesar] and the angel to Bethlehem town; and they shouted. the Jews: the cross for the Lord, Pilate! the Lord is accursed […] Pilate, if the Jews want the Lord, enemy | of the emperor, truly crucify! And then the Jews [Behold], he, the king of the Jews, he. half [said]: one, the Lord; [half]: heretic, one. the Lord blasphemeth. And Pilate cried, Pilate, and how [cried] in the Lord [out] Pilate: he
+> into the house. And a third time the Lord did [so], went into the house, and Pilate cried: Behold Jesus Nazareth the King of the Jews! [Caesar] and the angel to Bethlehem town; and they shouted. the Jews: the cross for the Lord, Pilate! the Lord is accursed […] Pilate, if the Jews want the Lord, enemy | of the emperor, truly crucify! And then the Jews [Behold], he, the king of the Jews, he. one, the Lord; [half]: heretic, one. the Lord blasphemeth. And Pilate cried, Pilate, and how [cried] in the Lord [out] Pilate: he
 
   1  inside-house and three Lord ~do go on-house
   2  and shout Pilate lo Jesus Nazareth
@@ -2088,7 +2088,7 @@ words. There are 961 of them now.
 
 ## 070v — ask in my name, and Paul's three askings again
 
-> within the commandment you are; the Lord's commandment of love the apostles carry Lord Jesus said, and the man who carries [in my name] […] [must] you first say: love the Lord, whatever | you [ye] shall ask the Father, from the Lord's Father, in the Lord's name, ye shall all receive it saved. Here ends this holy gospel. whatsoever the man has, he asks in Jesus' name saved, speaks holy Paul the apostle this word; Paul's brother has, somebody, Paul asks in Jesus' name; three [things] asks somebody, Paul: if Paul the man would be saved, first he asks
+> within the commandment you are; the Lord's commandment of love the apostles carry Lord Jesus said, and the man who carries [in my name] […] [must] you first say: love the Lord, whatever | you [ye] shall ask, from the Lord's Father, in the Lord's name, ye shall all receive it saved. Here ends this holy gospel. whatsoever the man has, he asks in Jesus' name saved, speaks holy Paul the apostle this word; Paul's brother has, somebody, Paul asks in Jesus' name; three [things] asks somebody, Paul: if Paul the man would be saved, first he asks
 
   1  inside commandment you exist of-Lord the_commandment_of_love carry-apostle
   2  say Lord-Jesus and somebody exist carry [in_my_name] this-?Pharisees-+one
@@ -2120,7 +2120,7 @@ words. There are 961 of them now.
 
 ## 071v — a woman when she is in travail hath sorrow
 
-> the Jews out, on hearing; how one had mercy, the apostle believes, every for the Lord's name. And then you they want to chase, the apostles say; this is it: out, who, apostle [by] apostle Master spoke and the Lord, the Jews put to death; and you shall be many sad on the Lord, have; in turn, one, the Jews are joy [shall be turned]; your sorrow is, and ascends until little, how? then one woman, the head, a son is born, remains many sufferings, has; but | then the son is born, and of that comes joy over the son and you sad; in turn the Jews joy want; many sad cast out, and that in the year of judgment; in turn your sorrow, much joy cast out, and that in the year of judgment. Here ends this holy gospel.
+> the Jews out, on hearing; how one had mercy, the apostle believes, every for the Lord's name. And then you they want to chase, the apostles say; this is it: out, who, apostle Master spoke and the Lord, the Jews put to death; and you shall be many sad on the Lord, have; in turn, one, the Jews are joy [shall be turned]; your sorrow is, and ascends until little, how? then one woman, the head, a son is born, remains many sufferings, has; but | then the son is born, and of that comes joy over the son and you sad; in turn the Jews joy want; many sad cast out, and that in the year of judgment; in turn your sorrow, much joy cast out, and that in the year of judgment. Here ends this holy gospel.
 
   1  Jews out on-hear how? one have_mercy-apostle-~believe every
   2  to-of-Lord name and then you
@@ -2511,7 +2511,7 @@ words. There are 961 of them now.
 
 ## 085v — Elijah tells of Moses and the fire
 
-> our heaven [and] land, that is, has carries the commandment of God, [does not commit] sin; somebody is saved. somebody answered: many mortal sufferings, for ever and ever, amen. Speaks holy Augustine: many believe; somebody within God's body, that God can within the body. to, from, face, bread in the place somebody takes within our mouth. Speaks holy Elijah the prophet, writes. Holy prophet, holy Moses; there was [called down] fire on all the world, to heaven on high, because all the world was destroyed; knelt one holy Elijah the prophet. At that time, then, the Lord destroyed the earth; there was fire in one place, and flame | from piercing [give account], girl, Lord God, within water; on this the destroying was three
+> our heaven [and] land, that is, has carries the commandment of God, [does not commit] sin; somebody is saved. somebody answered: many mortal sufferings, for ever and ever, amen. Speaks holy Augustine: many believe; somebody within God's body, that God can within the body. to, from, face, bread in the place somebody takes within our mouth. Speaks holy Elijah the prophet, writes. Holy prophet, holy Moses; there was [called down] fire on all the world, to heaven on high, because all the world was destroyed; knelt one holy Elijah the prophet. At that time, then, the Lord destroyed the earth; there was fire in one place, and flame | from piercing [give account], girl, Lord God, within water; on this the destroying was
 
   1  our SUBJ heaven land that_is have
   2  carry commandment God [not_commit] sin somebody be_saved
@@ -2528,7 +2528,7 @@ words. There are 961 of them now.
 
 ## 086r — the torch lit from heaven
 
-> forty and six years; at that time holy Elijah knelt and prayed; thanks to the Lord; and fire God opened, the angel of heaven; and from [but rather] fire [from heaven] one [torch] [became] said the angel of God: Elijah, this signifies the Lord, the Lord of angels. And then holy Elijah took a torch, and the torch [he] lit; in turn this [figure], flame, went to Elijah from | eight peoples; and every one from the people, a torch lit; in turn holy Elijah [chariot] little and in Elijah, until stay. And then holy Elijah, then | two, two, two, two ten years. This is written by holy Moses in the Old Testament word.
+> forty and six years; at that time holy Elijah knelt and prayed; thanks to the Lord; and fire God opened, the angel of heaven; and from [but rather] fire [from heaven] one [torch] [became] said the angel of God: Elijah, this signifies the Lord, the Lord of angels. And then holy Elijah took a torch, and the torch [he] lit; in turn this [figure], flame, went to Elijah from | eight peoples; and every one from the people, a torch lit; in turn holy Elijah [chariot] little and in Elijah, stay. And then holy Elijah, then | two, two, two, two ten years. This is written by holy Moses in the Old Testament word.
 
   1  forty and six-year time kneel holy-Elijah
   2  and pray to-Lord thanks Lord_God to fire
@@ -2644,7 +2644,7 @@ words. There are 961 of them now.
 
 ## 089v — in hell he lifted up his eyes
 
-> who Lazarus did, the angels, the Father, heaven; and then this the rich man died, and this rich man [also] was buried within hell; and then he suffered within hell, this rich man; he saw, the rich man's trespass, and saw Lazarus within the bosom of father Abraham; and this rich man shouted: father Abraham, said the father, Lazarus; because this, let the poor man | of Lazarus, a little finger dip in water, and cool it on the rich man's tongue [cool] flame the soul of the rich man; and from [remember], the body of the rich man. And then father Abraham: | this rich man, son of [the] father, this rich man [had] good [things] [in thy lifetime], as Lazarus was [evil things]; [now] the world; and this rich man is rich blind [lifted up his eyes] this rich man, [to] give Lazarus [what] passed from the crumbs […] the rich man's table; the rich man [to] give, but the rich man to Lazarus did not give.
+> who Lazarus did, the angels, the Father, heaven; and then this the rich man died, and this rich man [also] was buried within hell; and then he suffered within hell, this rich man; he saw, the rich man's trespass, and saw Lazarus within the bosom of father Abraham; and this rich man shouted: father Abraham, said the father, Lazarus; because this, let the poor man | of Lazarus, a little finger dip in water, and cool it on the rich man's tongue [cool] flame the soul of the rich man; and from [remember], the body of the rich man. And then father Abraham: | this rich man, son of [the] father, this rich man [had] good [things] [in thy lifetime], as Lazarus was [evil things]; [now] the world; and this rich man is rich blind [lifted up his eyes] this rich man, [to] give Lazarus [what] passed from the crumbs […] the rich man's table; but the rich man to Lazarus did not give.
 
   1  who do Lazarus angel father heaven and then this
   2  rich die and this-~rich [also] inside hell bury and then
@@ -2677,7 +2677,7 @@ words. There are 961 of them now.
 
 ## 090v — neither will they be persuaded, though one rose from the dead
 
-> the rich man; our father Abraham, [they] do not want to believe the prophets [and] teachers, but [neither] better; somebody, Lazarus; believe, brother who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the teacher and good from somebody, Lazarus, dead, not; the brother believes; and the body rose from the dead, the man Lazarus […] this holy day. Here ends this holy gospel. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
+> the rich man; our father Abraham, [they] do not want to believe the prophets [and] teachers, but [neither] better; somebody, Lazarus; believe, brother who [in] the body from the dead stood up, somebody, Lazarus. Said our father Abraham: if not the friend, the prophet, let the brethren believe, and the teacher and good from somebody, Lazarus, dead, not; the brother believes; and the body rose from the dead, the man Lazarus […]. Here begins this holy gospel, written by holy John, in the second chapter of his writing. At that time Nicodemus came by night to Lord Jesus, because he feared the Jews; and not want to the Lord he came
 
   1  rich our_father Abraham not_want prophet teacher believe but
   2  [neither] good somebody-Lazarus believe-brother
@@ -2709,7 +2709,7 @@ words. There are 961 of them now.
 
 ## 091v — born of water and of the Spirit, and God so loved the world
 
-> this, that this Nicodemus again is born from Nicodemus's mother; but I speak: then a second [time] born, somebody, Nicodemus, from water and of the Holy Spirit, that one man Nicodemus is saved; but every man Nicodemus is damned. Said Lord Jesus, Nicodemus, in turn then I [have] begun to you, the Lord, to preach from heaven the kingdom: how do you understand, Nicodemus a man; then can this world, Nicodemus, a man understand leave, who, I, to you the Lord preached, said | the Lord Jesus, Nicodemus: not [so] did you love the Father, his God of heaven but the Father's only begotten Son, Jesus, that is, to the Lord, not did you love the Father, said Lord Jesus; and not, and the man, the Lord
+> this, that this Nicodemus again is born from Nicodemus's mother; but I speak: a second [time] born, somebody, Nicodemus, from water and of the Holy Spirit, that one man Nicodemus is saved; but every man Nicodemus is damned. Said Lord Jesus, Nicodemus, in turn then I [have] begun to you, the Lord, to preach from heaven the kingdom: how do you understand, Nicodemus a man; then can this world, Nicodemus, a man understand leave, who, I, to you the Lord preached, said | the Lord Jesus, Nicodemus: not [so] did you love the Father, his God of heaven but the Father's only begotten Son, Jesus, that is, to the Lord, not did you love the Father, said Lord Jesus; and not, and the man, the Lord
 
   1  this that this-Nicodemus again be_born from of-Nicodemus mother but
   2  I speak then second^ be_born-somebody-Nicodemus from water and
@@ -2821,7 +2821,7 @@ words. There are 961 of them now.
 
 ## 095r — the bread blessed at the supper
 
-> Here begins this holy gospel written by holy John in the sixth chapter of his writing. At that time Lord Jesus said to his apostles and the Jewish people: you are the Lord's body eat, and the Lord's blood drink. And then the Lord Jesus, the Lord's apostles, to the last dinner, this at the Last Supper; and the Lord Jesus took within [his] hands one baked cake, and Lord Jesus blessed this bread and bread before the Lord, Lord Jesus put it. And
+> Here begins this holy gospel written by holy John in the sixth chapter of his writing. At that time Lord Jesus said to his apostles and the Jewish people: you are the Lord's body eat, and the Lord's blood drink. And then the Lord Jesus, the Lord's apostles, at the Last Supper; and the Lord Jesus took within [his] hands one baked cake, and Lord Jesus blessed this bread and bread before the Lord, Lord Jesus put it. And
 
   1  here_begins this holy_gospel
   2  write holy-John
@@ -2962,7 +2962,7 @@ words. There are 961 of them now.
 
 ## 099v — if a man say, I love God, and hateth his brother, he is a liar
 
-> he is a liar; how does this man love God, in turn, of his brother hateth loves God [his brother] the Most High, this he sees. the man, in turn, our father's son sees; somebody hateth the son hateth the man loves; how does this man love God, this godfearing; in turn the rich somebody wants to love God; first love | of the rich man, [his] father's son, as the rich somebody himself; God and good; the rich somebody is loved […] heaven land; hell [cannot] see the rich somebody | saved the rich somebody is, for ever and ever, amen. If the rich somebody is, the Lord, the apostles, love everybody as the rich somebody
+> he is a liar; how does this man love God, in turn, of his brother hateth loves God [his brother] the Most High, this he sees. the man, in turn, our father's son sees; somebody the son hateth the man loves; how does this man love God, this godfearing; in turn the rich somebody wants to love God; first love | of the rich man, [his] father's son, as the rich somebody himself; God and good; the rich somebody is loved […] heaven land; hell [cannot] see the rich somebody | saved the rich somebody is, for ever and ever, amen. If the rich somebody is, the Lord, the apostles, love everybody as the rich somebody
 
   1  first^ liar exist how? this man^ God love in_turn | of
   2  man^ father son hateth love God [his_brother] high-this see.
@@ -2993,7 +2993,7 @@ words. There are 961 of them now.
 
 ## 100v — the fathers on the sepulchre, a chronology, five towns and forty-six years
 
-> the tomb, to heaven; on earth; after these writes [in three days] the pagan church father; after these writes: high, hide, and from the scholar. the pagan church father; after these writes the pagan scholar, the Pharisees. And the church father writes this three; and Saint Augustine the church father: Elijah the Lord God, the Creator Lord, first; than the Creator Lord, the sun and the moon, and there is living Elijah; to Elijah, two; then, from Adam; the Creator Lord fifty; and on this somebody [and six] seven people. At that time was this somebody five hundred and thirty. In the thirtieth year, then: "destroy", the Lord; five towns; and then on this: "destroy", forty and six years.
+> the tomb, to heaven; on earth; after these writes [in three days] the pagan church father; after these writes: high, hide, and from the scholar. the pagan church father; after these writes the pagan scholar, the Pharisees. And the church father writes this three; and Saint Augustine the church father: Elijah the Lord God, the Creator Lord, first; than the Creator Lord, the sun and the moon, and there is living Elijah; to Elijah, two; then, from Adam; the Creator Lord fifty; and on this somebody [and six] seven generation. At that time was this somebody five hundred and thirty years. At that time: "destroy", the Lord; five towns; and then on this: "destroy", forty and six years.
 
   1  tomb to-+heaven on-earth after_these write [in_three_days]
   2  pagan church_father after_these write high-hide-and-from scholar.
@@ -3002,7 +3002,7 @@ words. There are 961 of them now.
   5  Lord_God Creator_Lord first than Creator_Lord sun and moon
   6  and exist living Elijah to Elijah two then from
   7  Adam Creator_Lord fifty and on-this somebody [and_six] seven
-  8  people time exist this somebody five_hundred and
+  8  generation time exist this somebody five_hundred and
   9  thirty thirty-~year time destroy Lord_God five
  10  town and then on-this destroy forty and six-year
 
@@ -3325,7 +3325,7 @@ words. There are 961 of them now.
 
 ## 111v — the fall of Jerusalem and the famine
 
-> the Jews, the people, go, all scattered. And then, on the putting to death of the Lord, Christ: ten and ten, and four years; then took the Lord God power, the Roman general; and the general | and was by name Vespasian, and Titus; and these were the father [and] son; and then the two, father [and] son, destroyed Jerusalem, all Jerusalem, [shall fall] even to the ground; and stone upon stone shall not be left. And | two, father [and] son, many miseries on the Jews did, the son, the two, the father; because one of the Jews [said]: of hunger [we] die. The second of the Jews: how shall we, Jews, hunger? [famine]; but of the Jews [the] son eat. The third of the Jews and the Jews, out […] Jews, and take heed, the Jews, the head.
+> the Jews, the people, go, all scattered. And then, on the putting to death of the Lord, Christ: ten and ten, and four years; then took the Lord God power, the Roman general; and the general | and was by name Vespasian, and Titus; and these were the father [and] son; and then the two, father [and] son, destroyed Jerusalem, all Jerusalem, [shall fall] even to the ground; and stone upon stone shall not be left. And | two, father [and] son, many miseries on the Jews did, the son, the two, the father; because one of the Jews [said]: of hunger [we] die. The second of the Jews: how shall we, Jews, hunger? [famine]; but of the Jews [the] son eat. The third and the Jews, out […] Jews, and take heed, the Jews, the head.
 
   1  Jews people go every scattered and then on-execute Lord
   2  Christ one-ten-+one-ten and two-two-year time grab Lord_God
@@ -3355,7 +3355,7 @@ words. There are 961 of them now.
 
 ## 112v — the fourth and fifth sorrows: Lazarus, and Good Friday
 
-> the eye of the Lord Jesus, | than highest sad, because Lazarus [was sick], health among out, at the tomb; because three days was Lazarus in the tomb; and Lazarus [was sick], health out, called. The fifth weeping, the writing speaks on Good Friday: then Christ crucified, because to the high Lord [not only] somebody, the Lord died; not only the weeping of the eye of the Lord Jesus, but highest sad, sad for the people [groaned] in the Lord [troubled] believe; because foresaw | the Lord Jesus: then the Jews, the people, go, all scattered, because is the Jews [looked up], heaven, Jerusalem. End [of] this apostle's holy gospel. For on the day of judgment […] the angel divideth, the angel, the evil: how? one sheep [wept]; one […] Jews
+> the eye of the Lord Jesus, | than highest sad, because Lazarus [was sick], health among out, at the tomb; because three days was Lazarus in the tomb; and Lazarus [was sick], health out, called. The fifth weeping, the writing speaks on Good Friday: then Christ crucified, because to the high Lord [not only] somebody, the Lord died; not only the weeping of the eye of the Lord Jesus, but highest, sad for the people [groaned] in the Lord [troubled] believe; because foresaw | the Lord Jesus: then the Jews, the people, go, all scattered, because is the Jews [looked up], heaven, Jerusalem. End [of] this apostle's holy gospel. For on the day of judgment […] the angel divideth, the angel, the evil: how? one sheep [wept]; one […] Jews
 
   1  eye Lord-Jesus | than highest sad because Lazarus [was_sick] health among
   2  out on-tomb because three_days exist Lazarus inside tomb and Lazarus
@@ -3444,7 +3444,7 @@ words. There are 961 of them now.
 
 ## 115v — the elder brother in the field hears the music
 
-> joy for ever and ever, amen. And | among this. The father of the soul-son, the Father, all of God the Father's [elder son] [in the field] friend; and began […] joy, the apostles, God the Father, learning, the angel. from […] the word [music] and [dancing] [asked]; and then was not this the firstborn brother [at] home, because [he] was in the field. That is: within, the angel's joy; and he heard a sound, | of the soul-son, the Father, heaven's house, that is, within heaven's | town it is. And the son of the soul went, dying, this younger son, to the soul-son's Father, heaven's house; and the angel went,
+> joy for ever and ever, amen. And | among this. The father of the soul-son, the Father, all of God the Father's [elder son] friend; and began […] joy, the apostles, God the Father, learning, the angel. from […] the word [music] and [dancing] [asked]; and then was not this the firstborn brother [at] home, because [he] was in the field. That is: within, the angel's joy; and he heard a sound, | of the soul-son, the Father, heaven's house, that is, within heaven's | town it is. And the son of the soul went, dying, this younger son, to the soul-son's Father, heaven's house; and the angel went,
 
   1  joy for_ever_and_ever = amen and | among-this.
   2  father of-soul-son the_Father every of-God_the_Father [elder_son] [in_the_field]
@@ -3608,7 +3608,7 @@ words. There are 961 of them now.
 
 ## 121r — the tenth order, and the drachma that was lost
 
-> I am judging, the Lord, of the Lord the Father, on the sheep, the righteous people; and believe in the divine one, and in the Lord's Father, many judge, and the neighbours, and the friends, the angels, and the apostles, for ever and ever, amen. And then the Lord Jesus: this woman, this is of the Lord's creation; you, mother Eve; from Eve | is Eve lost one; Eve, one silver [coin], one order, the order within the kingdom of heaven; because then cast down, the Father, heaven, on the Holy angels, on heaven. land, on hell. And then the Lord Jesus said: there is
+> I am judging, the Lord, of the Lord the Father, on the sheep, the righteous people; and believe in the divine one, and in the Lord's Father, many judge, and the neighbours, and the friends, the angels, and the apostles, for ever and ever, amen. And then the Lord Jesus: this woman, this is of the Lord's creation; you, mother Eve; from Eve | is Eve lost one; Eve, one silver [coin], one the order within the kingdom of heaven; because then cast down, the Father, heaven, on the Holy angels, on heaven. land, on hell. And then the Lord Jesus said: there is
 
   1  exist I judge-Lord of-Lord the_Father on-sheep
   2  righteous people and believe inside divine_one^ and inside of-Lord the_Father many
@@ -3664,7 +3664,7 @@ words. There are 961 of them now.
 
 ## 123r — bone of my bones, and the serpent
 
-> from laughing; and then this: bone of bones. In turn, two souls, one brother by name. And then the Lord Jesus left, the Lord God the Father. the Son, the Spirit, into the kingdom of heaven; and there went Eve in Eden; and then Eve, Eve went to this tree, what tree; it is the Lord God's through commandment; and [she] saw a serpent. And then this serpent: Eve, eat this fruit. And then Eve: [we] shall not eat, eat, because Eve, Adam, Master, command. And then this serpent: Eve, eat; Eve, Adam.
+> from laughing; and then this: bone of bones. In turn, two souls, one brother by name. And then the Lord Jesus left, the Lord God the Father. the Son, the Spirit, into the kingdom of heaven; and there went Eve in Eden; and then Eve went to this tree, what tree; it is the Lord God's through commandment; and [she] saw a serpent. And then this serpent: Eve, eat this fruit. And then Eve: [we] shall not eat, eat, because Eve, Adam, Master, command. And then this serpent: Eve, eat; Eve, Adam.
 
   1  from laugh and_said this bone bones in_turn two soul
   2  one ~brother-+name and_said Lord-Jesus leave Lord-God_the_Father
@@ -4805,7 +4805,7 @@ words. There are 961 of them now.
 
 ## 163r — the widow of Nain
 
-> This holy gospel begins, written by holy Luke, in the […] chapter of the writing: the time, then, the Lord Jesus, in his thirty- | second year; the time he went, | the Lord Jesus, into one town; and this town's name was Nain; and many people went to the Lord, and then to the Lord the seventy and the twelve apostles, and | then then the Lord Jesus kept going to this town, and then there died in this town the son of one widow woman.
+> This holy gospel begins, written by holy Luke, in the […] chapter of the writing: the time, then, the Lord Jesus, in his thirty- | second year; the time he went, | the Lord Jesus, into one town; and this town's name was Nain; and many people went to the Lord, and then to the Lord the seventy and the twelve apostles, and | then the Lord Jesus kept going to this town, and then there died in this town the son of one widow woman.
 
   1  here_begins this holy_gospel
   2  write holy-Luke inside
@@ -5036,7 +5036,7 @@ words. There are 961 of them now.
 
 ## 171r — the woman who touched the hem
 
-> the Lord Jesus; and went the Lord, the head, Jesus, this head's house; and many people went to the Lord; and there was among this people one woman, which a woman [who] was nine years, twelve years, within blood ill; And then this woman, then Christian: how shall we touch? of the woman, hands, of the Lord, clothes; the hem; Christian; healing, woman, the woman left; and then [she] touched the clothes of the Lord Jesus, | within the hour the woman was healed, the woman left off; and the Lord Jesus saw on the people; the hand of the Lord; there were many people. And then the Lord Jesus: this
+> the Lord Jesus; and went the Lord, the head, Jesus, this head's house; and many people went to the Lord; and there was among this people one woman, which a woman [who] was twelve years within blood ill; And then this woman, then Christian: how shall we touch? of the woman, hands, of the Lord, clothes; the hem; Christian; healing, woman, the woman left; and then [she] touched the clothes of the Lord Jesus, | within the hour the woman was healed, the woman left off; and the Lord Jesus saw on the people; the hand of the Lord; there were many people. And then the Lord Jesus: this
 
   1  Lord-Jesus and go-Lord-head-Jesus this head
   2  house and go to Lord many people and exist
@@ -5269,7 +5269,7 @@ words. There are 961 of them now.
 
 ## 179v — were not ten made clean?
 
-> kissed, the tenth man, the Lord's feet; and the Lord, godfearing, and thanks took the tenth somebody. And then the Lord Jesus, the apostles | of the Lord, to all by name: and the people, were there not ten lepers? Which [were not ten] one somebody, commandment; and somebody, commandment, the Lord loves. And then the Lord Jesus, the Lord's apostles: good [the nine] from | you, chapter [so] the son, the man; there is the Lord; the heathen's love. Here ends this holy gospel. The Lord God's love. Three things must be believed from the world: first believe above, high; and then the pagans, and the Jews believe within these; believe one somebody
+> kissed, the tenth man, the Lord's feet; and the Lord, godfearing, and thanks took the tenth somebody. And then the Lord Jesus, the apostles | of the Lord, to all by name: and the people, were there not ten lepers? Which [were not ten] one somebody, commandment; and somebody, commandment, the Lord loves. And then the Lord Jesus, the Lord's apostles: good [the nine] from | you, chapter [so] the son, the man; there is the Lord; the heathen's love. Here ends this holy gospel. The Lord God's love. Three things must be believed from the world: first believe above, high; the pagans, and the Jews believe within these; believe one somebody
 
   1  kiss-ten-somebody of-Lord foot and Lord godfearing^
   2  and thanks grab-ten-somebody and_said Lord-Jesus apostle | of

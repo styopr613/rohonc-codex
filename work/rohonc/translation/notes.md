@@ -702,8 +702,8 @@ source: 082v:3; Király and Tokai, *Cryptologia* (2026), "The grammar of the Roh
 ## anchor: From Adam five hundred and thirty [years] are counted (100v)
 at: «Five hundred and thirty years passed from Adam»
 
-Király and Tokai's index of numbers reads 530 at 100v08–09 and 46 at 100v10. The word «destroy» stands with five towns at 100v:9 and with the forty-six years at 100v:10; John 2:20 gives forty-six years for the building of the temple.
-source: 100v:7–10; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; Douay-Rheims John 2:20
+Király and Tokai's index of numbers reads 530 at 100v08–09 and 46 at 100v10. The word «destroy» stands with five towns at 100v:9 and with the forty-six years at 100v:10; John 2:20 gives forty-six years for the building of the temple. Király and Tokai's dictionary reads the word at 100v:8 as generation, with a query; Jude 1:14 calls Enoch the seventh from Adam, and Genesis 5:24 has God take him as Elijah is taken at 4 Kings 2:11.
+source: 100v:6–10; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; K&T entry for the people sign, sense b; Douay-Rheims John 2:20, Jude 1:14, Genesis 5:24, 4 Kings 2:11
 
 ## anchor: Many will die (110r)
 
@@ -930,11 +930,12 @@ source: 217r:5; Douay-Rheims Acts 7:59
 ## anchor: the years to Christ's birth (021r)
 at: «five thousand one hundred and sixty-six years passed from Adam’s trespass»
 
-At 015v:1–3 the years from Adam's trespass to Mary's birth come to 5,158
-(5,150, then four and four). Here the count to Christ's birth is 5,166, eight
-years later, yet Mary is sixteen at 019v:5. The figures are printed as written.
+At 015v:1–2 the years from Adam's trespass to Mary's birth come to 5,150;
+the next line, «and four years and four years», is struck out on the page.
+Here the count to Christ's birth is 5,166, sixteen years later, and Mary is
+sixteen at 019v:5. Thirty-three years more make the 5,199 of 058r:9–10.
 Luke gives a genealogy back to Adam at 3:23–38 but no total of years.
-source: 015v:1–3, 019v:5, 021r:3–5; Douay-Rheims Luke 3:23–38
+source: 015v:1–3, 019v:5, 021r:3–5, 058r:9–10; Douay-Rheims Luke 3:23–38
 
 ## anchor: «only one of them was in heaven» (195r)
 at: «but only one of them was in heaven»
@@ -1224,8 +1225,8 @@ source: 112v:2; Douay-Rheims John 11:17, 11:39
 ## anchor: three thousand five hundred and seventy years from Adam (218r)
 at: «Three thousand five hundred and seventy years passed»
 
-From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written. The numbers are Király and Tokai's readings of the numerals.
-source: 005v:12–13, 209r:3–5, 218r:5–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5
+From Adam to Abraham is one hundred and twenty years at 005v:12 and 209r:3, and from Abraham to Moses three thousand five hundred and fifty at 005v:13 and 209r:4–5: three thousand six hundred and seventy. At 218r:5–6 the count from Adam to Moses' tablets is three thousand five hundred and seventy. The end points are worded differently, and Book One prints each as written. The two totals differ by one hundred, and Király and Tokai note that 218r:5–6 writes the tens before the thousands. The numbers are Király and Tokai's readings of the numerals.
+source: 005v:12–13, 209r:3–5, 218r:5–6; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5 and p. 10
 
 ## anchor: the five witnesses (023r)
 at: «Moses and Elijah are the first of five witnesses.»

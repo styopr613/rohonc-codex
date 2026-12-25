@@ -54,7 +54,7 @@ From Adam’s trespass to Abraham there were one hundred and twenty years, and f
 
 King David, the Lord’s anointed king, humbled himself before God and began to repent. God’s angel said to him, “The Lord has shown you mercy for your sin, O king. You keep the Lord’s commandment, and he confirms you on your throne. You are to announce to the people what the host says: ‘The Lord will be born a son of David, and that son is the Son of God.’” Then the angel departed from King David. (015r)
 
-From Adam’s trespass to the birth of the Virgin Mary there were five thousand one hundred and fifty years, then four years and another four. (015v)
+From Adam’s trespass to the birth of the Virgin Mary there were five thousand one hundred and fifty years. (015v)
 
 ## III. Joachim and Anne, and the Birth of Christ
 
@@ -86,7 +86,7 @@ A star shone in the sky over Bethlehem. The shepherds saw it from among their sh
 
 The shepherds went to Bethlehem. The sheep knelt before the child, and so did everyone else. Then they hurried from one shepherd to another and gave thanks to the Lord. Here ends this holy gospel. Amen. (020v–021r)
 
-Holy Luke writes in a chapter of his book that five thousand one hundred and sixty-six years passed from Adam’s trespass to the birth of the Lord Jesus Christ. (021r)
+Holy Luke writes in his book that five thousand one hundred and sixty-six years passed from Adam’s trespass to the birth of the Lord Jesus Christ. (021r)
 
 At the birth of the Lord Jesus Christ there was a fast. The angel Gabriel said to aged Joseph, “Get up, take this son and his mother, and escape into Egypt. Set out by night. Out, out, into Egypt!” The angel appeared and said, “Herod’s day is over.” (021v)
 
@@ -192,7 +192,7 @@ At the second hour, Jesus was brought before Pilate, Caiaphas’ friend, and acc
 
 Meanwhile Peter had gone to someone for bread. One of the Jews said that Peter was an apostle of this heretic Jesus. “By God, I don’t know him,” Peter said. This was his third denial, and at that moment the cock crowed. Peter remembered aloud what the Master had said and was overcome with sorrow. (040r)
 
-Pilate asked Jesus, “You say you are the Son of God. How is your preaching righteous?” Jesus answered, “Ask the Jews who heard me preach. They have rejected my righteous preaching.” Pilate based his judgment on what Jesus said. Then Jesus said, “Those are your words, Pilate. I am the true Son of the living God.” (040r–040v)
+Pilate asked Jesus, “You say you are the Son of God. How is your preaching righteous?” Jesus answered, “Ask the Jews who heard me preach. They have rejected my righteous preaching.” Pilate based his judgment on what Jesus said. (040r)
 
 Pilate said, “You say you are King of the Jews.” Jesus answered, “Those are your words, Pilate. I am the true Son of the living God.” (041r)
 
@@ -382,7 +382,7 @@ Abraham answered, “Your brothers have the prophets and teachers in the world a
 
 The rich man cried out a third time: “Our father Abraham, they do not want to believe the prophets and teachers. But they would be more ready to believe someone like Lazarus, if he rose bodily from the dead.” (090r–090v)
 
-Abraham answered, “If your brothers will not believe the prophets and teachers, they will be no more ready to believe Lazarus, even if he rises bodily from the dead.” Here ends this holy gospel. (090v)
+Abraham answered, “If your brothers will not believe the prophets and teachers, they will be no more ready to believe Lazarus, even if he rises bodily from the dead.” (090v)
 
 Here begins this holy gospel. Saint John writes in the second chapter of his book: Nicodemus went to the Lord Jesus by night because he feared the Jews. He said, “Master, I believe that you are truly the Son of the living God, for you walk on heaven’s land.” The Lord Jesus answered, “Nicodemus, truly, truly, I tell you: unless a person believes in the Lord and is born again into this world, that person cannot be saved but is damned.” Nicodemus asked, “Master, how can this happen? Can I go back into my mother and be born into this world a second time?” (090v–091r)
 
@@ -424,7 +424,7 @@ The prophet Elijah was taken up to heaven by fire. He worked many miracles: the 
 
 Church fathers and pagans wrote about Elijah. Among those who wrote of him were a church father, a scholar and a pagan; after these another pagan, church father and scholar; and after these a scholar and the pagan Pharisees. Three church fathers wrote, and Saint Augustine also wrote of Elijah. (100r–100v)
 
-The Lord God, the Creator, came before the sun and moon, and Elijah is still alive. Five hundred and thirty years passed from Adam to the time when the Lord God destroyed five towns. Another forty-six years passed after that destruction. (100v)
+The Lord God, the Creator, came before the sun and moon, and Elijah is still alive. With him lives a second, the man of the seventh generation. Five hundred and thirty years passed from Adam to the time when the Lord God destroyed five towns. Another forty-six years passed after that destruction. (100v)
 
 Holy Elijah knelt and prayed to the Lord God for fire, and God’s angel took it. The angel said, “Elijah, I am the angel of the Lord God.” By the juniper, Elijah wished to die. He was caught up into the highest heaven, and the gate opened. (101r)
 
@@ -696,7 +696,7 @@ When Jesus left, John’s apostles asked him, “Master, we fast and the Pharise
 
 “Master, Jairus’s daughter is dying,” the apostles said to Jesus. Jairus, a leader, took Jesus with him to his house, and a great crowd followed. (170v–171r)
 
-Among them was a woman who had suffered from bleeding for nine years, or twelve. “How can I touch the hem of the Lord’s clothes with my own hands and be healed?” she said. She touched his clothes, and in that hour her illness left her. Jesus looked toward the crowd. (171r)
+Among them was a woman who had suffered from bleeding for twelve years. “How can I touch the hem of the Lord’s clothes with my own hands and be healed?” she said. She touched his clothes, and in that hour her illness left her. Jesus looked toward the crowd. (171r)
 
 Jesus did not say, “I healed this woman.” He said, “This woman’s faith has healed her.” He went on with Jairus, the apostles, the woman and the Jews to Jairus’s house. There he found many people grieving. “Make room. The girl is not dead; she is asleep.” The Jews laughed at him. Jesus told Jairus, “Send these people out.” They were put outside, and Jesus remained with the girl’s father and mother. “Servant, rise,” he said. The Virgin Mary was there when the girl rose and sat up. The girl said, “Look, the Lord is coming. He is the descendant the prophet foretold, the one who pleases the Lord. Look, the Lord is coming.” (171v–172r)
 
