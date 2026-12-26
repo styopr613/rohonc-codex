@@ -233,9 +233,9 @@ source: 115r:5–7; Douay-Rheims Luke 15:22
 ## anchor: «Lord nine order angel inside heaven land»
 at: «I leave the nine orders of angels»
 
-Nine orders of angels, a tenth order lost with its leader, and the saved
-filling the empty place is Gregory the Great's reading of the lost sheep and
-the lost drachma in his thirty-fourth homily on the gospels. The manuscript
+In his thirty-fourth homily on the gospels, Gregory the Great reads the lost
+sheep and the lost drachma this way: nine orders of angels, a tenth order lost
+with its leader, and the saved filling the empty place. The manuscript
 does not name him.
 source: 120r:5, 120v:4–9; Gregory the Great, *Homiliae in Evangelia* 34
 
@@ -311,8 +311,8 @@ source: 083v:1–5; Tertullian, *Adversus Praxean* 8
 
 ## anchor: «[One day at] evening», he finds «one little son» «on shore»
 
-Augustine and the child emptying the sea into a hole is not in Augustine and
-is not in his early lives. It is a late-medieval story. Voragine's Latin does
+The story of Augustine and the child emptying the sea into a hole is in neither
+Augustine's own writings nor his early lives. It is a late-medieval story. Voragine's Latin does
 not have it; Caxton added it to the Golden Legend's chapter on Augustine in
 1483, from an altar-piece he had seen at the Black Friars in Antwerp, and
 says so in the text. The sixty years are the manuscript's count; Augustine lived from 354 to 430.
@@ -550,6 +550,7 @@ and the Life of Adam and Eve, chapter 15.
 source: 002r:1–2, 004r:11, 223v; K&T entries for the signs glossed "mother" and "be born"; Latin Life of Adam and Eve 14–15; Douay-Rheims Isaias 14:13; Suarez, De Angelis VII.13, as cited in the Catholic Encyclopedia, "Devil"; Mary of Agreda, Mystical City of God, part I
 
 ## anchor: «Seth brought back a branch from the tree of mercy» (006r)
+at: «Seth brought the branch to Adam.»
 
 Király and Tokai's entry for the sign Seth carries reads, whole, "branch or
 seedling or seed (maybe fruit or oil)"; this edition prints the first of
@@ -793,7 +794,7 @@ source: 058r:5–7, 103r:2–3, 059r:1
 at: «Then Adam became blind and went into Paradise.»
 
 007v:9 has Adam, blind, «go Adam inside Paradise», after he has been cast out of Eden at 007v:4–5 and after 007v:1–2 says that no creature but
-the angels can be inside. The next line names his son, and on 006r Seth goes to the gate of Eden and brings back the branch. How the two lines join is not settled.
+the angel can be inside. The next line names his son, and on 006r Seth goes to the gate of Eden and brings back the branch. How the two lines join is not settled.
 source: 007v:4–5, 007v:9–11; 006r
 
 ## anchor: Saul and Stephen, apostles who believe (218v)
@@ -913,7 +914,7 @@ reading of them.
 source: 224v:10–13
 
 ## anchor: «the Red Sea» (212r)
-at: «he went to sea on the Red Sea.»
+at: «he crossed the Red Sea to a mountain»
 
 The gloss reads «the Red Sea» at 212r:3–4, as it does at 190r:3; «of Galilee»
 at 212r:3 is a restoration. John 6:1 has the sea of Galilee, which is that of
@@ -1041,8 +1042,8 @@ source: 021v:1–2, 021v:7–10
 ## anchor: rise in glory (061r)
 at: «Jesus told them that the Son of God was to die and rise»
 
-At 061r:1–4 and 062v:3–4 the two signs after «rise» are read as «the Glorified», a name of the risen Jesus, as at 058r:7 and 198r:4–5. The second sign alone is «pray». At
-060v:9 the Lord stands up «from die». Book One gives the rising in glory in each place.
+At 061r:1–4 and 062v:3–4 the two signs after «rise» are read as «the Glorified», a name of the risen Jesus, as at 058r:7 and 198r:4–5. The second sign alone is «pray». Book One gives the rising in glory at both places. At
+060v:8–9 the Lord stands up «from die», and Book One has him rise from the dead.
 source: 058r:7, 060v:8–9, 061r:1–4, 062v:3–4
 
 ## anchor: a count at the baptism (082v)

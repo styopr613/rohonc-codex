@@ -1515,7 +1515,7 @@ Line 9: the first word, «half», is struck out on the page.
  10  Jews and this out nine hour and_said Lord-Jesus
  11  on_the_cross the_father of-Lord God heaven ask-Lord
 
-## 051v — three nails, and the sponge on a stick
+## 051v — three nails, and the sponge
 
 > remained Mary's woe, than the Lord's three nails, long, [with which] I was pierced to the cross. And then the Lord Jesus: I thirst, the Lord; and | of Lord's apostles, when they bought grape, sweet, and wine; the apostles took [it to] the high priest; and the Lord; did not take, but to the Jews [to] drink; in turn the Lord | took the Jews: vinegar, and [hyssop]; and the Lord. wine the Jews took on one sponge, and then the Lord's face; the Jews wiped the sponge; and the wine he took [into] his mouth, a little, to drink. And then | the Lord Jesus on the cross offered [to] the Father, the Lord God of heaven I this Father, the Lord's soul into God the Father's
 
@@ -1768,7 +1768,7 @@ Line 9: the first word, «half», is struck out on the page.
  10  crucify^ this Jesus and the_Lord into_the_world* go-Lord
  11  go-+SUBJ preach-[?] various miracle do
 
-## 060v — the miracles, and the women's news they did not believe
+## 060v — the miracles, and the woman's news
 
 > the eyes of the blind, through [him] light; the dead, resurrected; | the lame lame the body, and the evil, those possessed by the evil one, healed and the Lord was from [the third day] up he rose, the Lord; and said one woman, the head the news was of the Lord up he rose; the news the two apostles [certain] believed, who from the Lord, from the dead the Lord stood up, because as the Lord's brother, to rot this pleasing, and who from the Lord, from the the dead stood up. And then the Lord Jesus: you two […] the man, to hide, the two believing
 
@@ -2661,7 +2661,7 @@ Line 9: the last word, «from-until», is struck out on the page.
  12  to table sit-rich man^ lord lady king-Lord emperor
  13  various lord and then rich exist this poor_man ask
 
-## 089r — the dogs licked his sores, and angels carried him
+## 089r — the dogs licked his sores, and an angel carried him
 
 > alms; and to the poor man alms the rich [man] did not give; [desired] but the poor man he chased out; and then this [one] lay, the poor man, out at the rich man's gate, alone, because the poor man was [full of sores] was [laid]; and then the poor man wanted [what] passed from the crumbs on the rich man's table, but to the poor man [he] did not give; and then | have the rich man had many dogs, and the dogs came, this Lazarus and the dogs licked Lazarus' wounds; who, Lazarus, more had of mercy from the dogs, this Lazarus, than from the rich man mercy; Lazarus believed still [in] mercy; and then this Lazarus died; an angel was sent, heaven's glory, the most high, the Father, God the Highest; this Lazarus, and Lazarus the angel took, and carried Lazarus into the bosom of Abraham. the forefather. And then this rich man saw this miracle, of this Lazarus
 
@@ -2845,7 +2845,7 @@ Line 2: «then» is struck out on the page.
  10  ~find-[?] inside spirit poor | to-exist-chapter
  11  [lame] body hunger and thirst inside spirit and [?]-°first.
 
-## 094v — blessed is he that shall eat bread in the kingdom of God
+## 094v — blessed are the poor in spirit
 
 > man he found; every man went, the angel, into the lord's house said this living servant, the angel, Lord, it is done; and the mountain top, which the Lord said [the master] said this living servant, the angel servant one to the place, and to the place the living servant would go out and then there rose at the table one Jew, and shouted to: blessed from within the spirit poor, because theirs is heaven's kingdom; and said | the Lord Jesus truly, speaking [to the] Jew, more than these, within the spirit heaven kingdom. And then this rich somebody, the Lord God, [supper] [bade many] many do not go: the proud man, the man of the senses, the man, thief, on our rich Lord God's dinner. Here ends this holy gospel.
 
@@ -3881,7 +3881,7 @@ Line 4: the last word, «Eve», is struck out on the page.
   9  then on-crucify
  10  Lord Christ three_days
 
-## 128v — they were terrified, and believed not for joy
+## 128v — they were startled, and took him for a ghost
 
 > another night; then appeared the Lord's apostles, closed. And then the Lord Jesus: peace | to you [so] he is; and through, the apostles were startled, because the apostles believed as how? a ghost. And then the Lord Jesus had the apostles; the Lord, he; the apostles saw within | is is, chapter, somebody [a spirit], the angel, body. nor one ghost; could the apostles, the Lord, because the Lord, who I, I to you, through be thirty days and three, and literally
 
@@ -4054,7 +4054,7 @@ Line 4: the last word, «Eve», is struck out on the page.
  11  one king every priest heaven^ Lord somebody before
  12  Lord_God-king and then have one heaven^
 
-## 134v — ten thousand talents, and the servant sold
+## 134v — ten thousand talents, and the order to sell the servant
 
 > a servant; and the lord's servant owed ten thousand talents; and there went this Lord God the king, this heavenly servant; and then the servant, the angel, went before this | Lord God the king, before the Lord Christ; and the servant began asked this Lord God, somebody, the king, of the Lord | [forgave the debt] to do good. And then the Lord God, the king: | commandment, love, mercy, righteousness, good deeds, not to the high, take. And then this Lord God, the king, sold the angel-somebody, damned | of somebody, son, sin; and the world to the rich; and somebody knelt, this man, this heavenly servant, before this | Lord God
 
@@ -4302,7 +4302,7 @@ Line 4: the last word, «Eve», is struck out on the page.
   8  baptize to-fast and grab God body
   9  and carry woman baptize inside of-+woman baptize
 
-## 143r — the face, the cloud, and the two grinding
+## 143r — the blow on the face, and the voice from the cloud
 
 > mouth; and the Lord wanted, to God, body. Kissed; and the woman, baptize, face beat on the place [cheek] out. God, body. And was a miracle, a farm; and the Lord God cried out, in the cloud, to the angel | of the Lord left. Oh, baptize, baptize, of the Lord, the father, the daughter, to love. The Lord is a miracle; the farm; the woman, baptize, has the woman, baptize, [suffered]; the woman, baptize, [patiently]; I this woman, baptize, […] the Lord, sin, mercy. And then this woman, baptize, in turn, grinding, one: you, Lord God, say
 
@@ -4316,7 +4316,7 @@ Line 4: the last word, «Eve», is struck out on the page.
   8  this woman baptize [...] Lord sin have_mercy and_said
   9  this woman baptize in_turn grinding-+one you Lord_God say
 
-## 143v — crucified, and the sin that dies
+## 143v — crucified, and the sinner who dies
 
 > the Lord God in the cloud to the angel of the Lord: I from Jesus; | and the Lord crucified. And then this wife: Lord of the wife, Lord God, of the wife have mercy, to, baptize, baptize, who, this wife, committed sin against the Lord's, could. And then the Lord God: I this woman, baptize, sin: have mercy, Lord, [forgive], Lord, on sin. [cloud] This says the Son of God, the king of the high year; wanted the Lord, heaven, earth [shall pass away], than one. A man's sin dies; that is, damned […] the man damned. The Lord God, in turn: this man to the Lord, among the Lord
 
@@ -4766,7 +4766,7 @@ Line 4: the last word, «Eve», is struck out on the page.
   7  two man^ create find-two-somebody this create two man^
   8  aforesaid [tombs] in_turn [possessed] exist two man^ to-grab | Lord
 
-## 159v — the devils ask to be sent into the swine
+## 159v — the devils ask to enter the pigs' food
 
 > Jesus Christ; and the two men went to the Lord Jesus, and began two somebodies shouted to [him]: Master [torment]; and the Lord went before the time; he loved the two men; the devils' suffering, the Lord, all died of many sufferings; and the two men began the devils to ask, into the leftover food(?); and then [from] the two somebodies the devils were chased by the Lord Jesus into the leftover food(?), because, name, sat, year the Lord Jesus scattered them from the leftover food(?) in turn from two somebodies the woman, baptize, spirit; the Lord God redeemed.
 
@@ -4883,7 +4883,7 @@ Line 4: the last word, «Eve», is struck out on the page.
 
 Line 10: the «then» of the first word is struck out on the page.
 
-## 163v — weep not
+## 163v — the widow's son at the gate
 
 > and the son carried; not who, son, Lord God, thief; not humble; the son was the Lord God's; not God had the son out [of] the town, four among the men, at the head, because they had him within. The Old Testament word: thrown out, out [of the] town, to, from, aforesaid, all the world; and there were to the son many people; and then left an army, an army, among the gate, from two peoples, people, two; and they stood [compassion]; and the Lord Jesus saw many sad. And then this woman remained, baptize, sorrowing, this one; how then this? Said the Lord Jesus: stand up | this
 
@@ -4911,7 +4911,7 @@ Line 10: the «then» of the first word is struck out on the page.
   8  go-Lord and_said Lord-Jesus grab-~son of-son | believe
   9  love-hope-[?] and | believe-love-hope
 
-## 164v — and he gave him to his mother
+## 164v — the widow and her son go to the temple
 
 > and put the son, the stretcher, | on the son's shoulder; and the son gave [himself] into the hands of the Lord Jesus; and then the son was; the Lord took the son's mother, and the son went to the temple, the mother; he was saved; the son's temple, the mother, home to heaven; much joy, in turn, one sorrow remitted. The second somebody saw, can, the Lord Jesus Christ; and the Lord every thanks they gave him. Here ends this holy gospel. The Lord's love. Written by holy Luke in the […] chapter of the writing. This woman signifies the mother church of the Christian believers,
 
@@ -5814,7 +5814,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   8  time carry Jew one tax before | Lord
   9  Jesus from* this emperor to-+who-to and exist pagan.
 
-## 196v — the keys, and whatsoever thou shalt bind
+## 196v — the key, and whatsoever thou shalt bind
 
 > Because he heard from every man, upon one denarius before; this was: the Lord Jesus gave the key of salvation [to] holy Peter; said | the Lord Jesus: who[m] this Peter binds on this world, from the man is bound, and from heaven's kingdom; in turn who[m] this Peter absolves on this world, from the man is absolved, and from heaven's kingdom. And then the Lord Jesus: he who [is] on Holy, the Lord, you from the Lord, every [one] a servant. And then the Lord Jesus: who [does] not this apostle, from this little son, does
 
@@ -5856,7 +5856,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   8  and man^ exist [in_exchange] [for_his_soul] [shall_render] be_saved-somebody every
   9  man^ be_damned [according_to] [his_works] man^ exist judge Jews
 
-## 198r — go into all the world
+## 198r — the glorified Son of God, seen in the body
 
 > to damnation; everybody saved. And then the Lord Jesus: you Jews, until now do not believe, Jews, what I preach to you, the Lord; until this [look upon]; the Jews see, go on this world, the Glorified, the Son of God within the body, somebody, in the year of judgment, every until this […] believe. And then the Lord Jesus [answered him] Peter, one among you; and the apostles | see, the apostles, the Glorified, the Son of God, within […] the man, and the apostles are within the son; the apostles ask. Here ends this holy gospel.
 
@@ -5871,7 +5871,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   9  and apostle exist inside son ~ask-apostle end
  10  this holy-gospel
 
-## 198v — write your names in the eternal land
+## 198v — our names written in heaven
 
 > Said the Lord God to the angel | of the Lord, holy […] the prophet, and | holy Elijah the prophet [was taken up] | the Jews the apostles, somebody, to the Lord: I. you […], Lord, have mercy on sin [fruit] this is within the commandment, somebody, that is; and has somebody observing the commandment of God, does not commit sin; somebody is saved, many | sufferings not, for ever and ever, amen. Writes the names ours within heaven, to the house; dies, in turn | on death, the body and the soul, for ever and ever, amen.
 
@@ -6287,7 +6287,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   8  fill and_said Lord-Jesus disciple^ of-Lord go this out among
   9  people and then disciple^ carry basket six-six fill out
 
-## 213v — this is of a truth the prophet
+## 213v — the people give thanks to God most high
 
 > among this people, many; and saw this many people the power of the Lord Jesus. and all the people gave the Lord thanks; and this word they cried out, thanks: there is God, most high, highest; and the Lord took somebody, by name, one, can, and a man could do this miracle; and he left, among this people, the Lord Jesus. Here ends this holy gospel. The Lord God be loved. This holy gospel begins, written by holy John, in the eighth chapter of the writing: the time, then, the Lord Jesus within thirty | [and a] half three [years], the time.
 
@@ -6407,7 +6407,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   8  from donkey and go-Lord inside Jerusalem and then.
   9  exist-Lord go-Lord on-tasty-to mount opposite Jerusalem town
 
-## 012r — the multitude went before him
+## 012r — the apostles went before him, and many people followed
 
 > and from sought, to the Lord Jesus and the Lord's apostles, because the apostles were [went before] And then the Lord Jesus [to] the Lord's apostles: go, you, [multitude]; and if you [cried out], is judge, who is it; and the apostles went, the apostles said, and the apostles went to the Lord, to Master; in turn to the Lord went two ways; and then the Lord was to the Lord [followed] many people, because they preached, this people [a great multitude] the Lord Jesus went; and an army went to the Lord Jesus; and then the Lord Jesus kept going to Jerusalem, and then the Lord was; saw on Jerusalem the people; and went the Lord Jesus
 
@@ -6539,7 +6539,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   8  heaven and then-Stephen see-Stephen one king
   9  inside throne sit and [the_right_hand_of_God] an_army army
 
-## 216r — they stopped their ears
+## 216r — the crowned king, and the clothes left with Saul
 
 > of angels; and holy Stephen cried out; Stephen saw [looking up] | see, the gate of heaven and earth is opened, and Stephen saw one king, crowned, sitting on a throne, and [the right hand of God] legions of legions of angels. And then the Jews this Stephen is a blasphemer, Stephen; and took off, the Jews, on the Jews, the Jews' clothes; and. left, the Jews, literal, the man, one son; and this son. was this Saul; and the man was [with] these clothes; and from […] want [to] stone, stone this, holy Stephen, | the first martyr
 
@@ -6624,7 +6624,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   8  exist Judas and then one man^ inside this town
   9  can man^ say find-understand in_turn and-~brother-+name man^ exist
 
-## 221r — a vessel to bear my name
+## 221r — Paul to carry the Lord's name
 
 > Ananias; and Paul, from Paul; and he bowed down, [hail] upon Paul [laid his hands]; and Ananias put the Lord's name upon Paul, because from Paul, Paul is | of the Lord's name carries Paul on all the whole world; is Paul | of the Lord's name, confesses Paul. And then holy Ananias: Lord, how is it, from Saul, of the Lord, the name | bears Saul, and Saul, of the Lord, the name, through persecuting, Saul? And secondly the Lord God said to holy Ananias: go, Ananias; the Lord's servant, in truth and love, drink
 

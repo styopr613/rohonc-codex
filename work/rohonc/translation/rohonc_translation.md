@@ -3591,7 +3591,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > John 19:19–22, the title and "what I have written I have written", and
 > Matthew 27:46, the ninth hour.
 
-## 051v — three nails, and the sponge on a stick
+## 051v — three nails, and the sponge
 
 **1**  remained Mary's woe, than the Lord's three nails, long, [with which]
 `remain* of-Mary woe than of-Lord three_nails long to`
@@ -4151,7 +4151,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > priests crucified him, and names Luke as one of the two, which the gospel
 > does not.
 
-## 060v — the miracles, and the women's news they did not believe
+## 060v — the miracles, and the woman's news
 
 **1**  the eyes of the blind, <subject marker> through [him] light; the dead, <subject marker> resurrected; | the lame
 `eyes ~blind SUBJ through light die SUBJ resurrect | lame`
@@ -6326,7 +6326,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > and fine linen, and fared sumptuously every day: and there was a certain
 > beggar named Lazarus, which was laid at his gate, full of sores.*
 
-## 089r — the dogs licked his sores, and angels carried him
+## 089r — the dogs licked his sores, and an angel carried him
 
 **1**  alms; and to the poor man alms the rich [man] did not give; [desired]
 `alms and poor_man alms not_give rich [desired]`
@@ -6770,7 +6770,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > bring in hither the poor, and the maimed, and the halt, and the blind...
 > go out into the highways and hedges.*
 
-## 094v — blessed is he that shall eat bread in the kingdom of God
+## 094v — blessed are the poor in spirit
 
 **1**  man he found; every man went, the angel, into the lord's house
 `[?] find each,_every somebody go-angel inside <preposition_of_genitive>-Lord-<suffix_of_divine_name> house`
@@ -9311,7 +9311,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > appearance in the upper room after the resurrection, which is Luke 24.
 > It is recorded as off.
 
-## 128v — they were terrified, and believed not for joy
+## 128v — they were startled, and took him for a ghost
 
 **1**  another night; then appeared
 `[?] night time appear`
@@ -9342,7 +9342,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 > Luke 24:36-41: "they were terrified and affrighted, and supposed that they
 > had seen a spirit ... and while they yet believed not for joy, and
-> wondered". Line 4 gives "believed not for joy" almost word for word.
+> wondered". Line 4 has the apostles take him for a ghost; the joy is not
+> on the page.
 
 ## 129r — receive ye the Holy Spirit, and go into all the world
 
@@ -9738,7 +9739,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > as unresolved. It is the only chapter citation so far that is not written
 > in the book's ordinary numerals.
 
-## 134v — ten thousand talents, and the servant sold
+## 134v — ten thousand talents, and the order to sell the servant
 
 **1**  a servant; and the lord's servant owed ten thousand talents;
 `somebody-servant and Lord servant exist indebted +ten_thousand talent`
@@ -10284,7 +10285,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > 150v01, 02, which are its four occurrences in the book. The woman carries
 > God in her mouth: the host. The words are read; the story is not settled.
 
-## 143r — the face, the cloud, and the two grinding
+## 143r — the blow on the face, and the voice from the cloud
 
 **1**  mouth; and the Lord wanted, to God, body. Kissed;
 `mouth and Lord want to God body kiss`
@@ -10318,7 +10319,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > it stands on. Line 9 is Matthew 24:41, the two women grinding at the mill,
 > which is the first thing on these folios to put a verse behind the woman.
 
-## 143v — crucified, and the sin that dies
+## 143v — crucified, and the sinner who dies
 
 **1**  the Lord God in the cloud to the angel of the Lord: I from Jesus; | and the Lord
 `Lord_God in_the_cloud on-angel of-Lord I from Jesus | and-Lord`
@@ -11434,7 +11435,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > hundred and sixty-six. The
 > gospels call them Legion.
 
-## 159v — the devils ask to be sent into the swine
+## 159v — the devils ask to enter the pigs' food
 
 **1**  Jesus Christ; and the two men went to the Lord Jesus, and began
 `Jézus Christ and go two somebody to-Lord-Jézus and begin`
@@ -11723,7 +11724,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > mother: and she was a widow.* The codex names Nain outright, and its
 > seventy is Luke 10:1, which it has folded in.
 
-## 163v — weep not
+## 163v — the widow's son at the gate
 
 **1**  and the son carried; not who, son, Lord God, thief; not humble;
 `and son carry not who-~son Lord_God thief not humble`
@@ -11793,7 +11794,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > us.* The touching of the bier, the sitting up, and the prophet are all here
 > in the gospel's order.
 
-## 164v — and he gave him to his mother
+## 164v — the widow and her son go to the temple
 
 **1**  and put the son, the stretcher, | on the
 `have_mercy day and put son stretcher | on-of`
@@ -13985,7 +13986,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > here read as *little* is the one this project first read wrongly as *child*
 > and corrected against K&T's own entry.
 
-## 196v — the keys, and whatsoever thou shalt bind
+## 196v — the key, and whatsoever thou shalt bind
 
 **1**  Because he heard from every man, upon one denarius before; this was:
 `because hear from each,_every somebody on-one denarius before this exist`
@@ -14088,7 +14089,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > denying, the cross on the shoulder, the whole world and the soul are all
 > here in order.
 
-## 198r — go into all the world
+## 198r — the glorified Son of God, seen in the body
 
 **1**  to damnation; everybody saved. And then the Lord Jesus: you
 `on-be_damned everybody = be_saved and_said Lord-Jesus you`
@@ -14120,7 +14121,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **10**  this holy gospel.
 `this holy-gospel`
 
-## 198v — write your names in the eternal land
+## 198v — our names written in heaven
 
 **1**  Said the Lord God to the angel | of
 `say <subject> Lord-<divine> on-angel | <of>`
@@ -15114,7 +15115,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > sitting, the gathering and the twelve baskets are all here, and K&T's own
 > dictionary carries the sign for the leftovers.
 
-## 213v — this is of a truth the prophet
+## 213v — the people give thanks to God most high
 
 **1**  among this people, many; and saw this many people the power of the Lord Jesus.
 `among this people many and see this many people power Lord-Jesus`
@@ -15391,7 +15392,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > garments upon them, and made him sit thereon.* The mother and the colt are
 > distinguished on line 7, as they are in Matthew and nowhere else.
 
-## 012r — the multitude went before him
+## 012r — the apostles went before him, and many people followed
 
 **1**  and from sought, to the Lord Jesus and the Lord's apostles, because the apostles were [went before]
 `and from-°sought-to Lord-Jesus and of-Lord apostle because apostle exist [went_before]`
@@ -15695,7 +15696,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > hand of God.* The lifting of the eyes is on line 3 and the sign for the
 > seeing on 216r:1 was read from this very passage.
 
-## 216r — they stopped their ears
+## 216r — the crowned king, and the clothes left with Saul
 
 **1**  of angels; and holy Stephen cried out; Stephen saw [looking up] | see,
 `angel and shout-to holy-Stephen see-Stephen [looking_up] | see*`
@@ -15906,7 +15907,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 > of Tarsus.* The three days, Ananias and the house of Judas are all here --
 > and Ananias is the name this project read from this very folio.
 
-## 221r — a vessel to bear my name
+## 221r — Paul to carry the Lord's name
 
 **1**  Ananias; and Paul, from Paul; and he bowed down,
 `Ananiah and Paul from-[?]-Paul and bow_down`
