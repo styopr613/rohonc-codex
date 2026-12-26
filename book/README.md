@@ -7,9 +7,9 @@ Two books under one cover.
 
 **Book One** is the translation: a reading of the gloss into continuous English,
 written against the books the codex compiles, with every paragraph naming the
-folios it renders. It is an interpretation and says so. 77.1% of its content
-words are the manuscript's own, 7.2% come from a passage the folio was read
-against, and 15.7% are English the editor supplied. `harness/ktverify.py risk`
+folios it renders. It is an interpretation and says so. 77.5% of its content
+words are the manuscript's own, 6.9% come from a passage the folio was read
+against, and 15.6% are English the editor supplied. `harness/ktverify.py risk`
 is that accounting and ranks every paragraph by how much of it came from
 somewhere other than the manuscript.
 

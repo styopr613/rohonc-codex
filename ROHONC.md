@@ -38,8 +38,8 @@ stopgap for a dictionary too typographically awkward to print, put there so
 that "our claims about the text are verifiable this way". Word-level, with the
 authors' own reading order of the pages: 441 pages with body text, 4,372
 lines, 29,997 words, 5,010 types, 72,862 glyphs, 2.43 glyphs per word. Only
-`main` text blocks are used; headers, picture captions and the one multicolumn
-block are excluded, matching the Voynich work's exclusion of labels.
+`main` text blocks are used; headers, picture captions and the three multicolumn
+blocks are excluded, matching the Voynich work's exclusion of labels.
 
 **A third, from the scans, attempted here and failed.** See the section near
 the end. The free scan is 100 ppi of a book 120 by 100 mm; a line of text is

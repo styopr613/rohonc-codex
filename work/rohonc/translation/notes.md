@@ -702,7 +702,7 @@ source: 082v:3; Király and Tokai, *Cryptologia* (2026), "The grammar of the Roh
 ## anchor: From Adam five hundred and thirty [years] are counted (100v)
 at: «Five hundred and thirty years passed from Adam»
 
-Király and Tokai's index of numbers reads 530 at 100v08–09 and 46 at 100v10. The word «destroy» stands with five towns at 100v:9 and with the forty-six years at 100v:10; John 2:20 gives forty-six years for the building of the temple. Király and Tokai's dictionary reads the word at 100v:8 as generation, with a query; Jude 1:14 calls Enoch the seventh from Adam, and Genesis 5:24 has God take him as Elijah is taken at 4 Kings 2:11.
+Király and Tokai's index of numbers reads 530 at 100v08–09 and 46 at 100v10. The word «destroy» stands with five towns at 100v:9–10 and with the forty-six years at 100v:10; John 2:20 gives forty-six years for the building of the temple. Király and Tokai's dictionary reads the word at 100v:8 as generation, with a query; Jude 1:14 calls Enoch the seventh from Adam, and Genesis 5:24 has God take him as Elijah is taken at 4 Kings 2:11.
 source: 100v:6–10; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; K&T entry for the people sign, sense b; Douay-Rheims John 2:20, Jude 1:14, Genesis 5:24, 4 Kings 2:11
 
 ## anchor: Many will die (110r)
@@ -765,9 +765,9 @@ at: «Then two angels dressed in white appeared»
 The name Jairus stands alone at the end of 075r:10, in the angels' words at the Ascension. Nothing in the scene explains it.
 source: 075r:10
 
-## anchor: water and Peter (076v)
+## anchor: cloud and Peter (076v)
 
-076v:1 reads «stop on-water heaven [high] Peter Peter»; Király and Tokai
+076v:1 reads «stop on-cloud heaven [high] Peter Peter»; Király and Tokai
 list the line under *cloud* and under *the high heavens*, and Book One follows them.
 source: 076v:1
 
@@ -1051,11 +1051,12 @@ Before the word for baptizing, 082v:1 has the number two with the sign for year 
 What it counts is not clear.
 source: 082v:1–3
 
-## anchor: fifty and thirty (100v)
+## anchor: fifty (100v)
 at: «Five hundred and thirty years passed from Adam»
 
-A separate fifty stands at 100v:7 and a separate thirty at 100v:9. How they join the five
-hundred and thirty years is not settled.
+A separate fifty stands at 100v:7. How it joins the five hundred and thirty years is not
+settled. Of the two thirties at 100v:9 the first is struck out on the page; the second ends
+the five hundred and thirty.
 source: 100v:7–10
 
 ## anchor: heaven and hell (001r)

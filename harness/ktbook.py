@@ -94,8 +94,7 @@ PARTS = [
      "Matthew and John, with the supper, the garden, Pilate, Herod, the "
      "crown of thorns, the cross, and Longinus."),
     ("053r", "VI. The Burial, the Resurrection, and the Forty Days",
-     "The three Marys, the empty tomb, the road to Emmaus, Thomas, and the "
-     "Ascension."),
+     "The three Marys, the empty tomb, the road to Emmaus, and Thomas."),
     ("064r", "VII. The Preaching: the Sermons and the Parables",
      "The largest part of the manuscript by far. Sermons on the gospels of "
      "the year, with the parables told at length: the good Samaritan, the "

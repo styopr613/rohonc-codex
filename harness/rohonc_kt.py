@@ -22,8 +22,8 @@ codes are stripped. F01B appears unpaired 217 times and is treated as an
 unreadable glyph, which breaks the sequence rather than being bridged, on the
 same reasoning as the gaps in `rohonc.py`.
 
-Only `main` blocks are kept. Headers, picture captions and the one multicolumn
-block are excluded, matching the Voynich work's exclusion of labels and
+Only `main` blocks are kept. Headers, picture captions and the three multicolumn
+blocks are excluded, matching the Voynich work's exclusion of labels and
 circular text.
 
 Page order is Kiraly & Tokai's reading order as their page list gives it, which

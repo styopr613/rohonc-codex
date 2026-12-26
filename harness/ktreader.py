@@ -180,6 +180,40 @@ def own_english(line, pg):
     return line
 
 
+def struck_rows():
+    """page -> the numbers of its main rows the scribe cancelled whole.
+
+    Király and Tokai's transcription wraps cancelled signs in U+F004 … U+F005.
+    A row with no sign outside such a pair was abandoned on the page (015v:3,
+    the two lines under the picture at 040v). Its signs stay in the numbered
+    rows below; its English stays in the working translation with the note
+    that says so, and is left out of the folio's summary paragraph, which
+    otherwise reads the abandoned words back in. Rows are numbered as
+    rohonc_kt.load numbers them: main rows that carry at least one sign.
+    (2026-12-26)
+    """
+    import json
+    import rohonc_kt as RK
+    sign = lambda c: 0xE000 <= ord(c) <= 0xEFFF
+    out = {}
+    for name in sorted(os.listdir(RK.PAGES)):
+        if not name.endswith(".json"):
+            continue
+        n = 0
+        for b in json.load(open(os.path.join(RK.PAGES, name), encoding="utf-8")):
+            if b.get("blocktype") != "main":
+                continue
+            for r in b.get("rows", []):
+                t = r["text"]
+                if not any(sign(c) for c in t):
+                    continue
+                n += 1
+                rest = re.sub("\uf004.*?\uf005", "", t, flags=re.S)
+                if "\uf004" in t and not any(sign(c) for c in rest):
+                    out.setdefault(name[:-5], set()).add(n)
+    return out
+
+
 def main(argv):
     gl, doc, seg, var, prop, inv = K.build()
     T.prop_ref.update(prop)
@@ -188,13 +222,16 @@ def main(argv):
     PICK, _ = SF.build(gl, doc)
     FOLIO = FO.load()
     prose = {}
+    STRUCK = struck_rows()
     if os.path.exists(TRANS):
         txt = open(TRANS, encoding="utf-8").read()
         for m in re.finditer(r"^## (\d{3}[rv]) — ([^\n]*)\n(.*?)(?=^## |\Z)",
                              txt, re.M | re.S):
             pg, title, body = m.groups()
+            gone = STRUCK.get(pg, ())
             para = [own_english(l.strip(), pg) for l in body.splitlines()
-                    if l.startswith("**") and l.strip()]
+                    if l.startswith("**") and l.strip()
+                    and int(re.match(r"\*\*(\d+)", l).group(1)) not in gone]
             prose[pg] = (title, para)
 
     n = Counter()

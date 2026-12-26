@@ -3327,7 +3327,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **8**  [Behold], he, the king of the Jews, he.
 `[Behold] he king Jew he.`
 
-**9**  one, the Lord; [half]: heretic, one.
+**9**  one, the Lord; heretic, one.
 `half one Lord heretic one`
 
 > Line 9: the first word, «half», is struck out on the page.

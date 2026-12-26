@@ -548,14 +548,14 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-13: Király and Tokai, 'The grammar of the Rohonc Codex' (Cryptologia 2026), read 028r01-02 'then the Lord Jesus kissed his mother, the blessed Virgin Mary'; the earlier English left it unclear who kissed whom, and Book One had Mary kiss her son. 2026-12-21: corrected by hand after a full read of the story against the gloss (our father's son = brother, Kiraly and Tokai's entries for father and son; 028r, 056r, 081r and 150v speakers and subjects). 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line after a fourth full read. 2026-12-24: corrected by hand after a full read of the edition against its signs; leak check rerun."
  },
  "028v": {
-  "english": "then [among] [one another], one mount, two men and two men; he drove out six hundred and six thousand and sixty and six devils; and two men healed. Fourteen the Lord Jesus can show then: on Holy Thursday then he left, to the Lord God the Father, on heaven's land, to sit, the Lord, the Father God, on the right.",
+  "english": "then [among] [one another], one mount, two men and two men; he drove out six hundred and six thousand and sixty and six devils; and two men healed. Fourteen the Lord Jesus can show: on Holy Thursday then he left, to the Lord God the Father, on heaven's land, to sit, the Lord, the Father God, on the right.",
   "leaks": [
    "drov",
    "left",
    "men",
    "sixty"
   ],
-  "corrected": "2026-09-26: Kiraly & Tokai's set phrases (harness/ktexpr.json) applied by hand; the earlier English rendered their phrases sign by sign. | 2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was."
+  "corrected": "2026-09-26: Kiraly & Tokai's set phrases (harness/ktexpr.json) applied by hand; the earlier English rendered their phrases sign by sign. | 2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-26: a word struck out on the page is no longer rendered; leak check rerun."
  },
  "029r": {
   "english": "Here begins this, the beginning of the account: the Passion of our Creator Lord, the writing of the Passion, [the Passion], holy Matthew and holy John, from the suffering of somebody, the Creator Lord. At that time the Lord Jesus went to Bethany, Jerusalem, because from far ... to the Lord, the dinner done, because the Lord was [there]. Before, the Lord went, the apostles, into Jerusalem, and the Lord Jesus said to the apostles: \"Prepare from the Easter lamb, who, the Lord, the apostles, the dinner eat, and I go to you.\" And then the Lord went to the apostles in Jerusalem, and sat at the table, the Lord [with] the disciples. At that time the apostles prepared from the Easter lamb, and the lamb",
@@ -794,11 +794,16 @@
   "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-10: negatives carried from the gloss as corrected that day against Király and Tokai's dictionary and their 2026 grammar paper. 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line after a third full read. 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line after a fourth full read."
  },
  "040v": {
-  "english": "But the Lord said, \"This Pilate's mouth ... and I, the Lord, am the true Son of the living God.\" ",
+  "english": "[Both lines are painted over by the picture. The same words stand at 041r.]",
   "leaks": [
-   "tru"
+   "lin",
+   "paint",
+   "pictur",
+   "r",
+   "stan",
+   "wor"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line after a fourth full read."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line after a fourth full read. 2026-12-26: both lines are painted over by the picture and are no longer rendered; leak check rerun."
  },
  "041r": {
   "english": "And Pilate said: \"This Lord speaks, the Lord, King of the Jews.\" The Lord Jesus said: \"This, Pilate, [you] [asked], Pilate's mouth; and I am the true Son of the living God.\" And Pilate said: \"He is a righteous man, this,\" Pilate. How? [He answered] in the Lord [nothing]. And the Jews shouted, \"Crucify the Lord, Pilate! On the cross the Lord, cursed this [one]!\" Pilate: \"If the Jews want the Lord, the Jews [release him].\" \"The emperor rightly crucifies,\" and Pilate said, \"[Therefore] take the Lord, Jews.\" And the Lord was brought to Herod, Pilate's friend. And then out, the third hour; and then the Lord was brought to Herod the king; and then, and ... the Jews on one",
@@ -2234,13 +2239,13 @@
   "corrected": "2026-09-26: set phrase inside a joined sign (Satan / heal), hand-edited. | 2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line, or to the parallel passage, after a second full read. 2026-12-22: line 1, 'for Satan', as at 004v."
  },
  "121r": {
-  "english": "\"I am, the Lord's judgement, the Lord's Father, on the sheep, righteous people, and believe in the divine one and in the Lord's Father, many judges and neighbours and friends, angels and apostles, for ever and ever, amen.\" And the Lord Jesus said: \"This woman, this is the Lord's creation: your mother Eve. From Eve ... Eve lost one silver [piece], one order ... order in heaven's land, because then the Father of heaven cast down [the] holy angels on heaven's land, on hell.\" And the Lord Jesus said: \"There is",
+  "english": "\"I am, the Lord's judgement, the Lord's Father, on the sheep, righteous people, and believe in the divine one and in the Lord's Father, many judges and neighbours and friends, angels and apostles, for ever and ever, amen.\" And the Lord Jesus said: \"This woman, this is the Lord's creation: your mother Eve. From Eve ... Eve lost one silver [piece], one order in heaven's land, because then the Father of heaven cast down [the] holy angels on heaven's land, on hell.\" And the Lord Jesus said: \"There is",
   "leaks": [
    "cast",
    "lost",
    "piec"
   ],
-  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line, or to the parallel passage, after a second full read."
+  "corrected": "2026-09-28: rewritten by hand against the corrected gloss (every dictionary-cited line decided by hand, our own readings read against the dictionary and in context, Jesus for Jézus); the earlier English followed the old gloss and was wrong wherever that was. 2026-12-21: corrected by hand to Kiraly and Tokai's reading of the line, or to the parallel passage, after a second full read. 2026-12-26: a word struck out on the page is no longer rendered; leak check rerun."
  },
  "121v": {
   "english": "the Father; to the Son goes the Holy Spirit; the Father, the Son created man.\" And the Father said, the Holy Spirit: \"In what way man, image?\" [He] would, Father, Son, Spirit, create; and the Son said: \"On the image [after our] [likeness] is man, every one, to the Father, Son, Spirit.\" The Father, Son, Spirit took; the Father, Son, Spirit, man, every cattle, [creature]; soul hears, man sees, righteous, not many; the Father from the Son not many, the Holy Spirit; but this Lord, every [one], one God. And the Lord Jesus said: \"Goes out the Lord, Father, Son, Spirit, out on heaven's land, on this world.\" ",

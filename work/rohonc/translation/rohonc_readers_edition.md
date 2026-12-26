@@ -384,7 +384,7 @@ words. There are 961 of them now.
 
 ## 015r — David the king
 
-> did; David the king humbled himself against the Lord God. The king began repentance, did; anointed king [of] the Lord God. have mercy; and the king's sin — have mercy. At that time there appeared to the king the angel of God; and the angel of God said [to] David the king: the Lord God The king sin, have mercy. The king keeps the Lord's commandment; and the Lord confirmed the king on the king's throne; and the king proclaimed [it to] the people. [the Lord] there shall be born say a son [of David]; the son shall be the Son of God. And the angel departed from before David […] From David the king until the Virgin Mary, born, years: … out, half … and … hundred years, and one hundred years out, nine hundred and one hundred years | two, two, two ten years and five, from David the king until the Virgin Mary
+> did; David the king humbled himself against the Lord God. The king began repentance, did; anointed king [of] the Lord God. have mercy; and the king's sin — have mercy. At that time there appeared to the king the angel of God; and the angel of God said [to] David the king: the Lord God The king sin, have mercy. The king keeps the Lord's commandment; and the Lord confirmed the king on the king's throne; and the king proclaimed [it to] the people. [the Lord] there shall be born say a son [of David]; the son shall be the Son of God. And the angel departed from before David […] From David the king until the Virgin Mary, born, years: out, nine hundred and one hundred years | two, two, two ten years and five, from David the king until the Virgin Mary
 
   1  ~do David king humble against Lord_God.
   2  repentance begin king ~do anointed king Lord_God.
@@ -401,7 +401,7 @@ words. There are 961 of them now.
 
 ## 015v — the count of years
 
-> the years: from Adam's trespass, out, until the Virgin Mary | was born, years: five thousand and one hundred years and fifty and four years, and four years.
+> the years: from Adam's trespass, out, until the Virgin Mary | was born, years: five thousand and one hundred years and fifty
 
   1  be_born-~year from Adam ~trespass ~out until Virgin_Mary | be_born
   2  day five_thousand and one hundred-~year and fifty
@@ -452,7 +452,7 @@ words. There are 961 of them now.
 
 ## 017v — the golden gate, and Mary carried nine months
 
-> the angel of God [to] Saint Anne: […] this Anne, […] the Lord God has had mercy, has heard the Lord God, Anne's prayer. Go home, Anne; and at the golden gate Anne left the Lord's Joachim, and conceived one: the Virgin Mary. And then was born the body, the Virgin Mary — she is Mary; and Mary remits, bears a son, to whom the son is, and the body, Jesus; and the Lord went into the world; he preached the gospel, [did] many various miracles; and the Lord suffered crucified; and on the third day from death the Lord rose; and ascended; saved every one in all the world; and the man who is the Lord's believes. And the angel departed from before Saint Anne; and she conceived the blessed Virgin Mary. And Mary carried the child nine months, in turn ten, the child was born; and this out, two months; and on out, five; and at six years out, from Adam's trespass until the Virgin Mary was conceived and born: five thousand and one hundred and fifty and
+> the angel of God [to] Saint Anne: […] this Anne, […] the Lord God has had mercy, has heard the Lord God, Anne's prayer. Go home, Anne; and at the golden gate Anne left the Lord's Joachim, and conceived one: the Virgin Mary. And then was born the body, the Virgin Mary — she is Mary; and Mary remits, bears a son, to whom the son is, and the body, Jesus; and the Lord went into the world; he preached the gospel, [did] many various miracles; and the Lord suffered crucified; and on the third day from death the Lord rose; and ascended; saved every one in all the world; and the man who is the Lord's believes. And the angel departed from before Saint Anne; and she conceived the blessed Virgin Mary. And Mary carried the child nine months, in turn ten, the child was born; and this out, from Adam's trespass until the Virgin Mary was conceived and born: five thousand and one hundred and fifty and
 
   1  God angel holy-Anne have this Anne SUBJ Lord_God have_mercy hear
   2  Lord_God of-Anne ~pray go Anne to home and
@@ -1199,8 +1199,6 @@ words. There are 961 of them now.
 
 ## 040v — two lines
 
-> but the Lord said to this Pilate, with his mouth, and the Lord: I truly the Son of the living God.
-
   1  but say Lord this-~Pilate SUBJ mouth and-Lord I
   2  righteous son living God
 
@@ -1365,7 +1363,7 @@ words. There are 961 of them now.
 
 ## 047r — the third time, and Caesar
 
-> into the house. And a third time the Lord did [so], went into the house, and Pilate cried: Behold Jesus Nazareth the King of the Jews! [Caesar] and the angel to Bethlehem town; and they shouted. the Jews: the cross for the Lord, Pilate! the Lord is accursed […] Pilate, if the Jews want the Lord, enemy | of the emperor, truly crucify! And then the Jews [Behold], he, the king of the Jews, he. one, the Lord; [half]: heretic, one. the Lord blasphemeth. And Pilate cried, Pilate, and how [cried] in the Lord [out] Pilate: he
+> into the house. And a third time the Lord did [so], went into the house, and Pilate cried: Behold Jesus Nazareth the King of the Jews! [Caesar] and the angel to Bethlehem town; and they shouted. the Jews: the cross for the Lord, Pilate! the Lord is accursed […] Pilate, if the Jews want the Lord, enemy | of the emperor, truly crucify! And then the Jews [Behold], he, the king of the Jews, he. one, the Lord; heretic, one. the Lord blasphemeth. And Pilate cried, Pilate, and how [cried] in the Lord [out] Pilate: he
 
   1  inside-house and three Lord ~do go on-house
   2  and shout Pilate lo Jesus Nazareth
@@ -3370,7 +3368,7 @@ words. There are 961 of them now.
 
 ## 113r — the division at the judgment, and the opening of the Prodigal Son
 
-> die; this is: in two divided, the firstborn sheep remitted; in turn this younger sheep remitted; this and the man divides in the year of judgment: one gate into hell; the second gives within the kingdom of heaven, but the Lord; there are many speak joy. Begins this holy gospel, the writing, the holy gospel, written by holy Matthew, in the first chapter of his writing. Then said the Lord Jesus to his apostles and the Jewish people: there was one rich Lord God; and then the Lord God had two sons, the angel, the soul; and this younger son of the soul then asked for the soul's
+> die; this is: in two divided, the firstborn sheep remitted; in turn this younger sheep remitted; this and the man divides in the year of judgment: one gate into hell; the second gives within the kingdom of heaven, but the Lord; there are many speak joy. Begins this holy gospel, written by holy Matthew, in the first chapter of his writing. Then said the Lord Jesus to his apostles and the Jewish people: there was one rich Lord God; and then the Lord God had two sons, the angel, the soul; and this younger son of the soul then asked for the soul's
 
   1  die this_is on-two divide firstborn sheep remit
   2  in_turn this younger sheep remit this and man^ divide
