@@ -261,7 +261,7 @@ at: «would later destroy Jerusalem»
 
 Titus, son of the emperor Vespasian, took Jerusalem in AD 70. The *Golden
 Legend*, in its chapter on Saint James the Less, has Vespasian made emperor
-and leave Titus at the siege, and joins the fall of the city to the Passion:
+and leaving Titus at the siege, and joins the fall of the city to the Passion:
 as the Jews bought the Lord for thirty pence, Titus sold thirty Jews for a
 penny. These folios join them too. The twenty-four years after the
 crucifixion at 111v:2 are the codex's own count, not the date of the siege.
@@ -272,10 +272,10 @@ James the Less"
 at: «Two mice, one black and one white»
 
 The man in the pit, the tree gnawed by a black mouse and a white, and the
-dragon below are the apologue of *Barlaam and Josaphat*, which came into Latin
+dragon below are the apologue of *Barlaam and Ioasaph*, which came into Latin
 from a Georgian and Greek line of descent out of an Indian original. The lance
 of the soldier as the means of rescue is not in any version of it found here.
-source: 148v:4–8, 149r:4–9; *Barlaam and Josaphat*, chapter 12
+source: 148v:4–8, 149r:4–9; *Barlaam and Ioasaph*, chapter 12
 
 ## anchor: The Adam who is baptized is saved (149v)
 at: «The Adam who is baptized is saved.»
@@ -633,7 +633,7 @@ writes to his father, who will not ransom him. The pirate’s daughter frees him
 on his promise to marry her, and his father objects and then gives way. The
 tale’s moral says the young man’s father is the world and the pirate’s
 daughter is the divinity of Christ. This book calls the father the king of the
-world, and from 157v it calls the daughter the daughter of the Lord Jesus
+world, and from 157v it makes her the daughter of the Lord Jesus
 Christ. Where the tale has pirates, this book has a robber. This edition
 identified the tale on 7 December 2026, from its reading of these folios,
 which was first published on 22 September 2026.
@@ -792,7 +792,7 @@ source: 058r:5–7, 103r:2–3, 059r:1
 ## anchor: Adam goes into Paradise (007v)
 at: «Then Adam became blind and went into Paradise.»
 
-007v:9 has Adam, blind, «go inside Paradise», after he has been cast out of Eden at 007v:4–5 and after 007v:1–2 says that no creature but
+007v:9 has Adam, blind, «go Adam inside Paradise», after he has been cast out of Eden at 007v:4–5 and after 007v:1–2 says that no creature but
 the angels can be inside. The next line names his son, and on 006r Seth goes to the gate of Eden and brings back the branch. How the two lines join is not settled.
 source: 007v:4–5, 007v:9–11; 006r
 
@@ -931,11 +931,12 @@ source: 217r:5; Douay-Rheims Acts 7:59
 at: «five thousand one hundred and sixty-six years passed from Adam’s trespass»
 
 At 015v:1–2 the years from Adam's trespass to Mary's birth come to 5,150;
-the next line, «and four years and four years», is struck out on the page.
+the next line, «and two-two-year and two-two-year», is struck out on the page.
 Here the count to Christ's birth is 5,166, sixteen years later, and Mary is
 sixteen at 019v:5. Thirty-three years more make the 5,199 of 058r:9–10.
+The other counts to his birth differ: 5,165 at 027r:4–5 and 5,199 at 223v:8–10.
 Luke gives a genealogy back to Adam at 3:23–38 but no total of years.
-source: 015v:1–3, 019v:5, 021r:3–5, 058r:9–10; Douay-Rheims Luke 3:23–38
+source: 015v:1–3, 019v:5, 021r:3–5, 027r:4–5, 058r:9–10, 223v:8–10; Douay-Rheims Luke 3:23–38
 
 ## anchor: «only one of them was in heaven» (195r)
 at: «but only one of them was in heaven»
@@ -1003,7 +1004,7 @@ source: 159v:5–8, 160r:4–5; K&T entry for the food phrase at 159v05, 07, 08;
 ## anchor: a brother, my father's son (099r)
 at: «Love your brother as yourself. A rich man»
 
-The codex writes «our father's son» for a brother, as Király and Tokai's
+The codex writes «our father son» for a brother, as Király and Tokai's
 entries for father and son both say. It stands here and at 099v:2–3, 099v:6,
 139v:5, 139v:8, 140r:8, 166v:8 and 170r:2–3.
 source: 099r:4, 099v:2–6, 139v:5–8, 140r:8, 166v:8, 170r:2–3; K&T entries for father and son

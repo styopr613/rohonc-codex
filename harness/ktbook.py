@@ -171,6 +171,8 @@ def cancel_notes():
 EXTRA_CSS = """/* written by voynich/harness/ktbook.py; edit it there */
 pre{break-before:avoid;orphans:2;widows:2}
 .endnote{break-inside:avoid}
+.titlepage h1,.titlepage p,h1.parttitle{hyphens:none}
+.pg.copyw .copyright{margin-top:4.9in}
 """
 
 
@@ -512,7 +514,7 @@ mark the scribe sets at the end of a line. A word that begins with a hyphen
 <p>read from one passage — """ + _n(g["soft"][0]) + ", " + g["soft"][1] + """%</p>
 <p>restored, in brackets — """ + _n(g["rest"][0]) + ", " + g["rest"][1] + """%</p>
 <p>dark — """ + _n(g["dark"][0]) + ", " + g["dark"][1] + """%</p>
-<p class="gap">lines with every word read, one-passage readings included — """ + g["lread"][2] + """%</p>
+<p class="gap">lines with every word read, one-passage and partly read words included — """ + g["lread"][2] + """%</p>
 <p>lines complete once brackets are counted — """ + g["lall"][2] + """%</p>
 </div>
 
@@ -1071,7 +1073,7 @@ def build():
               "subtitle": "folios %s–%s" % (lo, hi),
               "text": body}
         if first:
-            ch["part"] = "Book One — The Book as it Reads"
+            ch["part"] = "Book One — The Book as\u00a0it\u00a0Reads"
             ch["part_sub"] = (
                 "The manuscript in English, part by part. This is a reading: "
                 "each folio was read against the books the codex is compiled "
@@ -1209,7 +1211,8 @@ def build():
                        "Attribution-NonCommercial-NoDerivatives 4.0. They "
                        "may be read, quoted, taught from and republished "
                        "whole for non-commercial purposes with credit, and "
-                       "not sold. The programs and the data behind them are "
+                       "not sold. The commercial rights to the English are "
+                       "reserved. The programs and the data behind them are "
                        "MIT and CC BY 4.0 in the repository, so that nobody "
                        "who wants to check this work is restricted at all."),
             "edition": edition_line(),

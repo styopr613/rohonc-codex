@@ -180,7 +180,7 @@ Peter cut off the ear of one of the Jews with his sword. The man’s name was Ma
 
 The men who had seized Jesus carried his clothes, bound his hands tightly and led him away toward the chief of the Jews. They took him down the mountain, with many people around him. People from the town struck him in the face. Lord Jesus, have mercy on us! Then they led him across the Kidron by a bridge. Jesus fell on the bridge and was struck. Lord Jesus, have mercy on us! Bound in chains, Jesus Christ was dragged away. Lord Jesus Christ, have mercy on us! (037r, 038r)
 
-The Jews debated where to take Jesus. One suggested taking him to Pilate. Another said, “Bring him to Caiaphas.” They took Jesus to the house of Caiaphas the high priest, intending to accuse him on three counts, and they shut him in there. One of the Jews said of Peter, “This is the man who cut off Malchus’ ear.” Peter answered, “I do not know the Lord.” This was his first denial. (038r–038v)
+The Jews debated where to take Jesus. One suggested taking him to Pilate. Another said, “Bring him to Caiaphas.” They took Jesus to the house of Caiaphas the high priest, intending to accuse him on three counts, and they shut him in there. One of the Jews said of Peter, “This is the man who cut off Malchus’s ear.” Peter answered, “I do not know the Lord.” This was his first denial. (038r–038v)
 
 Before Caiaphas, the accusers called Jesus a heretic from Galilee who had fed all the people with bread, with manna. The second charge was that he called himself the Son of God; the third, that he called himself king. Caiaphas said, “It is better for one man to die than for the whole world to perish.” (038v)
 
@@ -188,7 +188,7 @@ Peter stood before the gate. A servant girl there pointed him out: “Peter is a
 
 John knew the high priest. Caiaphas asked Jesus, “You say you are the Son of God. How is your preaching righteous?” Jesus answered, “Ask the Jews who heard me preach. They have rejected my righteous preaching.” (039r)
 
-At the second hour, Jesus was brought before Pilate, Caiaphas’ friend, and accused on three counts. “Pilate, we bring you a heretic,” the accusers said. They made Jesus suffer greatly, spitting on him and striking his holy face. Lord Jesus, have mercy on us! Before Pilate they charged that Jesus was a heretic from Galilee who had fed all the people with bread, with manna; that he called himself the Son of God; and that he called himself king. (039r–040r)
+At the second hour, Jesus was brought before Pilate, Caiaphas’s friend, and accused on three counts. “Pilate, we bring you a heretic,” the accusers said. They made Jesus suffer greatly, spitting on him and striking his holy face. Lord Jesus, have mercy on us! Before Pilate they charged that Jesus was a heretic from Galilee who had fed all the people with bread, with manna; that he called himself the Son of God; and that he called himself king. (039r–040r)
 
 Meanwhile Peter had gone to someone for bread. One of the Jews said that Peter was an apostle of this heretic Jesus. “By God, I don’t know him,” Peter said. This was his third denial, and at that moment the cock crowed. Peter remembered aloud what the Master had said and was overcome with sorrow. (040r)
 

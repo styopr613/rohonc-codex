@@ -203,13 +203,6 @@ supplied:
   the Romanian version is the subject of a 2017 Humboldt thesis (academia.edu
   43677889, abstract only). The full editions (Miltenova 1981, 1983) were not
   reachable from here.
-- **The Wartburgkrieg and the Grail.** Recorded as a trap: the 13th-century
-  poem has a stone falling from Lucifer's crown; the cup was added by Albert
-  Schulz ("San Marte") in 1832. The finding is William Ashton Ellis's, in
-  the appendix to *Life of Richard Wagner*, vol. IV (London 1904), pp.
-  481–483, `https://archive.org/details/lifeofrichardwag04glas`, public
-  domain; first read in the reprint at
-  `https://www.jasoncolavito.com/the-holy-grail-as-lucifers-crown-jewel.html`.
 - **John the Baptist and the Sons of the Prophets.** *Catholic Encyclopedia* (1908),
   "The Carmelite Order", `https://www.newadvent.org/cathen/03354a.htm`, public
   domain, which says only that "some authors think" John revived the
@@ -431,6 +424,16 @@ so one edition per work is included.
 
 The corpus did not rescue the method: 13% in the top five against the same 30%
 bar, versus 15% on the gospels alone.
+
+## 6b. Consulted, and cited by no endnote
+
+- **The Wartburgkrieg and the Grail.** Recorded as a trap: the 13th-century
+  poem has a stone falling from Lucifer's crown; the cup was added by Albert
+  Schulz ("San Marte") in 1832. The finding is William Ashton Ellis's, in
+  the appendix to *Life of Richard Wagner*, vol. IV (London 1904), pp.
+  481–483, `https://archive.org/details/lifeofrichardwag04glas`, public
+  domain; first read in the reprint at
+  `https://www.jasoncolavito.com/the-holy-grail-as-lucifers-crown-jewel.html`.
 
 ## 7. Király & Tokai's dictionary: a required local input, never an output
 

@@ -49,6 +49,7 @@ cannot be tested by a machine; rules 1 (has a source line), 2 (one paragraph),
 import os
 import re
 import sys
+import unicodedata
 
 import corpus
 import ktrefs
@@ -171,6 +172,18 @@ def count(rt, anchor):
     return len(pat.findall(rt))
 
 
+def _plain(t):
+    t = unicodedata.normalize("NFKD", t.lower())
+    return " " + " ".join(re.findall(r"[a-z0-9]+", t)) + " "
+
+
+def misquotes(prose, hay):
+    """Quotes in «» that stand neither in a printed row of Book Two nor in Book One."""
+    return [q for q in re.findall("«(.+?)»", prose, re.S)
+            if any(_plain(p).strip() and _plain(p) not in hay
+                   for p in re.split(r"\[?(?:…|\.\.\.)\]?", q))]
+
+
 def main(argv):
     rt = open(RT, encoding="utf-8").read() if os.path.exists(RT) else ""
     import ktbook
@@ -178,6 +191,8 @@ def main(argv):
     PARAS = ktbook.para_cover(rt)
     PLACE = places()
     ns = notes()
+    b2 = open(os.path.join(os.path.dirname(RT), "rohonc_readers_edition.md"), encoding="utf-8").read()
+    hay = _plain("\n".join(re.findall(r"^ +\d+  (.*)$", b2, re.M))) + "|" + _plain(rt)
     bad = 0
     if "--words" in argv:
         for w in sorted(set(re.findall(r"[a-z]+", rt.lower())) & set(BIG)):
@@ -225,6 +240,9 @@ def main(argv):
         prose, _ = split_note(body)
         if re.search(r"\n\s*\n", prose):
             why.append("more than one paragraph")
+        # 2b. what it quotes is what the book prints
+        for q in misquotes(prose, hay):
+            why.append(f"quotes words the book does not print: «{q}»")
         # 3. no scene-setting opener
         if OPENER.match(prose):
             why.append("scene-setting opener; start with the fact")

@@ -9,6 +9,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import subprocess
 import sys
@@ -54,6 +55,27 @@ def deploy(source, destination):
     print(f"published {destination}  sha256 {deployed_hash}")
 
 
+def print_faults(pdf, pages):
+    """What a reader or KDP would refuse in the print file. KDP's inside margin
+    is 0.75 in up to 700 pages, which is what the book is set to."""
+    text = subprocess.run(["pdftotext", "-layout", str(pdf), "-"],
+                          capture_output=True, text=True, check=True).stdout
+    sheets = [[l.strip() for l in p.split("\n") if l.strip()] for p in text.split("\f")]
+    out = [] if pages <= 700 else [f"{pages} pages needs a wider inside margin than 0.75 in"]
+    if len(sheets) > 3 and not any("version" in l for l in sheets[3]):
+        out.append("page 4: the copyright page runs over onto a second page")
+    notes = next((i for i, s in enumerate(sheets) if s[:1] == ["Notes"]), len(sheets))
+    for i, s in enumerate(sheets):
+        if i < 4 and any(re.search(r"\w ?[-\u2010\u00ad]$", l) for l in s) and len(s) < 8:
+            out.append(f"page {i + 1}: a title is hyphenated")
+        body = s[:-1] if s and re.fullmatch(r"\d+|[ivxlc]+", s[-1]) else s
+        if body and re.fullmatch(r"\d{3}[rv]( — .*)?", body[-1]):
+            out.append(f"page {i + 1}: folio heading alone at the foot: {body[-1][:40]}")
+        if i >= notes and body and re.fullmatch(r"\d{1,3}", body[-1]):
+            out.append(f"page {i + 1}: note number alone at the foot: {body[-1]}")
+    return out
+
+
 def publish(shelf):
     shelf = Path(shelf).resolve()
     book_path = shelf / "book.json"
@@ -84,6 +106,9 @@ def publish(shelf):
     )
     if not pages or not candidate_pdf.is_file():
         raise SystemExit("print PDF build produced no pages")
+    faults = print_faults(candidate_pdf, pages)
+    if faults:
+        raise SystemExit("print PDF refused:\n  " + "\n  ".join(faults))
     os.replace(candidate_pdf, final_pdf)
     trim_file.write_text(trim, encoding="utf-8")
 
