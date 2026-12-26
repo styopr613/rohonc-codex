@@ -526,7 +526,7 @@ When the second hour ended, the Lord—Father, Son, and Spirit—came from heave
 
 Jesus told how God the Father spoke to Adam about one commandment. Adam would till the ground for food for his son. Eve would know yearning and give birth in pain. The earth was cursed, and the serpent would slide along it and die. God the Father, the Son and the Spirit left Adam and Eve. (124v–125v)
 
-The Lord had created the earth, hell, and heaven. Now he sent two angels. There was a flame and a sword, and the Lord—Father, Son, and Holy Spirit—drove Adam and Eve out of Eden. The Lord placed the angel with the sword at Eden’s gate, and no creature but the angel could be inside Eden. The third hour had ended. (125v–126r)
+The Lord had created the earth, hell, and heaven. Now he sent an angel. There was a flame and a sword, and the Lord—Father, Son, and Holy Spirit—drove Adam and Eve out of Eden. The Lord placed the angel with the sword at Eden’s gate, and no creature but the angel could be inside Eden. The third hour had ended. (125v–126r)
 
 Jesus said, “This is the silver that was lost when Adam and Eve ate the forbidden fruit. Evil and hell robbed them of the good they had through God’s one commandment. The two could search every house and still not find the silver. There was no redemption. Then the mother of the Lord was born, and with her love and redemption. I was born of my mother, and there is redemption. On the cross I long to find this silver, the land of heaven. I want to take away their trespass and redeem them for my Father in heaven.” (126r–126v)
 

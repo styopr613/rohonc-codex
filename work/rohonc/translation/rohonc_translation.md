@@ -6674,10 +6674,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `of-Lord_God dinner say this first I not.`
 
 **7**  cannot, because [I have] bought a field; | want
-`cannot because bought plough | want`
+`cannot because bought field | want`
 
 **8**  the man <subject marker> go out, see; and want the field [to prove].
-`man* SUBJ go_out see and want plough [prove_them.]`
+`man* SUBJ go_out see and want field [prove_them.]`
 
 **9**  asked this servant to speak, the man, before
 `ask this-~servant to-speak man* before`
@@ -9095,11 +9095,11 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  all the earth, and hell, and the heavenly land;
 `every earth and hell and heaven land`
 
-**6**  and the Lord God sent an angel, the second, the earth, and
-`and send Lord_God angel two earth and.`
+**6**  and the Lord God sent an angel; the two, Adam and
+`and send Lord_God angel two Adam and.`
 
-**7**  Eve, flame, the sword, and | earth
-`Eve flame^ sword and | ~earth`
+**7**  Eve, flame, the sword, and | Adam
+`Eve flame^ sword and | ~Adam`
 
 **8**  [were] out; from the Garden of Eden they were cast out.
 `slide out(ward) on-inside Garden_of_Eden exorcise`
@@ -9110,6 +9110,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 > Adam + Eve*, Adam and Eve, which they cite here and at 007r10. Corrected
 > 2026-09-26: the earlier printing had the serpent here, and the correction
 > made the same day read the sign as Adam alone, sliding out; both were wrong.
+> Corrected 2026-12-26: line 6 has the same two, Adam and Eve, and one angel;
+> the earlier printing, and Book One, had a second angel.
 > Other reading: the aggregate is split here by the line break, and the sign
 > heading line 8 is, on its own, Király & Tokai's *slide [snake]* (which they
 > cite only at 007r06 and 125r07). Read that way, line 8 says the serpent

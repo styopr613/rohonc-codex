@@ -2807,8 +2807,8 @@ Line 2: «then» is struck out on the page.
   4  this-living-servant this ~one man* lo living-servant.
   5  go of-the_living-Lord_God this-?man then-Lord_God go-?man
   6  of-Lord_God dinner say this first I not.
-  7  cannot because bought plough | want
-  8  man* SUBJ go_out see and want plough [prove_them.]
+  7  cannot because bought field | want
+  8  man* SUBJ go_out see and want field [prove_them.]
   9  ask this-~servant to-speak man* before
  10  of-living-~servant Lord_God and say this two sense lo.
  11  living-servant go of-living-servant Lord_God this-somebody-sense
@@ -3795,15 +3795,15 @@ Line 4: the last word, «Eve», is struck out on the page.
 
 ## 125v — driven out, and the flaming sword
 
-> dieth; and [it] became among Adam and Eve of the Lord, Father, Son, God, Spirit, the Father God, Jesus, the angel, the Virgin Mary, Christ, and the apostles, and the Jews, and the man baptized, and all. [he drove out]; and all the heavenly land, the Lord, and the Lord's creation, all the earth, and hell, and the heavenly land; and the Lord God sent an angel, the second, the earth, and Eve, flame, the sword, and | earth [were] out; from the Garden of Eden they were cast out.
+> dieth; and [it] became among Adam and Eve of the Lord, Father, Son, God, Spirit, the Father God, Jesus, the angel, the Virgin Mary, Christ, and the apostles, and the Jews, and the man baptized, and all. [he drove out]; and all the heavenly land, the Lord, and the Lord's creation, all the earth, and hell, and the heavenly land; and the Lord God sent an angel; the two, Adam and Eve, flame, the sword, and | Adam [were] out; from the Garden of Eden they were cast out.
 
   1  die and become^ among Adam_and_Eve
   2  of-Lord father son God spirit the_father God Jesus angel
   3  Virgin_Mary Christ and apostle and Jew and man^ ~baptize and every.
   4  [he_drove_out] and every heaven land Lord and Lord-create
   5  every earth and hell and heaven land
-  6  and send Lord_God angel two earth and.
-  7  Eve flame^ sword and | ~earth
+  6  and send Lord_God angel two Adam and.
+  7  Eve flame^ sword and | Adam
   8  slide out on-inside Eden exorcise
 
 ## 126r — the angel at the gate and the third hour
