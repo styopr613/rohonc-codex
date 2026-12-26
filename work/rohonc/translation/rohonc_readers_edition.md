@@ -181,6 +181,8 @@ words. There are 961 of them now.
  12  man^ grab Lord_God and man^ lead inside
  13  Eden and all^ create before man^
 
+Line 6: the last word, «prophet», is struck out on the page.
+
 ## 003r — the commandment, and the sleep
 
 > And the Lord God said: Adam, I the Lord give this Adam every truly [nor] hunger, and thirst [nor] upon Adam; and one living [thing] dies. There shall be sin, hunger, thirst, to the girl … [afterward] the Lord took. To Adam, all truly one. the commandment, this yoke upon Adam, by commandment: do not eat. this to the son: the forbidden fruit — thou shalt die if Adam eats. […] Adam would die. And then Adam slept within | Paradise; and then upon this, fill, first, from the hour; and | then the Holy Spirit came within into Paradise, and said: this this the garden and the Lord God took Adam rib, and Eve he created. The angel said: your mother. And then Adam, from laughter, said this |
@@ -278,6 +280,8 @@ words. There are 961 of them now.
   9  ~Adam from eyes blind and then go ~Adam inside Paradise
  10  son of-~Adam and this son exist [Cain] son [Abel]
  11  ~Adam and then say ~Adam bring ~Adam from tree.
+
+Line 1: the word after «gate», read «Eve?», is struck out on the page.
 
 ## 006r — Seth goes to Paradise for the branch
 
@@ -399,6 +403,10 @@ words. There are 961 of them now.
  11  ~out nine_hundred and one hundred-~year | two-two-two
  12  ten-~year and five from David king until Virgin_Mary
 
+Line 10 is struck out on the page; the count begins again on line 11.
+
+Line 11: one stroke of the first numeral is struck out on the page.
+
 ## 015v — the count of years
 
 > the years: from Adam's trespass, out, until the Virgin Mary | was born, years: five thousand and one hundred years and fifty
@@ -406,6 +414,8 @@ words. There are 961 of them now.
   1  be_born-~year from Adam ~trespass ~out until Virgin_Mary | be_born
   2  day five_thousand and one hundred-~year and fifty
   3  and two-two-year and two-two-year
+
+Line 3 is struck out on the page.
 
 ## 016r — Saint Luke
 
@@ -467,6 +477,8 @@ words. There are 961 of them now.
  11  out two moon and on-out five and on-six-year-to
  12  ~out from Adam ~trespass until Virgin_Mary conceive and on-be_born.
  13  five_thousand and one hundred and fifty and
+
+Line 11 is struck out on the page.
 
 ## 018r — Gabriel: Hail, full of grace
 
@@ -540,6 +552,8 @@ words. There are 961 of them now.
  12  home* and then two Mary aged Joseph
  13  exist grab first^ ox and first^
 
+Line 8: «Augustus» is blotted out on the page; the name stands on line 9.
+
 ## 020r — no room, and a manger
 
 > donkey; because this they took, aged Joseph the ox, the two of them — aged Joseph and Mary exist remain [together] the two of them, the aged […] remain and the donkey was aged Joseph's; he took her who would bear this son | Mary and aged Joseph took her away on the donkey; and then the two. aged Joseph, when he arrived | the aged Mary and Joseph, [at] Bethlehem town; and […] aged Mary and Joseph can [not] find lodging. none; but the two of them, Mary and aged Joseph, lodged within the first barn; and [manger] […] the first manger; and then bought, the aged [one]. Joseph hay; and then the ox
@@ -585,6 +599,8 @@ words. There are 961 of them now.
   3  out from Adam ~trespass until be_born Lord-Jesus-Christ.
   4  five_thousand and one hundred-year and sixty
   5  and six-year until be_born Lord-Jesus-Christ
+
+Line 2: the last three words, «chapter» and two unread, are struck out on the page.
 
 ## 021v — the flight into Egypt, and the eighth day
 
@@ -746,6 +762,8 @@ words. There are 961 of them now.
   2  because then Lord-Christ crucified.
   3  earth quake-rock stone split
 
+Line 1: the last word, «because», is struck out on the page.
+
 ## 026v — the sun darkened, and Abraham's confession
 
 > The sun and the moon were darkened; and all tree into the world humbled themselves; and all creation mourn when Christ crucified; and all this five confessed, in sorrow that, that the Lord Jesus is truly the Son of God; and by miracle they confessed that the Lord Jesus is truly the Son of God, because […] miracle did; and the Lord suffered; the Jews crucified. and to whom, the year, the Lord, the Lord God announced [to] Abraham | the patriarch holy year arrived then; said, was said the Lord God [to] Abraham by the angel; and this the Lord God said to the blessed Virgin Mary by Gabriel the angel; and | Saint very old Joseph; and the man who believes in the Lord, that he is truly the Son of the living God — every man is saved; and one a man is damned; and the Lord not believes; and [perish] one is saved, but who believes not, a man is damned; and | this thus he said. First confessed it Abraham the forefather | This one confessed …; after these confessed holy Anne
@@ -827,6 +845,8 @@ words. There are 961 of them now.
   3  and two somebody healing ~do fourteen can show
   4  Lord-Jesus then Holy_Thursday then leave to-of-Lord God_the_Father | on
   5  heaven ~land from-sit-Lord the_Father God on-right
+
+Line 4: the first «then» is struck out on the page.
 
 ## 029r — the Passion begins: "Here begins"
 
@@ -1129,6 +1149,8 @@ words. There are 961 of them now.
  11  exist Lord from-to-every one [answered] ~hour | suffering
  12  Jews Lord-Jesus-Christ and_said Peter one
 
+Line 2: the first two words, «exist and», are struck out on the page.
+
 ## 038v — the first denial, and Caiaphas's counsel
 
 > of the Jews, this Malchus whose ear was cut off […] Peter [then], this Peter knew not, Peter; and this was from the first denial of the Lord Jesus, because Peter said: I know not the Lord. And […] the Lord Jesus [was brought] to Caiaphas the high priest; and | when the Jews led the Lord before Caiaphas, and shouted the Jews, this Caiaphas, the Jews: [it is expedient] [he] go; this heretic Lord; and the Lord is from Galilee; he fed with bread all the people, the Lord, [manna] | in turn the second, the Jews said, said: the Son of God; the third, the Jews said: the king. Caiaphas said: it is written, it is good that one man should die, rather than all the world perish. And then … the Jews, [the nation]. the high priest […] in the house, among the apostles Christ [counsel]
@@ -1145,6 +1167,8 @@ words. There are 961 of them now.
  10  say say Caiaphas write SUBJ good one Lord-somebody
  11  die than rather all^ world perish and then-?cup-Jews [nation]
  12  apostle-high inside-?brought inside house among disciple^ Christ look_up leave^ [counsel]
+
+Line 6: the last two words, «this believe», are struck out on the page.
 
 ## 039r — the second denial
 
@@ -1202,6 +1226,8 @@ words. There are 961 of them now.
   1  but say Lord this-~Pilate SUBJ mouth and-Lord I
   2  righteous son living God
 
+Lines 1 and 2 are painted over by the picture; the same words stand at 041r:2–3.
+
 ## 041r — art thou the king of the Jews
 
 > And then Pilate [said] to this Lord: speakest thou, Lord, king of the Jews? The Lord Jesus said to Pilate [asked] Pilate's mouth and I [am] truly the Son of the living God. And then Pilate: he truly somebody, this [man]; this Pilate how [answered] in the Lord [nothing]; and there cried the Jews: crucify the Lord! Pilate: on the cross the Lord [is] cursed, this Pilate. If the Jews want the Lord, the Jews [release him]. The emperor truly crucifies. And then Pilate [therefore] the Jews took the Lord; and the Lord was brought Herod, Pilate's friend; and then out, three. the hour; and then the Lord was brought [to] Herod the king; and then, and [the Jews] […] on one
@@ -1244,6 +1270,8 @@ words. There are 961 of them now.
   2  God and_said ~false °and_then-confess say Lord and
   3  man* this temple destroy | want
   4  Lord I in three_days every ~do
+
+Line 2: the «and then» before «confess» is struck out on the page.
 
 ## 042v — Herod questions him
 
@@ -1376,6 +1404,8 @@ words. There are 961 of them now.
   9  half one Lord heretic one
  10  blasphemer-Lord and shout Pilate this Pilate
  11  and how? [cried] inside Lord [out] Pilate he SUBJ
+
+Line 9: the first word, «half», is struck out on the page.
 
 ## 047v — Pilate washes his hands
 
@@ -2099,6 +2129,8 @@ words. There are 961 of them now.
   9  ask inside-Jesus name three ask somebody-Paul
  10  if want somebody-Paul be_saved first ask
 
+Line 4: the first «the Father» is struck out on the page.
+
 ## 071r — the great commandment, repeated
 
 > somebody, Paul: love the Lord God, from the literal, [above] every creature, and everybody | as the neighbour […] and the man shall be saved. The second has somebody, Paul, asks within the Lord's | and name: leave, believe; asks somebody, Paul: of Lord Jesus, in the Lord's name. The third he has, Paul the man asks in the Lord's name, saved by Lord Jesus, in the Lord's name; and the man shall be saved. Here ends this apostle's holy gospel [amen] Here begins this holy gospel, written by holy Luke, in [eighteen] of his writing. Lord Jesus said to his apostles at the last supper: you shall be driven out
@@ -2132,6 +2164,8 @@ words. There are 961 of them now.
  10  and ~you sad in_turn-Jews joy want many sad
  11  ~out and that* on-judge-year in_turn you sad many
  12  joy ~out and that* on-judge-year here_ends this holy_gospel
+
+Line 3: the last word, a second «apostle», is struck out on the page.
 
 ## 072r — after the crucifixion, they sit at meat in Jerusalem
 
@@ -2524,6 +2558,8 @@ words. There are 961 of them now.
  11  earth exist fire inside one place and flame* | from
  12  pierce [give_account] girl Lord_God inside water on-this destroy exist three
 
+Line 12: the last word, «three», is struck out on the page.
+
 ## 086r — the torch lit from heaven
 
 > forty and six years; at that time holy Elijah knelt and prayed; thanks to the Lord; and fire God opened, the angel of heaven; and from [but rather] fire [from heaven] one [torch] [became] said the angel of God: Elijah, this signifies the Lord, the Lord of angels. And then holy Elijah took a torch, and the torch [he] lit; in turn this [figure], flame, went to Elijah from | eight peoples; and every one from the people, a torch lit; in turn holy Elijah [chariot] little and in Elijah, stay. And then holy Elijah, then | two, two, two, two ten years. This is written by holy Moses in the Old Testament word.
@@ -2539,6 +2575,8 @@ words. There are 961 of them now.
   9  holy-Elijah [chariot] little and inside Elijah from-until
  10  stay and_said holy-Elijah then | two-two-two-two
  11  ten-~year this_is write holy-Moses inside Old_Testament word
+
+Line 9: the last word, «from-until», is struck out on the page.
 
 ## 086v — the torch signifies the Virgin
 
@@ -2657,6 +2695,8 @@ words. There are 961 of them now.
  11  rich ~blind [lifted_up_his_eyes] this-~rich give-Lazarus trespass from crumbs
  12  crumbs [?]-~rich table ~rich give but ~rich Lazarus not_give
 
+Line 12: «rich give», before «but», is struck out on the page.
+
 ## 090r — the great gulf, the prophets and the teachers
 
 > said father Abraham: take Lazarus, [send] up [to] the world. And then father Abraham: a great chasm between the rich man […] or [pass over] this is the netherworld, from the deep of hell, on hell; who shouts, this […] father Abraham; and Lazarus [may come] within the bosom of father Abraham; and a second time this rich man cried, father Abraham, send Lazarus, [great gulf], up [to] the world; up [there] the rich man has five, of the rich man brethren, so that to the brethren Lazarus may say, about the rich man, how in [here] I, the rich man, suffer because these brethren, the man sins, from [repent] then is damned the man, as the rich man, I, the rich man, am damned. Said father Abraham, they have brothers; up [there] these prophets and teachers, in order that these prophets [and] teachers hear, somebody, brother, not damned; and a third [time] who shouts, this
@@ -2690,6 +2730,8 @@ words. There are 961 of them now.
  11  because ~have Jew and
  12  not_want to-Lord go-this
 
+Line 6: «this holy day, end this holy gospel» is struck out on the page; the unread word left before it is the sign for «end» with a prefix.
+
 ## 091r — except a man be born again
 
 > but in the night to the Lord went Nicodemus. And then Nicodemus: O, Nicodemus's Master, this Nicodemus: he, Nicodemus believes, that he [is] the true Son of the living God, because he goes to heaven. land, and the Lord, he [is] the true Son of the living God. And then the Lord Jesus: Nicodemus, verily verily I [say to] you, speak: and the man is not to the Lord believing, born again a second [time], is born into this world, that one man is saved; but every man is damned. Said Nicodemus: Master, how can this be, who to two before a second time from his mother goes, Nicodemus, and a second time is born into this world? this, thanks. Said the Lord Jesus: Nicodemus, I do not speak this, donkey, to
@@ -2720,6 +2762,8 @@ words. There are 961 of them now.
   9  Jesus Nicodemus not you love father of-Lord God heaven
  10  but of-God_the_Father only son Jesus that_is to-Lord not
  11  you love God_the_Father say Lord-Jesus and not and man^ Lord
+
+Line 2: «then» is struck out on the page.
 
 ## 092r — that whosoever believeth should not perish
 
@@ -2833,6 +2877,8 @@ words. There are 961 of them now.
  10  at_the_Last_Supper = and grab Lord-Jesus inside hands one baked
  11  cake and blessed Lord-Jesus this bread.
  12  and bread before Lord place^ Lord-Jesus and.
+
+Line 9: the last three words, «last dinner-to this», are struck out on the page; line 10 begins again.
 
 ## 095v — except ye eat my flesh and drink my blood
 
@@ -2973,6 +3019,8 @@ words. There are 961 of them now.
   9  rich-somebody exist for_ever_and_ever = amen.
  10  if-exist rich-somebody Lord apostle love everybody = as rich-somebody
 
+Line 3: the last word, «hateth», is struck out on the page.
+
 ## 100r — Elijah taken up by fire, and the list of miracles
 
 > the neighbour is of the rich somebody; heaven [inheriteth] the rich somebody, from [taken up] the Lord, from the Father and the Son and the Holy Spirit. Elijah the prophet was taken, by fire, into heaven. Various miracles: did; the blind sight, through light [saw]; the dead were raised up; the lame [walked]; the body, and the possessed of the evil one, were healed. Elijah? Who? and this, and this miracle did Elijah do; writes the church father, the church father, [the] pagan. First writes the church father, [the] pagan; the church father [concerning] Elijah.
@@ -3004,6 +3052,8 @@ words. There are 961 of them now.
   9  thirty thirty-~year time destroy Lord_God five
  10  town and then on-this destroy forty and six-year
 
+Line 9: the first «thirty» is struck out on the page; the second ends the five hundred and thirty, as Király & Tokai's index of numbers has it.
+
 ## 101r — Elijah, Noah and the sword
 
 > Then holy Elijah knelt down and prayed to the Lord God; to fire; and took; the angel of God said, the angel of God, to Elijah: this is the angel of the Lord; and this man from […] And Elijah, somebody, from leaving, [wished to die] [juniper]; and Elijah, the man, was taken up into heaven […] and […]. Elijah, the man [man] from the year; Noah and Elijah shall bear the sword; hell, one gate open; and [Enoch] left; Noah, Elijah on the earth. [Antichrist] [of a harlot] shall be born; two; the chief devil, and the son, Satan; and there is […] evil, who is Antichrist.
@@ -3032,6 +3082,8 @@ words. There are 961 of them now.
   8  heaven Lord son SUBJ grab-Lord see one [?]-°sat
   9  because because many holy-father want see Lord-Jesus-Christ [consolation_of_Israel]
  10  Lord-chapter many how_shall_we* see but Simeon one-Simeon
+
+Line 9: the first «because» is struck out on the page.
 
 ## 102r — Simeon's arms, and the thirtieth year
 
@@ -3336,6 +3388,8 @@ words. There are 961 of them now.
   9  hunger [famine] but of-Jews son eat third Jews
  10  Jews and-Jews out [?]-Jews and °take_heed-Jews head
 
+Line 9: the last word, «Jews», is struck out on the page.
+
 ## 112r — thirty heads for one denarius, and Judas who sold
 
 > among the Jews captured, all the Jews on the cross put to death, but rather […] and is the head crucified [sold] the head; and the Jews could the head [a penny] on finding; on it the Jews put to death; the head […] sold, the head at thirty to one denarius; and the Jews | from sold the head, remitted, town until town, went. took the head; and the Jews, nine hundred to thirty denarii; and the head more took, than was. Judas; and the Jews sold. The fourth weeping, the writing speaks on Holy Tuesday: then Lazarus at the tomb called; not only the weeping,
@@ -3366,6 +3420,8 @@ words. There are 961 of them now.
   9  because on-judge-year [?]-angel divide angel evil
  10  how? one sheep [wept] one [?]-Jews
 
+Line 5: the last word, «sad», is struck out on the page.
+
 ## 113r — the division at the judgment, and the opening of the Prodigal Son
 
 > die; this is: in two divided, the firstborn sheep remitted; in turn this younger sheep remitted; this and the man divides in the year of judgment: one gate into hell; the second gives within the kingdom of heaven, but the Lord; there are many speak joy. Begins this holy gospel, written by holy Matthew, in the first chapter of his writing. Then said the Lord Jesus to his apostles and the Jewish people: there was one rich Lord God; and then the Lord God had two sons, the angel, the soul; and this younger son of the soul then asked for the soul's
@@ -3382,6 +3438,8 @@ words. There are 961 of them now.
  10  and Jew people exist
  11  one ~rich Lord_God and then have Lord_God two son
  12  angel soul and this younger soul-son then soul ask
+
+Line 6 is struck out on the page; line 7 begins again.
 
 ## 113v — the younger son takes his portion and wastes it
 
@@ -3453,6 +3511,8 @@ words. There are 961 of them now.
   7  soul-son the_Father heaven house that_is inside heaven | town
   8  exist and go-soul-die-son this the_younger_son | on
   9  of-soul-son the_Father heaven house and go-angel
+
+Line 2: the last word, «[in_the_field]», is struck out on the page.
 
 ## 116r — he was lost, and is found; the end of the gospel
 
@@ -3618,6 +3678,8 @@ words. There are 961 of them now.
   8  bow the_Father heaven on_Holy angel on-heaven.
   9  land on-hell and_said Lord-Jesus say exist
 
+Line 7: the first «order» is struck out on the page.
+
 ## 121v — the Trinity: Father, Son and Spirit, and one God
 
 > from the Father to the Son goes the Holy Spirit; Father, Son, creation, man. And then the Father, the Holy Spirit: on how the man [was] imaged [they] would like, Father, Son, Spirit, create. And then the Son | on the image [after our] [likeness]: man is, all one, to the Father, the Son, the Spirit. Father, Son and Spirit took man, and every cattle [creature]; the soul heard; the man saw rightly; not many [in] the Father, from the Son; not many the Holy Spirit; but this Lord is all one God. And then the Lord Jesus went out, the Lord. Father, Son and Spirit, out, into the kingdom of heaven, into this world.
@@ -3673,6 +3735,8 @@ words. There are 961 of them now.
   7  eat this fruit and_said Eve shall_not_eat eat
   8  because Eve Adam Master command = and_said
   9  this serpent Eve eat Eve Adam
+
+Line 4: the last word, «Eve», is struck out on the page.
 
 ## 123v — she took of the fruit, and their eyes were opened
 
@@ -4817,6 +4881,8 @@ words. There are 961 of them now.
  10  then go_on Lord-Jesus this town and then
  11  die inside this town son one widow
 
+Line 10: the «then» of the first word is struck out on the page.
+
 ## 163v — weep not
 
 > and the son carried; not who, son, Lord God, thief; not humble; the son was the Lord God's; not God had the son out [of] the town, four among the men, at the head, because they had him within. The Old Testament word: thrown out, out [of the] town, to, from, aforesaid, all the world; and there were to the son many people; and then left an army, an army, among the gate, from two peoples, people, two; and they stood [compassion]; and the Lord Jesus saw many sad. And then this woman remained, baptize, sorrowing, this one; how then this? Said the Lord Jesus: stand up | this
@@ -5046,6 +5112,8 @@ words. There are 961 of them now.
   8  then touch clothes Lord-Jesus | inside
   9  hour healing-woman leave-woman and see Lord-Jesus
  10  on-people hand-Lord ~exist many people and_said Lord-Jesus this
+
+Line 4: «nine years» is blotted out on the page and «twelve years» written above it.
 
 ## 171v — thy faith hath made thee whole
 
@@ -5278,6 +5346,8 @@ words. There are 961 of them now.
   7  this holy-gospel Lord_God SUBJ love three believe have
   8  from world first SUBJ believe above-high and °and_then-pagans and Jew
   9  believe inside these believe one somebody
+
+Line 8: the «and then» before «pagans» is struck out on the page.
 
 ## 180r — one faith, one Church
 

@@ -866,7 +866,9 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 > Tokai's own entry lists as a spelling of Adam at 100v; the numerals are
 > five strokes + thousand and five strokes + ten. So the book dates the
 > Virgin's birth from Adam at 5,150 years, and the birth of Christ on 021r
-> follows the same formula (2026-09-20). Line 3 is struck out on the page.
+> follows the same formula (2026-09-20).
+
+> Line 3 is struck out on the page.
 
 **3**  and four years, and four years.
 `and two-two-year and two-two-year`
@@ -7271,13 +7273,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `town and then on-this destroy forty and six-year`
 
 > Lines 9-10 are John 2:19-20, "Destroy this temple ... Forty and six years
-> was this temple in building". The first *thirty* on line 9 is struck out on
-> the page; the second closes the count of five hundred and thirty, as Király
-> & Tokai's index of numbers has it. Saint Augustine is named
-> on line 4 by their own entry. The sign rendered *heart-Lord* on lines 5
-> and 7 is a cut, heart + Lord, and it does not read; it stands three times
-> where "made" would stand (the Lord made first ... the sun and moon; Adam
-> ... fifty) and at 010v:9 before "heaven and earth". Flagged, not read.
+> was this temple in building". Saint Augustine is named
+> on line 4 by their own entry.
+
+> Line 9: the first «thirty» is struck out on the page; the second ends the five hundred and thirty, as Király & Tokai's index of numbers has it.
 
 ## 101r — Elijah, Noah and the sword
 

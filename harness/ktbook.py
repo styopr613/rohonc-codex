@@ -148,6 +148,32 @@ def folios():
     return out
 
 
+CANCELNOTE = re.compile(r"^Lines? \d")
+
+
+def cancel_notes():
+    """page -> the lines under its rows that say what the scribe cancelled there,
+    as ktreader.py wrote them into the edition (and checked them against the
+    transcription's cancellation marks)."""
+    text = open(ED, encoding="utf-8").read()
+    out = {}
+    for m in re.finditer(r"^## (\d{3}[rv])[^\n]*\n(.*?)(?=^## |\Z)", text, re.M | re.S):
+        notes = [l.strip() for l in m.group(2).splitlines() if CANCELNOTE.match(l)]
+        if notes:
+            out[m.group(1)] = notes
+    return out
+
+
+# The shelf book's own print rules, appended by Book Maker to its stylesheet
+# (gen.extra_css). A folio heading stays with the first lines of its gloss and
+# a note number stays with its note; before these, 38 headings and 18 note
+# numbers sat alone at the foot of a page. (2026-12-26)
+EXTRA_CSS = """/* written by voynich/harness/ktbook.py; edit it there */
+pre{break-before:avoid;orphans:2;widows:2}
+.endnote{break-inside:avoid}
+"""
+
+
 def english():
     """The gate-checked English paragraph for each folio, where one survives.
 
@@ -1089,6 +1115,7 @@ def build():
                 continue
             x = dict(x, textless=True)
             plate.setdefault(max(before, key=leaf), []).append(x)
+    cnotes = cancel_notes()
     for bi, (start, pname, pblurb) in enumerate(bounds):
         end = bounds[bi + 1][0] if bi + 1 < len(bounds) else len(fol)
         run = fol[start:end]
@@ -1096,28 +1123,42 @@ def build():
             grp = run[ci:ci + PER_CHAPTER]
             body = []
             for pg, title, _prose, lines in grp:
+                # A PLATE IS A WHOLE PAGE in print. Set between the heading and
+                # the gloss it parted them: the heading sat alone at the foot of
+                # one page, the gloss began two pages on. The folio's own plate
+                # now stands before its heading, and the plate of a later page
+                # that has no main text follows the gloss. (2026-12-26)
+                own = [x for x in plate.get(pg, []) if not x.get("textless")]
+                late = [x for x in plate.get(pg, []) if x.get("textless")]
+                for x in own:
+                    body.append("[img:%s|%s Redrawn from the manuscript's own "
+                                "drawing; not a reproduction.]"
+                                % (x["file"], x["caption"]))
+                    body.append("")
                 body.append("**%s**%s" % (pg, (" — " + title) if title else ""))
                 body.append("")
                 # The manuscript draws its scenes, and the drawing is evidence
                 # nobody used while reading. No print-quality scan of this book
                 # exists, so a plate here is a REDRAWING made from the library's
                 # low-resolution scan, and its caption says so every time.
-                for x in plate.get(pg, []):
-                    # the NAME CARRIES ITS EXTENSION: gen.img_src looks up
-                    # img/<name> on disk and silently embeds nothing when the
-                    # name does not resolve to a file.
-                    body.append("[img:%s|%s%s Redrawn from the manuscript's own "
-                                "drawing; not a reproduction.]"
-                                % (x["file"], x["caption"],
-                                   " This page contains a drawing with inscriptions and no "
-                                   "separate block of main text."
-                                   if x.get("textless") else ""))
-                    body.append("")
                 if lines:
                     body.append("<pre>")
                     body.extend(l.replace("&", "&amp;").replace("<", "&lt;")
                                 for l in lines)
                     body.append("</pre>")
+                    body.append("")
+                for note in cnotes.get(pg, []):
+                    body.append(note)
+                    body.append("")
+                for x in late:
+                    # the NAME CARRIES ITS EXTENSION: gen.img_src looks up
+                    # img/<name> on disk and silently embeds nothing when the
+                    # name does not resolve to a file.
+                    body.append("[img:%s|%s This page contains a drawing with "
+                                "inscriptions and no separate block of main text. "
+                                "Redrawn from the manuscript's own "
+                                "drawing; not a reproduction.]"
+                                % (x["file"], x["caption"]))
                     body.append("")
             ch = {"title": (grp[0][0] if grp[0][0] == grp[-1][0]
                             else "%s–%s" % (grp[0][0], grp[-1][0])),
@@ -1135,8 +1176,9 @@ def build():
                     ["All 441 pages of main text in Király and Tokai's reading order, which is not "
                      "always the order of the library's folio numbers (004v comes before "
                      "004r, and 053r–062r before 009v), up to six pages "
-                     "per chapter: the manuscript itself, line for line, with "
-                     "every mark intact. This is the evidence the translation "
+                     "per chapter: the manuscript itself, line for line. A line "
+                     "under a page says which of its words the scribe struck "
+                     "out. This is the evidence the translation "
                      "in Book One was made from.", pblurb]
                     if bi == 0 else pblurb)
             chapters.append(ch)
@@ -1288,6 +1330,8 @@ def main(argv):
                       "rerun with --overwrite-shelf-edits to\ndiscard them.")
                 return 3
         json.dump(bk, open(shelf_json, "w"), ensure_ascii=False)
+        with open(os.path.join(a.shelf, "extra.css"), "w", encoding="utf-8") as f:
+            f.write(EXTRA_CSS)
         json.dump({"chapters": _chap_hashes(bk["chapters"]),
                    "written": datetime.datetime.now().isoformat(timespec="seconds")},
                   open(stamp_path, "w"))

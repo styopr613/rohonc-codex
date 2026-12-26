@@ -180,8 +180,23 @@ def own_english(line, pg):
     return line
 
 
-def struck_rows():
-    """page -> the numbers of its main rows the scribe cancelled whole.
+# A note in the working translation that says what the scribe cancelled on a
+# row: "> Line 9: the first «thirty» is struck out on the page." One line each,
+# written by hand against the scan. They are printed under the folio's rows,
+# because the rows keep every sign on the page, cancelled or not, and a reader
+# of 171r:4 otherwise sees the old nine and the new twelve as one number.
+CANCEL_NOTE = re.compile(r"^> (Lines? \d[^\n]*(?:struck out|blotted out|painted over)[^\n]*)$")
+
+
+def note_rows(note):
+    """The row numbers a cancellation note names: 'Line 9: …', 'Lines 1 and 2 are …'."""
+    head = re.split(r":| is | are ", note, 1)[0]
+    return {int(x) for x in re.findall(r"\d+", head)}
+
+
+def struck_rows(whole=True):
+    """page -> the numbers of its main rows the scribe cancelled whole, or with
+    whole=False every row that carries a cancellation at all.
 
     Király and Tokai's transcription wraps cancelled signs in U+F004 … U+F005.
     A row with no sign outside such a pair was abandoned on the page (015v:3,
@@ -209,7 +224,7 @@ def struck_rows():
                     continue
                 n += 1
                 rest = re.sub("\uf004.*?\uf005", "", t, flags=re.S)
-                if "\uf004" in t and not any(sign(c) for c in rest):
+                if "\uf004" in t and (not whole or not any(sign(c) for c in rest)):
                     out.setdefault(name[:-5], set()).add(n)
     return out
 
@@ -222,6 +237,7 @@ def main(argv):
     PICK, _ = SF.build(gl, doc)
     FOLIO = FO.load()
     prose = {}
+    cnote = {}
     STRUCK = struck_rows()
     if os.path.exists(TRANS):
         txt = open(TRANS, encoding="utf-8").read()
@@ -233,6 +249,17 @@ def main(argv):
                     if l.startswith("**") and l.strip()
                     and int(re.match(r"\*\*(\d+)", l).group(1)) not in gone]
             prose[pg] = (title, para)
+            cnote[pg] = [m.group(1) for m in map(CANCEL_NOTE.match, body.splitlines()) if m]
+    # THE NOTES ARE CHECKED AGAINST THE TRANSCRIPTION, not trusted: every row
+    # that carries a cancellation mark must be named by a note on its folio, and
+    # a note may not name a row that carries none. (2026-12-26: the first pass
+    # at these left three folios behind because nothing counted them.)
+    marked = struck_rows(whole=False)
+    for pg in sorted(set(marked) | {p for p in cnote if cnote[p]}):
+        named = set().union(*map(note_rows, cnote.get(pg, []))) if cnote.get(pg) else set()
+        if named != marked.get(pg, set()):
+            raise SystemExit(f"ktreader: {pg} cancelled rows {sorted(marked.get(pg, ()))} "
+                             f"but the notes name {sorted(named)}")
 
     n = Counter()
     pages = []
@@ -347,6 +374,8 @@ def main(argv):
                     re.sub(r"\*\*\d+\*\*\s*", "", x) for x in para)[:1400] + "\n\n")
             for i, s in lines:
                 f.write(f"{i:>3}  {s}\n")
+            for note in cnote.get(pg, []):
+                f.write(f"\n{note}\n")
     dead = GF.unused()
     if dead:
         raise SystemExit("ktreader: glossfix.json rows that stand on no line: "
