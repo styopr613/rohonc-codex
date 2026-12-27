@@ -40,10 +40,10 @@ An outside reader received folios rendered in Király and Tokai's words only and
 
 ## 5. Readings Király and Tokai turned out to have made themselves
 
-After this project's readings were produced, 55 of the same signs were found already read in their dictionary and their printed translations. That set forms the only outside key to this project's own additions.
+After this project's readings were produced, 57 of the same signs were found already read in their dictionary and their printed translations. That set forms the only outside key to this project's own additions.
 
-    share a word stem with their reading    15 of 56, 26.8%
-    the same score for shuffled readings    about half a sign of 56
+    share a word stem with their reading    15 of 57, 26.3%
+    the same score for shuffled readings    about half a sign of 57
 
 **Confirms:** the additions match an outside key far more often than chance.
 **Does not confirm:** most of them. Fewer than one in three matched.

@@ -66,7 +66,7 @@ in the verse the folio cites, which is the only part of this that can be
 checked from inside the book. Read a bracket as a suggestion by an editor who
 knows the source and does not know the word.
 
-**37 words are still dark.** Every other word of the manuscript has an
+**12 words are still dark.** Every other word of the manuscript has an
 English word against it. That is not the same as every word being read: 3.2%
 of them are in brackets, and the brackets are the weakest thing in this
 edition. The weakest of the weak are the last two leaves, 224r and 224v, which
@@ -84,14 +84,14 @@ brackets on each folio.
 ## What this edition is worth, in numbers
 
     words in the manuscript            29997
-    read                               28574 (95.3%)
+    read                               28601 (95.3%)
     read from one passage, marked *    425 (1.4%)
-    restored, in brackets              961 (3.2%)
-    dark, printed as an ellipsis       37 (0.1%)
+    restored, in brackets              959 (3.2%)
+    dark, printed as an ellipsis       12 (0.0%)
 
-    lines with every word read         3589 of 4372 (82.1%)
+    lines with every word read         3605 of 4372 (82.5%)
     lines complete including
-      restorations                     4338 of 4372 (99.2%)
+      restorations                     4360 of 4372 (99.7%)
 
 The evidence for every single word is in `harness/proposals.json`, one entry
 per sign, with its tier and the argument in full. `harness/ktprov.py` prints
@@ -101,7 +101,7 @@ including the two that failed.
 
 **Brackets are the measure of what is left to do.** Every time a source text
 enters the corpus, or a formula turns up twice, some of them become plain
-words. There are 961 of them now.
+words. There are 959 of them now.
 
 ---
 
@@ -320,13 +320,13 @@ Line 1: the word after «gate», read «Eve?», is struck out on the page.
 
 ## 008r — Noah and the ark
 
-> seven And then three at that time the Lord God appeared to Noah; and then the Lord God said: Noah, sorrow, Lord, leave, who, somebody, of them, leave; that he had made them, because [flood] he who keeps his commandment. The Lord God would have all destroyed. And the Lord God said: Noah, make one … the Lord | […] was the Lord; it was forty cubits long; in turn thirty broad, in turn five high; one hid. Noah took every creature two by two; and [inside] the ark. And then this [dove]: I, this Noah, go, Lord. And then Noah took every creature two by two, and went before the Lord God; and within was the Lord God, to the cup; and to the Lord lost, and [drunken] the Lord God; every four directions; the water dispersed, fifth, from heaven high and the rain came, forty; and five towns were destroyed. The Lord God; and the angel of God said [to] Elijah: the Lord God was [with] Noah; Noah remain all this [three] was; and the other [sons] departed; and this
+> seven And then three at that time the Lord God appeared to Noah; and then the Lord God said: Noah, sorrow, Lord, leave, who, somebody, of them, leave; that he had made them, because [flood] he who keeps his commandment. The Lord God would have all destroyed. And the Lord God said: Noah, make one; [it] is the Lord's | ark; the Lord; it was forty cubits long; in turn thirty broad, in turn five high; one hid. Noah took every creature two by two; and [inside] the ark. And then this [dove]: I, this Noah, go, Lord. And then Noah took every creature two by two, and went before the Lord God; and within was the Lord God, to the cup; and to the Lord lost, and [drunken] the Lord God; every four directions; the water dispersed, fifth, from heaven high and the rain came, forty; and five towns were destroyed. The Lord God; and the angel of God said [to] Elijah: the Lord God was [with] Noah; Noah remain all this [three] was; and the other [sons] departed; and this
 
   1  seven and then three time appear Lord_God Noah
   2  and then and_said Lord_God Noah sad-Lord leave who somebody on-of leave*
   3  create because [flood] this who carry of commandment ~exist Lord_God want every
-  4  destroy and_said Lord_God Noah do one exist Lord | [...]
-  5  ~exist Lord exist on-two-two-ten cubit long in_turn thirty*
+  4  destroy and_said Lord_God Noah do one exist Lord | ark
+  5  = Lord exist on-two-two-ten cubit long in_turn thirty*
   6  broad in_turn five high one-hide grab Noah every create two-DISTR-two and
   7  [inside] of-ark and then this [dove] I this-Noah go-Lord
   8  and then Noah grab every create two-DISTR-two and go before Lord_God
@@ -4245,7 +4245,7 @@ Line 4: the last word, «Eve», is struck out on the page.
 
 ## 141r — the fruit of Mary
 
-> Because of this, pray to Mary: the fruit of Mary, the son, to all the whole world, because the Lord Christ did the commandment among somebody, among the Father of the Lord, because many. Have mercy, Lord Christ, on every man's sin, speaks the holy church father; then this man is, from many a man's sin, [narrow] left somebody, our Lord's creation, because this is. […] the Lord, sin, mercy [fruit]; this is within the commandment of somebody, that is; and somebody has to carry the commandment of God, | […] [bear] sin; somebody is saved, somebody, [through] many sufferings.
+> Because of this, pray to Mary: the fruit of Mary, the son, to all the whole world, because the Lord Christ did the commandment among somebody, among the Father of the Lord, because many. Have mercy, Lord Christ, on every man's sin, speaks the holy church father; then this man is, from many a man's sin, [narrow] left somebody, our Lord's creation, because this is. […] the Lord, sin, mercy [fruit]; this is within the commandment of somebody, that is; and somebody has to carry the commandment of God, | [does] not commit sin; somebody is saved, somebody, [through] many sufferings.
 
   1  because this from Mary pray of-Mary fruit son
   2  to-every all_the_world world because Lord Christ commandment do among
@@ -4254,8 +4254,8 @@ Line 4: the last word, «Eve», is struck out on the page.
   5  church_father then this somebody exist from many somebody sin
   6  [narrow] leave-somebody our Lord-create because this_is.
   7  [...] Lord sin have_mercy [fruit] this exist inside commandment somebody
-  8  that_is and have somebody carry commandment God | [...]
-  9  [bear] sin somebody be_saved-somebody many suffering
+  8  that_is and have somebody carry commandment God | not_commit
+  9  = sin somebody be_saved-somebody many suffering
 
 ## 141v — a woman in Rome
 
@@ -6541,7 +6541,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
 
 ## 216r — the crowned king, and the clothes left with Saul
 
-> of angels; and holy Stephen cried out; Stephen saw [looking up] | see, the gate of heaven and earth is opened, and Stephen saw one king, crowned, sitting on a throne, and [the right hand of God] legions of legions of angels. And then the Jews this Stephen is a blasphemer, Stephen; and took off, the Jews, on the Jews, the Jews' clothes; and. left, the Jews, literal, the man, one son; and this son. was this Saul; and the man was [with] these clothes; and from […] want [to] stone, stone this, holy Stephen, | the first martyr
+> of angels; and holy Stephen cried out; Stephen saw [looking up] | see, the gate of heaven and earth is opened, and Stephen saw one king, crowned, sitting on a throne, and [the right hand of God] legions of legions of angels. And then the Jews this Stephen is a blasphemer, Stephen; and took off, the Jews, on the Jews, the Jews' clothes; and. left, the Jews, literal, the man, one son; and this son. was this Saul; and the man was [with] these clothes; and from Saul, want [to] stone, stone this, holy Stephen, | the first martyr
 
   1  angel and shout-to holy-Stephen see-Stephen [looking_up] | see*
   2  gate/open heaven land and see-Stephen one
@@ -6551,73 +6551,73 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   6  take_off-Jews on-Jews of-Jews clothes^ and.
   7  leave-Jews literal man* one son and this son.
   8  exist this Saul and man* exist this clothes^
-  9  and from [...] want stone-stone-this holy-Stephen | first_martyr
+  9  and from Saul want stone-stone-this holy-Stephen | first_martyr
 
 ## 216v — Stephen prays for those who stone him
 
-> of the Lord God [lay not this sin]; and […] could stone Stephen, stone this; and from […] were [fell asleep] in Stephen's death; and this, spoken, written; then not Stephen […] Stephen prayed, and Stephen, the first martyr, to the Lord, thanks [to] the Lord God; […] are damned; and then Stephen was, the Jews, out on the town, stoned [out of the temple] [passing through]; and | then that day he was; he saw this suffering, this Saul, [a great persecution] the Jews did to holy Stephen; | the first, not, suffering; to the Lord thanks [to] the Lord God; and then | was […] through startling, this Saul, and trespassing, to the place
+> of the Lord God [lay not this sin]; and Saul judged [they] could stone Stephen, stone this; and from Saul, Saul also was taking part in Stephen's death; and this, spoken, written; then not Stephen, to Saul; Stephen prayed, and Stephen, the first martyr, to the Lord, thanks [to] the Lord God; Saul was damned; and then Stephen was, the Jews, out on the town, stoned [out of the temple] [passing through]; and | then that day he was; he saw this suffering, this Saul, [a great persecution] the Jews did to holy Stephen; | the first, not, suffering; to the Lord thanks [to] the Lord God; and then | was Saul, through startling, this Saul, and trespassing, to the place
 
-  1  Lord_God [lay_not_this_sin] and [...] can Stephen stone-stone-this
-  2  and from [...] exist [fell_asleep] inside of-Stephen die and this speak
-  3  write then not Stephen [...] pray-Stephen
+  1  Lord_God [lay_not_this_sin] and judge-+Saul can Stephen stone-stone-this
+  2  and from Saul exist take_part-also-Saul inside of-Stephen die and this speak
+  3  write then not Stephen to-+Saul pray-Stephen
   4  and Stephen first_martyr to-Lord thanks Lord_God
-  5  [...] exist be_damned and then Stephen exist-Jews
+  5  exist-+Saul exist be_damned and then Stephen exist-Jews
   6  out on-town stone [out_of_the_temple] [passing_through] and | then
   7  day exist see this suffering this Saul
   8  [a_great_persecution] do Jew on-holy-Stephen | first-not
   9  suffering to-Lord thanks Lord_God and then | exist
- 10  [...] through startle this Saul and trespass to-place
+ 10  Saul through startle this Saul and trespass to-place
 
 ## 219r — Saul takes letters to Damascus
 
-> and by the name of the brethren of the Lord Jesus Christ; and this Saul to the head of the Jews, on the town Jerusalem; one from this Saul, the Jews took, the head […]; they could, upon this man that believeth not, and the man who this Jesus, this Christ, believes; and [threatenings] […], the mother, […] every capture; and somebody many [bound] see; and by name brother of the Lord, […], every man to you, this going; and then […] was, the Jews, took a mission, many riches; and then […] [letters], many servants on the commission.
+> and by the name of the brethren of the Lord Jesus Christ; and this Saul to the head of the Jews, on the town Jerusalem; one from this Saul, the Jews took, the head, Saul; they could, upon this man that believeth not, and the man who this Jesus, this Christ, believes; and [threatenings] Saul, the mother, Saul wanted every capture; and somebody many [bound] see; and by name brother of the Lord, Saul wanted, every man to you, this going; and then Saul was, the Jews, took a mission, many riches; and then Saul was, [letters], many servants on the commission.
 
   1  and-brother-+name Lord-Jesus-Christ and go this
   2  Saul to-head Jew on-town Jerusalem
-  3  one-from this Saul grab-Jews head [...]
+  3  one-from this Saul grab-Jews head Saul
   4  can on-this man^ not_believe and man^ this Jesus this
-  5  Christ believe and [threatenings] [...] mother [...] SUBJ every
+  5  Christ believe and [threatenings] Saul mother want-+Saul SUBJ every
   6  capture and somebody-+SUBJ many [bound] see* and-brother-+name
-  7  of-Lord [...] everybody = to-you this-go-this
-  8  and then [...] exist-Jews grab mission many ~rich
-  9  and then [...] [letters] many servant on-mission
+  7  of-Lord want-+Saul everybody = to-you this-go-this
+  8  and then Saul exist-Jews grab mission many ~rich
+  9  and then exist-+Saul [letters] many servant on-mission
 
 ## 219v — a light from heaven
 
-> And then within | within Jerusalem one town a town there was, named Damascus, because, and within that [they] believe the Lord Jesus Christ; and then went to Saul, upon this town, many an army; and | then the Jews, Saul, the servants, on half the way, to go, Saul, the servants, the time; and this Saul went, before […], servant, and […] there was a light [shined round] from heaven and earth, and […] there was a light [fell to the earth] to the heavenly; he bowed, and the Lord God cried out, a cloud: Saul, Saul,
+> And then within | within Jerusalem one town a town there was, named Damascus, because, and within that [they] believe the Lord Jesus Christ; and then went to Saul, upon this town, many an army; and | then the Jews, Saul, the servants, on half the way, to go, Saul, the servants, the time; and this Saul went, before Saul's servant, and then, Saul, there was a light [shined round] from heaven and earth, and then, Saul, there was a light [fell to the earth] to the heavenly; he bowed, and the Lord God cried out, a cloud: Saul, Saul,
 
   1  and then inside | inside Jerusalem one-town
   2  exist-[?] town exist Damascus because and
   3  inside that* believe Lord-Jesus Christ and then go to
   4  Saul on-this town many an_army and | then
   5  Jews-Saul-servant on-half way to-go-Saul-servant
-  6  time and go this Saul ~before [...] servant
-  7  and [...] exist light [shined_round] on-heaven land
-  8  and [...] exist light [fell_to_the_earth] on-+heavenly-to bow
+  6  time and go this Saul ~before of-+Saul servant
+  7  and then-Saul exist light [shined_round] on-heaven land
+  8  and then-Saul exist light [fell_to_the_earth] on-+heavenly-to bow
   9  and shout-to Lord_God on-cloud Saul Saul
 
 ## 220r — I am Jesus of Nazareth
 
-> why do you persecute the Lord?; and shouted to this | Saul, […] [Saul] lie; in turn the Lord [whom thou persecutest] he; and shouted the Lord God, a cloud: I, from Jesus of Nazareth, the Lord, on the cross executed; and this Saul cried out: Lord, who, Saul, the Lord, did; and shouted to the Lord God, a cloud: […] into the town; from […] on learning, the man love; […] […], in that hour [he] went blind; and [led him by the hand]; and […] there were took Saul's servant; and Saul [they] took away,
+> why do you persecute the Lord?; and shouted to this | Saul, [Saul] lie; in turn the Lord [whom thou persecutest] he; and shouted the Lord God, a cloud: I, from Jesus of Nazareth, the Lord, on the cross executed; and this Saul cried out: Lord, who, Saul, the Lord, did; and shouted to the Lord God, a cloud: go, Saul, into the town; from Saul, on learning, the man love; Saul was, Saul did, in that hour [he] went blind; and [led him by the hand]; and then, Saul, there were took Saul's servant; and Saul [they] took away,
 
   1  why? Lord persecute = and shout-to this | Saul
-  2  [...] [Saul] lie in_turn Lord [whom_thou_persecutest] he and
+  2  = [Saul] lie in_turn Lord [whom_thou_persecutest] he and
   3  shout-to Lord_God on-cloud I from Jesus Nazareth
   4  the_Lord on_the_cross execute and shout-to this Saul
   5  Lord who Saul Lord ~do and shout-to
-  6  Lord_God on-cloud [...] inside town from [...] on-learn man^
-  7  love [...] [...] time hour go_blind
-  8  = and [led_him_by_the_hand] and [...] exist
+  6  Lord_God on-cloud go-+Saul inside town from Saul on-learn man^
+  7  love exist-+Saul do-+Saul time hour go_blind
+  8  = and [led_him_by_the_hand] and then-Saul exist
   9  grab of-Saul servant and Saul take_away
 
 ## 220v — Saul's three days in the house, and Ananias
 
-> Saul, servant, into the town; and Saul put, servant, one man, Ananias; and a man, Ananias, was born, Gamaliel, town; and this Saul, trespass, […] at the birth; and […] there was this Saul, this Ananias put Saul, the servants, into one house; and then Saul lay three days, this Saul, within this house, this Ananias, the man; and this man's name was Judas; and then one man within this town can, the man said, find, understand; in turn, and by name, brother, the man was
+> Saul, servant, into the town; and Saul put, servant, one man, Ananias; and a man, Ananias, was born, Gamaliel, town; and this Saul, trespass, Saul was at the birth; and then, Saul, there was this Saul, this Ananias put Saul, the servants, into one house; and then Saul lay three days, this Saul, within this house, this Ananias, the man; and this man's name was Judas; and then one man within this town can, the man said, find, understand; in turn, and by name, brother, the man was
 
   1  Saul servant inside town and Saul put servant
   2  one man* Ananias* and man^ Ananias* exist ~be_born
-  3  Gamaliel town and this Saul trespass [...]
-  4  on-~be_born and [...] exist this Saul this
+  3  Gamaliel town and this Saul trespass exist-+Saul
+  4  on-~be_born and then-Saul exist this Saul this
   5  Ananias* put of-Saul servant inside one house
   6  and then-Saul three-day lie-Saul this Saul inside
   7  this house this Ananias* man^ and this man^ and-~brother-+name

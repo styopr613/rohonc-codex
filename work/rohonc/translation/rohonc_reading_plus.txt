@@ -3588,7 +3588,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  5  church_father then this somebody exist from many somebody sin
  6  °narrow leave-somebody our Lord-create because +this_is.
  7  [?] Lord +sin have_mercy °fruit this exist inside commandment somebody
- 8  that_is and have somebody carry commandment God | [?]
+ 8  that_is and have somebody carry commandment God | ~exist-+Saul
  9  °bear +sin somebody +be_saved-somebody many suffering
 
 
@@ -4979,7 +4979,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  4  apostle-somebody to-Lord I.
  5  you [?] Lord +sin have_mercy °fruit this exist
  6  inside commandment somebody that_is and have somebody ~carry commandment
- 7  God [?] +sin somebody +be_saved many | suffering
+ 7  God [?]-°bear +sin somebody +be_saved many | suffering
  8  not for_ever_and_ever = amen write +SUBJ +name
  9  our inside heaven = to-house die in_turn | on
 10  die body and soul for_ever_and_ever = amen
@@ -5551,32 +5551,32 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  6  take_off-Jews on-Jews of-Jews believe and.
  7  leave-Jews literal ?man one son and this son.
  8  exist this Saul and ?man exist this believe
- 9  and from [?] want stone-stone-this holy-Stephen | first_martyr
+ 9  and from +Saul want stone-stone-this holy-Stephen | first_martyr
 
 
 === 216v ===
- 1  Lord_God °lay_not_this_sin and [?] can Stephen stone-stone-this
- 2  and from [?] exist °fell_asleep inside of-Stephen die and this speak
- 3  write then not Stephen [?] pray-Stephen
+ 1  Lord_God °lay_not_this_sin and judge-+Saul can Stephen stone-stone-this
+ 2  and from +Saul exist °fell_asleep inside of-Stephen die and this speak
+ 3  write then not Stephen to-+Saul pray-Stephen
  4  and Stephen first_martyr to-Lord thanks Lord_God
- 5  [?] exist be_damned and then Stephen exist-Jews
+ 5  exist-+Saul exist be_damned and then Stephen exist-Jews
  6  out on-town stone-stone °out_of_the_temple °passing_through and | then
  7  +day exist see this suffering this Saul
  8  °a_great_persecution do Jew on-holy-Stephen | first-not
  9  suffering to-Lord thanks Lord_God and then | exist
-10  [?] through startle this Saul and trespass to-place
+10  +Saul through startle this Saul and trespass to-place
 
 
 === 219r ===
  1  and-brother-+name Lord-Jesus-Christ and go this
  2  Saul to-head Jew on-town Jerusalem
- 3  +one-from this Saul grab-Jews head [?]
+ 3  +one-from this Saul grab-Jews head +Saul
  4  can on-this somebody +not_believe and somebody this Jesus this
- 5  Christ believe and °threatenings [?] mother [?] +SUBJ every
+ 5  Christ believe and °threatenings +Saul mother want-+Saul +SUBJ every
  6  capture and somebody-+SUBJ many °bound ?see and-brother-+name
- 7  of-Lord [?] everybody = to-you this-go-this
- 8  and then [?] exist-Jews grab mission many ~rich
- 9  and then [?] °letters many servant on-mission
+ 7  of-Lord want-+Saul everybody = to-you this-go-this
+ 8  and then +Saul exist-Jews grab mission many ~rich
+ 9  and then exist-+Saul °letters many servant on-mission
 
 
 === 219v ===
@@ -5585,31 +5585,31 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  3  inside ?that believe Lord-Jesus Christ and then go to
  4  Saul on-this town many +an_army and | then
  5  Jews-Saul-servant on-half way to-go-Saul-servant
- 6  time and go this Saul ~before [?] servant
- 7  and [?] exist light °shined_round on-heaven land
- 8  and [?] exist light °fell_to_the_earth on-+heavenly-to bow
+ 6  time and go this Saul ~before of-+Saul servant
+ 7  and then-[?] exist light °shined_round on-heaven land
+ 8  and then-[?] exist light °fell_to_the_earth on-+heavenly-to bow
  9  and shout-to Lord_God on-water Saul Saul
 
 
 === 220r ===
- 1  to-who Lord through [?] and shout-to this | +Saul
- 2  [?] °Saul +lie in_turn Lord °whom_thou_persecutest he and
+ 1  to-who Lord through persecute-+Saul and shout-to this | +Saul
+ 2  +Saul °Saul +lie in_turn Lord °whom_thou_persecutest he and
  3  shout-to Lord_God on-water I from Jesus +Nazareth
  4  +the_Lord +on_the_cross execute and shout-to this Saul
  5  Lord who Saul Lord ~do and shout-to
- 6  Lord_God on-water [?] inside town from [?] on-learn somebody
- 7  love [?] [?] time hour from
- 8  [?] and °led_him_by_the_hand and [?] exist
+ 6  Lord_God on-water go-+Saul inside town from +Saul on-learn somebody
+ 7  love exist-+Saul do-+Saul time hour from
+ 8  ~blind-eye-+Saul and °led_him_by_the_hand and then-[?] exist
  9  grab of-Saul servant and Saul from-carry
 
 
 === 220v ===
  1  Saul servant inside town and Saul put servant
  2  one ?man ?Ananias and somebody ?Ananias exist ~be_born
- 3  Gamaliel town and this Saul trespass [?]
- 4  on-~be_born and [?] exist this Saul this
+ 3  Gamaliel town and this Saul trespass exist-+Saul
+ 4  on-~be_born and then-[?] exist this Saul this
  5  ?Ananias put of-Saul servant inside one house
- 6  and [?] +three [?] this Saul inside
+ 6  and then-[?] +three +lie-+Saul this Saul inside
  7  this house this ?Ananias somebody and this somebody and-~brother-+name
  8  exist Judas and then one somebody inside this in_turn-to-in_turn
  9  can somebody say find-understand in_turn and-~brother-+name somebody exist

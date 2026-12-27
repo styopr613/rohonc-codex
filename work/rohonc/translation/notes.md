@@ -925,8 +925,9 @@ source: 212r:3–4, 190r:3; Douay-Rheims John 6:1
 at: «though he did not agree with the crowd»
 
 At 217r:5 the negative is written and «consenting» is a restoration. Acts 7:59
-has Saul consenting to Stephen's death.
-source: 217r:5; Douay-Rheims Acts 7:59
+has Saul consenting to Stephen's death. At 216r:9 Saul wants Stephen stoned,
+and at 216v:2 he takes part in the death.
+source: 217r:5, 216r:9, 216v:2; Douay-Rheims Acts 7:59
 
 ## anchor: the years to Christ's birth (021r)
 at: «five thousand one hundred and sixty-six years passed from Adam’s trespass»

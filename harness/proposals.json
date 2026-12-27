@@ -1630,7 +1630,7 @@
   "tier": "G"
  },
  "3e3080b26": {
-  "evidence": "216v:2; Acts 7:59, 'And when he had said this, he fell asleep in the Lord'.",
+  "evidence": "SUPERSEDED 2026-12-27: Király and Tokai read the first sign, 3e3, at 216v02 as 'take part, participate' (their entry 3e1a10, sense I b); the published pages print their reading (glossfix.json). This reading is kept here as tested. 216v:2; Acts 7:59, 'And when he had said this, he fell asleep in the Lord'.",
   "gloss": "fell_asleep",
   "n": 1,
   "tier": "G"
@@ -10686,6 +10686,12 @@
   "gloss": "hundred",
   "n": 7,
   "tier": "D"
+ },
+ "b26": {
+  "evidence": "Bare on eight lines, all in Acts 7-9 (216r:9, 216v:2, 216v:10, 219r:3, 219r:5, 219r:8, 220r:2, 220r:6), and the last sign of a word on some twenty more lines of the same folios. It is the last sign of Király and Tokai's Saul, 755670b26, and of their Paul, 670b26. Their grammar (Cryptologia 2026, Figure 8, 'Personal suffixes') reads the word at 220v06 as lie(Saul): the verb carries the end of the name of the one who acts, as see-Stephen does on 216r. Three words are written both ways: 727520278b26 at 220r:1 and 727520278755670b26 at 221r:8, persecute-Saul; b60b26 before servant at 219v:6 and b60755670b26 before servant at 220r:9 and 220v:5, Saul's servants; 4a7b26 at 220r:6 and 5204a7755670b26 at 219v:5, go-Saul. At 220r:1-2 the name itself is cut by the line end, 755670 | b26. 216r:9 'and Saul wanted holy Stephen stoned'; 216v:2 'and Saul took part in Stephen's death', Acts 7:59 'and Saul was consenting to his death'; 219r:5 'threatenings ... Saul wanted every one taken', Acts 9:1-2; 219r:8-9 'then Saul took a mission ... letters, many servants'; 220r:6 'go into the town', Acts 9:7. The sign was read 'the scribes' and withdrawn on 2026-09-21 (_withdrawn_b26) because that word is absent from the passage at every line. Saul is in the passage at every line. Outside these folios the sign ends two words, 520ae0b26 at 141r:8 and 670ae0b26520969 at 198v:7, which are one sentence written twice with no Saul in it; both are set by hand on their lines (glossfix.json) and are not this reading.",
+  "gloss": "Saul",
+  "n": 8,
+  "tier": "A"
  },
  "b274b0": {
   "evidence": "013r:7.",

@@ -653,11 +653,11 @@ and the next (*Cryptologia* 2018, pp. 304–306). The lines below follow it.
 **3**  that he had made them, because [flood] he who keeps his commandment. The Lord God would have all
 `create because [?] this who carry <of> commandment ~exist Lord-<divine> want each,_every`
 
-**4**  destroyed. And the Lord God said: Noah, make one … the Lord | […]
-`destroy and_said Lord_God Noah do one exist Lord | [...]`
+**4**  destroyed. And the Lord God said: Noah, make one; [it] is the Lord's | ark;
+`destroy and_said Lord_God Noah do one exist Lord | ark`
 
-**5**  was the Lord; it was forty cubits long; in turn thirty
-`~exist Lord exist on-two-two-ten cubit long in_turn thirty`
+**5**  the Lord; it was forty cubits long; in turn thirty
+`= Lord exist on-two-two-ten cubit long in_turn thirty*`
 
 > Corrected 2026-12-13: 30, as Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5) reads this shape; printed before as three hundred, from Genesis.
 
@@ -10159,11 +10159,11 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  […] the Lord, sin, mercy [fruit]; this is within the commandment of somebody,
 `[...] Lord sin have_mercy [fruit] this exist inside commandment somebody`
 
-**8**  that is; and somebody has to carry the commandment of God, | […]
-`that_is and have somebody carry commandment God | [...]`
+**8**  that is; and somebody has to carry the commandment of God, | [does] not commit
+`that_is and have somebody carry commandment God | not_commit`
 
-**9**  [bear] sin; somebody is saved, somebody, [through] many sufferings.
-`[bear] sin somebody be_saved-somebody many suffering`
+**9**  sin; somebody is saved, somebody, [through] many sufferings.
+`= sin somebody be_saved-somebody many suffering`
 
 > *Fruit* on line 1 is Király & Tokai's own, and they gloss the whole phrase
 > at this line: "Mary's fruit, her son".
@@ -15722,8 +15722,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **8**  was this Saul; and the man was [with] these clothes;
 `exist this Saul and man* exist this clothes^`
 
-**9**  and from […] want [to] stone, stone this, holy Stephen, | the first martyr
-`and from [...] want stone-stone-this holy-Stephen | first_martyr`
+**9**  and from Saul, want [to] stone, stone this, holy Stephen, | the first martyr
+`and from Saul want stone-stone-this holy-Stephen | first_martyr`
 
 > Acts 7:56-58, Douay: *Behold, I see the heavens opened, and the Son of man
 > standing on the right hand of God. And they crying out with a loud voice,
@@ -15733,20 +15733,20 @@ Király & Tokai's *baptize* and their *son* written as one word.
 
 ## 216v — Stephen prays for those who stone him
 
-**1**  of the Lord God [lay not this sin]; and […] could stone Stephen, stone this;
-`Lord_God [lay_not_this_sin] and [...] can Stephen stone-stone-this`
+**1**  of the Lord God [lay not this sin]; and Saul judged [they] could stone Stephen, stone this;
+`Lord_God [lay_not_this_sin] and judge-+Saul can Stephen stone-stone-this`
 
-**2**  and from […] were [fell asleep] in Stephen's death; and this, spoken,
-`and from [...] exist [fell_asleep] inside of-Stephen die and this speak`
+**2**  and from Saul, Saul also was taking part in Stephen's death; and this, spoken,
+`and from Saul exist take_part-also-Saul inside of-Stephen die and this speak`
 
-**3**  written; then not Stephen […] Stephen prayed,
-`write then not Stephen [...] pray-Stephen`
+**3**  written; then not Stephen, to Saul; Stephen prayed,
+`write then not Stephen to-+Saul pray-Stephen`
 
 **4**  and Stephen, the first martyr, to the Lord, thanks [to] the Lord God;
 `and Stephen first_martyr to-Lord thanks Lord_God`
 
-**5**  […] are damned; and then Stephen was, the Jews,
-`[...] exist be_damned and then Stephen exist-Jews`
+**5**  Saul was damned; and then Stephen was, the Jews,
+`exist-+Saul exist be_damned and then Stephen exist-Jews`
 
 **6**  out on the town, stoned [out of the temple] [passing through]; and | then
 `out on-town stone [out_of_the_temple] [passing_through] and | then`
@@ -15760,15 +15760,14 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **9**  suffering; to the Lord thanks [to] the Lord God; and then | was
 `suffering to-Lord thanks Lord_God and then | exist`
 
-**10**  […] through startling, this Saul, and trespassing, to the place
-`[...] through startle this Saul and trespass to-place`
+**10**  Saul, through startling, this Saul, and trespassing, to the place
+`Saul through startle this Saul and trespass to-place`
 
 > Acts 7:59-8:1, Douay: *And falling on his knees, he cried with a loud voice,
 > saying: Lord, lay not this sin to their charge... And Saul was consenting to
-> his death.* The praying is here. Saul's consent is not: this page has no
-> sign for it, and at 217r:5 the sign before the restored [consenting] is
-> "not". An earlier printing of this note said the consent was here; that was
-> wrong.
+> his death.* The praying is here, and so is Saul's part in the death: line 2
+> has Saul taking part, the sign Király and Tokai read so on this line. At
+> 217r:5 the sign before the restored [consenting] is "not".
 
 ## 219r — Saul takes letters to Damascus
 
@@ -15778,26 +15777,26 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  Saul to the head of the Jews, on the town Jerusalem;
 `Saul to-head Jew on-town Jerusalem`
 
-**3**  one from this Saul, the Jews took, the head […];
-`one-from this Saul grab-Jews head [...]`
+**3**  one from this Saul, the Jews took, the head, Saul;
+`one-from this Saul grab-Jews head Saul`
 
 **4**  they could, upon this man that believeth not, and the man who this Jesus, this
 `can on-this somebody not_believe and somebody this Jézus this`
 
-**5**  Christ, believes; and [threatenings] […], the mother, […] <subject marker> every
-`Christ believe and [threatenings] [...] mother [...] SUBJ every`
+**5**  Christ, believes; and [threatenings] Saul, the mother, Saul wanted <subject marker> every
+`Christ believe and [threatenings] Saul mother want-+Saul SUBJ every`
 
 **6**  capture; and somebody <subject marker> many [bound] see; and by name brother
 `capture and somebody-+SUBJ many [bound] see* and-brother-+name`
 
-**7**  of the Lord, […], every man to you, this going;
-`of-Lord [...] everybody = to-you this-go-this`
+**7**  of the Lord, Saul wanted, every man to you, this going;
+`of-Lord want-+Saul everybody = to-you this-go-this`
 
-**8**  and then […] was, the Jews, took a mission, many riches;
-`and then [...] exist-Jews grab mission many ~rich`
+**8**  and then Saul was, the Jews, took a mission, many riches;
+`and then Saul exist-Jews grab mission many ~rich`
 
-**9**  and then […] [letters], many servants on the commission.
-`and then [...] [letters] many servant on-mission`
+**9**  and then Saul was, [letters], many servants on the commission.
+`and then exist-+Saul [letters] many servant on-mission`
 
 > Acts 9:1-2, Douay: *And Saul, as yet breathing out threatenings and slaughter
 > against the disciples of the Lord, went to the high priest, and asked of him
@@ -15821,14 +15820,14 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  the Jews, Saul, the servants, on half the way, to go, Saul, the servants,
 `Jews-Saul-servant on-half way to-go-Saul-servant`
 
-**6**  the time; and this Saul went, before […], servant,
-`time and go this Saul ~before [...] servant`
+**6**  the time; and this Saul went, before Saul's servant,
+`time and go this Saul ~before of-+Saul servant`
 
-**7**  and […] there was a light [shined round] from heaven and earth,
-`and [...] exist light [shined_round] on-heaven land`
+**7**  and then, Saul, there was a light [shined round] from heaven and earth,
+`and then-Saul exist light [shined_round] on-heaven land`
 
-**8**  and […] there was a light [fell to the earth] to the heavenly; he bowed,
-`and [...] exist light [fell_to_the_earth] on-+heavenly-to bow`
+**8**  and then, Saul, there was a light [fell to the earth] to the heavenly; he bowed,
+`and then-Saul exist light [fell_to_the_earth] on-+heavenly-to bow`
 
 **9**  and the Lord God cried out, a cloud: Saul, Saul,
 `and shout-to Lord-<divine> on-water Saul Saul`
@@ -15844,8 +15843,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  why do you persecute the Lord?; and shouted to this | Saul,
 `why? Lord through [...] and shout-to this | Saul`
 
-**2**  […] [Saul] lie; in turn the Lord [whom thou persecutest] he; and
-`[...] [Saul] lie in_turn Lord [whom_thou_persecutest] he and`
+**2**  [Saul] lie; in turn the Lord [whom thou persecutest] he; and
+`= [Saul] lie in_turn Lord [whom_thou_persecutest] he and`
 
 **3**  shouted the Lord God, a cloud: I, from Jesus of Nazareth,
 `shout-to Lord_God on-water I from Jesus Nazareth`
@@ -15856,14 +15855,14 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **5**  Lord, who, Saul, the Lord, did; and shouted to
 `Lord who Saul Lord ~do and shout-to`
 
-**6**  the Lord God, a cloud: […] into the town; from […] on learning, the man
-`Lord_God on-water [...] inside town from [...] on-learn man^`
+**6**  the Lord God, a cloud: go, Saul, into the town; from Saul, on learning, the man
+`Lord_God on-cloud go-+Saul inside town from Saul on-learn man^`
 
-**7**  love; […] […], in that hour [he] went
-`love [...] [...] time hour from`
+**7**  love; Saul was, Saul did, in that hour [he] went
+`love exist-+Saul do-+Saul time hour go_blind`
 
-**8**  blind; and [led him by the hand]; and […] there were
-`[...] and [led_him_by_the_hand] and [...] exist`
+**8**  blind; and [led him by the hand]; and then, Saul, there were
+`= and [led_him_by_the_hand] and then-Saul exist`
 
 **9**  took Saul's servant; and Saul [they] took away,
 `grab of-Saul servant and Saul take_away`
@@ -15880,11 +15879,11 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **2**  one man, Ananias; and a man, Ananias, was born,
 `one man* Ananias* and man^ Ananias* exist ~be_born`
 
-**3**  Gamaliel, town; and this Saul, trespass, […]
-`Gamaliel town and this Saul trespass [...]`
+**3**  Gamaliel, town; and this Saul, trespass, Saul was
+`Gamaliel town and this Saul trespass exist-+Saul`
 
-**4**  at the birth; and […] there was this Saul, this
-`on-~be_born and [...] exist this Saul this`
+**4**  at the birth; and then, Saul, there was this Saul, this
+`on-~be_born and then-Saul exist this Saul this`
 
 **5**  Ananias put Saul, the servants, into one house;
 `Ananias* put <of>-Saul servant inside one house`
