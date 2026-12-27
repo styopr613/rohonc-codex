@@ -173,6 +173,7 @@ pre{break-before:avoid;orphans:2;widows:2}
 .endnote{break-inside:avoid}
 .titlepage h1,.titlepage p,h1.parttitle{hyphens:none}
 .pg.copyw .copyright{margin-top:4.9in}
+.endnote a.enback{width:2.6em;white-space:nowrap}
 """
 
 
