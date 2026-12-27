@@ -103,7 +103,10 @@ read as the smaller signs it is built from -- this script writes phrases
 without spaces, which is the central fact Király and Tokai established about
 it. A piece of such a word can carry a mark of its own: `+` read, `?` read
 from one passage, `°` a guess. A `~` marks a spelling their own apparatus
-files as a variant. A `|` is a gap or an unreadable glyph in the transcription.
+files as a variant. A `|` before the last word of a line is the scribe's hyphen
+at the line's end: the word may run on into the next line, or the hyphen may
+only fill out the line. Elsewhere a `|` is an empty or unreadable glyph in the
+transcription.
 
 **What a bracket is worth.** The brackets are guesses, and they are printed
 because a reader asked for the book completed rather than left in holes. Each

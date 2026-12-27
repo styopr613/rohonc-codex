@@ -494,8 +494,10 @@ read as the smaller signs it is built from. A piece of such a word can carry
 a mark of its own: *+* read, *?* read from one passage, *°* a guess. A *[?]* in
 such a word is a piece with no reading. This script writes phrases without
 spaces, which is the central fact Király and Tokai established about it. A `~`
-marks a spelling their own apparatus files as a variant. A vertical bar is a
-gap or an unreadable glyph in the transcription.
+marks a spelling their own apparatus files as a variant. A vertical bar before
+the last word of a line is the scribe's hyphen at the line's end: the word may
+run on into the next line, or the hyphen may only fill out the line. Elsewhere
+a vertical bar is an empty or unreadable glyph in the transcription.
 
 """ + WORDING + """ A sign that is
 grammatical rather than a word is printed as a short label: *DIV* the suffix of

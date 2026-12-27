@@ -5182,13 +5182,13 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **5**  every such man shall be saved; and one is damned [but]
 `everybody = be_saved and one be_damned [but]`
 
-**6**  [but] and somebody [is] not baptized, and is [for] the Lord
+**6**  and somebody [is] not baptized, and is [for] the Lord
 `[-but] and somebody not baptize and exist Lord-to`
 
 **7**  believes, and one is not saved, but every man
 `believe and one not_be_saved but everybody =`
 
-**8**  is damned [but] [but]; and the man who believes in the Lord
+**8**  is damned [but]; and the man who believes in the Lord
 `be_damned [but] [-but] and somebody exist Lord-to believe`
 
 **9**  shall do many miracles, all in the Lord's
@@ -10159,8 +10159,8 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **7**  […] the Lord, sin, mercy [fruit]; this is within the commandment of somebody,
 `[...] Lord sin have_mercy [fruit] this exist inside commandment somebody`
 
-**8**  that is; and somebody has to carry the commandment of God, | [does] not commit
-`that_is and have somebody carry commandment God | not_commit`
+**8**  that is; and somebody has to carry the commandment of God, | [does not commit]
+`that_is and have somebody carry commandment God | not_commit?`
 
 **9**  sin; somebody is saved, somebody, [through] many sufferings.
 `= sin somebody be_saved-somebody many suffering`
@@ -13046,7 +13046,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **3**  believe; every such man is saved, and one
 `believe* each,_every somebody be_saved and one`
 
-**4**  is damned [but] [but]; and somebody not one woman baptized
+**4**  is damned [but]; and somebody not one woman baptized
 `be_damned [but] [-but] and somebody not one-~woman baptize`
 
 **5**  and not to the Lord; one not saved, but
@@ -14141,8 +14141,8 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **6**  within the commandment, somebody, that is; and has somebody observing the commandment
 `inside commandment somebody that_is and have somebody observe commandment`
 
-**7**  of God, does not commit sin; somebody is saved, many | sufferings
-`God not_commit sin somebody be_saved many | suffering`
+**7**  of God, [does not commit] sin; somebody is saved, many | sufferings
+`God not_commit? sin somebody be_saved many | suffering`
 
 **8**  not, for ever and ever, amen. Writes <subject marker> the names
 `not for_ever_and_ever = amen write SUBJ name`

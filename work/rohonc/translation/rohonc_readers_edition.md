@@ -49,7 +49,10 @@ read as the smaller signs it is built from -- this script writes phrases
 without spaces, which is the central fact Király and Tokai established about
 it. A piece of such a word can carry a mark of its own: `+` read, `?` read
 from one passage, `°` a guess. A `~` marks a spelling their own apparatus
-files as a variant. A `|` is a gap or an unreadable glyph in the transcription.
+files as a variant. A `|` before the last word of a line is the scribe's hyphen
+at the line's end: the word may run on into the next line, or the hyphen may
+only fill out the line. Elsewhere a `|` is an empty or unreadable glyph in the
+transcription.
 
 **What a bracket is worth.** The brackets are guesses, and they are printed
 because a reader asked for the book completed rather than left in holes. Each
@@ -2185,7 +2188,7 @@ Line 3: the last word, a second «apostle», is struck out on the page.
 
 ## 072v — go ye into all the world, he that believeth and is baptized
 
-> and Lord Jesus said, go ye into the world, and is baptized in the Lord's name; and somebody who is baptized in the name of the Father and the Son and the Holy Spirit, and believes in the Lord, every such man shall be saved; and one is damned [but] [but] and somebody [is] not baptized, and is [for] the Lord believes, and one is not saved, but every man is damned [but] [but]; and the man who believes in the Lord shall do many miracles, all in the Lord's name; the man in the Lord's | name the blind through light; the dead, somebody resurrects, rise.
+> and Lord Jesus said, go ye into the world, and is baptized in the Lord's name; and somebody who is baptized in the name of the Father and the Son and the Holy Spirit, and believes in the Lord, every such man shall be saved; and one is damned [but] and somebody [is] not baptized, and is [for] the Lord believes, and one is not saved, but every man is damned [but]; and the man who believes in the Lord shall do many miracles, all in the Lord's name; the man in the Lord's | name the blind through light; the dead, somebody resurrects, rise.
 
   1  and say Lord-Jesus you go = on-world and
   2  exist baptize inside of-Lord name and somebody
@@ -4245,7 +4248,7 @@ Line 4: the last word, «Eve», is struck out on the page.
 
 ## 141r — the fruit of Mary
 
-> Because of this, pray to Mary: the fruit of Mary, the son, to all the whole world, because the Lord Christ did the commandment among somebody, among the Father of the Lord, because many. Have mercy, Lord Christ, on every man's sin, speaks the holy church father; then this man is, from many a man's sin, [narrow] left somebody, our Lord's creation, because this is. […] the Lord, sin, mercy [fruit]; this is within the commandment of somebody, that is; and somebody has to carry the commandment of God, | [does] not commit sin; somebody is saved, somebody, [through] many sufferings.
+> Because of this, pray to Mary: the fruit of Mary, the son, to all the whole world, because the Lord Christ did the commandment among somebody, among the Father of the Lord, because many. Have mercy, Lord Christ, on every man's sin, speaks the holy church father; then this man is, from many a man's sin, [narrow] left somebody, our Lord's creation, because this is. […] the Lord, sin, mercy [fruit]; this is within the commandment of somebody, that is; and somebody has to carry the commandment of God, | [does not commit] sin; somebody is saved, somebody, [through] many sufferings.
 
   1  because this from Mary pray of-Mary fruit son
   2  to-every all_the_world world because Lord Christ commandment do among
@@ -4254,7 +4257,7 @@ Line 4: the last word, «Eve», is struck out on the page.
   5  church_father then this somebody exist from many somebody sin
   6  [narrow] leave-somebody our Lord-create because this_is.
   7  [...] Lord sin have_mercy [fruit] this exist inside commandment somebody
-  8  that_is and have somebody carry commandment God | not_commit
+  8  that_is and have somebody carry commandment God | not_commit?
   9  = sin somebody be_saved-somebody many suffering
 
 ## 141v — a woman in Rome
@@ -5421,7 +5424,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
 
 ## 182v — baptize them in the name of the Father
 
-> and somebody is one woman baptized in the name of God the Father and of the Son and of the Holy Spirit; and let him be to the Lord | to believe; every such man is saved, and one is damned [but] [but]; and somebody not one woman baptized and not to the Lord; one not saved, but every man is damned. Here ends this holy gospel. The Lord God's love. Written by holy Luke in the second chapter of the writing: the time, then, after the execution
+> and somebody is one woman baptized in the name of God the Father and of the Son and of the Holy Spirit; and let him be to the Lord | to believe; every such man is saved, and one is damned [but]; and somebody not one woman baptized and not to the Lord; one not saved, but every man is damned. Here ends this holy gospel. The Lord God's love. Written by holy Luke in the second chapter of the writing: the time, then, after the execution
 
   1  and somebody exist one-~woman baptize inside name God_the_Father
   2  and son and holy-spirit and exist Lord-to | to
@@ -5873,7 +5876,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
 
 ## 198v — our names written in heaven
 
-> Said the Lord God to the angel | of the Lord, holy […] the prophet, and | holy Elijah the prophet [was taken up] | the Jews the apostles, somebody, to the Lord: I. you […], Lord, have mercy on sin [fruit] this is within the commandment, somebody, that is; and has somebody observing the commandment of God, does not commit sin; somebody is saved, many | sufferings not, for ever and ever, amen. Writes the names ours within heaven, to the house; dies, in turn | on death, the body and the soul, for ever and ever, amen.
+> Said the Lord God to the angel | of the Lord, holy […] the prophet, and | holy Elijah the prophet [was taken up] | the Jews the apostles, somebody, to the Lord: I. you […], Lord, have mercy on sin [fruit] this is within the commandment, somebody, that is; and has somebody observing the commandment of God, [does not commit] sin; somebody is saved, many | sufferings not, for ever and ever, amen. Writes the names ours within heaven, to the house; dies, in turn | on death, the body and the soul, for ever and ever, amen.
 
   1  say SUBJ Lord_God on-angel | of
   2  Lord holy-NAME.prophet prophet and | holy
@@ -5881,7 +5884,7 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   4  apostle-somebody to-Lord I.
   5  you [...] Lord sin have_mercy [fruit] this exist
   6  inside commandment somebody that_is and have somebody observe commandment
-  7  God not_commit sin somebody be_saved many | suffering
+  7  God not_commit? sin somebody be_saved many | suffering
   8  not for_ever_and_ever = amen write SUBJ name
   9  our inside heaven = to-house die in_turn | on
  10  die body and soul for_ever_and_ever = amen
