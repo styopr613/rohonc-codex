@@ -955,6 +955,9 @@ manuscript is in the Library of the Hungarian Academy of Sciences. The plates
 in this book are redrawn from the manuscript's own drawings; they are not
 reproductions of it.
 
+Thanks to **Aleksandr Kudryavtsev** for corrections to the Saul folios and
+the ark.
+
 """ + ENDORSE + """ None of these people are responsible for anything in this
 edition."""},
     ]
