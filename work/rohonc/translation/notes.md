@@ -525,7 +525,7 @@ source: Király and Tokai, “The grammar of the Rohonc Codex,” Cryptologia (2
 
 ## anchor: «Lucifer spoke to the Lord, and the mother of the Lord God was born» (004r)
 
-At 004r:11 the signs read “Lord God,” “mother,” “be born”; the same three signs open 002r, rendered there “The mother of the Lord God was born.” Király and Tokai’s entries for “mother” and “be born” each cite 004r:11 as an example. Their 2018 paper lists 004r13–002r02 as a close parallel of 004r11–12, recording the repetition of this passage across those folio locations.
+At 004r:11 the signs read “Lord God,” “mother,” “be born”; the same three signs open 002r. Book One treats the birth as still to come. Király and Tokai’s entries for “mother” and “be born” each cite 004r:11 as an example. Their 2018 paper lists 004r13–002r02 as a close parallel of 004r11–12, recording the repetition of this passage across those folio locations.
 source: K&T entries for “mother” and “be born”; 004r:11; 002r:1; Király and Tokai, Cryptologia 42:4 (2018), page order
 
 ## anchor: «When the first hour was fulfilled» (003r)
@@ -747,8 +747,20 @@ source: 046v:1, 046v:7–8, 047r:3–4
 
 ## anchor: the cloud at Emmaus (063r)
 
-«Cloud» stands after the bread and wine at 063r:4, and the Holy Spirit at 063r:7; what the cloud does is not written.
+«Cloud» stands after the bread and wine at 063r:4; what the cloud does is not written. At 063r:7 the gloss gives «on-spirit holy-farm». Book One reads the Holy Spirit there; what «farm» does is not settled.
 source: 063r:4, 063r:7
+
+## anchor: who suffers (084v)
+at: «The true Christian believes in one God. Whoever keeps God’s commandments and does not sin is saved and has the land of heaven. Those who are not saved suffer forever and ever.»
+
+At 084v:13 and again at 085v:3 the signs give many deadly sufferings, for ever and ever, and do not say whose they are. Book One gives them to those who are not saved. Elsewhere the saved come through many sufferings: 141r:8–9, 144r:3, 198v:7–8 and 208v:3–4.
+source: 084v:12–14, 085v:2–4, 141r:8–9, 144r:3, 198v:7–8, 208v:3–4
+
+## anchor: the living and the dead (191v)
+at: «to judge the living, who are saved, and the dead, who are damned»
+
+Király and Tokai's dictionary reads 191v:2–3 as “judge the living-saved and the dead-damned”. At 042v:11 the living and the dead stand without those endings.
+source: 191v:2–3, 042v:11; K&T entries for the signs glossed "living" and "dead"
 
 ## anchor: Monday (073v)
 at: «A third time I look at you»
@@ -800,7 +812,7 @@ at: «are remembered here as apostles and believers in Christ»
 source: 218v:1–4
 
 ## anchor: Pilate and the emperor (041r)
-at: «They warned Pilate of the emperor if he released the Lord»
+at: «They invoked the emperor as they warned Pilate against releasing the Lord»
 
 041r:7 reads «Pilate if want Jews Lord Jews [release]», and the last word is a restoration; 041r:8 reads «emperor righteous crucify». Who says either is not written. The exchange may concern releasing Jesus.
 source: 041r:6–9

@@ -439,13 +439,13 @@ But two Hungarian researchers, **Gábor Tokai**, an art historian, and **Levente
 
 What emerged was a Catholic devotional book: stories, prayers, and sermons, some familiar, some traditional, and some found nowhere else. It opens as a revelation. An angel of God speaks, and the prophet Elijah listens. It ends, after all its sacred material, with a few pages of one man's diary.
 
-Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counting two thousand years from the Ascension gives 2033. In 2018, Király and Tokai proposed 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a count, his steward, and a scribe who was afraid to come when summoned.
+Near the end was an apparent answer to another problem. One of the last leaves counts 1,560 years from the Ascension. That calculation gives 1593. The book also says judgment comes after "two thousand" years. Counting two thousand years from the Ascension gives 2033. In 2018, Király and Tokai proposed 1593 as the date of the book. That date held for only a few years. Then a letter brought the history of the script back more than two decades, into a household dispute involving a lord, his steward, and a scribe who was afraid to come when summoned.
 
 The letter had survived in the Batthyány family archive. Before the war, an archivist had described the pages enclosed in it as "Glagolitic," an old Slavic script. Under that description, they had remained unnoticed. The Hungarian researcher Béla Hanák recognized their importance. In 2026, Benedek Láng, Dóra Bobory, Király and Tokai published the letter and its enclosure.
 
-It was written on 28 June 1571 by Farkas Porhócs, steward at Torony, a Batthyány estate near Rohonc. Porhócs was writing to his lord, Count Boldizsár Batthyány. The count wanted a certain scribe sent to him. The scribe refused.
+It was written on 28 June 1571 by Farkas Porhócs, steward at Torony, a Batthyány estate near Rohonc. Porhócs was writing to his lord, Boldizsár Batthyány. Batthyány wanted a certain scribe sent to him. The scribe refused.
 
-His objections survive through the steward's report. He feared that the count would make him write a letter he would not know how to write. He said that the other scribes there would not leave him in peace. He also said that he was ill. One half of his body was hot as fire, the other cold as ice. He did offer terms. He would come, and he would bring "the books," if the count came down to Torony himself. He also required the preacher's word that the count would not have him harmed.
+His objections survive through the steward's report. He feared that Batthyány would make him write a letter he would not know how to write. He said that the other scribes there would not leave him in peace. He also said that he was ill. One half of his body was hot as fire, the other cold as ice. He did offer terms. He would come, and he would bring "the books," if Batthyány came down to Torony himself. He also required the preacher's word that Batthyány would not have him harmed.
 
 Folded inside the letter were two small leaves, four pages in all. They were a sample of the scribe's hand, written in the script of the Rohonc Codex. They were the wrong size to have been torn from the codex. This was a separate piece of writing by the same scribe, and it remains the only other place where the script has ever been found. The book in Budapest was no longer alone.
 
@@ -1029,7 +1029,16 @@ def link_gloss(chapters):
                     seen.add(f); in_one[f] = i
                     spans += f'<span id="p{f}"></span>'
             cite = p[m.start():m.end()].strip()
-            paras[k] = (p[:m.start()] + spans
+            # The target stands at the START of the paragraph. At the end, where
+            # the citation is, a reader coming back from Book Two landed on the
+            # last words with the passage itself above the screen. (2026-12-28)
+            # A chapter's opening paragraph keeps its own first letters, or the
+            # engine draws no drop capital: there it stands after one sentence.
+            cut = 0
+            if k == 0:
+                e = re.search(r"[.?!][”’]? ", p[:m.start()])
+                cut = e.end() if e else m.start()
+            paras[k] = (p[:cut] + spans + p[cut:m.start()]
                         + f'<a class="gloss" href="{fname(in_two[first])}#f{first}">{cite}</a>')
         ch["text"] = "\n\n".join(paras)
     for i, ch in enumerate(chapters):

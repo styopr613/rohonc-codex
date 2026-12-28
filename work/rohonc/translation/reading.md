@@ -196,13 +196,13 @@ Pilate asked Jesus, “You say you are the Son of God. How is your preaching rig
 
 Pilate said, “You say you are King of the Jews.” Jesus answered, “Those are your words, Pilate. I am the true Son of the living God.” (041r)
 
-Pilate said, “This is a righteous man.” But the Jews shouted, “Crucify the Lord, Pilate! Put this accursed man on the cross!” They warned Pilate of the emperor if he released the Lord, and demanded that the righteous man be crucified. Then Pilate said, “Take him.” (041r)
+Pilate said, “This is a righteous man.” But the Jews shouted, “Crucify the Lord, Pilate! Put this accursed man on the cross!” They invoked the emperor as they warned Pilate against releasing the Lord, and demanded that the righteous man be crucified. Then Pilate said, “Take him.” (041r)
 
 At the third hour, Jesus was brought before King Herod, Pilate’s friend. (041r)
 
 Shouts rose from every direction as they accused Jesus: “He is a heretic and a blasphemer! He comes from Galilee and has fed all the people with bread, with manna.” Many questioned him before King Herod. The Jews wanted Herod to crucify him, but Herod had long wished to see him. When Jesus stood before him, the accusations began again: “He is a heretic! He comes from Galilee, feeds all the people with bread—with manna—and claims to be the Son of God.” One man gave false testimony: “He says he will destroy this temple and build it all up again in three days.” (041v–042r)
 
-Herod mocked Jesus. “Is this the Son of God?” he asked. Someone said, “Speak, Lord Jesus, and answer Herod.” Herod went on mocking him. Jesus said to him, “I am the true Son of the living God. I am going to my Father, and on the day of judgment I will judge the living and the dead.” Herod brought a stone and a vessel of water. Various sick people were brought before Jesus. Herod asked Jesus to perform a miracle, but Jesus did not perform a single one. He had hoped to see a miracle, and he questioned him. (042v–043r)
+Herod mocked Jesus. “Is this the Son of God?” he asked. Someone said, “Speak, Lord Jesus, and answer Herod.” Herod went on mocking him. Jesus said to him, “I am the true Son of the living God. I am going to my Father, and on the day of judgment I will judge the living and the dead.” Herod brought a stone and a vessel of water. Various sick people were brought before Jesus. Herod asked Jesus to perform a miracle, but Jesus did not perform a single one. Herod had hoped to see a miracle, and he questioned Jesus. (042v–043r)
 
 Herod had Jesus brought to his friend Pilate. No answer was given. Jesus was brought back before Pilate at the sixth hour, and many sat in judgment on him. The Jews asked Pilate whether Herod would crucify him. The Jews invoked the emperor and demanded the crucifixion of the righteous man. Pilate ordered the soldiers to bring two thieves with Jesus. (043r–043v)
 
@@ -634,7 +634,7 @@ Saint John tells of the thief crucified with Christ. The thief recognized at onc
 
 Moses writes that the righteous receive the reward they deserve. The fire of purification is not the torment of hell. The soul that comes out of purification rejoices, for it goes before the face of the Lord Jesus Christ. Here ends this holy gospel. (153v–154r)
 
-One year redeems a hundred years of suffering in heaven’s land. There is a second way: one day of repentance atones for a hundred years in the fire of purification. By fasting and repenting, the righteous make atonement and gain heaven’s land. When a righteous person stops repenting, it is through Christ’s suffering that he is saved forever and ever. Amen. May the Lord God be loved. (154r–154v)
+One year redeems a hundred years of suffering, for heaven’s land. There is a second way: one day of repentance atones for a hundred years in the fire of purification. By fasting and repenting, the righteous make atonement and gain heaven’s land. When a righteous person stops repenting, it is through Christ’s suffering that he is saved forever and ever. Amen. May the Lord God be loved. (154r–154v)
 
 The holy prophet Elijah and Saint Luke tell how a robber captured a baptized son of the king of the world. The son wrote to his father, asking to be ransomed. But he could not escape. He was humble and sad, and he was afraid. (154v–155r)
 
@@ -716,7 +716,7 @@ Here begins this holy gospel. Holy Luke writes in the sixth chapter: When Jesus 
 
 A pagan woman came to draw water, and Jesus asked her for a drink. “How can you, a Jew, ask a pagan woman for water?” she said. They spoke of her divorce and her five husbands. She recognized him as the one the prophet had foretold. (176r–176v)
 
-The apostles returned and were amazed that Jesus was speaking with her. The woman believed in Jesus and went home. She entered the village and told them, “There is a Lord sitting by the well, the one foretold by the prophet. He told me everything I have done, about my marriage and my divorce—all of it.” (176v–177r)
+The apostles returned and were amazed that Jesus was speaking with her. The woman believed in Jesus and went home. She entered the village and told the people, “There is a Lord sitting by the well, the one foretold by the prophet. He told me everything I have done, about my marriage and my divorce—all of it.” (176v–177r)
 
 The people believed and went out to the well, wanting to pray to the Lord. He preached among them for two days. (177r)
 
@@ -834,7 +834,7 @@ Zacchaeus stood up and said, “Master, I give half the wealth I gained unjustly
 
 May the Lord God be loved. Zacchaeus stands at the head of every sinner and every tax collector, and of all who have taken from others and need the Lord God’s mercy. The sinner who loves God and carries out his commandments walks in righteousness. Zacchaeus also stands for God’s mercy to the poor in spirit. He loves the Lord God Most High, Creator of all, and loves everyone as himself. In this way he keeps God’s righteous commandment. (208r)
 
-These commandments were given in the word of the Old Testament through Father Abraham. The first is that the true Christian believe in one God, and so be saved, through many sufferings, and come to our heavenly homeland. The second is not to take God’s name in vain. The third is to keep Sunday and the feasts holy and to hear the preaching at the mother church. (208v)
+These commandments were given in the word of the Old Testament through Father Abraham. The first is that the true Christian believe in one God, and so be saved through many sufferings and come to our heavenly homeland. The second is not to take God’s name in vain. The third is to keep Sunday and the feasts holy and to hear the preaching at the mother church. (208v)
 
 The Lord God confirmed these three commandments to Moses through his angel. From Adam’s trespass to Abraham there were one hundred and twenty years; from Abraham to Moses there were three thousand five hundred and fifty. The angel said, “Moses, teach this people the Lord’s three commandments: believe in one God; do not take God’s name in vain; keep Sunday and the feasts holy and hear the preaching at the mother church.” (209r–209v)
 
