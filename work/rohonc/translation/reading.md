@@ -344,7 +344,7 @@ The Spirit came among the apostles, Mary, and the Jews, filling them with holy f
 
 “The Lord is a heretic,” said the leaders of the Jews. Jews from across the world gathered at the rushing sound and entered the house. There the apostles and Mary were praying toward heaven, speaking heavenly words and giving thanks to the Lord God in different tongues. The Jews said, “This apostle is a son of Jerusalem. See how he speaks in other tongues!” The apostles answered, “The Master said that the Holy Spirit would come from heaven.” (082r)
 
-Three thousand Jews believed in the Lord Jesus Christ. The Jews, the apostles, and Mary received the Holy Spirit. Three thousand people and forty-seven sons were baptized, and the sons received the holy soul. Those who were baptized received the Holy Spirit and continued in their faith in the Lord Jesus Christ, longing for the heavenly land. Here ends this holy gospel. (082r–082v)
+Three thousand Jews believed in the Lord Jesus Christ. The Jews, the apostles, and Mary received the Holy Spirit. Three thousand people and forty-seven sons were baptized, and the sons received the Holy Spirit. Those who were baptized received the Holy Spirit and continued in their faith in the Lord Jesus Christ, longing for the heavenly land. Here ends this holy gospel. (082r–082v)
 
 The Holy Spirit goes out from the Father, and the Son comes forth from him as well. The sun has three good things. The first is light, the second warmth, and the third the sun itself. The light signifies the Son of God, the warmth the Holy Spirit, and the sun the Father. Light and warmth come forth from the sun; the Son and the Holy Spirit come forth from the Father. Like the sun, they have one form. This is one God. (082v, 083v)
 
@@ -486,7 +486,7 @@ The younger son, the soul, set out for his Father. Seeing him from far away, he 
 
 The Father spoke to his labourers and servants, and at his command the apostles, disciples and angels brought the finest clothes. The Lord’s clothes are love; the Lord’s clothes are mercy; the Lord’s clothes are righteousness. The son, the soul, entered God the Father’s house with the apostles, disciples and angels. There is joy there forever and ever. Amen. (115r–115v)
 
-The firstborn son was not at home, but out in the field. From his Father’s house in heaven’s town came the music and dancing of the apostles, disciples and angels as they rejoiced. The firstborn son heard them and asked about it. The younger son, who had been dead, had come into his Father’s heavenly house. (115v)
+The firstborn son was not at home, but out in the field. From his Father’s house in the land of heaven came the music and dancing of the apostles, disciples and angels as they rejoiced. The firstborn son heard them and asked about it. The younger son, who had been dead, had come into his Father’s heavenly house. (115v)
 
 The elder brother, the angel, went to his Father. He spoke to him of a sheep that had died, a loaf of bread, and rejoicing with his friends. But there was joy over the younger son. (115v–116r)
 
@@ -716,7 +716,7 @@ Here begins this holy gospel. Holy Luke writes in the sixth chapter: When Jesus 
 
 A pagan woman came to draw water, and Jesus asked her for a drink. “How can you, a Jew, ask a pagan woman for water?” she said. They spoke of her divorce and her five husbands. She recognized him as the one the prophet had foretold. (176r–176v)
 
-The apostles returned and were amazed that Jesus was speaking with her. The woman believed in Jesus and went back to her people. She entered the village and told them, “There is a Lord sitting by the well, the one foretold by the prophet. He told me everything I have done, about my marriage and my divorce—all of it.” (176v–177r)
+The apostles returned and were amazed that Jesus was speaking with her. The woman believed in Jesus and went home. She entered the village and told them, “There is a Lord sitting by the well, the one foretold by the prophet. He told me everything I have done, about my marriage and my divorce—all of it.” (176v–177r)
 
 The people believed and went out to the well, wanting to pray to the Lord. He preached among them for two days. (177r)
 
@@ -760,7 +760,7 @@ The emperor placed the wood of the Cross in the temple and thanked the Lord God 
 
 On a Sunday the Lord God created the world and the angels in heaven. (186v–187r)
 
-On a Sunday the Lord led the Jewish people out of Egypt, the land of King Pharaoh, and through the Red Sea on dry ground. When Moses and Aaron reached the sea, the glorious angel said, “Moses, hold this stick out over the Red Sea.” Moses held it out, and the Lord divided the waters to either side. The people passed through with Moses, Aaron, and the angel. Pharaoh and his army entered the Red Sea and reached its middle. Then God’s angel said, “Moses, hold this stick out over the Red Sea.” Moses did so, and the sea closed over Pharaoh. (187r–187v)
+On a Sunday the Lord led the Jewish people out of Egypt, the land of King Pharaoh, and through the Red Sea on dry ground. When Moses and Aaron reached the sea, the glorious angel said, “Moses, hold this stick out over the Red Sea.” Moses held it out, and the Lord divided the waters to either side. The people passed through with Moses, Aaron, and the angel. Pharaoh and his army entered the Red Sea and reached its middle. Then God’s angel said, “Moses, hold this stick out over the Red Sea.” Moses did so, and the sea closed over Pharaoh. Then Moses and Aaron went into the wilderness. (187r–187v)
 
 On a Sunday, too, the Lord God sent his people manna from heaven. This manna was the angels’ bread, and the Jewish people lived on it for forty years. They ate it at their tables and gathered it in a bucket. Out of reverence for God, they brought a vessel and put manna in it. (187v–188r)
 
@@ -806,7 +806,7 @@ Here begins this holy gospel. Saint Matthew writes that Jesus said to his apostl
 
 Jesus said to the Jews, “Until now you have not believed what I preach to you. In the year of judgment you will see the glorified Son of God in the body.” Then Jesus answered Peter, “One among you apostles will see the glorified Son of God.” Here ends this holy gospel. (198r)
 
-A holy prophet was taken up, and so was Elijah the prophet. Whoever keeps God’s commandment does not commit sin. Many who keep God’s commandment are saved and suffer no pain, forever and ever. Amen. The names of our people are written in heaven’s house. At death they are there, body and soul, forever and ever. Amen. (198v)
+A holy prophet was taken up, and so was Elijah the prophet. Those who keep God’s commandment and do not sin are saved through many sufferings, forever and ever. Amen. The names of our people are written in heaven’s house. At death they are there, body and soul, forever and ever. Amen. (198v)
 
 Here begins this holy gospel. Saint Matthew writes in the twenty-fifth chapter that when Jesus was thirty-three and a half, he preached in Jerusalem to his apostles and the Jewish people. (199r)
 
@@ -834,7 +834,7 @@ Zacchaeus stood up and said, “Master, I give half the wealth I gained unjustly
 
 May the Lord God be loved. Zacchaeus stands at the head of every sinner and every tax collector, and of all who have taken from others and need the Lord God’s mercy. The sinner who loves God and carries out his commandments walks in righteousness. Zacchaeus also stands for God’s mercy to the poor in spirit. He loves the Lord God Most High, Creator of all, and loves everyone as himself. In this way he keeps God’s righteous commandment. (208r)
 
-These commandments were given in the word of the Old Testament through Father Abraham. The first is that the true Christian believe in one God, and so be saved. Through this, many are saved from suffering and come to our heavenly homeland. The second is not to take God’s name in vain. The third is to keep Sunday and the feasts holy and to hear the preaching at the mother church. (208v)
+These commandments were given in the word of the Old Testament through Father Abraham. The first is that the true Christian believe in one God, and so be saved, through many sufferings, and come to our heavenly homeland. The second is not to take God’s name in vain. The third is to keep Sunday and the feasts holy and to hear the preaching at the mother church. (208v)
 
 The Lord God confirmed these three commandments to Moses through his angel. From Adam’s trespass to Abraham there were one hundred and twenty years; from Abraham to Moses there were three thousand five hundred and fifty. The angel said, “Moses, teach this people the Lord’s three commandments: believe in one God; do not take God’s name in vain; keep Sunday and the feasts holy and hear the preaching at the mother church.” (209r–209v)
 
@@ -888,7 +888,7 @@ This was at the time when the Lord Christ was crucified. The Jewish leaders soug
 
 The Jewish leaders pursued Saint Stephen, the first martyr, and brought him into the temple in Jerusalem to suffer. Two Jews came forward against him. Saul went to the Jews, though he did not agree with the crowd. They wanted Stephen stoned, for it was written in the righteous law of Moses that a man who blasphemed was to be stoned. (217r)
 
-Stephen knelt and prayed to the Lord God for the Jews. He gave thanks, lifted his eyes toward heaven, and offered his soul into the Lord’s hands. Then heaven opened. Looking up through its open gate, Stephen saw a crowned king seated on a throne at God’s right hand, with legions upon legions of angels. He cried out at what he saw. The Jews said, “This Stephen is a blasphemer.” They took off their clothes and left young Saul to watch over them. Saul too wanted Saint Stephen, the first martyr, stoned. (217v, 216r)
+Stephen knelt and prayed to the Lord God for the Jews. He gave thanks, lifted his eyes toward heaven, and offered his soul into the Lord’s hands. Then heaven opened. Looking up, Stephen saw a crowned king seated on a throne at God’s right hand, with legions upon legions of angels. He cried out at what he saw. The Jews said, “This Stephen is a blasphemer.” They took off their clothes and left young Saul to watch over them. Saul too wanted Saint Stephen, the first martyr, stoned. (217v, 216r)
 
 Stephen prayed, “Lord God, do not hold this sin against them.” The Jews took him out of the town and stoned him. He gave thanks to the Lord God. Saul took part in his death. Saul witnessed his suffering when the Jews fiercely persecuted holy Stephen, the first martyr. Thanks be to the Lord God. Startled, Saul went on from there. (216v)
 

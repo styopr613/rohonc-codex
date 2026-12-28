@@ -1308,7 +1308,7 @@ without any dictionary at all.
 **2**  Saint Luke writes, in one [then] of his writing,
 `write holy-Luke inside [?] [?] <of>-write chapter [?] [?]`
 
-> Line 2: the last three words, «chapter» and two unread, are struck out on the page.
+> Line 2: the last three words, «chapter» and two restorations, are struck out on the page.
 
 **3**  out, from Adam's trespass, until the birth of the Lord Jesus Christ.
 `out from Adam ~trespass until be_born Lord-Jesus-Christ.`
@@ -5834,12 +5834,12 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **2**  the Jews [received], and [baptized], baptized, three thousand, and
 `Jew [received] and [baptized] ~baptize three_thousand and`
 
-**3**  forty-seven sons; and from the son received holy
+**3**  forty-seven sons; and from the son received the Holy
 `forty ~son seven ~son and from ~son grab | holy-spirit`
 
 > Corrected 2026-12-13: 47 in Király and Tokai's index of numbers (Cryptologia 2026, 'The grammar of the Rohonc Codex', Figure 5).
 
-**4**  the soul proceeds on the spirit, the Holy Spirit, every | man, Jew,
+**4**  Spirit; proceeds on the spirit, the Holy Spirit, every | man, Jew,
 `= proceed* on-spirit holy-spirit every | somebody-Jew`
 
 **5**  son […] received the Holy Spirit and believed in the Lord
@@ -7997,7 +7997,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `capture every-Jews on_the_cross crucify somebody angel and`
 
 **10**  the Jews are, by hunger die; and there is much misery on this
-`~exist-Jews hunger? die and exist many misery ~on-this`
+`~exist-Jews hunger die and exist many misery ~on-this`
 
 > Luke 19:41-44. "And when he was come near, he beheld the city, and wept
 > over it ... For the days shall come upon thee, that thine enemies shall
@@ -8008,10 +8008,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 110v — Jerusalem destroyed by Vespasian and Titus, and the temple cleansed
 
-**1**  Jerusalem; because this Jerusalem, all Jerusalem, destroyed the Roman general | Vespasi-
+**1**  Jerusalem; because this Jerusalem, all Jerusalem, destroyed the Roman general | Vespasian
 `Jerusalem because this-Jerusalem every-Jerusalem destroyed the_Roman general | Vespasian`
 
-**2**  -anus, and his son Titus; […] stone upon stone | shall not be
+**2**  and his son Titus; […] stone upon stone | shall not be
 `= son Titus that stone on-stone | shall_not_be_left`
 
 **3**  left; [them that sold] faith. And the Lord Jesus went
@@ -10229,7 +10229,7 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `and then carry host and then woman baptize host exist`
 
 **3**  took in the place; hunger; left [nothing]; bread
-`grab on-place hunger? leave [nothing] bread`
+`grab on-place hunger leave [nothing] bread`
 
 **4**  eat, the woman, baptize, many years [was fed]; <subject marker> the woman, baptize, fed.
 `eat woman baptize many year [was_fed] SUBJ woman baptize feed`
@@ -11457,16 +11457,16 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `die ?from many suffering ~and begin two somebody`
 
 **5**  the devils to ask, into the leftover food; and
-`devil^ ask inside leftovers food? and`
+`devil^ ask inside leftovers food and`
 
 **6**  then [from] the two somebodies the devils were chased
 `then two somebody devil^ exist chase`
 
 **7**  by the Lord Jesus into the leftover food, because, name, sat, year
-`Lord-Jesus inside leftovers food? because name-°sat-~year`
+`Lord-Jesus inside leftovers food because name-°sat-~year`
 
 **8**  the Lord Jesus scattered them from the leftover food
-`Lord-Jesus from leftovers food? scatter`
+`Lord-Jesus from leftovers food scatter`
 
 **9**  in turn from two somebodies the woman, baptize, spirit; the Lord God redeemed.
 `in_turn from two somebody woman baptize spirit redeem Lord_God`

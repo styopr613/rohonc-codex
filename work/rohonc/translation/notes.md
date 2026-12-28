@@ -574,9 +574,10 @@ at: «Master, when will doomsday come?»
 The answer stands on the next leaf, 222r:2–4: "in turn, [?], out, [after]
 two thousand, this is ... one day, and ... judgment year, because the new Son
 of God judges." "Two thousand" is a numeral by Király and Tokai's composition
-rule, two strokes and their thousand sign with the year ending. The same
-stem with another ending, which this edition reads from one passage (tier C),
-stands at 215r:4–5, "two thousand years since Abraham died", and at 075r:1. "Out" is the
+rule, two strokes and their thousand sign with the year ending. "Two thousand
+years since Abraham died", at 215r:4–5, has the ending that Király and Tokai's five
+thousand has at 022v:2. At 075r:1 the same stem stands in a longer sign, and Book Two
+prints that "thousand" with a question mark. "Out" is the
 word 223v:1–2 uses for the 1,560 years run since the Ascension. The first sign can also be
 *or*, as at 075r:1. "After" is this edition's, tier G, and the sign before "out" is unread; what the two
 thousand are counted from is not on the leaf. From the Nativity that is the
@@ -587,7 +588,7 @@ of the Messiah. Melanchthon put that scheme at the head of Carion's Chronicle
 in 1532. The book's own 5,199 years to the Nativity would put six thousand in
 the year 801, so its two thousand cannot close a six-thousand-year count of
 its own; the two thousand years of the Messiah are a possible parallel.
-source: 222r:2–4, 223v:1–2, 223v:13, 215r:4–5; proposals.json 060060990990990971ae1 tier A, 531ae0b14ae0 tier G; Sanhedrin 97a; Melanchthon, Chronicon Carionis (1532)
+source: 222r:2–4, 223v:1–2, 223v:13, 215r:4–5, 075r:1, 022v:2; proposals.json 060060990990990971ae1 tier A, 531ae0b14ae0 tier G; Sanhedrin 97a; Melanchthon, Chronicon Carionis (1532)
 
 ## anchor: «thirty-three and a half» (188r)
 at: «At the Last Supper, when Jesus was thirty-three and a half»
@@ -705,11 +706,6 @@ at: «Five hundred and thirty years passed from Adam»
 
 Király and Tokai's index of numbers reads 530 at 100v08–09 and 46 at 100v10. The word «destroy» stands with five towns at 100v:9–10 and with the forty-six years at 100v:10; John 2:20 gives forty-six years for the building of the temple. Király and Tokai's dictionary reads the word at 100v:8 as generation, with a query; Jude 1:14 calls Enoch the seventh from Adam, and Genesis 5:24 has God take him as Elijah is taken at 4 Kings 2:11.
 source: 100v:6–10; Király and Tokai, *Cryptologia* (2026), "The grammar of the Rohonc Codex", Figure 5; K&T entry for the people sign, sense b; Douay-Rheims John 2:20, Jude 1:14, Genesis 5:24, 4 Kings 2:11
-
-## anchor: Many will die (110r)
-
-The sign before «die» at 110r:10 is read as hunger with a question mark.
-source: 110r:10
 
 ## anchor: The serpent plucked the fruit and [beguiled] Eve (123v)
 
@@ -916,10 +912,10 @@ source: 224v:10–13
 ## anchor: «the Red Sea» (212r)
 at: «he crossed the Red Sea to a mountain»
 
-The gloss reads «the Red Sea» at 212r:3–4, as it does at 190r:3; «of Galilee»
+The gloss reads «the Red Sea» at 212r:2–4, as it does at 190r:3; «of Galilee»
 at 212r:3 is a restoration. John 6:1 has the sea of Galilee, which is that of
 Tiberias.
-source: 212r:3–4, 190r:3; Douay-Rheims John 6:1
+source: 212r:2–4, 190r:3; Douay-Rheims John 6:1
 
 ## anchor: Saul «did not agree» (217r)
 at: «though he did not agree with the crowd»

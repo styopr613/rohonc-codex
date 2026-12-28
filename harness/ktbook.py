@@ -261,6 +261,12 @@ def _per_thousand(part, whole):
     return {1: "about one", 2: "about two", 3: "about three"}.get(n, f"about {n}")
 
 
+def _tiny(part, whole):
+    """A share too small for one decimal: 12 of 29,997 printed as 0.0%."""
+    f = lambda x: int(str(x).replace(",", ""))
+    return "%.2f" % (100 * f(part) / f(whole))
+
+
 def _n(s, w=0):
     """A count with its thousands separator.
 
@@ -514,12 +520,12 @@ mark the scribe sets at the end of a line. A word that begins with a hyphen
 <p>read — """ + _n(g["read"][0]) + ", " + g["read"][1] + """%</p>
 <p>read from one passage — """ + _n(g["soft"][0]) + ", " + g["soft"][1] + """%</p>
 <p>restored, in brackets — """ + _n(g["rest"][0]) + ", " + g["rest"][1] + """%</p>
-<p>dark — """ + _n(g["dark"][0]) + ", " + g["dark"][1] + """%</p>
+<p>dark — """ + _n(g["dark"][0]) + ", " + _tiny(g["dark"][0], g["words"][0]) + """%</p>
 <p class="gap">lines with every word read, one-passage and partly read words included — """ + g["lread"][2] + """%</p>
 <p>lines complete once brackets are counted — """ + g["lall"][2] + """%</p>
 </div>
 
-Of the """ + _n(g["words"][0]) + """ words, """ + g["read"][1] + """% are counted as read. Another """ + g["soft"][1] + """% have readings based on a single passage, """ + g["rest"][1] + """% are bracketed restorations, and """ + g["dark"][1] + """% remain unread.
+Of the """ + _n(g["words"][0]) + """ words, """ + g["read"][1] + """% are counted as read. Another """ + g["soft"][1] + """% have readings based on a single passage, """ + g["rest"][1] + """% are bracketed restorations, and """ + _tiny(g["dark"][0], g["words"][0]) + """% remain unread.
 
 ## How it was checked
 

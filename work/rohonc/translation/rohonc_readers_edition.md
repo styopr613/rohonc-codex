@@ -603,7 +603,7 @@ Line 8: «Augustus» is blotted out on the page; the name stands on line 9.
   4  five_thousand and one hundred-year and sixty
   5  and six-year until be_born Lord-Jesus-Christ
 
-Line 2: the last three words, «chapter» and two unread, are struck out on the page.
+Line 2: the last three words, «chapter» and two restorations, are struck out on the page.
 
 ## 021v — the flight into Egypt, and the eighth day
 
@@ -2466,7 +2466,7 @@ Line 1: Király and Tokai read «heaven glory» as «the high heavens».
 
 ## 082v — three thousand added, and the Trinity begins
 
-> man, Jew, apostle, Mary, received the Holy Spirit; and two years, baptized, from the Jews [received], and [baptized], baptized, three thousand, and forty-seven sons; and from the son received holy the soul proceeds on the spirit, the Holy Spirit, every | man, Jew, son […] received the Holy Spirit and believed in the Lord Jesus Christ proceeds, on believing, somebody wants, one can, heaven land. Here ends this holy gospel, this Holy Spirit. [proceedeth] from the Father, out and out, the Spirit proceeds; in turn the Son, this Son, from, to God the Father sits; see, as this | the sun the Sun; this sun has three good things; first
+> man, Jew, apostle, Mary, received the Holy Spirit; and two years, baptized, from the Jews [received], and [baptized], baptized, three thousand, and forty-seven sons; and from the son received the Holy Spirit; proceeds on the spirit, the Holy Spirit, every | man, Jew, son […] received the Holy Spirit and believed in the Lord Jesus Christ proceeds, on believing, somebody wants, one can, heaven land. Here ends this holy gospel, this Holy Spirit. [proceedeth] from the Father, out and out, the Spirit proceeds; in turn the Son, this Son, from, to God the Father sits; see, as this | the sun the Sun; this sun has three good things; first
 
   1  somebody-Jew-apostle-Mary grab holy-spirit and two-year ~baptize from
   2  Jew [received] and [baptized] ~baptize three_thousand and
@@ -3356,7 +3356,7 @@ Line 11: Király and Tokai read «fell among» as «meet».
 
 ## 110v — Jerusalem destroyed by Vespasian and Titus, and the temple cleansed
 
-> Jerusalem; because this Jerusalem, all Jerusalem, destroyed the Roman general | Vespasi- -anus, and his son Titus; […] stone upon stone | shall not be left; [them that sold] faith. And the Lord Jesus went into the Jerusalem temple; and then the Lord found within them that sold, the sellers of doves; and the Lord Jesus made of small cords a scourge, and all the Jews [drove out], out. cast out, the Lord. And then the Lord Jesus: this is [the house of] prayer this house, made for the sake of the Lord, of God the Father; in turn you, the house, did, the Jews. a den of thieves. And the Lord Jesus stayed, from until Palm Sunday, until Great Wednesday. The end of this | holy gospel.
+> Jerusalem; because this Jerusalem, all Jerusalem, destroyed the Roman general | Vespasian and his son Titus; […] stone upon stone | shall not be left; [them that sold] faith. And the Lord Jesus went into the Jerusalem temple; and then the Lord found within them that sold, the sellers of doves; and the Lord Jesus made of small cords a scourge, and all the Jews [drove out], out. cast out, the Lord. And then the Lord Jesus: this is [the house of] prayer this house, made for the sake of the Lord, of God the Father; in turn you, the house, did, the Jews. a den of thieves. And the Lord Jesus stayed, from until Palm Sunday, until Great Wednesday. The end of this | holy gospel.
 
   1  Jerusalem because this-Jerusalem every-Jerusalem destroyed the_Roman general | Vespasian
   2  = son Titus that stone on-stone | shall_not_be_left
