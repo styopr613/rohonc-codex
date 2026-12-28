@@ -162,7 +162,7 @@ across the whole book.
 
 It is worth being exact about what a percentage of the book means, because
 there are three numbers and they mean very different things. **96.7% of the
-words have *a* reading; 82.5% of the lines have every word read; and 99.7% of
+words have *a* reading; 83.1% of the lines have every word read; and 99.7% of
 the lines are complete once bracketed guesses are counted.** The middle one is
 the one that matters, because a sentence with one unreadable word in it is not
 a sentence you can read. It stood at 2.8% before any of this, at 62.4% on the
@@ -242,7 +242,7 @@ the ceiling on its evidence unless Király and Tokai's own apparatus happens to
 name it -- and that seam, which looked worked out at six signs, turned out to
 hold about seventy once the three instruments above were pointed at it.
 
-**What the 82.5% is made of.** A percentage without a tier distribution
+**What the 83.1% is made of.** A percentage without a tier distribution
 behind it is a claim, not a result. `ktprov.py` computes this and reads none
 of the prose of the evidence field -- every class is worked out from the sign
 itself against Király and Tokai's dictionary, so a reviewer can rerun it.
@@ -251,37 +251,37 @@ itself against Király and Tokai's dictionary, so a reviewer can rerun it.
 
       K&T's dictionary, unchanged              17,673   58.9%
       by composition of signs they read         7,787   26.0%
-      this project, anchored on a K&T entry     1,870    6.2%
+      this project, anchored on a K&T entry     1,871    6.2%
       this project, anchored on a reading
         of its own                                316    1.1%
-      this project, read from a passage         1,351    4.5%
-      a tagged guess, bracketed, never counted    974    3.2%
+      this project, read from a passage         1,352    4.5%
+      a tagged guess, bracketed, never counted    972    3.2%
       no reading at all                            26    0.1%
 
     THIS PROJECT'S 1,771 ENTRIES, BY TIER
 
       A  survives every occurrence, or proved by an identical
-         formula, a numeral, or K&T's own citation          493
+         formula, a numeral, or K&T's own citation          494
       B  survives most occurrences                          184
       C  one passage, or source-checked                     196
-      D  a single occurrence, read from one line             52
-      G  a guess, never counted as read                     846
+      D  a single occurrence, read from one line             53
+      G  a guess, never counted as read                     844
 
-    THE 925 READINGS THAT ARE NOT GUESSES, BY WHERE THEY CAME FROM
+    THE 927 READINGS THAT ARE NOT GUESSES, BY WHERE THEY CAME FROM
 
-      anchored on a K&T entry        513 signs  55.5%
+      anchored on a K&T entry        514 signs  55.4%
         of which: holds one of theirs whole 264,
-        one glyph from one 174, sits inside one 75
+        one glyph from one 175, sits inside one 75
       anchored on a reading of ours  98 signs  10.6%
-      read from a passage            314 signs  33.9%
+      read from a passage            315 signs  34.0%
       judgments flagged as such in the evidence: 4
 
 **Two thirds of this project's non-guess readings are co-signed by the
 published work** -- they were got from Király and Tokai's own entries by
 decomposition, by containment or by a single-glyph match, so the word is
-theirs and only the placement is ours. The 314 read from a passage are the
+theirs and only the placement is ours. The 315 read from a passage are the
 ones that stand or fall on this project's evidence alone, and they are the
-ones a reviewer should go at first. The 846 tier G entries are not readings
+ones a reviewer should go at first. The 844 tier G entries are not readings
 at all and are excluded from every figure above except their own line.
 
 **Two documents, because they have different jobs.** The deposit is strict:
@@ -297,14 +297,14 @@ apparatus every damaged classical text uses --
     [word]    restored: a guess from the folio's source and its neighbours
     [...]     dark
 
-    read                             28,601    95.3%
-    read from one passage, marked *     425     1.4%
-    restored, in brackets               959     3.2%
+    read                             28,646    95.5%
+    read from one passage, marked *     417     1.4%
+    restored, in brackets               922     3.1%
     dark, printed as an ellipsis         12     0.0%
 
 **12 words are still dark.** Every other word of the manuscript has an English
 word against it. That is emphatically not the same as every word being read:
-3.2% are brackets and the brackets are the weakest thing in the edition. They
+3.1% are brackets and the brackets are the weakest thing in the edition. They
 were printed because a reader asked for the book completed rather than left in
 holes, and because a bracket that is visible on the page can be stripped out
 by anyone who wants only what is established.
@@ -464,8 +464,8 @@ Where a hole cannot be read at all, the rendering now carries a fourth class.
 A **tier G** word is a guess: chosen by reading the line, its source passage
 and its neighbours, marked in the text with a degree sign (`°word`), and
 counted separately everywhere. A line containing one is **not** counted as a
-line with every word read. That is why two figures are printed -- **82.5%
-read, 99.7% complete including guesses** -- and the gap between them, 17.2
+line with every word read. That is why two figures are printed -- **83.1%
+read, 99.7% complete including guesses** -- and the gap between them, 16.6
 points, is exactly how much of the book is being guessed at. It is a large
 gap and it is meant to be visible.
 

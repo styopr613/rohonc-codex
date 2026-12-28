@@ -1,18 +1,18 @@
 READINGS PROPOSED BY THIS PROJECT, BY TIER
   A  survives every occurrence, or proved by an identical formula,
-     a numeral, or K&T's own citation                 493
+     a numeral, or K&T's own citation                 494
   B  survives most occurrences                        184
   C  one passage, or source-checked                   196
-  D  a single occurrence, read from one line           52
-  G  a GUESS, never counted as read                   846
+  D  a single occurrence, read from one line           53
+  G  a GUESS, never counted as read                   844
      total                                           1771
 
 THE SAME READINGS BY WHERE THE WORD CAME FROM
-  KT-anchored      513 signs  29.0%     1870 word tokens  41.5%
+  KT-anchored      514 signs  29.0%     1871 word tokens  41.5%
   KT-chained        98 signs   5.5%      316 word tokens   7.0%
-  passage          314 signs  17.7%     1351 word tokens  29.9%
-  guess            846 signs  47.8%      974 word tokens  21.6%
-    of the KT-anchored: holds 264, one-glyph 174, inside 75
+  passage          315 signs  17.8%     1352 word tokens  30.0%
+  guess            844 signs  47.7%      972 word tokens  21.5%
+    of the KT-anchored: holds 264, one-glyph 175, inside 75
   judgments flagged in the evidence: 4
 
 TESTABILITY -- can the codex itself ever refuse the reading?
@@ -22,18 +22,18 @@ TESTABILITY -- can the codex itself ever refuse the reading?
 
 CROSS-TABLE, signs: tier down, provenance across
            KT-anchored    KT-chained       passage         guess
-  A              273            45           175             0
+  A              274            45           175             0
   B              108            22            54             0
   C              132            30            34             0
-  D                0             1            51             0
-  G                0             0             0           846
+  D                0             1            52             0
+  G                0             0             0           844
 
 THE WHOLE RENDERING, WORD BY WORD
   KT-direct                         17673   58.9%
   by composition of read signs       7787   26.0%
-  KT-anchored                        1870    6.2%
+  KT-anchored                        1871    6.2%
   KT-chained                          316    1.1%
-  passage                            1351    4.5%
-  guess                               974    3.2%
+  passage                            1352    4.5%
+  guess                               972    3.2%
   no reading                           26    0.1%
   total                             29997

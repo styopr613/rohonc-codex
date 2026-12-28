@@ -1288,8 +1288,8 @@ source: 029v:7–9, 022r:10, 032r:1–4, 033r:3–4
 ## anchor: the promise at supper (068v)
 at: «I am leaving to die. If I do not die, the Holy Spirit will not come to you.»
 
-Book Two gives “Paraclete” in brackets at 068v:8. Lines 10 and 11 name the Holy Spirit whom Jesus promises to send.
-source: 068v:8–11
+At 068v:8–9 «holy-spirit» is one word cut by the line's end, as it stands whole at 080r:5. Lines 10 and 11 name the Holy Spirit whom Jesus promises to send.
+source: 068v:8–11, 080r:5
 
 ## anchor: «eighteenth chapter» (071r)
 at: «Saint Luke writes in the eighteenth chapter of his book»

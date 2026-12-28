@@ -62,13 +62,13 @@
   "tier": "G"
  },
  "031520270": {
-  "evidence": "025v:12 '[x] thanks and thanks take, end of this holy gospel', the closing formula of a reading. 67% covered by K&T's 'high; tall; the Most High' and their 'Lord'. A divine epithet in a thanksgiving slot; the unexplained glyphs mean the exact phrase is a guess. GUESS.",
+  "evidence": "025v:12 '[x] thanks and thanks take, end of this holy gospel', the closing formula of a reading. 67% covered by K&T's 'high; tall; the Most High' and their 'Lord'. A divine epithet in a thanksgiving slot; the unexplained glyphs mean the exact phrase is a guess. GUESS. Corrected 2026-12-28: the first glyph, 031, is a mark the scribe sets in the margin before the last five lines of 025v (seen on the scan); what is left is Király and Tokai's 520270, 'to the Lord', as the same sentence has it at 020v:13. The page prints that.",
   "gloss": "the_Most_High_Lord",
   "n": 1,
   "tier": "G"
  },
  "031574570ae0": {
-  "evidence": "Found by ktinside.py --rev: a sign K&T already read, sitting whole inside this one. It is 574570ae0, which this project reads as 'rejoiced', with 031 in front. 025v:10: '[x], kneel down, and every, this, kneel down'. The same 031 prefix stands on 025v:13 in front of K&T's 'fifth', three lines later, so the prefix is the folio's own and not part of either word.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'sheep' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. Found by ktinside.py --rev: a sign K&T already read, sitting whole inside this one. It is 574570ae0, which this project reads as 'rejoiced', with 031 in front. 025v:10: '[x], kneel down, and every, this, kneel down'. The same 031 prefix stands on 025v:13 in front of K&T's 'fifth', three lines later, so the prefix is the folio's own and not part of either word.",
   "gloss": "rejoiced",
   "n": 1,
   "tier": "B"
@@ -80,13 +80,13 @@
   "tier": "C"
  },
  "031670ae0": {
-  "evidence": "Found by ktnear.py: one glyph from a sign already read. It is K&T's 670ae0 'exist' with the 031 prefix that this folio puts on other words too -- 025v:10 has it in front of 'rejoiced' and 025v:13 in front of 'fifth'. 025v:9: '[x], the sons, go, Bethlehem, and then'. Occurrence(s): 025v:9 '<<[x]>> ?sons go Bethlehem and then-exist.'",
+  "evidence": "Found by ktnear.py: one glyph from a sign already read. It is K&T's 670ae0 'exist' with the 031 prefix that this folio puts on other words too -- 025v:10 has it in front of 'rejoiced' and 025v:13 in front of 'fifth'. 025v:9: '[x], the sons, go, Bethlehem, and then'. Occurrence(s): 025v:9 '<<[x]>> ?sons go Bethlehem and then-exist.' Corrected 2026-12-28: the 031 is a mark in the margin before the last five lines of 025v (seen on the scan), not part of the word.",
   "gloss": "exist",
   "n": 1,
   "tier": "C"
  },
  "0317a0520": {
-  "evidence": "025v:11, opening the shepherds line that 020v:13 repeats.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'before' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 025v:11, opening the shepherds line that 020v:13 repeats.",
   "gloss": "and_then",
   "n": 1,
   "tier": "G"
@@ -363,7 +363,7 @@
   "tier": "A"
  },
  "0604f00d30014c8": {
-  "evidence": "069v:3 'grapevine and without-name vine-branch [x]', on the folio citing John 15:1-5. John 15:5: 'without me you can do NOTHING'. 'nothing' is free in the passage pool. The sign opens with K&T's 0604f0 'good, goods', which is how a 'no good at all' could be built, but that is a story and not evidence. GUESS.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'grape' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 069v:3 'grapevine and without-name vine-branch [x]', on the folio citing John 15:1-5. John 15:5: 'without me you can do NOTHING'. 'nothing' is free in the passage pool. The sign opens with K&T's 0604f0 'good, goods', which is how a 'no good at all' could be built, but that is a story and not evidence. GUESS.",
   "gloss": "nothing",
   "n": 1,
   "tier": "G"
@@ -649,7 +649,7 @@
   "inside": 1
  },
  "0d2520324": {
-  "evidence": "'Eve came to that tree that [stood in the midst]' 003v:4 and 123r:5; 'a serpent in that tree that [stood in the midst]' 003v:6 = Genesis 3:3",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'tree' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 'Eve came to that tree that [stood in the midst]' 003v:4 and 123r:5; 'a serpent in that tree that [stood in the midst]' 003v:6 = Genesis 3:3",
   "gloss": "stood in the midst",
   "n": 3,
   "tier": "C"
@@ -832,7 +832,7 @@
   "tier": "G"
  },
  "170": {
-  "evidence": "094r:11. Király and Tokai have a headword 670063520170, '? cripple or lame (cp. Lk 14, 21)', and its variant list gives 670ae0670170 at exactly this line, 094r11. Our transcription cuts that word and leaves 170 standing alone at the head of the line, which is why it was a guess. We had read 'maimed' from Luke 14:21 on the folio note -- the right verse, 'bring in hither the poor and the feeble and the blind and the lame' -- and their word for it is 'lame'. It stays bracketed because their own entry carries a ?.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'cripple or lame' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 094r:11. Király and Tokai have a headword 670063520170, '? cripple or lame (cp. Lk 14, 21)', and its variant list gives 670ae0670170 at exactly this line, 094r11. Our transcription cuts that word and leaves 170 standing alone at the head of the line, which is why it was a guess. We had read 'maimed' from Luke 14:21 on the folio note -- the right verse, 'bring in hither the poor and the feeble and the blind and the lame' -- and their word for it is 'lame'. It stays bracketed because their own entry carries a ?.",
   "gloss": "lame",
   "n": 1,
   "tier": "G"
@@ -1268,7 +1268,7 @@
   "n_was": 36
  },
  "2857c14f6215": {
-  "evidence": "MOVED FROM TIER D TO TIER G on 2026-09-21, at the owner's instruction, because it occurs ONCE and a reading of one line with nothing to check it against is a guess. Tier D and tier G were the same thing wearing different marks: D printed '?' and counted toward lines read, G printed in brackets and never counted, while both were a single line read against its own sense. The blindfold test (ktblind.py, seed 1789991853) measured that judgment step at 7 of 25 and the consequence belongs to this class too. METHOD.md already said it -- 'never let D or C inflate what has been checked' -- and the page was doing exactly that. It now reads as the guess it is. Prior tier D evidence: 75% covered by read pieces ending in K&T's 4f6 'forgive; grace; have mercy; mercy'. 134v:5 is on the folio citing Matthew 18:23-27, where the lord of that servant, moved with pity, let him go and FORGAVE him the debt. The pieces are read; the whole phrase is the judgment. One occurrence.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'righteous' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. MOVED FROM TIER D TO TIER G on 2026-09-21, at the owner's instruction, because it occurs ONCE and a reading of one line with nothing to check it against is a guess. Tier D and tier G were the same thing wearing different marks: D printed '?' and counted toward lines read, G printed in brackets and never counted, while both were a single line read against its own sense. The blindfold test (ktblind.py, seed 1789991853) measured that judgment step at 7 of 25 and the consequence belongs to this class too. METHOD.md already said it -- 'never let D or C inflate what has been checked' -- and the page was doing exactly that. It now reads as the guess it is. Prior tier D evidence: 75% covered by read pieces ending in K&T's 4f6 'forgive; grace; have mercy; mercy'. 134v:5 is on the folio citing Matthew 18:23-27, where the lord of that servant, moved with pity, let him go and FORGAVE him the debt. The pieces are read; the whole phrase is the judgment. One occurrence.",
   "gloss": "forgave_the_debt",
   "n": 1,
   "tier": "G"
@@ -1365,7 +1365,7 @@
   "tier": "G"
  },
  "2c0": {
-  "evidence": "188v:9 '[x] JOSEPH inside SUNDAY'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'very old' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 188v:9 '[x] JOSEPH inside SUNDAY'.",
   "gloss": "holy",
   "n": 1,
   "tier": "G"
@@ -1455,7 +1455,7 @@
   "tier": "G"
  },
  "331": {
-  "evidence": "182r:5. Király and Tokai have a headword 520331, 'where', which they mark as doubtful, and they cite 182r05 among its six occurrences. Our transcription leaves 331 alone at the head of the line, and we had read 'where' from the sense of the line: 'where the Lord God, the Lord Jesus, made the supper, at the time' -- Mark 16:14, the appearance to the eleven at table. Two readings arrived at the same word from different directions, which is worth recording, but theirs carries ?? and ours is one line, so it stays bracketed.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'where' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 182r:5. Király and Tokai have a headword 520331, 'where', which they mark as doubtful, and they cite 182r05 among its six occurrences. Our transcription leaves 331 alone at the head of the line, and we had read 'where' from the sense of the line: 'where the Lord God, the Lord Jesus, made the supper, at the time' -- Mark 16:14, the appearance to the eleven at table. Two readings arrived at the same word from different directions, which is worth recording, but theirs carries ?? and ours is one line, so it stays bracketed.",
   "gloss": "where",
   "n": 1,
   "tier": "G"
@@ -1702,7 +1702,7 @@
   "tier": "A"
  },
  "431270": {
-  "evidence": "MOVED FROM TIER D TO TIER G on 2026-09-21, at the owner's instruction, because it occurs ONCE and a reading of one line with nothing to check it against is a guess. Tier D and tier G were the same thing wearing different marks: D printed '?' and counted toward lines read, G printed in brackets and never counted, while both were a single line read against its own sense. The blindfold test (ktblind.py, seed 1789991853) measured that judgment step at 7 of 25 and the consequence belongs to this class too. METHOD.md already said it -- 'never let D or C inflate what has been checked' -- and the page was doing exactly that. It now reads as the guess it is. Prior tier D evidence: One glyph from K&T's 431a10 'speak; talk', with their 270 'Lord' in place of the a10. 071v:4 'Master [x] and the Lord, the Jews, die, and you' on the folio citing John 16:2. KT-anchored; one occurrence.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'speak' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. MOVED FROM TIER D TO TIER G on 2026-09-21, at the owner's instruction, because it occurs ONCE and a reading of one line with nothing to check it against is a guess. Tier D and tier G were the same thing wearing different marks: D printed '?' and counted toward lines read, G printed in brackets and never counted, while both were a single line read against its own sense. The blindfold test (ktblind.py, seed 1789991853) measured that judgment step at 7 of 25 and the consequence belongs to this class too. METHOD.md already said it -- 'never let D or C inflate what has been checked' -- and the page was doing exactly that. It now reads as the guess it is. Prior tier D evidence: One glyph from K&T's 431a10 'speak; talk', with their 270 'Lord' in place of the a10. 071v:4 'Master [x] and the Lord, the Jews, die, and you' on the folio citing John 16:2. KT-anchored; one occurrence.",
   "gloss": "spoke",
   "n": 1,
   "tier": "G"
@@ -1843,7 +1843,7 @@
   "tier": "G"
  },
  "491": {
-  "evidence": "146v:9; the head of 491540082, read the same way.",
+  "evidence": "146v:9; the head of 491540082, read the same way. Corrected 2026-12-28: the whole sign 491540082 is cut here by the page's end; 147r:1 prints '=' and the candle is printed once.",
   "gloss": "a_candle",
   "n": 1,
   "tier": "G"
@@ -1922,7 +1922,7 @@
   "tier": "C"
  },
  "4a7250": {
-  "evidence": "185v:5 'Jerusalem town and then [x] before ARMY'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'emperor' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 185v:5 'Jerusalem town and then [x] before ARMY'.",
   "gloss": "came",
   "n": 1,
   "tier": "G"
@@ -2070,7 +2070,7 @@
   "tier": "C"
  },
  "4f1ae0877": {
-  "evidence": "Found by ktinside.py --rev. This sign begins with 4f1ae0, which K&T read as 'resurrect; rise; stand up', leaving _877 unaccounted for -- which is why it is tier C and not B: the rest may be a case ending, a modifier, or a word of its own. It is read as the head sense of the part that IS accounted for. K&T's own 'resurrect' stands immediately after it on the same line. Occurrence(s): 193r:10 '<<[x]>> ~resurrect who-and-this-and +leper from-healing-Lord this-Lord +cross holy-gospel' Corrected 2026-09-26: the line quoted above was rendered sign by sign; 193r:10 now reads '... leper heal-Lord ...': a10ac5 is their 'heal [someone]' (022v09). The reading of this sign does not change.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'be saved' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. Found by ktinside.py --rev. This sign begins with 4f1ae0, which K&T read as 'resurrect; rise; stand up', leaving _877 unaccounted for -- which is why it is tier C and not B: the rest may be a case ending, a modifier, or a word of its own. It is read as the head sense of the part that IS accounted for. K&T's own 'resurrect' stands immediately after it on the same line. Occurrence(s): 193r:10 '<<[x]>> ~resurrect who-and-this-and +leper from-healing-Lord this-Lord +cross holy-gospel' Corrected 2026-09-26: the line quoted above was rendered sign by sign; 193r:10 now reads '... leper heal-Lord ...': a10ac5 is their 'heal [someone]' (022v09). The reading of this sign does not change.",
   "gloss": "rise",
   "n": 1,
   "tier": "C"
@@ -2245,7 +2245,7 @@
   "tier": "A"
  },
  "5200601a08f0": {
-  "evidence": "061r:9, the same verse.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Abel' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 061r:9, the same verse.",
   "gloss": "slow_of_heart",
   "n": 1,
   "tier": "G"
@@ -3028,7 +3028,7 @@
   "tier": "G"
  },
  "5202707a1": {
-  "evidence": "143r:7.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'God' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 143r:7.",
   "gloss": "patiently",
   "n": 1,
   "tier": "G"
@@ -3379,7 +3379,7 @@
   "tier": "A"
  },
  "5203f09501f2": {
-  "evidence": "all four are in the interrogation in Eden: 'the Lord God said, why, Eve, [hast thou done this]' 001v:8, 001v:9, and 001v:5, 001v:6 = Genesis 3:13",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'naked' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. all four are in the interrogation in Eden: 'the Lord God said, why, Eve, [hast thou done this]' 001v:8, 001v:9, and 001v:5, 001v:6 = Genesis 3:13",
   "gloss": "hast thou done",
   "n": 4,
   "tier": "C"
@@ -3391,13 +3391,13 @@
   "tier": "G"
  },
  "5203f09690019aa": {
-  "evidence": "the four turns of the Genesis 3 interrogation on 124v: God asks the man, the man answers and names the woman; God asks the woman, she answers and names the serpent. All four are on one page so nothing outside it checks the reading",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'naked' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. the four turns of the Genesis 3 interrogation on 124v: God asks the man, the man answers and names the woman; God asks the woman, she answers and names the serpent. All four are on one page so nothing outside it checks the reading",
   "gloss": "answered",
   "n": 4,
   "tier": "C"
  },
  "5203f0ae00606444a4933088910": {
-  "evidence": "012v:6, on the folio citing Matthew 21:8, 'a very great multitude spread their garments in the way'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'tree branch' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 012v:6, on the folio citing Matthew 21:8, 'a very great multitude spread their garments in the way'.",
   "gloss": "spread_their_garments",
   "n": 1,
   "tier": "G"
@@ -3409,7 +3409,7 @@
   "tier": "C"
  },
  "5203f3930": {
-  "evidence": "in the prophecy refrain, between the son and his naming: 'shall bear a son, [and his name], the son shall be Jesus' 005v:3, 017v:5",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'to whom' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. in the prophecy refrain, between the son and his naming: 'shall bear a son, [and his name], the son shall be Jesus' 005v:3, 017v:5",
   "gloss": "and his name",
   "n": 2,
   "tier": "C"
@@ -4497,7 +4497,7 @@
   "tier": "A"
  },
  "520b7a990": {
-  "evidence": "Found by ktinside.py --rev. This sign begins with 520b7a, which K&T read as 'apostate; believe; believer; clothes; faith; faithful', leaving _990 unaccounted for -- which is why it is tier C and not B: the rest may be a case ending, a modifier, or a word of its own. It is read as the head sense of the part that IS accounted for. K&T's own 'believe' stands three words earlier on the same line. Occurrence(s): 036v:8 'and +and +say inside Lord believe but of-Lord <<[x]>> on'",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'clothes' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. Found by ktinside.py --rev. This sign begins with 520b7a, which K&T read as 'apostate; believe; believer; clothes; faith; faithful', leaving _990 unaccounted for -- which is why it is tier C and not B: the rest may be a case ending, a modifier, or a word of its own. It is read as the head sense of the part that IS accounted for. K&T's own 'believe' stands three words earlier on the same line. Occurrence(s): 036v:8 'and +and +say inside Lord believe but of-Lord <<[x]>> on'",
   "gloss": "believe",
   "n": 1,
   "tier": "C"
@@ -4557,7 +4557,7 @@
   "tier": "G"
  },
  "5213b2": {
-  "evidence": "187v:6 and 187v:7, on the folio citing Exodus 14:27, 'And when Moses had stretched forth his hand towards the sea'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'field, wilderness' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 187v:6 and 187v:7, on the folio citing Exodus 14:27, 'And when Moses had stretched forth his hand towards the sea'.",
   "gloss": "stretched_out",
   "n": 2,
   "tier": "G"
@@ -4879,7 +4879,7 @@
   "tier": "A"
  },
  "540082": {
-  "evidence": "147r:1; the tail of 491540082.",
+  "evidence": "147r:1; the tail of 491540082. Corrected 2026-12-28: this is the second half of 491540082, cut by the page's end at 146v:9; the page prints '=' here.",
   "gloss": "candle",
   "n": 1,
   "tier": "G"
@@ -5486,7 +5486,7 @@
   "tier": "G"
  },
  "547": {
-  "evidence": "197v:5 and 197v:6, both line-initial on the folio citing Matthew 16:26, 'For what doth it profit a man?'",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'riches, fortune' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 197v:5 and 197v:6, both line-initial on the folio citing Matthew 16:26, 'For what doth it profit a man?'",
   "gloss": "for_what",
   "n": 2,
   "tier": "G"
@@ -5767,13 +5767,13 @@
   "tier": "B"
  },
  "574570a10ae0": {
-  "evidence": "the same word as 574570ae0 with the article, in the same Nativity passages",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'sheep' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. the same word as 574570ae0 with the article, in the same Nativity passages",
   "gloss": "rejoiced",
   "n": 4,
   "tier": "B"
  },
  "574570ae0": {
-  "evidence": "the shepherds 020v:6 and again 020v:12 before they kneel down, and the wise men when they see the star 025v:3, which is Matthew 2:10 rejoiced with exceeding great joy",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'sheep' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. the shepherds 020v:6 and again 020v:12 before they kneel down, and the wise men when they see the star 025v:3, which is Matthew 2:10 rejoiced with exceeding great joy",
   "gloss": "rejoiced",
   "n": 4,
   "tier": "B"
@@ -6183,7 +6183,7 @@
   "tier": "G"
  },
  "606520": {
-  "evidence": "021v:7 '[x] and take Lord Jesus Christ and his mother' and 022r:4 '[x] die from Joseph leave inside Egypt'. Matthew 2:13 and 2:20 both open 'Arise, and take the child and his mother', and 2:20 goes on 'for they are dead that sought the life of the child'. Line-initial both times. GUESS.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Joseph' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 021v:7 '[x] and take Lord Jesus Christ and his mother' and 022r:4 '[x] die from Joseph leave inside Egypt'. Matthew 2:13 and 2:20 both open 'Arise, and take the child and his mother', and 2:20 goes on 'for they are dead that sought the life of the child'. Line-initial both times. GUESS.",
   "gloss": "arise",
   "n": 2,
   "tier": "G"
@@ -6303,7 +6303,7 @@
   "tier": "C"
  },
  "6300601fa670": {
-  "evidence": "185v:9; K&T cite 185v09 under 'donkey, colt', and the line has Heraclius humbled and sitting down.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'donkey' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 185v:9; K&T cite 185v09 under 'donkey, colt', and the line has Heraclius humbled and sitting down.",
   "gloss": "upon_an_ass",
   "n": 1,
   "tier": "G"
@@ -6327,7 +6327,7 @@
   "tier": "G"
  },
  "6300a2060": {
-  "evidence": "006r:3 'and then Seth go [x]'; Seth is sent to the gate of Paradise.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'gate' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 006r:3 'and then Seth go [x]'; Seth is sent to the gate of Paradise.",
   "gloss": "to_Paradise",
   "n": 1,
   "tier": "G"
@@ -6483,7 +6483,7 @@
   "tier": "C"
  },
  "630555540060": {
-  "evidence": "023v:11 'and see light [x] and then leave the Lord'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'sky, heaven' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 023v:11 'and see light [x] and then leave the Lord'.",
   "gloss": "from_heaven",
   "n": 1,
   "tier": "G"
@@ -6513,7 +6513,7 @@
   "tier": "A"
  },
  "630670362ae0": {
-  "evidence": "098r:1.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Bethany' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 098r:1.",
   "gloss": "preached",
   "n": 1,
   "tier": "G"
@@ -6586,13 +6586,13 @@
   "tier": "G"
  },
  "6308f08f0760": {
-  "evidence": "Found by ktcover.py. It ends with K&T's 8f0760 'hell'. 001r:9: 'the divine name, from the eternal, the brother, [x], and seven, said'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'hell' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. Found by ktcover.py. It ends with K&T's 8f0760 'hell'. 001r:9: 'the divine name, from the eternal, the brother, [x], and seven, said'.",
   "gloss": "hell",
   "n": 1,
   "tier": "C"
  },
  "630950ae0988": {
-  "evidence": "155r:2; K&T's entry 950ae0950 'bondage, captivity' cites 155r01 and 155r02, and this sign contains their 950ae0.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'bondage, captivity' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 155r:2; K&T's entry 950ae0950 'bondage, captivity' cites 155r01 and 155r02, and this sign contains their 950ae0.",
   "gloss": "bondage",
   "n": 1,
   "tier": "G"
@@ -6653,7 +6653,7 @@
   "tier": "G"
  },
  "630b79": {
-  "evidence": "054r:1 'go DOWN [x]'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'mount' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 054r:1 'go DOWN [x]'.",
   "gloss": "from_the_cross",
   "n": 1,
   "tier": "G"
@@ -6863,16 +6863,16 @@
   "tier": "A"
  },
  "6702c0": {
-  "evidence": "027v:2 '[x] say angel God because exist say the Lord God on angel'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Joseph' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 027v:2 '[x] say angel God because exist say the Lord God on angel'.",
   "gloss": "understand",
   "n": 1,
   "tier": "G"
  },
  "6702c0520": {
-  "evidence": "025v:4 'and then on star, miracle, time, say angel [x]'; the angel says it to the shepherds.",
-  "gloss": "shepherds",
+  "evidence": "025v:4, 'at that time the angel [x] said: great joy, a king is born', is the sentence of 020v:7 word for word, and 020v:7 has Király and Tokai's Gabriel, 5202c0670, in this slot. The sign is that word with 670 and 520 exchanged, an exchange their entries list as a variant; their Gabriel entry also gives 6702c0ae0 at 022r05. Corrected 2026-12-28: read before as a guess, 'shepherds', from the sense of the line alone.",
+  "gloss": "Gabriel",
   "n": 1,
-  "tier": "G"
+  "tier": "A"
  },
  "670320": {
   "evidence": "their be damned entry lists this spelling at 182v04",
@@ -7300,7 +7300,7 @@
   "tier": "A"
  },
  "69c8c0": {
-  "evidence": "067r:11; the sign ends in K&T's 8c0, their suffix of the divine name.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Galilee' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 067r:11; the sign ends in K&T's 8c0, their suffix of the divine name.",
   "gloss": "oh_Lord",
   "n": 1,
   "tier": "G"
@@ -7496,7 +7496,7 @@
   "tier": "A"
  },
  "6e8": {
-  "evidence": "K&T's 'appear, come along, meet' (6e2) is cited by them at 105v11, this word's only line; 6e8 for 6e2. 'went down ... to Jericho ... and then [fell among] robbers' 105v:9-11 = Luke 10:30",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'meet' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. K&T's 'appear, come along, meet' (6e2) is cited by them at 105v11, this word's only line; 6e8 for 6e2. 'went down ... to Jericho ... and then [fell among] robbers' 105v:9-11 = Luke 10:30",
   "gloss": "fell among",
   "n": 1,
   "tier": "B"
@@ -7556,7 +7556,7 @@
   "tier": "G"
  },
  "702670ae0": {
-  "evidence": "both on 108v, which cites Matthew chapter five: at line 7 before the candle and the lamp, and at line 10 before unto all that are in the house, which is Matthew 5:15-16",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'lamp' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. both on 108v, which cites Matthew chapter five: at line 7 before the candle and the lamp, and at line 10 before unto all that are in the house, which is Matthew 5:15-16",
   "gloss": "giveth light",
   "n": 2,
   "tier": "C"
@@ -7598,10 +7598,10 @@
   "tier": "D"
  },
  "70d670": {
-  "evidence": "122r:2, on the folio citing Genesis 2:7, 'and breathed into his face the breath of life'.",
-  "gloss": "breathed",
+  "evidence": "122r:2, 'and then man was created of the aforesaid [x], and became a soul', is the sentence of 002v:10 word for word, and 002v:10 has 70d520 in this slot, read here as slime (of the earth). The two signs differ only in the last glyph, 670 for 520, an exchange Király and Tokai's entries list as a variant. It takes the tier of 70d520. Corrected 2026-12-28: read before as a guess, 'breathed'.",
+  "gloss": "slime_(of_the_earth)",
   "n": 1,
-  "tier": "G"
+  "tier": "D"
  },
  "70e": {
   "evidence": "098r:3; Luke 11:34, 'if thy eye be single, thy whole body will be lightsome'.",
@@ -7694,7 +7694,7 @@
   "tier": "G"
  },
  "725": {
-  "evidence": "both Eden occurrences are the interrogation: 'and then [answered] Eve' 001v:7, 'why, Eve? [answered] Eve' 001v:8 DOWNGRADED FROM C TO D on 2026-09-21 by the declared consequence of gate 4b in ktrederive.py. That gate masked 10% of K&T's dictionary and had a reading committed for 25 masked signs before anything was revealed. The declared bands said that a recovery rate of 15-30% means the judgment step adds little and that passage-read tier C entries should become D. The full sample scored 48%, but the test was INVALID: twelve of the 25 signs were ones whose K&T entry had already been seen in the same working session, and those scored 75% against 23% for the thirteen that had not. A blind test that is not blind measures nothing, so the 48% is discarded and the 23% on the clean subset is the estimate the consequence is applied to. This reading is NOT withdrawn and its evidence is unchanged; what has changed is the confidence label, which now says what it should have said: one line, one passage, no second occurrence to refuse it.",
+  "evidence": "both Eden occurrences are the interrogation: 'and then [answered] Eve' 001v:7, 'why, Eve? [answered] Eve' 001v:8 DOWNGRADED FROM C TO D on 2026-09-21 by the declared consequence of gate 4b in ktrederive.py. That gate masked 10% of K&T's dictionary and had a reading committed for 25 masked signs before anything was revealed. The declared bands said that a recovery rate of 15-30% means the judgment step adds little and that passage-read tier C entries should become D. The full sample scored 48%, but the test was INVALID: twelve of the 25 signs were ones whose K&T entry had already been seen in the same working session, and those scored 75% against 23% for the thirteen that had not. A blind test that is not blind measures nothing, so the 48% is discarded and the 23% on the clean subset is the estimate the consequence is applied to. This reading is NOT withdrawn and its evidence is unchanged; what has changed is the confidence label, which now says what it should have said: one line, one passage, no second occurrence to refuse it. Corrected 2026-12-28: at 001v:7 and 001v:8 the page prints Király and Tokai's 'hide oneself', which they mark doubtful (their entry 950 cites the sign at '001r07, 08', where it does not stand; it stands on those lines of 001v, where Adam's lines 3-4 have their 950, hide). 084v:13 and 085v:3 are unchanged.",
   "gloss": "answered",
   "n": 4,
   "tier": "D"
@@ -8418,7 +8418,7 @@
   "tier": "G"
  },
  "813": {
-  "evidence": "107v:9, 128v:3 and 179v:6; a connective that fits all three slots.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'you' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 107v:9, 128v:3 and 179v:6; a connective that fits all three slots.",
   "gloss": "so",
   "n": 3,
   "tier": "G"
@@ -8544,7 +8544,7 @@
   "tier": "C"
  },
  "871152520323": {
-  "evidence": "188v:8; the sign opens with K&T's 871 'holy' and their 152 'the Most High'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'very old' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 188v:8; the sign opens with K&T's 871 'holy' and their 152 'the Most High'.",
   "gloss": "the_holy_Trinity",
   "n": 1,
   "tier": "G"
@@ -8592,13 +8592,13 @@
   "tier": "A"
  },
  "871685152670ae1": {
-  "evidence": "076r:1 'write [x] APOSTOLIC LETTER'; the sign opens with K&T's 871 'holy' and holds their 152. An epistle writer's name is what the slot takes.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Peter' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 076r:1 'write [x] APOSTOLIC LETTER'; the sign opens with K&T's 871 'holy' and holds their 152. An epistle writer's name is what the slot takes.",
   "gloss": "holy_Paul",
   "n": 1,
   "tier": "G"
  },
  "871817": {
-  "evidence": "068v:8, on the folio citing John 16:7, 'if I go not, the Paraclete will not come to you'. The sign opens with K&T's 871 'holy'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Holy Spirit' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 068v:8, on the folio citing John 16:7, 'if I go not, the Paraclete will not come to you'. The sign opens with K&T's 871 'holy'.",
   "gloss": "the_Paraclete",
   "n": 1,
   "tier": "G"
@@ -9260,7 +9260,7 @@
   "tier": "G"
  },
  "9b9ae0a10003a10060": {
-  "evidence": "The codex builds words on K&T's a10003a10060, which they read as 'human; man; somebody; we'. This sign contains that word whole, with 9b9ae0the man-word. It is read as the head noun, 'man', because that is what the part this project can account for says; the rest is NOT accounted for and may be a case ending, a modifier, or a word in its own right, which is why this is tier C and not B. Its occurrence: 167v:1 'sense manage and then-exist +SUBJ ~begin <<[x]>> and then'",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'prodigalize' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. The codex builds words on K&T's a10003a10060, which they read as 'human; man; somebody; we'. This sign contains that word whole, with 9b9ae0the man-word. It is read as the head noun, 'man', because that is what the part this project can account for says; the rest is NOT accounted for and may be a case ending, a modifier, or a word in its own right, which is why this is tier C and not B. Its occurrence: 167v:1 'sense manage and then-exist +SUBJ ~begin <<[x]>> and then'",
   "gloss": "man",
   "n": 1,
   "tier": "C"
@@ -9314,7 +9314,7 @@
   "tier": "B"
  },
  "9d9": {
-  "evidence": "175r:1. Király and Tokai have a headword written as two codes, a10 9d9, cited at 175r01, 207r02 and 207r08, read, doubtfully, as 'extort, extorter'. The token before ours on this line is a10, so their whole headword is on the page and our half of it carries the sense. We read 'extort' from Matthew 25:28 on the folio note -- 'take ye away therefore the talent from him' -- and they read the same word. Two readings arriving at the same place from different directions. It stays bracketed because their own mark is ??.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'extort, extorter' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 175r:1. Király and Tokai have a headword written as two codes, a10 9d9, cited at 175r01, 207r02 and 207r08, read, doubtfully, as 'extort, extorter'. The token before ours on this line is a10, so their whole headword is on the page and our half of it carries the sense. We read 'extort' from Matthew 25:28 on the folio note -- 'take ye away therefore the talent from him' -- and they read the same word. Two readings arriving at the same place from different directions. It stays bracketed because their own mark is ??.",
   "gloss": "extort",
   "n": 1,
   "tier": "G"
@@ -9531,7 +9531,7 @@
   "tier": "C"
  },
  "a10003a10060060681ae0520": {
-  "evidence": "The codex builds words on K&T's a10003a10060, which they read as 'human; man; somebody; we'. This sign contains that word whole, with the man-word060681ae0520. It is read as the head noun, 'man', because that is what the part this project can account for says; the rest is NOT accounted for and may be a case ending, a modifier, or a word in its own right, which is why this is tier C and not B. Its occurrence: 092r:5 'this ?world be_saved on-of-Lord die and <<[x]>> exist to-Lord'",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Nicodemus' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. The codex builds words on K&T's a10003a10060, which they read as 'human; man; somebody; we'. This sign contains that word whole, with the man-word060681ae0520. It is read as the head noun, 'man', because that is what the part this project can account for says; the rest is NOT accounted for and may be a case ending, a modifier, or a word in its own right, which is why this is tier C and not B. Its occurrence: 092r:5 'this ?world be_saved on-of-Lord die and <<[x]>> exist to-Lord'",
   "gloss": "man",
   "n": 1,
   "tier": "C"
@@ -10754,19 +10754,19 @@
   "tier": "G"
  },
  "b52011": {
-  "evidence": "120r:2 and 194v:9. The decisive line is 194v:8-9, which runs 'Jesus Christ, from the beginning of the world, from the creation of Adam, ___ the birth of the Lord Jesus Christ into this world, then' -- and 195r:1 follows with a list of the righteous. From the creation UNTIL the birth is the shape of the sentence, and b52 is K&T's own 'until, after'. The rest of the sign, 011, is the piece in their place words: 520b52011 is read here 'from town to town' and a10b52011 and a10520347011 are both 'stay'. At 120r:2, 'the Lord Jesus ___ the sufferer', the same word carries the other half of its sense, as far as or up to. It was read here as 'healeth', from Matthew 9:12 on the 194v folio note; that guess was made when the word after it was read 'sinners', and both have now been overturned by K&T's own apparatus.",
+  "evidence": "120r:2 and 194v:9. The decisive line is 194v:8-9, which runs 'Jesus Christ, from the beginning of the world, from the creation of Adam, ___ the birth of the Lord Jesus Christ into this world, then' -- and 195r:1 follows with a list of the righteous. From the creation UNTIL the birth is the shape of the sentence, and b52 is K&T's own 'until, after'. The rest of the sign, 011, is the piece in their place words: 520b52011 is read here 'from town to town' and a10b52011 and a10520347011 are both 'stay'. At 120r:2, 'the Lord Jesus ___ the sufferer', the same word carries the other half of its sense, as far as or up to. It was read here as 'healeth', from Matthew 9:12 on the 194v folio note; that guess was made when the word after it was read 'sinners', and both have now been overturned by K&T's own apparatus. Corrected 2026-12-28: at 194v:8-9 the word is cut by the line's end, 520 | b52011, and is Király and Tokai's 520b52011, 'until'; the page prints theirs there.",
   "gloss": "until",
   "n": 2,
   "tier": "G"
  },
  "b601e0520ae0": {
-  "evidence": "030r:7 'this Lord take cut off to [x] head'; John 13:9, 'not only my feet, but also my hands and my head'.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Peter' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 030r:7 'this Lord take cut off to [x] head'; John 13:9, 'not only my feet, but also my hands and my head'.",
   "gloss": "hands_and",
   "n": 1,
   "tier": "G"
  },
  "b60540acc670": {
-  "evidence": "185v:2; the sign contains K&T's own code for Khosrow.",
+  "evidence": "SUPERSEDED 2026-12-28: Király and Tokai read this sign where it stands as 'Khosrow' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. 185v:2; the sign contains K&T's own code for Khosrow.",
   "gloss": "of_Chosroes",
   "n": 1,
   "tier": "G"

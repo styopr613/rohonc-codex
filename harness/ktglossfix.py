@@ -41,15 +41,28 @@ FIX = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)),
 USED = set()
 
 
-def word(page, line, raw_hex, base_hex):
-    """The hand-decided English for this sign on this line, or None."""
+def word(page, line, raw_hex, base_hex, occ=None):
+    """The hand-decided English for this sign on this line, or None.
+
+    Where one sign stands twice on a line and only one of the two is decided,
+    the row is keyed "FOLIO+LINE HEX#N", N counting that sign's occurrences on
+    the line from 1 (025v10: the second 520ae0 is the first half of "before").
+    The caller passes occ; a "#N" row beats a plain one.
+    """
     for h in (raw_hex, base_hex):
         k = f"{page}{line:02d} {h}"
-        w = FIX.get(k)
-        if w is not None:
-            USED.add(k)
-            return w.replace(" ", "_")
+        ks = [f"{k}#{occ}", k] if occ else [k]
+        for kk in ks:
+            w = FIX.get(kk)
+            if w is not None:
+                USED.add(kk)
+                return w.replace(" ", "_")
     return None
+
+
+def occurrence(bases, j):
+    """Which occurrence of its sign, from 1, the j-th sign of a line is."""
+    return bases[:j + 1].count(bases[j])
 
 
 def unused():

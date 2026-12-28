@@ -575,7 +575,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  1  town and first before be_born one hour exist
  2  +sky star through light Bethlehem town and | then
  3  exist star see +shepherd and from +rejoiced shepherd.
- 4  and then on-star miracle time say angel °shepherds
+ 4  and then on-star miracle time say angel +Gabriel
  5  +great joy be_born king king +SUBJ
  6  be_born inside ~Bethlehem town inside barn inside donkey
  7  manger °ox donkey inside hay inside
@@ -3111,7 +3111,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 
 === 122r ===
  1  and out +Paradise Lord_God Adam create ?slime_(of_the_earth)
- 2  and then Adam exist create aforesaid °breathed and
+ 2  and then Adam exist create aforesaid ?slime_(of_the_earth) and
  3  ?became to-soul-+one create breathe on-Adam and
  4  living leave and Adam grab Lord-father son.
  5  spirit and Adam go Lord-father son spirit

@@ -277,16 +277,20 @@ def main(argv):
             place = PL.at(p.page, i)
             if place and place[0] == 0:
                 out.append(place[1])
+            linebases = [K.hx(A.strip(x)[0]) for r_ in ln for x in r_]
+            at = 0
             for ri, run in enumerate(ln, 1):
                 plen = {}
                 ps = T.phrase_slots(run, plen)
                 for j, t in enumerate(run):
                     b = A.strip(t)[0]
+                    occ = GF.occurrence(linebases, at)
+                    at += 1
                     # a line decided by hand beats a one-sign entry of
                     # ktexpr.json (2026-09-28: the one-sign entries added
                     # that day had silenced line rows such as "the Baptist"
                     # at 116v-118r); it never splits a phrase of several
-                    if j in ps and plen[j] == 1 and GF.word(p.page, i, K.hx(t), K.hx(b)):
+                    if j in ps and plen[j] == 1 and GF.word(p.page, i, K.hx(t), K.hx(b), occ):
                         del ps[j]
                     inphrase.append(j in ps)
                     if j in ps:
@@ -297,7 +301,7 @@ def main(argv):
                         continue
                     # their word where their dictionary names it for this
                     # line, decided by hand (ktglossfix.py, 2026-09-28)
-                    fx = GF.word(p.page, i, K.hx(t), K.hx(b))
+                    fx = GF.word(p.page, i, K.hx(t), K.hx(b), occ)
                     cited.append(bool(fx))
                     if fx:
                         out.append(fx + A.strip(t)[1])

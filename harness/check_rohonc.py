@@ -572,11 +572,11 @@ def main():
           "gloss is a name" in kv2 and "28.6%" in kv2 and "28.6%" in flat)
 
     g = nums(kt, "proposed here", 2)
-    check("proposals: 3537 tokens = 11.8% rendered",
-          len(g) == 2 and g[0] == 3537 and close(g[1], 11.8, .02), str(g))
+    check("proposals: 3539 tokens = 11.8% rendered",
+          len(g) == 2 and g[0] == 3539 and close(g[1], 11.8, .02), str(g))
     g = nums(kt, "lines with every word read", 2)
-    check("proposals: 3580 lines fully read with them",
-          len(g) == 2 and g[0] == 3580 and close(g[1], 81.9, .02), str(g))
+    check("proposals: 3582 lines fully read with them",
+          len(g) == 2 and g[0] == 3582 and close(g[1], 81.9, .02), str(g))
     check("proposals: file has tier A entries with evidence",
           os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "proposals.json"))
           and '"tier": "A"' in open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "proposals.json")).read())
@@ -585,7 +585,7 @@ def main():
           "Improperia" in flat and "Longinus" in flat and "Golden Legend" in flat)
     check("ROHONC: METHOD.md and the readings are stated",
           "METHOD.md" in flat and "1771 signs are read" in flat
-          and "23.8% to **82.5%**" in flat)
+          and "23.8% to **83.1%**" in flat)
 
     check("ROHONC: E034 is punctuation, measured",
           "99.7%" in flat and "E034" in flat and "terminator" in flat)
@@ -721,7 +721,7 @@ def main():
           and "56.0%" in flat and "68.3%" in flat)
 
     check("CONCLUSION: the live figures and the honest ceiling",
-          "96.7% of the" in conf and "82.5% of the lines" in conf
+          "96.7% of the" in conf and "83.1% of the lines" in conf
           and "826" in conf and "83.5%" in conf
           and "no route past the mid-eighties" in conf
           and "99.7% complete including guesses" in conf

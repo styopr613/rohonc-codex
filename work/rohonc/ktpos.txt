@@ -6,4 +6,4 @@ TEST 2: PART OF SPEECH FROM CONTEXT ALONE
   tier   signs   agree  shuffle    sd  sigma
   A+B      443   63.0%    52.4%  2.60    4.1
   C+D      179   52.0%    47.2%  3.10    1.6
-  G        663   51.7%    48.7%  2.01    1.5
+  G        662   51.7%    48.6%  1.71    1.8

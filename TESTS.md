@@ -7,7 +7,7 @@ repository root with `python3 harness/reproduce_tests.py`. The checker first
 verifies the exact source inputs and never contacts an outside model API.
 
 The question: Király and Tokai’s online dictionary gives meanings for 841 of its 885 distinct codes. This
-project added 925 readings on top (tiers A–D) and 846 bracketed
+project added 927 readings on top (tiers A–D) and 844 bracketed
 restorations (tier G), which are counted as readings nowhere. Are the
 additions true?
 
@@ -114,7 +114,7 @@ independent generalisation test.
 
     tier   signs  excluded   rate   shuffle   sigma   vs K&T
     A+B      100       367  24.8%     7.6%     9.4      95%    reported
-    C+D       27       118  35.6%    15.3%     5.3     137%    reported
+    C+D       26       117  35.9%    12.8%     6.3     138%    reported
 
 The figures also correct a parser that recognized `033v` but not compact
 references such as `033v05`, and therefore treated many named evidence folios
@@ -130,7 +130,7 @@ K&T's dictionary quotes 172 example sentences from the codex with their own
 English and a folio cite. Those sentences contain signs they never glossed
 on their own, so their translation says what each such sign means there, in
 their words, before this project existed. Every reading whose evidence so
-much as mentions them is excluded as circular — 628 of them. Control:
+much as mentions them is excluded as circular — 653 of them. Control:
 glosses shuffled among the tested signs, twenty times. Ceiling: K&T's own
 headwords standing in the same sentences.
 
@@ -170,7 +170,7 @@ reported as a diagnostic rather than an independent test.
 
     cited folios 299      K&T-only match total 1356
 
-    A+B, evidence-excluded   677 signs   gain +26    shuffled -38.1 (sd 7.0)    9.1 sigma   reported
+    A+B, evidence-excluded   678 signs   gain +26    shuffled -37.8 (sd 5.6)   11.3 sigma   reported
 
 That is one deal of the shuffle. On twenty other seeds with a hundred
 shuffles each (`harness/ktseedspread.py`) the figure runs from 4.8 sigma to
@@ -251,8 +251,8 @@ mapped another way, the pictures cannot be used.
 Two questions. First: hide every one of K&T's 841 glosses and render the
 book from this project's readings alone. Does it still read?
 
-    words read           3537 / 29997    11.8%
-    lines touched        2454 /  4372    56.1%
+    words read           3539 / 29997    11.8%
+    lines touched        2455 /  4372    56.2%
     lines fully read        3 /  4372     0.1%
 
 No. Our readings are an extension of their dictionary and read nothing
@@ -271,11 +271,11 @@ same method with the whole dictionary as anchors.
 
     anchors        presence   top-1   no anchor
     ours A+B          2.7%     0.4%      89.0%
-    ours A-D          3.9%     0.5%      84.4%
-    K&T + ours       10.8%     1.8%      39.6%
-    shuffled          0.7%     0.0%   (sd 0.27, 100 shuffles)
+    ours A-D          3.9%     0.5%      84.3%
+    K&T + ours       10.8%     1.8%      39.5%
+    shuffled          0.6%     0.0%   (sd 0.32, 100 shuffles)
 
-    ours A-D vs shuffled   12.1 sigma   needed 5   PASS
+    ours A-D vs shuffled   10.3 sigma   needed 5   PASS
 
 On twenty other seeds, a hundred shuffles each (`harness/ktseedspread.py`):
 7.3 sigma to 14.3 sigma, median 10.1 sigma, the bar cleared on all 20.
@@ -289,7 +289,7 @@ ten shuffles it gave 8.4. The presence figure had barely moved, 3.7% to
 Ten was too few to hold a control still, so the shuffle count was raised to
 a hundred, declared in the script before it ran, with the bar left at 5. The
 hundred-shuffle control gave 10.3 sigma, 10.9 on the readings of 28
-September, 10.8 on those of 29 September, 8.2 on those of 6 December, 9.1 on those of 7 December, 9.4 on those of 10 December, and 12.1 on those of 27 December.
+September, 10.8 on those of 29 September, 8.2 on those of 6 December, 9.1 on those of 7 December, 9.4 on those of 10 December, 12.1 on those of 27 December, and 10.3 on those of 28 December.
 All three runs are kept
 (`ktrecover_v2_prevariantfix.txt`, `ktrecover_v3_tenshuffles.txt`,
 `ktrecover.txt`). What the table also says: with our readings alone, nine
@@ -306,29 +306,30 @@ shuffle of themselves by ten sigma.
 A random 30% of every readable sign, K&T's and ours together, kept; the
 other 70% hidden. Two stages, both bars declared first.
 
-    readable signs 1577   seed 473   hidden 867 on cited folios
-    the seed covers 14.1% of the tokens on those folios
+    readable signs 1579   seed 473   hidden 867 on cited folios
+    the seed covers 14.3% of the tokens on those folios
 
 Stage 1, which passage is this folio: render each cited folio with the seed
 words only and pick, from the 288 passages any folio note cites, the one
 that contains most of what is rendered.
 
-    seed words          5.4% of folios right
-    seed shuffled       0.2%  (chance 0.3%)      28.1 sigma     PASS
+    seed words          6.0% of folios right
+    seed shuffled       0.4%  (chance 0.3%)      12.9 sigma     PASS
 
 Stage 2, fill the holes: bracket each hidden sign's slot in the passage
 between the nearest seed word before and after it, fill the narrowest
 windows first with the rarest candidate, make the fills anchors, go round
 again.
 
-    true passages        filled 26.0%   recovered  0.7%
-    predicted passages   filled 42.9%   recovered  0.5%
-    seed shuffled                       recovered  0.1%   2.9 sigma    one deal; see below
+    true passages        filled 24.1%   recovered  0.6%
+    predicted passages   filled 43.1%   recovered  0.1%
+    seed shuffled                       recovered  0.0%   10.7 sigma    one deal; see below
 
 Stage 1 clears its bar on the seed the test was declared with. Stage 2
-does not clear it on the readings of 27 December, at 2.9 sigma. On the
-readings of 10 December it did, at 8.4; on those of 7 December it did not,
-at 4.2; and on those of the day before it did, at 13.9.
+clears it on the readings of 28 December, at 10.7 sigma. On the readings
+of 27 December it did not, at 2.9; on those of 10 December it did, at 8.4;
+on those of 7 December it did not, at 4.2; and on those of the day before
+it did, at 13.9.
 Nothing about the readings explains those swings: each time the list of signs
 was a few longer or shorter, and the same seed dealt a different 30%. That
 seed is one deal of the cards, and its control is five shuffles. The same program on twenty other seeds, a hundred
@@ -339,8 +340,8 @@ shuffles each (`harness/ktseedspread.py`, its rule declared before it ran):
 
 Stage 1 holds on every deal. Stage 2 does not: fourteen deals in twenty fall
 short of 5 sigma, so the PASS printed for it from 21 September to 6 December
-2026 is withdrawn, and the 2.9 sigma of the present deal is one more deal
-of the same spread. The seed finds the right passage far above chance; that
+2026 is withdrawn, and the 10.7 sigma of the present deal does not bring it
+back: it is one more deal of the same spread. The seed finds the right passage far above chance; that
 the hidden signs can then be filled in by this machine is not shown. The
 machine that does the filling is the weak part, as it was in Test 7: it
 knows only "between these two words", and with the seed covering one token
@@ -364,9 +365,9 @@ glosses shuffled among the hidden signs as control, five times per split.
 K&T's own hidden signs, scored against the same seed, are the ceiling.
 
     source    bracketed   fit    shuffle   sigma
-    K&T's         1265   18.2%     3.7%    11.7
-    ours A+B       603   23.7%     5.0%     8.4    PASS   130% of K&T's rate
-    ours C+D       277   27.1%     4.3%     6.5
+    K&T's         1293   17.9%     3.3%    12.4
+    ours A+B       645   22.6%     5.3%     7.2    PASS   126% of K&T's rate
+    ours C+D       296   26.4%     3.6%     9.5
 
 On twenty other seeds, a hundred shuffles each (`harness/ktseedspread.py`),
 the A+B row runs from 7.6 sigma to 13.4 sigma, median 10.8 sigma, and clears
@@ -543,8 +544,8 @@ corpus; a random stem as rare as the chosen gloss survives every chapter
 three times in a thousand. The census does not reach the question of
 whether a second word fits each reading's own lines. That needs a
 line-level count, which is the Mad-Libs companion Grok also asked for:
-83 of the 677 A/B signs are the only K&T-unread sign on some line of their
-evidence folio, 12.3%; the rest were read in company. The earlier 50 (7.5%)
+83 of the 678 A/B signs are the only K&T-unread sign on some line of their
+evidence folio, 12.2%; the rest were read in company. The earlier 50 (7.5%)
 was another consequence of the compact-reference parser bug corrected in
 Tests 1 and 6.
 
@@ -703,26 +704,29 @@ had scored it. It is a census: all 51 are scored, agreeing or not. Strict
 rule: this project's gloss and theirs share a content stem. Control: their
 glosses shuffled among the signs, 2,000 times. Four more were added on
 21 December, when their 2018 and 2026 translations were read against ours,
-one on 22 December and one on 27 December.
+one on 22 December, one on 27 December, and 43 on 28 December, when every
+line their entries cite was checked against the page: 29 of the 43 were
+bracketed guesses, many of them one half of a word cut by a line's end and
+guessed as a word on its own.
 
-    57 signs, 943 words of the manuscript
+    100 signs, 1007 words of the manuscript
 
     group                     signs with the same stem
-    all                          15 / 57    26.3%
+    all                          21 / 100   21.0%
     tier A                        4 / 13    30.8%
-    tier B                        2 / 13    15.4%
-    tier C                        5 / 16    31.2%
+    tier B                        2 / 17    11.8%
+    tier C                        6 / 26    23.1%
     tier D                        4 / 14    28.6%
-    A+B, printed as read          6 / 26    23.1%
-    C+D, printed word*            9 / 30    30.0%
-    theirs a function word        0 / 14     0.0%
-    theirs a content word        15 / 43    34.9%
+    A+B, printed as read          6 / 30    20.0%
+    C+D, printed word*           10 / 40    25.0%
+    theirs a function word        0 / 16     0.0%
+    theirs a content word        21 / 84    25.0%
 
-    shuffled   mean 0.58 of 57 (sd 0.75)    19.2 sigma
+    shuffled   mean 0.54 of 100 (sd 0.72)    28.6 sigma
 
-Four of the fifteen share a stem with the sense reversed: this project read
+Four of the twenty-one share a stem with the sense reversed: this project read
 *take*, *know* and *be damned* where they read *not take*, *not know* and
-*not damned*. With those taken out, 11 of 57 agree. Their reading begins
+*not damned*. With those taken out, 17 of 100 agree. Their reading begins
 with *not* on ten of the signs, and this project's carried the negative on
 one. The largest single miss is *and then* for their *and said*, 337 places.
 
@@ -1220,6 +1224,45 @@ rows are not a result, because its instrument fails on Király and Tokai's own
 words. Test 13's counts and its FAIL did not move. The seed spread was run on
 the readings of 6 December and has not been rerun.
 
+## Nine runs rerun — 2026-12-28
+
+Two readings were added on 28 December and 43 were marked superseded. At
+025v:4 and 122r:2 a sign stands in a sentence the codex writes twice, and the
+other copy has a word already read in that place: *Gabriel* went in at tier
+A and *slime (of the earth)* at tier D. The 43 are signs where Király and
+Tokai's dictionary cites the line for a word of their own, found by checking
+every such citation against the page (Aleksandr Kudryavtsev sent the first
+list). Twenty-nine were bracketed guesses, most of them one half of a word
+cut by a line's end; fourteen were readings of tiers B and C. That moved nine saved
+runs. Each was rerun on the readings as they stand, with the same seeds and
+the same bars, and the diff of every one was read before this was written.
+As before, Tests 6, 8 and 9 moved by more than two readings could move them
+on their own: the list of signs is two longer and the fixed seed dealt
+differently.
+
+    test   figure                              27 December      28 December
+    1      C+D signs / rate / sigma        27 / 35.6% / 5.3   26 / 35.9% / 6.3
+    2      G signs / sigma                    663 / 1.5         662 / 1.8
+    5      readings excluded as circular       628              653
+    6      A+B signs / sigma               677 / 9.1          678 / 11.3
+    7      recovery sigma, hundred shuffles    12.1             10.3
+    8      passage sigma (absolute)        28.1 (5.4%)      12.9 (6.0%)
+    8      recovery sigma (absolute)        2.9 (0.7%)      10.7 (0.6%)
+    9      A+B sigma / of K&T's rate        8.4 / 130%       7.2 / 126%
+    9      C+D fit / sigma                 27.1% / 6.5      26.4% / 9.5
+    13     companion, A/B signs            83 of 677        83 of 678
+    19     signs / same stem / rate        57 / 15 / 26.3%  100 / 21 / 21.0%
+
+No verdict changed. The second stage of Test 8 is over 5 sigma on its
+declared seed this time, at 10.7. That is the fifth value in five reruns
+(13.9, 4.2, 8.4, 2.9, 10.7): the stage stays SEED-DEPENDENT and its PASS
+stays withdrawn. Test 9's A+B row is lower, at 7.2 sigma, and still clears
+both parts of its bar. Test 2's rows are not a result, because its
+instrument fails on Király and Tokai's own words. Test 13's FAIL did not
+move. Test 19 is now scored on 100 signs, and its rate fell from 26.3% to
+21.0%: of the 43 added, six share a stem with their word. The seed spread
+was run on the readings of 6 December and has not been rerun.
+
 ## Seven runs rerun — 2026-12-27
 
 One reading was added on 27 December and one bracketed guess was marked
@@ -1304,14 +1347,14 @@ fails on Király and Tokai's own words.
     The readings:
     Test 1  | source presence, evidence-excluded folios | A+B 9.4 sigma; 95% of K&T's own rate, after correcting compact folio references; selection-conditioned | reported, not a verdict
     Test 5  | K&T's own sentence translations | A+B 13.9 sigma; 159% of K&T | PASS
-    Test 6  | word order, evidence-excluded folios | A+B 9.1 sigma on the declared seed, median 6.6 sigma over twenty seeds, after correcting compact folio references; selection-conditioned | reported, not a verdict
+    Test 6  | word order, evidence-excluded folios | A+B 11.3 sigma on the declared seed, median 6.6 sigma over twenty seeds, after correcting compact folio references; selection-conditioned | reported, not a verdict
     Test 2  | part of speech from context | the instrument fails on K&T's own words (68.3% against a needed 70%; 4.7 sigma against a needed 5); the readings were never scored | NO VERDICT
     Test 3  | the blindfold, run clean | 4 of 24 strict, 16.7%; the declared band for that result was 15-30%, and its declared consequence, tier C passage readings become tier D, was applied | IN BAND
     Test 4  | illustrations as an independent check | The scan could not be matched reliably to the transcribed pages, so the illustration check could not run. | BLOCKED
-    Test 7  | K&T's words removed | reads 11.8% from this project's readings alone, by design: the readings extend the dictionary. Recovery of a hidden K&T word: 12.1 sigma against a declared 5, on a hundred-shuffle control, and 7.3 sigma or more on each of twenty other seeds; the ten-shuffle runs gave 4.4 before the variant fix and 8.4 after, and all three are kept | PASS
-    Test 8  | bootstrap from a random 30%, which passage | 28.1 sigma (5.4% absolute) on the declared seed; 7.6 sigma or more on each of twenty other seeds, median 16.9 sigma | PASS
-    Test 8  | the same, hidden signs recovered | 2.9 sigma (0.7% absolute) on the declared seed; the same seed gave 8.4, 4.2 and 13.9 on lists a few signs different; 5 sigma is reached on 6 of twenty other seeds, median 3.7 sigma; the earlier PASS is withdrawn and stays withdrawn | SEED-DEPENDENT
-    Test 9  | hidden 70% validated by the 30% | A+B 8.4 sigma; 130% of K&T's own rate; 7.6 sigma or more on each of twenty other seeds | PASS
+    Test 7  | K&T's words removed | reads 11.8% from this project's readings alone, by design: the readings extend the dictionary. Recovery of a hidden K&T word: 10.3 sigma against a declared 5, on a hundred-shuffle control, and 7.3 sigma or more on each of twenty other seeds; the ten-shuffle runs gave 4.4 before the variant fix and 8.4 after, and all three are kept | PASS
+    Test 8  | bootstrap from a random 30%, which passage | 12.9 sigma (6.0% absolute) on the declared seed; 7.6 sigma or more on each of twenty other seeds, median 16.9 sigma | PASS
+    Test 8  | the same, hidden signs recovered | 10.7 sigma (0.6% absolute) on the declared seed; the same seed gave 2.9, 8.4, 4.2 and 13.9 on lists a few signs different; 5 sigma is reached on 6 of twenty other seeds, median 3.7 sigma; the earlier PASS is withdrawn and stays withdrawn | SEED-DEPENDENT
+    Test 9  | hidden 70% validated by the 30% | A+B 7.2 sigma; 126% of K&T's own rate; 7.6 sigma or more on each of twenty other seeds | PASS
 
     After the outside review by Gemini 2.5 Pro and Grok 4.7, same day:
     Test 11 | passage map from K&T's words alone | median rank 25 of 1,334; top-1 12.7%; p 8e-29 | PASS
@@ -1325,7 +1368,7 @@ fails on Király and Tokai's own words.
     Test 15 | passage identification, outside reader | chapter level 9 of 20 against 0 of 20 shuffled; p 0.002 | PASS
     Test 17 | memory check on Test 15's reader | Given only folio numbers, the reader recalled 0 of 20 chapters and declined 19. The threshold for showing memory was at least 3 correct answers and p < 0.01. | NO MEMORY SHOWN
     Test 18 | two blind models, reader and judge | K&T's known words transfer to another chapter 46.5% against 33.3% chance, p 0.015, short of the declared 0.01; the reader lands on the project's word 12.7% of the time and on K&T's 14.1% | NO VERDICT
-    Test 19 | readings Király and Tokai turned out to have read themselves | 57 signs scored against their entries, found after the readings were made: 15 share a stem, 26.3%, against 0.58 of 57 shuffled, 19.2 sigma; 11 agree once four reversed senses are taken out; tiers A and B 23.1%, C and D 30.0%; no bar, the pairs were seen first | reported, not a verdict
+    Test 19 | readings Király and Tokai turned out to have read themselves | 100 signs scored against their entries, found after the readings were made: 21 share a stem, 21.0%, against 0.54 of 100 shuffled, 28.6 sigma; 17 agree once four reversed senses are taken out; tiers A and B 20.0%, C and D 25.0%; no bar, the pairs were seen first | reported, not a verdict
     Test 20 | a source found from the reading, judged blind | two outside models, shown the story of 154v–158v as published on 22 September and twenty tales of the Gesta Romanorum, each name tale 5 in 5 of 5 trials, and in 0 of 5 on control pages; chance is 1 in 20 | PASS
 
     Proposed by Torsten Timm (2026), run by this edition with bars declared before each run:
@@ -1348,7 +1391,7 @@ fails on Király and Tokai's own words.
     INCONCLUSIVE means the result fell between the declared PASS and FAIL thresholds or
     changed between equally good ways of running the test. It is not counted as PASS.
 
-Where that leaves the 677 tier A/B readings. The passage map survives
+Where that leaves the 678 tier A/B readings. The passage map survives
 without them (Test 11), so the tests still have a target. Test 9 retains its
 PASS, while Tests 1 and 6 are selection-conditioned diagnostics rather than
 independent confirmation. Test 5 likewise measures agreement with K&T's
