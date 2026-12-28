@@ -22,7 +22,7 @@ Outside Paradise, the Lord God formed man from the slime of the earth, and man b
 
 Adam slept in Paradise. When the first hour was over, the Holy Spirit entered Paradise and said, “This is the garden.” There the Lord God took Adam’s rib and made Eve. The angel called Eve “your mother.” Then Adam laughed and said, “Bone of bone—two souls, yet one.” (003r–003v)
 
-The fifth time the angel spoke, he said that the Lord God had left heaven before the appointed day. That day Eve went through Eden and came to a tree. What tree was it? The one the Lord God had pointed out when he gave his command. A serpent was on that tree. “Eat this fruit,” the serpent told Eve. “We must not eat it,” Eve answered. “The Master told Adam and me not to.” Again the serpent urged her to eat, and Adam with her. Eve ate, and Adam ate of the same fruit. They knew evil and good, as the Lord God knows. The serpent had plucked the fruit, and Eve had taken it. At once their eyes were opened. Eve saw that Adam was naked, and both were ashamed. (003v, 001r)
+The fifth time the angel spoke, he said that the Lord God had left heaven before the appointed day. Then Eve went through Eden and came to a tree. What tree was it? The one the Lord God had pointed out when he gave his command. A serpent was on that tree. “Eat this fruit,” the serpent told Eve. “We must not eat it,” Eve answered. “The Master told Adam and me not to.” Again the serpent urged her to eat, and Adam with her. Eve ate, and Adam ate of the same fruit. They knew evil and good, as the Lord God knows. The serpent had plucked the fruit, and Eve had taken it. At once their eyes were opened. Eve saw that Adam was naked, and both were ashamed. (003v, 001r)
 
 The sixth time God’s angel spoke to Elijah the prophet, he said, “Elijah, Satan committed this deadly sin.” Satan had been commanded to bow before the Father of heaven, the Lord from heaven. The seventh time, the angel said to Elijah, “The Lord God came down from heaven into the land of Eden.” (001r)
 
@@ -122,7 +122,7 @@ The shepherd went to Bethlehem. The sheep knelt, and so did everyone else. Then 
 
 The fifth witness is the sky and the earth, the sun and the moon. When the Lord Christ was crucified, the earth quaked and the rocks split. The sun and the moon were eclipsed, every tree in the world humbled itself, and every creature mourned. All five witnesses confessed in sorrow that the Lord Jesus is the true Son of God. His many miracles bear witness too. The Lord suffered, and the Jews crucified him. (025v–026v)
 
-The Lord God spoke to Abraham the patriarch through an angel, announcing that the holy day was coming. He spoke to the blessed Virgin Mary through the angel Gabriel, and to the aged Saint Joseph. Everyone who believes that the Lord is the true Son of the living God is saved; no believer is damned. Whoever does not believe is not saved, but condemned. Abraham the forefather was the first to confess this. Later, Saint Anne confessed it too. (026v)
+The Lord God spoke to Abraham the forefather through an angel. He spoke to the blessed Virgin Mary through the angel Gabriel, and to the aged Saint Joseph. Everyone who believes that the Lord is the true Son of the living God is saved; no believer is damned. Whoever does not believe is not saved, but condemned. Abraham the forefather was the first to confess this. Later, Saint Anne confessed it too. (026v)
 
 Then the blessed Virgin Mary confessed it. God’s angel spoke to her, and she conceived and gave birth. The count of years was then five thousand one hundred and sixty-five. The Father of heaven saw the whole world hidden in darkness. He opened heaven and sent the angel Gabriel to the blessed Virgin Mary. (027r)
 
@@ -580,7 +580,7 @@ But the Lord God blesses anyone who is righteous and shows the same mercy to God
 
 Let all the world please the Father and his Son. Pray to the Virgin Mary and believe: the Father hears those throughout the world who call upon the Lord. The righteous person believes. The apostle writes that everyone sins; let the sinner go to the Virgin Mary and ask for mercy. Ask Mary to pray to her son, the fruit she bore for all the world. The Lord Christ carried out the Father’s command among the people and showed mercy for their many sins. (140v–141r)
 
-A father of the church says that our Creator has mercy on sinners. Those who keep God’s commandment and do not sin are saved through many sufferings, forever and ever. Amen. Their names are written in the land of heaven until death. At death they are there, body and soul, forever and ever. Amen. (141r–141v)
+A father of the church says that our Creator has mercy on sinners. Those who keep God’s commandment and do not sin are saved through many sufferings, forever and ever. Amen. Our names are written in the land of heaven until death. At death we are there, body and soul, forever and ever. Amen. (141r–141v)
 
 There was a baptized woman in Rome who received God’s body twice each day. She fasted for half of forty days and kept fasting for many years. Wishing to give thanks to the Lady, she fasted and received the holy host. The woman cried out. She carried the host with her, and when she ate it, her hunger left her at once. For many years she ate no bread but was fed on Christ in heaven above and on the Holy Spirit. (141v–142r)
 
@@ -696,7 +696,7 @@ When Jesus left, John’s apostles asked him, “Master, we fast and the Pharise
 
 “Master, Jairus’s daughter is dying,” the apostles said to Jesus. Jairus, a leader, took Jesus with him to his house, and a great crowd followed. (170v–171r)
 
-Among them was a woman who had suffered from bleeding for twelve years. “How can I touch the hem of the Lord’s clothes with my own hands and be healed?” she said. She touched his clothes, and in that hour her illness left her. Jesus looked toward the crowd. (171r)
+Among them was a woman who had suffered from bleeding for twelve years. “How can I touch the hem of the Lord’s clothes with my own hands and be healed?” she said. She touched the hem of his clothes, and her illness left her. Jesus looked toward the crowd. (171r)
 
 Jesus did not say, “I healed this woman.” He said, “This woman’s faith has healed her.” He went on with Jairus, the apostles, the woman and the Jews to Jairus’s house. There he found many people grieving. “Make room. The girl is not dead; she is asleep.” The Jews laughed at him. Jesus told Jairus, “Send these people out.” They were put outside, and Jesus remained with the girl’s father and mother. “Servant, rise,” he said. The Virgin Mary was there when the girl rose and sat up. The girl said, “Look, the Lord is coming. He is the descendant the prophet foretold, the one who pleases the Lord. Look, the Lord is coming.” (171v–172r)
 
