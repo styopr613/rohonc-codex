@@ -8,7 +8,7 @@ verifies the exact source inputs and never contacts an outside model API.
 
 The question: Király and Tokai’s online dictionary gives meanings for 841 of its 885 distinct codes. This
 project added 927 readings on top (tiers A–D) and 844 bracketed
-restorations (tier G), which are counted as readings nowhere. Of these, 70
+restorations (tier G), which are counted as readings nowhere. Of these, 69
 readings and 30 restorations have since been replaced on the page by Király
 and Tokai's own reading of the sign; they stay in the file, marked, and the
 tests below are run on the readings as they were made, those included. Are
@@ -710,8 +710,8 @@ glosses shuffled among the signs, 2,000 times. Four more were added on
 one on 22 December, one on 27 December, and 23 on 28 December, when every
 line their entries cite was checked against the page: most of the 23 were
 bracketed guesses, many of them one half of a word cut by a line's end and
-guessed as a word on its own. Twenty more records were marked that day and
-are not scored, because their own evidence already named the dictionary:
+guessed as a word on its own. Nineteen more records marked that day are
+not scored, because their own evidence already named the dictionary:
 the word had been taken from an entry of theirs or built on a piece of one.
 The program lists them apart. The 57 marked before that day were not traced
 one by one.
@@ -1239,7 +1239,9 @@ own evidence already named the dictionary, because the word had been taken
 from an entry of theirs or built on a piece of one. Five of the six new
 matches were among the twenty. They are now listed apart and left out of
 every count. The 57 records marked before that day were not traced one by
-one.
+one. Later that day one of the twenty, *fell among* at 105v:11, was put back
+on the page because it reads better there, so nineteen are now listed apart.
+No scored figure moved.
 
     test   figure                         first count        recounted
     19     signs / same stem / rate       100 / 21 / 21.0%   80 / 16 / 20.0%

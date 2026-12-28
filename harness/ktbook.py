@@ -477,8 +477,7 @@ words on either side of the hole. Counted as read nowhere.
 
 **[…]** — dark: no reading and no honest guess.
 
-**word?** — a whole word followed by a question mark is uncertain. On question
-words it can mark the question itself.
+**why?** — the question word: how, why, who and the like.
 
 The notes give this project's own readings a tier. Tiers A and B print as
 read: A survives every place the sign stands, B survives most, with the rest

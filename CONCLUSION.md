@@ -268,7 +268,7 @@ itself against Király and Tokai's dictionary, so a reviewer can rerun it.
       G  a guess, never counted as read                     844
 
       of these, replaced on the page by a reading of K&T's own
-      and kept as tested: 70 of A to D, 30 of G
+      and kept as tested: 69 of A to D, 30 of G
 
     THE 927 READINGS THAT ARE NOT GUESSES, BY WHERE THEY CAME FROM
 
@@ -300,8 +300,8 @@ apparatus every damaged classical text uses --
     [word]    restored: a guess from the folio's source and its neighbours
     [...]     dark
 
-    read                             28,646    95.5%
-    read from one passage, marked *     417     1.4%
+    read                             28,644    95.5%
+    read from one passage, marked *     419     1.4%
     restored, in brackets               922     3.1%
     dark, printed as an ellipsis         12     0.0%
 

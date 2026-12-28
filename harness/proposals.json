@@ -7496,7 +7496,7 @@
   "tier": "A"
  },
  "6e8": {
-  "evidence": "SUPERSEDED 2026-12-28 (not scored in Test 19: this record's own evidence already named their dictionary): Király and Tokai read this sign where it stands as 'meet' (their entries cite the lines; where a line's end cuts the word, the two halves are read together); the published pages print their reading (glossfix.json). This reading is kept here as tested. K&T's 'appear, come along, meet' (6e2) is cited by them at 105v11, this word's only line; 6e8 for 6e2. 'went down ... to Jericho ... and then [fell among] robbers' 105v:9-11 = Luke 10:30",
+  "evidence": "K&T's 'appear, come along, meet' (6e2) is cited by them at 105v11, this word's only line; 6e8 for 6e2. 'went down ... to Jericho ... and then [fell among] robbers' 105v:9-11 = Luke 10:30. Király and Tokai's own word is 'meet'; for a day (1.60.0) the page printed that. Put back 2026-12-28: the line is Luke's sentence, and ours reads better on it.",
   "gloss": "fell among",
   "n": 1,
   "tier": "B"
@@ -10297,7 +10297,7 @@
   "tier": "G"
  },
  "a73ae0": {
-  "evidence": "K&T's vocative particle (69cae0) cites its spellings line by line: 006v10, 142r10, 143r05, 150v01, 169r07 under 'vocative particle oh' and 119v03, 138r09, 157r04, 211r05 under a second sense they gloss '? wish, desire'. Those nine lines are exactly this word's nine occurrences. Rendered 'oh'; their second sense is on the record and is not chosen here",
+  "evidence": "K&T's vocative particle (69cae0) cites its spellings line by line: 006v10, 142r10, 143r05, 150v01, 169r07 under 'vocative particle oh' and 119v03, 138r09, 157r04, 211r05 under a second sense they gloss '? wish, desire'. Those nine lines are exactly this word's nine occurrences. Rendered 'oh'; their second sense is on the record and is not chosen here. 2026-12-28, line by line: 'wish' printed at 138r09, 157r04 and 211r05, where it reads better; 'oh' at 119v03, the shepherd's joy at finding the sheep.",
   "gloss": "oh",
   "n": 9,
   "tier": "A"

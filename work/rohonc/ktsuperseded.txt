@@ -102,10 +102,9 @@ THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
    'not take' as the same stem. 4 of the 16 strict hits are such a pair, with
    the sense reversed; with those taken out, 12 of 80 signs agree.)
 
-  NOT SCORED  20 records whose own evidence already named their dictionary
+  NOT SCORED  19 records whose own evidence already named their dictionary
   (added 2026-12-28; 5 of them share a stem with their reading)
   B        1  rejoiced                      sheep                  -
-  B        1  fell among                    meet                   -
   C        1  rise                          be saved               -
   C        1  believe                       clothes                -
   C        1  hell                          hell                   same

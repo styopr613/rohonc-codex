@@ -2809,7 +2809,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  7  [?] and you ~exist somebody angel [?]
  8  somebody angel out and [?] [?] but [?] among you
  9  capture [?] [?] crucify somebody angel and
-10  [?] hunger? die and exist many misery [?]
+10  [?] hunger die and exist many misery [?]
 
 
 === 110v ===
@@ -3004,7 +3004,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  5  people to-John [?] go-farm this-John
  6  on-learn on sleep learn exist farm [?] [?] speak
  7  and farm holy-John baptize and have this-farm you
- 8  farm farm plough? and conceive and righteous of-farm suffering
+ 8  farm farm plough and conceive and righteous of-farm suffering
  9  living and poor_man_of_God = donate exist-farm have_mercy-farm
 10  and righteous-farm exist you [?] land
 
@@ -3609,7 +3609,7 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
 === 142r ===
  1  [?] grab and shout-to [?] [?] baptize
  2  and then carry host and then [?] baptize [?] exist
- 3  grab on-place hunger? leave [?] bread
+ 3  grab on-place hunger leave [?] bread
  4  eat [?] baptize many year [?] [?] [?] baptize understand
  5  Christ on-heaven [?] holy-spirit to-spirit from [?]
  6  [?] ~half exist two [?] baptize head inside [?]
@@ -4034,10 +4034,10 @@ declared variant spellings (3.8%), 5373 have no reading (17.9%).  Lines with eve
  2  two somebody shout-to Master [?] and Lord go before
  3  time love two somebody evil suffering Lord every
  4  die [?] many suffering ~and begin two somebody
- 5  evil ask inside [?] food? and
+ 5  evil ask inside [?] food and
  6  then two somebody evil exist [?]
- 7  Lord-Jesus inside [?] food? because [?]
- 8  Lord-Jesus from [?] food? scatter
+ 7  Lord-Jesus inside [?] food because [?]
+ 8  Lord-Jesus from [?] food scatter
  9  in_turn from two somebody [?] baptize spirit redeem Lord_God
 
 

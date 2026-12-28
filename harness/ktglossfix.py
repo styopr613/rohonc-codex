@@ -11,13 +11,17 @@ ktlinecite.py finds the candidates. It no longer decides them: run as a rule
 it kept picking the wrong sense (2026-09-28) and was replaced by this table.
 
 The rules the decisions follow:
-  1. Their word for a line beats our own reading, our cut of the sign, a
-     variant mapping, or the sense-fit pick.
-  2. Where their entry names the sense for that line, that sense prints, not
-     the entry's first sense.
-  3. A citation they mark "?" beats our readings and any sense of theirs that
-     cites no line of this sign; it does not replace a sense they cite for
-     that line. A citation marked "??" replaces only our readings.
+  1. A reading goes in because it reads better on the line, not because of
+     whose it is. Their word replaces ours only where theirs reads better;
+     where ours does, ours prints, and a note on the folio can say what they
+     read there. (Corrected 2026-12-28. This rule used to say that their
+     word beats ours, which was never the owner's rule. Every row where
+     theirs had replaced ours was read again on its line that day.)
+  2. Where their entry names the sense for that line, that sense is the one
+     to weigh, not the entry's first sense.
+  3. Their "?" and "??" are not carried to the page and do not decide
+     anything. Every reading here is a suggestion that fits; it stands while
+     it fits.
   4. Where they list the whole sign as a spelling of one word, that word
      prints alone (then, not then-exist). Where their own analysis splits it
      (to-go, their example of the prefix "to"), the split stays.

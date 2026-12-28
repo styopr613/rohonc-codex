@@ -87,7 +87,7 @@ transcription splits in two.
 |---|---|
 | `word` | read |
 | `word*` | read from one passage, with nothing in the book able to refuse it |
-| `word?` | a reading marked uncertain, by Király and Tokai or here; after how, why, who and the like it is the question word |
+| `why?` | the question word: how, why, who and the like |
 | `[word]` | **restored** -- a guess from the folio's source and its neighbours |
 | `[...]` | dark: no reading, and no honest guess |
 | `=` | this sign belongs to the phrase just before it: Király and Tokai read the signs together |
@@ -189,6 +189,11 @@ def own_english(line, pg):
 # because the rows keep every sign on the page, cancelled or not, and a reader
 # of 171r:4 otherwise sees the old nine and the new twelve as one number.
 CANCEL_NOTE = re.compile(r"^> (Lines? \d[^\n]*(?:struck out|blotted out|painted over)[^\n]*)$")
+# A note that says what Király and Tokai read where this edition prints its own
+# word: "> Line 11: Király and Tokai read «fell among» as «meet»." Printed in
+# the same place; it names no cancellation, so it is not checked against one.
+# (2026-12-28)
+READ_NOTE = re.compile(r"^> (Lines? \d+: [^\n]*Király and Tokai (?:read|take)[^\n]*)$")
 
 
 def note_rows(note):
@@ -263,6 +268,11 @@ def main(argv):
         if named != marked.get(pg, set()):
             raise SystemExit(f"ktreader: {pg} cancelled rows {sorted(marked.get(pg, ()))} "
                              f"but the notes name {sorted(named)}")
+
+    for m in re.finditer(r"^## (\d{3}[rv]) — [^\n]*\n(.*?)(?=^## |\Z)", txt, re.M | re.S):
+        for l in m.group(2).splitlines():
+            if READ_NOTE.match(l) and not CANCEL_NOTE.match(l):
+                cnote.setdefault(m.group(1), []).append(READ_NOTE.match(l).group(1))
 
     n = Counter()
     pages = []
