@@ -8,8 +8,11 @@ verifies the exact source inputs and never contacts an outside model API.
 
 The question: Király and Tokai’s online dictionary gives meanings for 841 of its 885 distinct codes. This
 project added 927 readings on top (tiers A–D) and 844 bracketed
-restorations (tier G), which are counted as readings nowhere. Are the
-additions true?
+restorations (tier G), which are counted as readings nowhere. Of these, 70
+readings and 30 restorations have since been replaced on the page by Király
+and Tokai's own reading of the sign; they stay in the file, marked, and the
+tests below are run on the readings as they were made, those included. Are
+the additions true?
 
 Every earlier check was run by the process that made the readings. These
 were designed to break that. Test 16 comes first: it checks the transcription
@@ -704,29 +707,33 @@ had scored it. It is a census: all 51 are scored, agreeing or not. Strict
 rule: this project's gloss and theirs share a content stem. Control: their
 glosses shuffled among the signs, 2,000 times. Four more were added on
 21 December, when their 2018 and 2026 translations were read against ours,
-one on 22 December, one on 27 December, and 43 on 28 December, when every
-line their entries cite was checked against the page: 29 of the 43 were
+one on 22 December, one on 27 December, and 23 on 28 December, when every
+line their entries cite was checked against the page: most of the 23 were
 bracketed guesses, many of them one half of a word cut by a line's end and
-guessed as a word on its own.
+guessed as a word on its own. Twenty more records were marked that day and
+are not scored, because their own evidence already named the dictionary:
+the word had been taken from an entry of theirs or built on a piece of one.
+The program lists them apart. The 57 marked before that day were not traced
+one by one.
 
-    100 signs, 1007 words of the manuscript
+    80 signs, 987 words of the manuscript
 
     group                     signs with the same stem
-    all                          21 / 100   21.0%
+    all                          16 / 80    20.0%
     tier A                        4 / 13    30.8%
-    tier B                        2 / 17    11.8%
-    tier C                        6 / 26    23.1%
+    tier B                        2 / 15    13.3%
+    tier C                        5 / 21    23.8%
     tier D                        4 / 14    28.6%
-    A+B, printed as read          6 / 30    20.0%
-    C+D, printed word*           10 / 40    25.0%
+    A+B, printed as read          6 / 28    21.4%
+    C+D, printed word*            9 / 35    25.7%
     theirs a function word        0 / 16     0.0%
-    theirs a content word        21 / 84    25.0%
+    theirs a content word        16 / 64    25.0%
 
-    shuffled   mean 0.54 of 100 (sd 0.72)    28.6 sigma
+    shuffled   mean 0.52 of 80 (sd 0.70)    22.0 sigma
 
-Four of the twenty-one share a stem with the sense reversed: this project read
+Four of the sixteen share a stem with the sense reversed: this project read
 *take*, *know* and *be damned* where they read *not take*, *not know* and
-*not damned*. With those taken out, 17 of 100 agree. Their reading begins
+*not damned*. With those taken out, 12 of 80 agree. Their reading begins
 with *not* on ten of the signs, and this project's carried the negative on
 one. The largest single miss is *and then* for their *and said*, 337 places.
 
@@ -735,15 +742,15 @@ at before the program was written, so nothing set here would be a
 prediction. It is reported as a measurement.
 
 What it says. Where the answer later turned up, this project's own reading
-agreed with it about one time in four, far above a shuffle and far below
+agreed with it about one time in five, far above a shuffle and far below
 what "survives every occurrence" suggests, and tier A did no better than
-tier D. What it does not say. None of the 51 is printed: every one was
+tier D. What it does not say. None of the 80 is printed: every one was
 replaced by their reading the day it was found, so the book is not wrong at
-these places. And the 51 are not a fair sample of what remains. They are
-signs Király and Tokai could read, a quarter of them function words, where
+these places. And the 80 are not a fair sample of what remains. They are
+signs Király and Tokai could read, a fifth of them function words, where
 this project scored nothing; the readings that remain are mostly nouns and
-names that stand once or twice, and on content words the rate here is two
-in five. It is the only measured rate there is for a reading of this
+names that stand once or twice, and on content words the rate here is one
+in four. It is the only measured rate there is for a reading of this
 project's against a key it had not seen, and it is the number to hold
 against the readings that remain.
 
@@ -1224,6 +1231,22 @@ rows are not a result, because its instrument fails on Király and Tokai's own
 words. Test 13's counts and its FAIL did not move. The seed spread was run on
 the readings of 6 December and has not been rerun.
 
+## One run recounted — 2026-12-28
+
+Test 19 was recounted the same day. Twenty of the 43 records marked on 28
+December had not been read before Király and Tokai's answer was seen: their
+own evidence already named the dictionary, because the word had been taken
+from an entry of theirs or built on a piece of one. Five of the six new
+matches were among the twenty. They are now listed apart and left out of
+every count. The 57 records marked before that day were not traced one by
+one.
+
+    test   figure                         first count        recounted
+    19     signs / same stem / rate       100 / 21 / 21.0%   80 / 16 / 20.0%
+    19     shuffle control                28.6 sigma         22.0 sigma
+
+No other run moved.
+
 ## Nine runs rerun — 2026-12-28
 
 Two readings were added on 28 December and 43 were marked superseded. At
@@ -1368,7 +1391,7 @@ fails on Király and Tokai's own words.
     Test 15 | passage identification, outside reader | chapter level 9 of 20 against 0 of 20 shuffled; p 0.002 | PASS
     Test 17 | memory check on Test 15's reader | Given only folio numbers, the reader recalled 0 of 20 chapters and declined 19. The threshold for showing memory was at least 3 correct answers and p < 0.01. | NO MEMORY SHOWN
     Test 18 | two blind models, reader and judge | K&T's known words transfer to another chapter 46.5% against 33.3% chance, p 0.015, short of the declared 0.01; the reader lands on the project's word 12.7% of the time and on K&T's 14.1% | NO VERDICT
-    Test 19 | readings Király and Tokai turned out to have read themselves | 100 signs scored against their entries, found after the readings were made: 21 share a stem, 21.0%, against 0.54 of 100 shuffled, 28.6 sigma; 17 agree once four reversed senses are taken out; tiers A and B 20.0%, C and D 25.0%; no bar, the pairs were seen first | reported, not a verdict
+    Test 19 | readings Király and Tokai turned out to have read themselves | 80 signs scored against their entries, found after the readings were made: 16 share a stem, 20.0%, against 0.52 of 80 shuffled, 22.0 sigma; 12 agree once four reversed senses are taken out; tiers A and B 21.4%, C and D 25.7%; no bar, the pairs were seen first | reported, not a verdict
     Test 20 | a source found from the reading, judged blind | two outside models, shown the story of 154v–158v as published on 22 September and twenty tales of the Gesta Romanorum, each name tale 5 in 5 of 5 trials, and in 0 of 5 on control pages; chance is 1 in 20 | PASS
 
     Proposed by Torsten Timm (2026), run by this edition with bars declared before each run:
@@ -1399,7 +1422,7 @@ translations, which were available while the readings were made. The loop
 run blind on rotated pages (Test 14) produced nothing when handed the wrong
 passage. The guesses are measured by Test 3: one in six strict, one in
 three lenient. The one outside key that arrived after the readings were
-made (Test 19) agreed with them about one time in four on the 57 signs it
+made (Test 19) agreed with them about one time in five on the 80 signs it
 covers.
 
 Also on record, from earlier the same day: K&T's own citations land on the

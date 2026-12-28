@@ -267,6 +267,9 @@ itself against Király and Tokai's dictionary, so a reviewer can rerun it.
       D  a single occurrence, read from one line             53
       G  a guess, never counted as read                     844
 
+      of these, replaced on the page by a reading of K&T's own
+      and kept as tested: 70 of A to D, 30 of G
+
     THE 927 READINGS THAT ARE NOT GUESSES, BY WHERE THEY CAME FROM
 
       anchored on a K&T entry        514 signs  55.4%

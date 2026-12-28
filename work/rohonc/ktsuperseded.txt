@@ -1,5 +1,5 @@
 THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
-  100 signs, 1007 words of the manuscript
+  80 signs, 987 words of the manuscript
 
   tier  words  ours                          theirs                 strict
   A       38  law                           commandment            -
@@ -29,9 +29,7 @@ THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
   B        4  rejoiced                      sheep                  -
   B        4  rejoiced                      sheep                  -
   B        3  exist                         not                    -
-  B        1  rejoiced                      sheep                  -
   B        1  evil                          misunderstand          -
-  B        1  fell among                    meet                   -
   C       24  heaven                        heaven                 same
   C       15  condemned                     crucify                -
   C       11  with                          Peter                  -
@@ -49,15 +47,10 @@ THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
   C        2  and his name                  to whom                -
   C        2  giveth light                  lamp                   -
   C        2  receive                       twice                  -
-  C        1  rise                          be saved               -
   C        1  that                          Herod                  -
-  C        1  believe                       clothes                -
   C        1  whosoever_liveth              the living             -
   C        1  from_the_eternal              heaven                 -
   C        1  today                         onto Olivet            -
-  C        1  hell                          hell                   same
-  C        1  man                           prodigalize            -
-  C        1  man                           Nicodemus              -
   D       36  world                         world                  same
   D       21  he is                         as                     -
   D       19  people                        world                  -
@@ -77,49 +70,59 @@ THE SUPERSEDED READINGS, SCORED AGAINST KIRALY AND TOKAI'S OWN
   G        2  for_what                      riches, fortune        -
   G        2  arise                         Joseph                 -
   G        1  and_then                      before                 -
-  G        1  nothing                       grape                  -
-  G        1  lame                          cripple or lame        same
-  G        1  forgave_the_debt              righteous              -
   G        1  holy                          very old               -
-  G        1  where                         where                  same
   G        1  fell_asleep                   take part, participate -
-  G        1  spoke                         speak                  -
   G        1  came                          emperor                -
   G        1  slow_of_heart                 Abel                   -
   G        1  patiently                     God                    -
   G        1  spread_their_garments         tree branch            -
-  G        1  upon_an_ass                   donkey                 -
   G        1  to_Paradise                   gate                   -
   G        1  from_heaven                   sky, heaven            same
   G        1  preached                      Bethany                -
-  G        1  bondage                       bondage, captivity     same
   G        1  from_the_cross                mount                  -
   G        1  understand                    Joseph                 -
+  G        1  hands_and                     Peter                  -
+
+  group              signs same        words same
+  all                    16 / 80   20.0%    120 /  987   12.2%
+  tier A                  4 / 13   30.8%      5 /   65    7.7%
+  tier B                  2 / 15   13.3%     14 /  607    2.3%
+  tier C                  5 / 21   23.8%     45 /  128   35.2%
+  tier D                  4 / 14   28.6%     55 /  165   33.3%
+  A+B, printed as read    6 / 28   21.4%     19 /  672    2.8%
+  C+D, printed word*      9 / 35   25.7%    100 /  293   34.1%
+  theirs a function word  0 / 16    0.0%      0 /  461    0.0%
+  theirs a content word  16 / 64   25.0%    120 /  526   22.8%
+
+  CONTROL  their glosses shuffled among the signs, 2,000 times
+    observed 16 of 80   shuffled mean 0.52 (sd 0.70)   22.0 sigma
+
+  their reading begins with 'not': 10 signs, 26 words; ours carried the negative in 1
+  (added after the first run, 2026-11-13: the strict rule counts 'take' and
+   'not take' as the same stem. 4 of the 16 strict hits are such a pair, with
+   the sense reversed; with those taken out, 12 of 80 signs agree.)
+
+  NOT SCORED  20 records whose own evidence already named their dictionary
+  (added 2026-12-28; 5 of them share a stem with their reading)
+  B        1  rejoiced                      sheep                  -
+  B        1  fell among                    meet                   -
+  C        1  rise                          be saved               -
+  C        1  believe                       clothes                -
+  C        1  hell                          hell                   same
+  C        1  man                           prodigalize            -
+  C        1  man                           Nicodemus              -
+  G        1  nothing                       grape                  -
+  G        1  lame                          cripple or lame        same
+  G        1  forgave_the_debt              righteous              -
+  G        1  where                         where                  same
+  G        1  spoke                         speak                  -
+  G        1  upon_an_ass                   donkey                 -
+  G        1  bondage                       bondage, captivity     same
   G        1  oh_Lord                       Galilee                -
   G        1  the_holy_Trinity              very old               -
   G        1  holy_Paul                     Peter                  -
   G        1  the_Paraclete                 Holy Spirit            -
   G        1  extort                        extort, extorter       same
-  G        1  hands_and                     Peter                  -
   G        1  of_Chosroes                   Khosrow                -
-
-  group              signs same        words same
-  all                    21 / 100   21.0%    125 / 1007   12.4%
-  tier A                  4 / 13   30.8%      5 /   65    7.7%
-  tier B                  2 / 17   11.8%     14 /  609    2.3%
-  tier C                  6 / 26   23.1%     46 /  133   34.6%
-  tier D                  4 / 14   28.6%     55 /  165   33.3%
-  A+B, printed as read    6 / 30   20.0%     19 /  674    2.8%
-  C+D, printed word*     10 / 40   25.0%    101 /  298   33.9%
-  theirs a function word  0 / 16    0.0%      0 /  461    0.0%
-  theirs a content word  21 / 84   25.0%    125 /  546   22.9%
-
-  CONTROL  their glosses shuffled among the signs, 2,000 times
-    observed 21 of 100   shuffled mean 0.54 (sd 0.72)   28.6 sigma
-
-  their reading begins with 'not': 10 signs, 26 words; ours carried the negative in 1
-  (added after the first run, 2026-11-13: the strict rule counts 'take' and
-   'not take' as the same stem. 4 of the 21 strict hits are such a pair, with
-   the sense reversed; with those taken out, 17 of 100 signs agree.)
 
   NO BAR: a measurement, not a gate. The pairs were seen before this was written.

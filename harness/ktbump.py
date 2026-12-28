@@ -183,6 +183,15 @@ def main(argv):
             f"of which: holds one of theirs whole {P['holds']},\n        one glyph from one {P['glyph']}, sits inside one {P['inside']}".replace("\\n", "\n"),
             "CONCLUSION origin of-which", changes)
     s = sub(s, r"judgments flagged as such in the evidence: \d+", f"judgments flagged as such in the evidence: {P['judged']}", "CONCLUSION judged", changes)
+    # readings Király and Tokai turned out to have read themselves stay in the
+    # file, marked SUPERSEDED, and are counted in the tiers above; this line
+    # says how many (2026-12-28)
+    _pj = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "proposals.json"), encoding="utf-8"))
+    _sup = [v["tier"] for k, v in _pj.items() if isinstance(v, dict) and not k.startswith("_")
+            and str(v.get("evidence", "")).startswith("SUPERSEDED")]
+    s = sub(s, r"and kept as tested: \d+ of A to D, \d+ of G",
+            f"and kept as tested: {sum(1 for x in _sup if x in 'ABCD')} of A to D, {_sup.count('G')} of G",
+            "CONCLUSION replaced", changes)
     s = sub(s, r"THE [\d,]+ READINGS THAT ARE NOT GUESSES", f"THE {notg:,} READINGS THAT ARE NOT GUESSES", "CONCLUSION not guesses", changes)
     s = sub(s, r"The [\d,]+ tier G entries are not readings", f"The {L['tiers']['G']:,} tier G entries are not readings", "CONCLUSION tier G prose", changes)
     s = sub(s, r"The [\d,]+ read from a passage are the", f"The {P['s_pas']:,} read from a passage are the", "CONCLUSION passage prose", changes)

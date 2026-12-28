@@ -536,7 +536,9 @@ def main():
     path = os.path.join(OUT, "rohonc_reading_plus.txt")
     with open(path, "w", encoding="utf-8") as f:
         f.write(HEADER.format(mode="First sense only, PLUS this project's proposed readings "
-                              "marked +word (harness/proposals.json, tiers A and B).", **stats))
+                              "marked +word (harness/proposals.json, tiers A and B). A reading there "
+                              "marked SUPERSEDED still prints here as +word; the reader's edition "
+                              "prints Kiraly and Tokai's word in its place.", **stats))
         for p in doc:
             f.write(f"\n\n=== {p.page} ===\n")
             for i, ln in enumerate(p.lines, 1):

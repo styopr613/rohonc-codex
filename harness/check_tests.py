@@ -108,6 +108,16 @@ def opening_counts(txt):
     got = (int(m.group(1)), int(m.group(2)))
     if got != want:
         return [f"the opening says {got[0]} readings / {got[1]} restorations; proposals.json has {want[0]} / {want[1]}"]
+    # how many of those were since replaced by a reading of K&T's own (2026-12-28)
+    s = [v.get("tier") for v in d.values() if isinstance(v, dict)
+         and str(v.get("evidence", "")).startswith("SUPERSEDED")]
+    wants = (sum(1 for x in s if x in ("A", "B", "C", "D")), s.count("G"))
+    m = re.search(r"Of these, (\d+)\s+readings and (\d+) restorations have since been replaced", txt)
+    if not m:
+        return ["the opening no longer states how many readings were since replaced"]
+    gots = (int(m.group(1)), int(m.group(2)))
+    if gots != wants:
+        return [f"the opening says {gots[0]} readings / {gots[1]} restorations replaced; proposals.json has {wants[0]} / {wants[1]}"]
     return []
 
 

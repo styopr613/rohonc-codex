@@ -392,6 +392,12 @@ def main():
     _rows = dict(re.findall(r"^ {6}([ABCDG])  .*?(\d+)\s*$", con, re.M))
     _rows.update(dict(re.findall(r"^ {9}formula, a numeral, or K&T's own citation +(\d+)\s*$", con, re.M) and
                       [("A", re.findall(r"^ {9}formula, a numeral, or K&T's own citation +(\d+)\s*$", con, re.M)[0])] or []))
+    _sup = [v["tier"] for k, v in _p.items() if not k.startswith("_")
+            and str(v.get("evidence", "")).startswith("SUPERSEDED")]
+    _m = re.search(r"and kept as tested: (\d+) of A to D, (\d+) of G", con)
+    check("CONCLUSION: the replaced-readings line equals proposals.json",
+          bool(_m) and (int(_m.group(1)), int(_m.group(2))) == (sum(1 for x in _sup if x in "ABCD"), _sup.count("G")),
+          (_m.groups() if _m else None, sum(1 for x in _sup if x in "ABCD"), _sup.count("G")))
     check("CONCLUSION: tier table equals proposals.json",
           all(_rows.get(k) == str(_t[k]) for k in "ABCDG")
           and f"THIS PROJECT'S {sum(_t[k] for k in 'ABCDG'):,} ENTRIES" in con

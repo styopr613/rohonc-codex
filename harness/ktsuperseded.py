@@ -34,6 +34,14 @@ this project's own inference on the commoner signs, and the per-kind split is
 printed for that reason. None of the 51 is printed in the book: all were
 replaced by their reading the day they were found.
 
+NOT SCORED, added 2026-12-28. The test is about readings made before their
+answer was seen. A record whose own evidence already named their dictionary
+when it was marked was not made that way: its word was taken from an entry of
+theirs, or built on a piece of one. Such a record carries "not scored in Test
+19" in its SUPERSEDED line, set by hand, and is listed apart and left out of
+every count. Twenty of the 43 records marked on 28 December are of this kind.
+The 57 marked before that day were not traced one by one.
+
     python3 harness/ktsuperseded.py > work/rohonc/ktsuperseded.txt
 """
 import json
@@ -69,7 +77,7 @@ def is_function(theirs):
 
 def main():
     p = json.load(open(os.path.join(HERE, "proposals.json"), encoding="utf-8"))
-    rows = []
+    rows, apart = [], []
     for k, v in p.items():
         if not isinstance(v, dict):
             continue
@@ -79,8 +87,10 @@ def main():
         m = re.search(r"read this spelling as '([^']+)'", e) or re.search(r"as '([^']+)'", e)
         if not m:
             raise SystemExit("no K&T reading quoted in the evidence of " + k)
-        rows.append((v["tier"], int(v.get("n") or 0), v["gloss"], m.group(1)))
+        row = (v["tier"], int(v.get("n") or 0), v["gloss"], m.group(1))
+        (apart if "not scored in Test 19" in e[:160] else rows).append(row)
     rows.sort(key=lambda r: (r[0], -r[1]))
+    apart.sort(key=lambda r: (r[0], -r[1]))
 
     def hit(a, b):
         return bool(stems(a) & stems(b))
@@ -137,6 +147,12 @@ def main():
           "\n   'not take' as the same stem. %d of the %d strict hits are such a pair, with"
           "\n   the sense reversed; with those taken out, %d of %d signs agree.)"
           % (len(flip), obs, obs - len(flip), len(rows)))
+    print("\n  NOT SCORED  %d records whose own evidence already named their dictionary"
+          "\n  (added 2026-12-28; %d of them share a stem with their reading)"
+          % (len(apart), sum(1 for r in apart if hit(r[2], r[3]))))
+    for t, n, ours, theirs in apart:
+        print("  %s    %5d  %-28s  %-22s %s" % (t, n, ours[:28], theirs[:22],
+                                                "same" if hit(ours, theirs) else "-"))
     print("\n  NO BAR: a measurement, not a gate. The pairs were seen before this was written.")
 
 
