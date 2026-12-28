@@ -1203,6 +1203,11 @@ def build():
         "design": {"theme": "classic", "dingus": "· · ·",
                    "note_marker": "bracket", "indent_first": False},
         "meta": {
+            # the cover's own credit, on the title page and in the EPUB's metadata
+            "editor": "Stephen Taylor",
+            # Size, spacing, margins and text colour belong to the reading app (Amazon's
+            # rule). Our readers put the look back: /var/www/oona13/read/rohonc-type.php
+            "reader_controls": True,
             "notes_placement": "back", "notes_numbering": "book",
             # the back matter is not part of Part X: list it at the top level
             "back_toc_top": True,
