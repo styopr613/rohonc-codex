@@ -988,6 +988,15 @@ where Saul stays is Judas's. The signs do not say what he does here, and Book
 One leaves him out.
 source: 220v:6–8; Douay-Rheims Acts 9:11
 
+## anchor: the words beside the cross (050v)
+at: «God, have mercy on the Jews, because the Jews do not know what they do.»
+
+These words are written in the picture of the crucifixion on 051r, to the left and right of
+the cross. They are Luke 23:34, where Jesus prays, "Father, forgive them, for they know not
+what they do." Mary standing by the cross is John 19:25. The seven cries are the Seven Last
+Words, the sayings of Jesus on the cross gathered from the four gospels.
+source: 051r, printed after 050v; Douay-Rheims Luke 23:34, John 19:25
+
 ## anchor: do not write King of the Jews (050v)
 at: «Do not write ‘King of the Jews.’ Write ‘Jesus of Nazareth.’»
 

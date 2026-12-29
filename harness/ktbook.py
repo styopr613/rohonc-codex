@@ -148,7 +148,7 @@ def folios():
     return out
 
 
-CANCELNOTE = re.compile(r"^Lines? \d")
+CANCELNOTE = re.compile(r"^(?:Lines? \d|Words |Folio \d{3}[rv] is a picture page)")
 
 
 def cancel_notes():

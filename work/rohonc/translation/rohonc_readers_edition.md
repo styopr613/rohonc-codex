@@ -27,6 +27,10 @@ a short label stands for it: `DIV` the suffix of a divine name, `SUBJ` `OBJ`
 that begins with a hyphen (`-but`) is the second half of one word that the
 transcription splits in two.
 
+The words written in and around the pictures stand after the lines of their
+folio, first in English and then word for word. The counts below are for the
+main text and leave them out.
+
 ## How to read the marks
 
 | mark | meaning |
@@ -427,6 +431,8 @@ Line 3 is struck out on the page.
   1  write holy-Luke six-throne of-write from remain* kiss.
   2  exist* holy-in_turn-+one-[?] give_thanks = and pray to-Lord_God
 
+Words in the picture: “Who, the Lord, down.” They stand on the beam of light. Word for word: who Lord-down.
+
 ## 016v — Joachim's offering is refused
 
 > And Saint Anne …; of the two of them, all their riches divided in three parts: one division they gave to the people of the temple; a second division to the Lord's way-people; the third division Joachim and his household lived on. And all Joachim's household gave thanks, thanks, to the Lord God; in turn had | Joachim and his household born thirty years; and he prepared the offering. it is the chapter: every one of … creatures; and then, and from Joachim he brought his offering; and at Joachim looked the chief the Jews; and this high priest said [to] Saint Joachim: eat, this Joachim, [the temple], who … Joachim goes among the neighbours; to eat of the offering, [the temple], one [portion] and Joachim [is] cast out of this temple; and sorrowfully Joachim departed, and went into the field, into the forest, … from the shepherd and from the sheep, the shepherd, and on one mount, one
@@ -721,6 +727,8 @@ Line 2: the last three words, «chapter» and two restorations, are struck out o
   3  holy-spirit and Lord go inside field
   4  fast Lord-Jesus forty_days third confess
 
+Words in the picture: “Jerusalem.” “Capharnaum.” Word for word: Jerusalem / Capharnaum.
+
 ## 025r — the devils confess him
 
 > the devils that the Lord Jesus is truly the Son of God. Because when the Lord Jesus was thirty years old, at that time the Lord Jesus went into the town | of Capharnaum; and then he went into Capharnaum. At that time a man knelt down before the Lord Jesus, and said, Lord: I have one son, and in [him] a devil [cast out]. The man's son — his apostles son could not heal [him]. That he begged the Lord to heal this, our son. Said the Lord Jesus: have mercy, gain [lunatic] son; [he] can, from the year, [be] a healthy man. And then the son came before the Lord Jesus; and […] he was made whole; and this three confessed — the devils that the Lord Jesus is truly the Son of God, because by miracle they confessed. The second-two confessed […] the Lord Jesus — the angels, at the birth of the Lord Jesus Christ. Because then the Lord Jesus was born [in] Bethlehem
@@ -766,6 +774,8 @@ Line 2: the last three words, «chapter» and two restorations, are struck out o
   3  earth quake-rock stone split
 
 Line 1: the last word, «because», is struck out on the page.
+
+Words in the picture: “Jesus of Nazareth, King of the Jews,” on the cross. “Longinus.” Word for word: Jesus Nazareth / king Jew / Longinus.
 
 ## 026v — the sun darkened, and Abraham's confession
 
@@ -851,6 +861,8 @@ Line 1: the last word, «because», is struck out on the page.
 
 Line 4: the first «then» is struck out on the page.
 
+Words in the picture: “Lord Jesus.” “Jerusalem.” Word for word: Lord-Jesus / Jerusalem.
+
 ## 029r — the Passion begins: "Here begins"
 
 > Here begins the account Passion of our Creator Lord, the writing of the Passion, [the Passion], [of] Saint Matthew and Saint John, of the Passion | of our Creator Lord. At that time The Lord Jesus went to Bethany Jerusalem, because from far … to the Lord, the supper done, because the Lord was [there]. Before, the Lord went, the apostles, into Jerusalem, and the Lord Jesus said to the apostles: prepare from the Passover lamb, who, the Lord, the apostles, the supper eat, and I go to you. And then the Lord went to the apostles in Jerusalem; and sat at the table, the Lord [with] the disciples. At that time the apostles prepared the Passover lamb; and the lamb
@@ -918,6 +930,8 @@ Line 4: the first «then» is struck out on the page.
   9  before Lord put Lord-Jesus and_said Lord-Jesus and somebody.
  10  exist this bread eat this somebody exist | of-Lord
  11  = ~body ~eat and somebody not this bread
+
+Words across the top of the page: “Lord Christ.” The same heading stands over 32 pages, from 030v to 048v. On 044v it reads “Lord, holy Christ.”
 
 ## 031r — one of you shall betray me
 
@@ -1135,6 +1149,8 @@ Line 4: the first «then» is struck out on the page.
  11  but Lord on-bridge fall and to-Lord [struck] who.
  12  our have_mercy Lord-Jesus because Lord two [times] go Jew
 
+Folio 037v is a picture page. Its words: “[Bound], they chained the Lord Jesus, and then they dragged the Lord out.” “Son of God.” Word for word: [bound] who-chain-to Lord-Jesus and then Lord out-out draw / son God.
+
 ## 038r — bound before Caiaphas
 
 > [bound] they bound the Lord Jesus Christ; and then the Lord dragged out, out, [away]. Our mercy, the Lord Jesus Christ! And the Jews said: where does the Lord want [to go]? the Jews went, the Jews said: one brought the Lord | to Pilate. The second said: bring the Lord to Caiaphas. And | then the Lord was brought to Caiaphas the high priest. And said the Jews […] accused the Lord; and then the Lord […] before the high priest's house; and | when the Lord was [there]; the Jews … brought the Lord [to] this high priest. and then the Lord […] into a house; and | when the Lord, from every one, one [answered], the hour | of the suffering. The Jews, the Lord Jesus Christ. And Peter said, one
@@ -1231,6 +1247,8 @@ Line 6: the last two words, «this believe», are struck out on the page.
 
 Lines 1 and 2 are painted over by the picture; the same words stand at 041r:2–3.
 
+Words in the picture: “Pilate.” “Lord Jesus.” Word for word: Pilate / Lord-Jesus.
+
 ## 041r — art thou the king of the Jews
 
 > And then Pilate [said] to this Lord: speakest thou, Lord, king of the Jews? The Lord Jesus said to Pilate [asked] Pilate's mouth and I [am] truly the Son of the living God. And then Pilate: he truly somebody, this [man]; this Pilate how [answered] in the Lord [nothing]; and there cried the Jews: crucify the Lord! Pilate: on the cross the Lord [is] cursed, this Pilate. If the Jews want the Lord, the Jews [release him]. The emperor truly crucifies. And then Pilate [therefore] the Jews took the Lord; and the Lord was brought Herod, Pilate's friend; and then out, three. the hour; and then the Lord was brought [to] Herod the king; and then, and [the Jews] […] on one
@@ -1275,6 +1293,8 @@ Lines 1 and 2 are painted over by the picture; the same words stand at 041r:2–
   4  = I in three_days every ~do
 
 Line 2: the «and then» before «confess» is struck out on the page.
+
+Words in the picture: “Lord Jesus.” “Water, vessel.” “Blind, and evil […].” “Stone, stone.” “The Lord Jesus Christ, the Lord: for our sins the Lord shed his holy blood.” Word for word: Lord-Jesus / water vessel / blind and evil [...] / stone stone / Lord-Jesus-Christ and-Lord for-our sin of-Lord / holy-blood shed-Lord.
 
 ## 042v — Herod questions him
 
@@ -1327,6 +1347,8 @@ Line 2: the «and then» before «confess» is struck out on the page.
  11  = one soldier to Lord-Jesus and then
  12  from one-+Wednesday Lord-Jesus because exist Lord many tie_up
 
+Folio 044r is a picture page. Its words: “Son of God.” Word for word: son God.
+
 ## 044v — the purple robe and the crown of thorns
 
 > And then the Lord collapsed, the Lord Jesus; and the Lord [scourged]; they raised him up; and the Lord [mocked] clothes; understood, a purple robe; and the Lord the crown of thorns into his head the Jews pierced. and they set the Lord upon a seat; and Then the Jews knelt before the Lord Jesus, and spoke: Hail, Jesus of Nazareth! And they left [hail]. understood, the soldiers, that [gave] [blows] [to] the Lord Jesus; and [sat] seat [judgment] the Lord Jesus; and then the Lord collapsed; and the Jews took the Lord, and the Jews led the Lord to Pilate, into the house.
@@ -1342,6 +1364,8 @@ Line 2: the «and then» before «confess» is struck out on the page.
   9  [sat] from seat [judgment] Lord-Jesus and then
  10  Lord collapse = and Lord grab Jew
  11  and Lord lead Jew to Pilate inside house
+
+Folio 045r is a picture page. Its words: “And then Pilate: Hail, Jesus of Nazareth.” Word for word: and_then Pilate hail Jesus Nazareth.
 
 ## 045v — twelve legions of angels
 
@@ -1470,6 +1494,8 @@ Line 9: the first word, «half», is struck out on the page.
   6  to-Mary Magdalene [appeared] and Jews SUBJ
   7  understand-go Mary Magdalene John [stood] time
 
+Words on both sides of the picture, read between lines 4 and 5: “to the Virgin Mary and to Mary Magdalene. And then Mary Magdalene heard the voice, and saw. The three Marys went. Saint John spoke to Mary Magdalene; the Virgin Mary went.” Word for word: Virgin_Mary and to / Mary Magdalene / and then / hear voice / Mary Magdalene / and see / three Mary go / holy-John / say Mary Magdalene / Virgin_Mary go.
+
 ## 049v — over the Kidron, and Simon carries it
 
 > I go, the Jews were [at] the Kidron; and then the Lord went the Jews, over the Kidron; and then down [to the ground], to the sick, the Lord Jesus; and collapsed | fell the Lord Jesus under the cross; and the Jews knelt before the Lord Jesus; and the Jews spoke: Hail, Jesus of Nazareth! And there came to the Lord | the Virgin Mary; and Simon carried it for the Lord; and | when the Jews […] cross […] within Golgotha and the Jews put the cross on the earth, and took off [his clothes]; believe on the Lord Jesus; food [garments] [they parted] the Lord; the Jews took off the Lord Jesus [his clothes], and
@@ -1518,6 +1544,8 @@ Line 9: the first word, «half», is struck out on the page.
  10  Jews and this out nine hour and_said Lord-Jesus
  11  on_the_cross the_father of-Lord God heaven ask-Lord
 
+Folio 051r is a picture page. Its words: “God, have mercy on the Jews, because the Jews do not know what they do.” “And the Virgin Mary stopped at the wood of the cross. And the Lord began: seven times he cried out. The Lord cried out; and then on the cross the Lord Jesus: this woman loses the Lord.” Word for word: this-God have_mercy-Jews / because not_know-Jews / who ~do / Jews and stop / Virgin_Mary at-cross / tree and Lord / begin seven cry_out / Lord cry_out and_then / on_the_cross Lord-Jesus this-woman / = lose Lord.
+
 ## 051v — three nails, and the sponge
 
 > remained Mary's woe, than the Lord's three nails, long, [with which] I was pierced to the cross. And then the Lord Jesus: I thirst, the Lord; and | of Lord's apostles, when they bought grape, sweet, and wine; the apostles took [it to] the high priest; and the Lord; did not take, but to the Jews [to] drink; in turn the Lord | took the Jews: vinegar, and [hyssop]; and the Lord. wine the Jews took on one sponge, and then the Lord's face; the Jews wiped the sponge; and the wine he took [into] his mouth, a little, to drink. And then | the Lord Jesus on the cross offered [to] the Father, the Lord God of heaven I this Father, the Lord's soul into God the Father's
@@ -1540,6 +1568,8 @@ Line 9: the first word, «half», is struck out on the page.
 
   1  hands and from to-Lord-Jesus of-Lord soul give_up_the_ghost
   2  end this Passion = evangelist* suffering Lord-Jesus
+
+Words in the picture: “Jesus of Nazareth.” Word for word: Jesus Nazareth.
 
 ## 052v — the earthquake, and Longinus
 
@@ -1611,6 +1641,8 @@ Line 9: the first word, «half», is struck out on the page.
 
   1  here_begins this holy_gospel write holy-Mark
 
+Words in the picture: “Sun.” “Six, six, ten, from.” Word for word: Sun / six-six ten from.
+
 ## 055r — the three women at the tomb
 
 > in the seventh chapter of his writing: at that time, when they went the three Marys [bought] to the tomb of Christ, because they had prepared [spices] another [anoint] […] Jesus: Mary Salome, and Mary the mother of James, and Mary Magdalene. And then these Marys [and] these Marys among [Salome] […] lifted up the stone from the tomb; and then | went on the three Marys to the tomb of Christ, and saw the three Marys [the sabbath] the tomb [rolled away]; and then the three Marys within this the three Marys, and the three Marys entered; and remain, saw […] Jesus; but saw the first
@@ -1666,6 +1698,8 @@ Line 9: the first word, «half», is struck out on the page.
   1  and then Mary understand-go-Mary this woman
   2  and want say Mary from
 
+Words in the picture: “The three Marys.” “And two […] ladies.” Word for word: the_three_Marys / and-two-[...]-lady.
+
 ## 057r — he stands among them
 
 > Magdalene saw the Master in the form of a gardener. At that time the Lord Jesus Christ stood in the midst, living, among the three Marys, the Lord, among these sisters Jerusalem. And then the Lord Jesus: the commandment of God among you: his mercy to whoever believes in the Lord, and in the Lord, from God the Father, ever. ever, amen. And then the Lord Jesus the three Marys; Mary saw within the tomb […] […] Jesus whom they crucified; and Mary Magdalene said […] Mary saw the Lord risen from the dead; and the Lord Jesus Christ stood among the three Marys […] the apostles. This holy gospel.
@@ -1681,6 +1715,8 @@ Line 9: the first word, «half», is struck out on the page.
   9  from Jesus execute and say Mary Magdalene that*
  10  Lord-Mary see-Mary rise on-die and
  11  leave Lord-Jesus-Christ among the_three_Marys this apostle holy-gospel
+
+Words in the panel at the side: “Before this, the Lord appeared to the Virgin Mary. Then the Lord destroyed hell.” Word for word: before / this exist / appear / Lord virgin / Mary / then / Lord hell / destroy.
 
 ## 057v — an Old Testament prophecy, and Mark again
 
@@ -1957,6 +1993,8 @@ Line 9: the first word, «half», is struck out on the page.
   9  false prophet pagan evil [clothing] exist pagan
  10  evil trespass Lord [ravening_wolves] mouth* apostle man^
  11  and pagan evil clothes^ because exist false | of-Lord
+
+Words in the picture: “Jerusalem.” “Jerusalem.” Word for word: Jerusalem / Jerusalem.
 
 ## 065v — by their fruits ye shall know them
 
@@ -2373,6 +2411,8 @@ Line 5: Király and Tokai read «heaven glory» as «the high heavens».
   9  judge °but_rather-every to-which-chapter righteous judge Lord_God speak every write
  10  and every prophet and every church_father and every forefather and evangelist*
 
+Folio 078v is a picture page. Its words: “Abraham.” “The Son of the living God.” “Moses, to the Lord.” “The Lord God loves the Lord God; he has mercy, the Lord God.” “Crucified is the Creator of all the world, the Lord.” “In turn, sixteen.” Word for word: Abraham / son living God / Moses to-Lord / Lord_God SUBJ love Lord_God SUBJ have_mercy Lord_God / execute exist create every world Lord / in_turn-ten-six.
+
 ## 079r — the orders of angels, and one word
 
 > within all the world, to heaven's glory, highest, every angel, angel, angel, order [answered] eat literally, from the one Lord, truly somebody speaks holy Paul the apostolic letter, the brother of Paul: he, the righteous judge, the Lord Jesus Christ he is judging all the world; one word [idle], word, every somebody [give account] our righteousness, good, mercy, saying, love, doing; and the Lord God takes; he, the righteous judge, and the Lord God every man receives [mercy] from the Lord [reward] the man the firstborn is damned, to the brother [bosom], on Lazarus [rest] damned [torment] [everlasting] [fire] and nine [orders of angels]
@@ -2478,6 +2518,8 @@ Line 1: Király and Tokai read «heaven glory» as «the high heavens».
   8  [proceedeth] on-father out-out go_out-spirit in_turn son
   9  this-son from to-God_the_Father sit see as this | sun
  10  = Sun this sun SUBJ three good first
+
+Folio 083r is a picture page. Its words: “[Suffering].” “[…]” Word for word: suffer / [...].
 
 ## 083v — the sun, its light and its warmth
 
@@ -2636,6 +2678,8 @@ Line 9: the last word, «from-until», is struck out on the page.
  11  son this little somebody trespass poor_man_of_God = and
  12  poor_man_of_God = somebody and [riches] have somebody in_turn this
 
+Words in the picture: “Whoever is not an apostle, this is from.” The words repeat lines 3 and 4. Word for word: who_not somebody-apostle this from.
+
 ## 088r — the rich man, and the soul in purgatory
 
 > the man is rich, he has wealth, he sees, blind he goes […] or sits, and blind asks of this man alms, in Jesus and the body [alms] the blind does not take; somebody is damned; somebody is, ever ever riches, but somebody judged, damned; somebody on the blind; in turn damned, somebody is damned; somebody is, ever ever [remember], saved; somebody is damned; somebody is conceived somebody within hell buried; [there] it writes; somebody within hell until the death of ours and the body; in turn | on death, the soul within purification fire until doomsday; in turn | on doomsday, both soul and body within hell for ever and ever.
@@ -2669,6 +2713,8 @@ Line 9: the last word, «from-until», is struck out on the page.
  11  head until toe covered* wound ~Lazarus time this rich
  12  to table sit-rich man^ lord lady king-Lord emperor
  13  various lord and then rich exist this poor_man ask
+
+Words in the picture: “Christ said to Peter and to the Jews.” Word for word: say Christ Peter and Jew.
 
 ## 089r — the dogs licked his sores, and an angel carried him
 
@@ -3096,6 +3142,8 @@ Line 9: the first «thirty» is struck out on the page; the second ends the five
 
 Line 9: the first «because» is struck out on the page.
 
+Words in the picture: “Glory be; of the Lord, holy mercy, this Lord.” The words repeat lines 3 to 5. Word for word: thanks exist / of-Lord / holy-have_mercy this Lord.
+
 ## 102r — Simeon's arms, and the thirtieth year
 
 > and the body; it is Simeon; for Simeon carried him in his bosom: the Lord Jesus Christ [took him]. The Lord saw the apostles and the Jews, the people, and these apostles, the Jews, the Lord; all saw within the body, somebody. At that time then the Lord Jesus [was] within his thirtieth year. At that time from the woman, the Lord Jesus; and the Lord went from town to town, from temple to temple, from town until town; and the Lord's apostles went, the Lord, into the world; the gospel the Lord preached; various miracles the Lord did: | the blind the blind the Lord, through light, the Lord; the dead the Lord raised; the lame
@@ -3182,6 +3230,8 @@ Line 9: the first «because» is struck out on the page.
  10  king many emperor | would_like_to-father-church_father-prophet-king-emperor
  11  this see who you [blessed_are] see-apostle-Jews and
  12  rise among this Jew one another church_father want
+
+Words in the picture: “Love the Lord God most high, Creator of all […].” Word for word: love Lord_God highest every create [...].
 
 ## 105r — the lawyer's question, and the great commandment
 
@@ -3338,6 +3388,8 @@ Line 11: Király and Tokai read «fell among» as «meet».
   9  Lord-Jesus of_the_olives mount opposite Jerusalem town and
  10  show^ son God down Jerusalem town and cry_out | Lord-Jesus
  11  = and_said Jerusalem Jerusalem then this-Jerusalem [Bethphage] and this-Jerusalem
+
+Words in the picture: “Jerusalem.” “Jerusalem.” Word for word: Jerusalem / Jerusalem.
 
 ## 110r — if thou hadst known; the army that shall compass thee
 
@@ -4131,6 +4183,8 @@ Line 1: the last word, read «cherub», is copied from 007v, where the scribe cr
   9  heavenly servant and somebody-servant begin ~pray
  10  [fellowservant] [a_hundred_pence] have commandment to God-somebody
 
+Words in the box: “A man, a servant.” Word for word: somebody servant.
+
 ## 136v — he would not forgive, and the king was wroth
 
 > The man of God would not, this heavenly servant, have compassion, forgive the debt, and release the man; but God's somebody took [him] into prison; and God's somebody, from house to house, the head fell in the scaffold. This king, the Lord Christ, grew angry, and went upon this heavenly servant; and the servant went to die, before the angel, before this king, before the Lord Christ, the one only the Lord God. And then this king, this servant forgave | of the Lord, the Father God; to hide that servant; like the Lord to; and the king — that servant: "Lord have mercy, Lord have mercy" — that servant.
@@ -4659,6 +4713,8 @@ Line 1: the last word, read «cherub», is copied from 007v, where the scribe cr
   9  then write this baptize-son of-+baptize-son
  10  the_father-world-~king then baptize-son redeem
 
+Words in the picture: “The daughter and the son: all of the father.” Word for word: daughter and son every of the_father.
+
 ## 155r — held in bondage
 
 > from the world's king, on bondage; and the baptized son cannot out of bondage; this humble, this baptized son; and sadly the baptized son left; and then [was afraid] this robber, the daughter, at the building, the daughter inside one house; and then for many years he led her out. this robber on this house; and then | the daughter believed; the believing daughter went out, home and then the believing daughter went home, this [one] from the world's king, the baptized son; and the believing daughter began, to the baptized son,
@@ -4899,6 +4955,8 @@ Line 1: the last word, read «cherub», is copied from 007v, where the scribe cr
  11  die inside this town son one widow
 
 Line 10: the «then» of the first word is struck out on the page.
+
+Words in the picture: “[…] is not; whose son, Lord God. […] the thief: the son was not humble. He is God’s son; he has.” Word for word: [...]-is_not who-son / Lord_God / [...]-SUBJ thief / ~son ~exist exist humble / exist-son God have.
 
 ## 163v — the widow's son at the gate
 
@@ -5705,6 +5763,8 @@ Line 3: Király and Tokai read «baptize» as «woman».
   9  Virgin_Mary on-~be_born
  10  Lord-Jesus | forty-day
 
+Words in the picture: “Raised up.” “Lo.” Word for word: raise / lo.
+
 ## 192r — Simeon in the temple
 
 > days; at that time the wife, the Virgin Mary, carried within [her] bosom into the temple the Lord Jesus; because not this girl [to] destroy, truly the Lord; but wanted the girl out [by the Spirit] the salvation of the Jews; and then the girl went to this temple; the time Simeon went into the temple, by the Holy Spirit, in mercy, and came the Virgin Mary. And then Simeon, the Virgin Mary, Simeon took this son, more than these, this son, Simeon; [into his arms] carried the son within Simeon's hands; and knelt before the Lord Jesus, and asked the Lord for mercy; And then Simeon: Lord, dismiss the Lord's servant in peace
@@ -5762,6 +5822,8 @@ Line 3: Király and Tokai read «baptize» as «woman».
   8  and leave down on-preach and follow^ to-Lord
   9  many people and then go-Lord on-town and see
  10  Lord-Jesus on-publican sit holy-Matthew and_said Lord-Jesus
+
+Words in the picture: “Lord Jesus.” “Saint Matthew.” “Lord God.” Word for word: Lord-Jesus / holy-Matthew / Lord_God.
 
 ## 194r — he sat at meat in the house
 
@@ -5860,6 +5922,8 @@ Line 3: Király and Tokai read «baptize» as «woman».
   7  here_begins this holy_gospel write
   8  holy-Matthew time say | Lord-Jesus
   9  = apostle of-Lord and Jew
+
+Words in the picture: “Lord.” Word for word: Lord.
 
 ## 197v — take up his cross and follow me
 
@@ -6017,6 +6081,8 @@ Line 3: Király and Tokai read «baptize» as «woman».
   8  holy-Matthew [eighteen] chapter | of-write.
   9  = time then | Lord-Jesus
  10  = thirty half-three time
+
+Words in the picture: “Soul.” “Soul.” Word for word: soul / soul.
 
 ## 203r — is it lawful to give tribute to Caesar?
 
@@ -6502,6 +6568,8 @@ Line 3: Király and Tokai read «baptize» as «woman».
 
   1  three tablet Moses give^ and write Lord_God on-angel of-Lord
 
+Words on the three tables: “First, God: the law. Believe, truly [baptized], whoever you are, in one God.” “Second, God’s commandment: God’s name in vain let no one take.” “Third, God’s law: a man shall truly keep the holy Sunday and the feasts.” Word for word: first God / law believe / righteous [baptized] / whoever = / one God / two God commandment / God name / = in_vain / not_take whoever / three God law / shall somebody / righteous baptize / holy-~Sunday and feast.
+
 ## 218r — Gamaliel and Nicodemus, and a servant named Saul
 
 > the second, this holy man remits; the mother, the temple; let a man hear the preaching, from the seeing; heaven and earth; and at that time read two church fathers at Jerusalem; three chiselled on tables of stone, because the Lord God [gave] Moses chisel three tables of stone by the Lord's angel, and wrote three commandments. Thanks to the Lord God. The time, then, from Adam, trespass, seventy and three thousand five hundred; and the time of these three tablets of Moses read two church fathers, two high priests at Jerusalem: Gamaliel the high priest and Nicodemus the high priest; and then two servants hired out, learning, these two high priests; one man there was, and his name was Saul,
@@ -6769,3 +6837,5 @@ Line 3: Király and Tokai read «baptize» as «woman».
  11  lose from-rich [at_the_last] exist [amen] [for_ever] from
  12  day this-why? and understand somebody woman
  13  this world righteous two
+
+Words apart from the main text: one word, not read. Word for word: [...].

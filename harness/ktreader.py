@@ -41,6 +41,7 @@ from collections import Counter
 import corpus
 import ktaffix as A
 import ktcross as K
+import ktcaption as CP
 import kttranslate as T
 import ktsensefit as SF
 import ktfolio as FO
@@ -80,6 +81,10 @@ a short label stands for it: `DIV` the suffix of a divine name, `SUBJ` `OBJ`
 (`NAME.prophet`). `EOL` is a mark the scribe sets at the end of a line. A word
 that begins with a hyphen (`-but`) is the second half of one word that the
 transcription splits in two.
+
+The words written in and around the pictures stand after the lines of their
+folio, first in English and then word for word. The counts below are for the
+main text and leave them out.
 
 ## How to read the marks
 
@@ -274,6 +279,9 @@ def main(argv):
             if READ_NOTE.match(l) and not CANCEL_NOTE.match(l):
                 cnote.setdefault(m.group(1), []).append(READ_NOTE.match(l).group(1))
 
+    # the words in and around the pictures, which the main rows leave out
+    CAPS = CP.notes(gl, seg, var, prop)
+
     n = Counter()
     pages = []
     for p in doc:
@@ -393,6 +401,10 @@ def main(argv):
                 f.write(f"{i:>3}  {s}\n")
             for note in cnote.get(pg, []):
                 f.write(f"\n{note}\n")
+            for note in CAPS.pop(pg, []):
+                f.write(f"\n{note}\n")
+        if CAPS:
+            raise SystemExit("ktreader: picture words with no folio to stand under: " + ", ".join(CAPS))
     dead = GF.unused()
     if dead:
         raise SystemExit("ktreader: glossfix.json rows that stand on no line: "

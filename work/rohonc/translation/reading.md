@@ -224,7 +224,7 @@ Jesus cried out, “People of the Lord, what have I done? Why have you prepared 
 
 The Jews went to the Lord Jesus with two thieves and laid the cross on him. (049r)
 
-Saint John went up to Bethany to the two Marys. The Jews stood there with Mary Magdalene and John. (049r)
+Saint John went up to Bethany, to the Virgin Mary and Mary Magdalene. Mary Magdalene heard the voice, and saw. The three Marys went. Saint John spoke to Mary Magdalene, and the Virgin Mary went. The Jews stood there with Mary Magdalene and John. (049r)
 
 Early one morning Mary Magdalene would look for the Master, the living Lord, and he would appear to her. (049r)
 
@@ -236,7 +236,11 @@ They laid Jesus on the cross and nailed down one hand. Then they pulled on his h
 
 The inscription concerning Jesus Christ was written in three languages. On a tablet Pilate wrote, “Jesus of Nazareth, King of the Jews.” The Jews said, “Do not write ‘King of the Jews.’ Write ‘Jesus of Nazareth.’” Pilate answered, “I, Pilate, have written what I have written.” (050v)
 
-The two thieves were crucified beside the Lord, and he called to them. At the ninth hour, on the cross, Jesus called on his Father, the God of heaven. Mary’s anguish was greater than the pain of the Lord’s three long nails. Jesus said, “I thirst.” His apostles bought sweet wine for him to drink, but the high priests took it and did not give it to the Lord. They gave it to the Jews to drink instead. Then the Jews brought the Lord vinegar and hyssop. They wiped his face with a sponge that held wine, and a little wine reached his mouth. (050v, 051v)
+The two thieves were crucified beside the Lord, and he called to them. At the ninth hour, on the cross, Jesus called on his Father, the God of heaven. (050v)
+
+Beside the cross is written, “God, have mercy on the Jews, because the Jews do not know what they do.” The Virgin Mary stopped at the wood of the cross. Seven times the Lord cried out. (050v)
+
+Mary’s anguish was greater than the pain of the Lord’s three long nails. Jesus said, “I thirst.” His apostles bought sweet wine for him to drink, but the high priests took it and did not give it to the Lord. They gave it to the Jews to drink instead. Then the Jews brought the Lord vinegar and hyssop. They wiped his face with a sponge that held wine, and a little wine reached his mouth. (051v)
 
 Then Jesus prayed from the cross, “Father, God of heaven, I offer my soul into your hands.” Jesus surrendered his soul and breathed his last. Here ends the Passion, the suffering of the Lord Jesus. (051v–052r)
 
@@ -258,7 +262,7 @@ Here begins this holy gospel, written by Saint Mark. In the seventh chapter, the
 
 The women left the tomb, but Mary Magdalene returned. The Lord Jesus appeared to her in the form of a gardener and spoke to her as she mourned and sought the crucified Jesus. A shepherd said he had seen a light in heaven. Mary stooped and bowed down into the tomb, where a light shone. The Lord Jesus stood before her. Mary turned and at once recognized her Master and Lord. He told her to go to his apostles. Mary went to the other two women and wanted to tell them that she had seen the Master in the form of a gardener. (055v–057r)
 
-The Lord Jesus Christ stood alive among the three Marys, these sisters from Jerusalem. He said, “This is God’s commandment to you: the Lord shows mercy, so believe in the Lord and in what is his, from God the Father, forever and ever. Amen.” The Lord Jesus spoke of the three Marys, who had looked into the tomb. Mary Magdalene said that she had seen the Lord risen from the dead. Then Jesus Christ left the three Marys. Here ends this holy gospel. (057r)
+The Lord had appeared to the Virgin Mary before this, and then he destroyed hell. The Lord Jesus Christ stood alive among the three Marys, these sisters from Jerusalem. He said, “This is God’s commandment to you: the Lord shows mercy, so believe in the Lord and in what is his, from God the Father, forever and ever. Amen.” The Lord Jesus spoke of the three Marys, who had looked into the tomb. Mary Magdalene said that she had seen the Lord risen from the dead. Then Jesus Christ left the three Marys. Here ends this holy gospel. (057r)
 
 A holy prophet writes in the sixth chapter of the righteous Old Testament: The Lord died and rose from the dead. Christ destroyed hell, and Satan could no longer hold Adam bound there. (057v)
 
@@ -878,7 +882,7 @@ May the Lord God be loved. The Jews wanted to seize the Lord in Jerusalem. He co
 
 Jesus went to Bethany and stayed there, giving many thanks. When he returned in the morning, many were sad. (013r)
 
-Moses receives three tablets, and the Lord God writes on them through his angel. (013v)
+Moses receives three tablets, and the Lord God writes on them through his angel. The first says to believe in one God; the second, not to take God’s name in vain; the third, to keep the holy Sunday and the feasts. (013v)
 
 In Jerusalem, two scribes read those three chiselled stone tablets. The Lord God had given them to Moses through his angel and written three commandments on them. Thanks be to the Lord God. Three thousand five hundred and seventy years passed from Adam’s trespass to the giving of the tablets to Moses. (218r)
 
