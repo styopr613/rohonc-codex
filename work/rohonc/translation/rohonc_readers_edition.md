@@ -1698,7 +1698,7 @@ Words in the picture: “Sun.” “Six, six, ten, from.” Word for word: Sun /
   1  and then Mary understand-go-Mary this woman
   2  and want say Mary from
 
-Words in the picture: “The three Marys.” “And two […] ladies.” Word for word: the_three_Marys / and-two-[...]-lady.
+Words in the picture: “The three Marys.” “And two gracious ladies.” Word for word: the_three_Marys / and-two-have_mercy-lady.
 
 ## 057r — he stands among them
 
@@ -2519,7 +2519,7 @@ Line 1: Király and Tokai read «heaven glory» as «the high heavens».
   9  this-son from to-God_the_Father sit see as this | sun
  10  = Sun this sun SUBJ three good first
 
-Folio 083r is a picture page. Its words: “[Suffering].” “[…]” Word for word: suffer / [...].
+Folio 083r is a picture page. Its words: “[Suffering].” “[Tree].” With “holy” before it, this is the book’s word for the cross. Word for word: suffer / [tree].
 
 ## 083v — the sun, its light and its warmth
 
