@@ -1946,11 +1946,11 @@ Family stayed twelve years in Egypt.
 **4**  [of] Saint Matthew and Saint John,
 `holy-Matthew and holy-John`
 
-**5**  of the Passion |
-`from suffering | [?]`
+**5**  of the Passion | of our
+`from suffering | our.`
 
-**6**  of somebody, the Creator Lord. At that time
-`somebody Creator_Lord time.`
+**6**  Creator Lord. At that time
+`= Creator_Lord time.`
 
 **7**  The Lord Jesus went to Bethany
 `go Lord-Jézus [?]`
@@ -2815,11 +2815,11 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 **3**  [is] a disciple of this Jesus. Peter said: this Peter knows [him] not.
 `disciple^ this Jesus say Peter this-Peter not_know and.`
 
-**4**  This [was] the other denial of the Lord Jesus, because Peter said not the Lord | and.
-`this the_rest^ denial Lord-Jesus because say Peter not* Lord | and.`
+**4**  This [was] the other denial of the Lord Jesus, because Peter said: the Lord | I know not.
+`this the_rest^ denial Lord-Jesus because say Peter not* Lord | not_know.`
 
-**5**  and denied him. And John […] […]
-`to-Lord-to in_turn John [?] [?]`
+**5**  In turn John […] […]
+`= in_turn John inside-[?] because-exist.`
 
 **6**  was known to the high priest. Caiaphas said to Jesus: he says
 `acquaintance this high_priest say Caiaphas to-Jesus he say`
@@ -7145,10 +7145,10 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 `somebody-rich-+one heaven land speak holy-~Matthew and`
 
 **9**  the man [a liar] says: us, God, love; in turn | of the rich.
-`man^ [a_liar] say us God love in_turn | of-rich.`
+`man^ [a_liar] say us God love in_turn | of-rich-somebody.`
 
 **10**  man, his brother hateth, loves the rich somebody, from [a liar]
-`man^ father son hateth love-rich-somebody from [a_liar]`
+`= father son hateth love-rich-somebody from [a_liar]`
 
 > 1 John 4:15-21: "Whosoever shall confess that Jesus is the Son of God, God
 > dwelleth in him ... he that loveth not his brother whom he hath seen, how
@@ -7969,11 +7969,11 @@ readings from `harness/proposals.json`, not Király and Tokai's.*
 
 ## 110r — if thou hadst known; the army that shall compass thee
 
-**1**  […] because there is much misery upon this Jerusalem. Why? this | what
-`[?] because exist many misery ~on-this Jerusalem why? this | what`
+**1**  […] because there is much misery upon this Jerusalem. Why? this | to believe,
+`chapter-+new because exist many misery ~on-this Jerusalem why? this | this-believe`
 
-**2**  believe, who, this faith, the Jews, somebody, the apostles | of
-`believe* who this faith* Jews-somebody apostle | of-Lord`
+**2**  who, this faith, the Jews, somebody, the apostles | of
+`= who this faith* Jews-somebody apostle | of-Lord`
 
 **3**  the Lord said; and who I preached, and this faith.
 `= say and who I preach and this faith*`
@@ -11111,10 +11111,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `this somebody repentance leave because somebody +<subject_marker> righteous(ly)-somebody`
 
 **2**  the suffering of the Lord Christ; and the man | is saved.
-`suffering Lord-Christ and somebody | +be_saved.`
+`suffering Lord-Christ and somebody | be_saved-somebody.`
 
 **3**  somebody, for ever and ever, amen. The Lord God, be loved.
-`somebody for_ever_and_ever = amen Lord_God be_loved`
+`= for_ever_and_ever = amen Lord_God be_loved`
 
 **4**  wrote holy Elijah the prophet
 `write holy-Elijah prophet`
@@ -11201,7 +11201,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `speak to-baptize-son say to-baptize-son this.`
 
 **9**  From the world's king: if, how shall we [do]? The daughter believes; | redeem the daughter.
-`from-world-~king if how_shall_we* daughter-believe | redeem-daughter.`
+`from-world-~king if how_shall_we* daughter-believe | redeem-daughter-believe.`
 
 > The dumb daughter begins to talk on line 7: *began to talk* is Király &
 > Tokai's own word, and the book puts it immediately after she believes.
@@ -11210,7 +11210,7 @@ Király & Tokai's *baptize* and their *son* written as one word.
 ## 156r — how shall she ransom him
 
 **1**  believe, to the baptized son this bondage, said this | daughter
-`believe to-baptize-son this bondage say this | daughter-believe`
+`= to-baptize-son this bondage say this | daughter-believe`
 
 **2**  believing; how is this believing daughter to be ransomed?
 `= how?-exist this-daughter-believe redeem-daughter-believe`
@@ -13251,11 +13251,12 @@ Király & Tokai's *baptize* and their *son* written as one word.
 **1**  [from the] the tower he pulled down; and the tower, God, up, took,
 `[?] tower on-+pierce ~and tower God up grab`
 
-**2**  and of Chosroes [emperor] the son | from
-`~and of-Chosroes [emperor] son | from`
+**2**  and of Chosroes [emperor] the son | he baptized;
+`~and of-Chosroes [emperor] son | baptize`
+> Line 3: Király and Tokai read «baptize» as «woman».
 
-**3**  one woman; and the son the emperor left [behind] and
-`one-woman and son emperor leave [?] and`
+**3**  and the son [as] emperor left [behind] and
+`= and son emperor leave [behind] and`
 
 **4**  took the cross tree, and <subject marker> took away into
 `grab cross tree and SUBJ take_away inside`
@@ -13765,10 +13766,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `holy-Simeon three_days on-this world go_away-Simeon say Christ apostle EOL`
 
 **4**  of the Lord announce; <subject marker> Simeon within the netherworld, the holy fathers, | on
-`of-Lord announce SUBJ Simeon inside netherworld holy-the_father | on-+EOL`
+`of-Lord announce SUBJ Simeon inside netherworld holy-the_father | on-be_born`
 
 **5**  the coming of the Lord: and see, you are saved, and many
-`coming* <of>-Lord and see be_saved you and many`
+`= of-Lord and see be_saved you and many EOL`
 
 **6**  judge <subject marker> are within the netherworld, from the forefathers and the holy prophets.
 `judge-+SUBJ exist inside netherworld from forefather and prophet-holy. EOL`
@@ -14428,10 +14429,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `begins this holy-gospel write.`
 
 **8**  holy Matthew, [eighteen] chapter | of
-`holy-Matthew [eighteen] chapter | of.`
+`holy-Matthew [eighteen] chapter | of-write.`
 
 **9**  the writing: the time, then, | the Lord
-`write time then | Lord-Jesus`
+`= time then | Lord-Jesus`
 
 **10**  Jesus, thirty-three and a half [years]; at that time
 `= thirty half-three time`
@@ -14549,10 +14550,10 @@ Király & Tokai's *baptize* and their *son* written as one word.
 `out believe baptize somebody and | exist-Jews-apostle-somebody`
 
 **3**  and the Lord God, the emperor, king | humble, the Jews, the apostle.
-`= and Lord_God-~emperor-king | humble-Jews-apostle.`
+`= and Lord_God-~emperor-king | humble-Jews-apostle-somebody.`
 
 **4**  the man; and [ye] owe, Jews and apostles, the Church, this man,
-`somebody and indebted-Jews-apostle-somebody church this somebody`
+`= and indebted-Jews-apostle-somebody church this somebody`
 
 **5**  [shall be gathered]; in turn, on, on Holy church; and
 `[shall_be_gathered] in_turn on on_Holy church and`

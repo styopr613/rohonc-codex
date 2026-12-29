@@ -344,6 +344,14 @@ named Saul. Naming Gamaliel and Nicodemus as two high priests, with Saul and
 Stephen as their servants, is not in Acts; no source for it has been found.
 source: 216r:6–8, 218r:7–9; Douay-Rheims Acts 7:57
 
+## anchor: the son of Chosroes (185v)
+at: «He had Chosroes’s son baptized and left him as emperor»
+
+The word is broken across 185v:2–3. Király and Tokai read its second half alone, as
+"woman". In the *Golden Legend* Heraclius finds the ten-year-old son of Chosroes, has him
+baptized, and leaves him his father's realm.
+source: 185v:1–4; *Golden Legend*, "The Exaltation of the Holy Cross"
+
 ## anchor: «this Lord Christ proud out on Jerusalem carry cross tree, but humble carry»
 at: «out of Jerusalem in humility, not in pride»
 

@@ -87,8 +87,8 @@ brackets on each folio.
 ## What this edition is worth, in numbers
 
     words in the manuscript            29997
-    read                               28660 (95.5%)
-    read from one passage, marked *    407 (1.4%)
+    read                               28661 (95.5%)
+    read from one passage, marked *    406 (1.4%)
     restored, in brackets              918 (3.1%)
     dark, printed as an ellipsis       12 (0.0%)
 
@@ -853,14 +853,14 @@ Line 4: the first «then» is struck out on the page.
 
 ## 029r — the Passion begins: "Here begins"
 
-> Here begins the account Passion of our Creator Lord, the writing of the Passion, [the Passion], [of] Saint Matthew and Saint John, of the Passion | of somebody, the Creator Lord. At that time The Lord Jesus went to Bethany Jerusalem, because from far … to the Lord, the supper done, because the Lord was [there]. Before, the Lord went, the apostles, into Jerusalem, and the Lord Jesus said to the apostles: prepare from the Passover lamb, who, the Lord, the apostles, the supper eat, and I go to you. And then the Lord went to the apostles in Jerusalem; and sat at the table, the Lord [with] the disciples. At that time the apostles prepared the Passover lamb; and the lamb
+> Here begins the account Passion of our Creator Lord, the writing of the Passion, [the Passion], [of] Saint Matthew and Saint John, of the Passion | of our Creator Lord. At that time The Lord Jesus went to Bethany Jerusalem, because from far … to the Lord, the supper done, because the Lord was [there]. Before, the Lord went, the apostles, into Jerusalem, and the Lord Jesus said to the apostles: prepare from the Passover lamb, who, the Lord, the apostles, the supper eat, and I go to you. And then the Lord went to the apostles in Jerusalem; and sat at the table, the Lord [with] the disciples. At that time the apostles prepared the Passover lamb; and the lamb
 
   1  begins this begin the_account*
   2  Passion our Creator_Lord
   3  write Passion = [the_Passion]
   4  holy-Matthew and holy-John
-  5  from suffering | of.
-  6  somebody Creator_Lord time.
+  5  from suffering | our.
+  6  = Creator_Lord time.
   7  go Lord-Jesus to_Bethany
   8  Jerusalem because from far-to-Lord dinner ~do because exist Lord.
   9  before Lord go apostle inside Jerusalem and_said Lord-Jesus exist apostle.
@@ -1175,13 +1175,13 @@ Line 6: the last two words, «this believe», are struck out on the page.
 
 ## 039r — the second denial
 
-> Saint Peter before the gate; and then Peter was seen by the handmaid at the Jews' gate. And the handmaid said: this Peter [is] a disciple of this Jesus. Peter said: this Peter knows [him] not. This [was] the other denial of the Lord Jesus, because Peter said not the Lord | and. and denied him. And John […] […] was known to the high priest. Caiaphas said to Jesus: he says the Son of God? And how dost thou truly preach? Jesus said to Caiaphas, ask, Caiaphas, of the Jews [who] to the Lord heard the preaching; [denied] truly […] And then Caiaphas, this Caiaphas, and [gathered] in the Lord new Caiaphas that year, but rather he righteously the man, said Caiaphas. […] field the Lord was brought to Pilate, to Caiaphas's friend.
+> Saint Peter before the gate; and then Peter was seen by the handmaid at the Jews' gate. And the handmaid said: this Peter [is] a disciple of this Jesus. Peter said: this Peter knows [him] not. This [was] the other denial of the Lord Jesus, because Peter said: the Lord | I know not. In turn John […] […] was known to the high priest. Caiaphas said to Jesus: he says the Son of God? And how dost thou truly preach? Jesus said to Caiaphas, ask, Caiaphas, of the Jews [who] to the Lord heard the preaching; [denied] truly […] And then Caiaphas, this Caiaphas, and [gathered] in the Lord new Caiaphas that year, but rather he righteously the man, said Caiaphas. […] field the Lord was brought to Pilate, to Caiaphas's friend.
 
   1  holy-Peter before ~gate and then Peter exist
   2  show^ from-handmaid ~gate Jew and_said handmaid this-Peter
   3  disciple^ this Jesus say Peter this-Peter not_know and.
-  4  this the_rest^ denial Lord-Jesus because say Peter not* Lord | and.
-  5  to-Lord-to in_turn John inside-[?] because-exist.
+  4  this the_rest^ denial Lord-Jesus because say Peter not* Lord | not_know.
+  5  = in_turn John inside-[?] because-exist.
   6  acquaintance this high_priest say Caiaphas to-Jesus he say
   7  son God in_turn how? this righteous preach say Jesus
   8  to-Caiaphas from-judge-Caiaphas from Jews Lord-to.
@@ -3012,8 +3012,8 @@ Line 9: the last three words, «last dinner-to this», are struck out on the pag
   6  trespass poor_man_of_God = and man^ [seeth_not] have God man^
   7  SUBJ love-rich-somebody as man^ neighbour exist | of
   8  somebody-rich-+one heaven land speak holy-~Matthew and
-  9  man^ [a_liar] say us God love in_turn | of-rich.
- 10  man^ father son hateth love-rich-somebody from [a_liar]
+  9  man^ [a_liar] say us God love in_turn | of-rich-somebody.
+ 10  = father son hateth love-rich-somebody from [a_liar]
 
 ## 099v — if a man say, I love God, and hateth his brother, he is a liar
 
@@ -3341,10 +3341,10 @@ Line 11: Király and Tokai read «fell among» as «meet».
 
 ## 110r — if thou hadst known; the army that shall compass thee
 
-> […] because there is much misery upon this Jerusalem. Why? this | what believe, who, this faith, the Jews, somebody, the apostles | of the Lord said; and who I preached, and this faith. And then the Lord Jesus: then I, the Son of God, crying over this Jerusalem, because there shall come upon this Jerusalem [trench], an army; | that is, shall sit about Jerusalem, and this Jerusalem [thine enemies] compass round; [straiten thee] and thou art not, somebody, the angel, is somebody, the angel, out; and [stone], name, Jerusalem; but [visitation] among you captured, all the Jews, on the cross crucified, somebody, the angel, and the Jews are, by hunger die; and there is much misery on this
+> […] because there is much misery upon this Jerusalem. Why? this | to believe, who, this faith, the Jews, somebody, the apostles | of the Lord said; and who I preached, and this faith. And then the Lord Jesus: then I, the Son of God, crying over this Jerusalem, because there shall come upon this Jerusalem [trench], an army; | that is, shall sit about Jerusalem, and this Jerusalem [thine enemies] compass round; [straiten thee] and thou art not, somebody, the angel, is somebody, the angel, out; and [stone], name, Jerusalem; but [visitation] among you captured, all the Jews, on the cross crucified, somebody, the angel, and the Jews are, by hunger die; and there is much misery on this
 
-  1  chapter-+new because exist many misery ~on-this Jerusalem why? this | what
-  2  believe* who this faith* Jews-somebody apostle | of-Lord
+  1  chapter-+new because exist many misery ~on-this Jerusalem why? this | this-believe
+  2  = who this faith* Jews-somebody apostle | of-Lord
   3  = say and who I preach and this faith*
   4  and_said Lord-Jesus then I son God crying
   5  this-Jerusalem because exist on-this-Jerusalem [trench] an_army | that_is
@@ -4649,8 +4649,8 @@ Line 1: the last word, read «cherub», is copied from 007v, where the scribe cr
 > this man, repentance, leave; because the man, the righteous man the suffering of the Lord Christ; and the man | is saved. somebody, for ever and ever, amen. The Lord God, be loved. wrote holy Elijah the prophet and holy Luke. And then he was taken prisoner, the robber, the baptized son one, from the world's king, and and then this baptized son writes, of the baptized son the father, the world's king; then the baptized son redeemed
 
   1  this somebody repentance leave because somebody SUBJ righteous-somebody
-  2  suffering Lord-Christ and somebody | be_saved.
-  3  somebody for_ever_and_ever = amen Lord_God be_loved
+  2  suffering Lord-Christ and somebody | be_saved-somebody.
+  3  = for_ever_and_ever = amen Lord_God be_loved
   4  write holy-Elijah prophet
   5  and holy-Luke.
   6  then capture
@@ -4685,13 +4685,13 @@ Line 1: the last word, read «cherub», is copied from 007v, where the scribe cr
   6  baptize-son good all_the_world and then to-baptize-son | daughter-believe
   7  = begin_to_talk and daughter-believe.
   8  speak to-baptize-son say to-baptize-son this.
-  9  from-world-~king if how_shall_we* daughter-believe | redeem-daughter.
+  9  from-world-~king if how_shall_we* daughter-believe | redeem-daughter-believe.
 
 ## 156r — how shall she ransom him
 
 > believe, to the baptized son this bondage, said this | daughter believing; how is this believing daughter to be ransomed? this bondage before the daughter's belief | the father the world's king, evil. And then this daughter, believing, this robber if the believing daughter wants to take the baptized son | this baptized son, the baptized son, to wife | this daughter believing, this baptized son the believing daughter wants redeem this bondage; said this to the son's son, this from the world's king, this baptized son wants the baptized son
 
-  1  believe to-baptize-son this bondage say this | daughter-believe
+  1  = to-baptize-son this bondage say this | daughter-believe
   2  = how?-exist this-daughter-believe redeem-daughter-believe
   3  this bondage before of-daughter-believe | the_father-world-king
   4  = evil and_said this daughter-believe this robber
@@ -5522,17 +5522,19 @@ Line 8: the «and then» before «pagans» is struck out on the page.
 
 ## 185v — the Cross comes back to Jerusalem
 
-> [from the] the tower he pulled down; and the tower, God, up, took, and of Chosroes [emperor] the son | from one woman; and the son the emperor left [behind] and took the cross tree, and took away into the town of Jerusalem; and then the emperor went before | the army; and then the emperor arrived [at] Jerusalem; and at the gate God's angel, gate, Jerusalem; and the angel shouted to Heraclius: this, this [says] the Lord Christ: I did not carry the tree of the Cross out to Jerusalem in pride, but I carried it in humility; and then sat down upon an ass
+> [from the] the tower he pulled down; and the tower, God, up, took, and of Chosroes [emperor] the son | he baptized; and the son [as] emperor left [behind] and took the cross tree, and took away into the town of Jerusalem; and then the emperor went before | the army; and then the emperor arrived [at] Jerusalem; and at the gate God's angel, gate, Jerusalem; and the angel shouted to Heraclius: this, this [says] the Lord Christ: I did not carry the tree of the Cross out to Jerusalem in pride, but I carried it in humility; and then sat down upon an ass
 
   1  [from_the] tower on-+pierce ~and tower God up grab
-  2  ~and of-Chosroes [emperor] son | from
-  3  ~woman and son emperor leave [behind] and
+  2  ~and of-Chosroes [emperor] son | baptize
+  3  = and son emperor leave [behind] and
   4  grab cross tree and SUBJ take_away inside
   5  Jerusalem town and then go-emperor before | army
   6  = and then arrive-emperor Jerusalem and to-gate God
   7  angel gate Jerusalem ~and shout-to angel Heraclius
   8  this-this Lord-Christ proud out on-Jerusalem carry cross tree
   9  but humble carry and then sit down on-donkey
+
+Line 3: Király and Tokai read «baptize» as «woman».
 
 ## 186r — the emperor takes off his robes
 
@@ -5738,8 +5740,8 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   1  ever amen here_ends this holy_gospel Lord_God SUBJ love this EOL
   2  out Moses righteous inside one chapter who exist write write EOL
   3  holy-Simeon three on-this world go_away-Simeon say Christ apostle EOL
-  4  of-Lord announce SUBJ Simeon inside netherworld holy-the_father | on-+EOL
-  5  ~be_born of-Lord and see be_saved you and many EOL
+  4  of-Lord announce SUBJ Simeon inside netherworld holy-the_father | on-be_born
+  5  = of-Lord and see be_saved you and many EOL
   6  judge-+SUBJ exist inside netherworld from forefather and prophet-holy. EOL
   7  write and from holy-gospel that_is [?]-°down Lord I holy-gospel EOL
   8  I grape on-water create I blind through light EOL
@@ -6012,8 +6014,8 @@ Line 8: the «and then» before «pagans» is struck out on the page.
   5  there exist see grinding tooth weep ever
   6  ever here_ends this holy_gospel Lord_God be_loved
   7  here_begins this holy_gospel write.
-  8  holy-Matthew [eighteen] chapter | of.
-  9  write time then | Lord-Jesus
+  8  holy-Matthew [eighteen] chapter | of-write.
+  9  = time then | Lord-Jesus
  10  = thirty half-three time
 
 ## 203r — is it lawful to give tribute to Caesar?
@@ -6064,8 +6066,8 @@ Line 8: the «and then» before «pagans» is struck out on the page.
 
   1  from heavenly* believe baptize somebody remit heathen
   2  out believe baptize somebody and | exist-Jews-apostle-somebody
-  3  = and Lord_God-~emperor-king | humble-Jews-apostle.
-  4  somebody and indebted-Jews-apostle-somebody church this somebody
+  3  = and Lord_God-~emperor-king | humble-Jews-apostle-somebody.
+  4  = and indebted-Jews-apostle-somebody church this somebody
   5  [shall_be_gathered] in_turn on on_Holy church and
   6  of-[?] Lord earth in_turn before two
   7  Jews-apostle-somebody indebted church this somebody on

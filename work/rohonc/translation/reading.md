@@ -752,7 +752,7 @@ The two emperors were at war with each other, and Heraclius had only a small arm
 
 Heraclius then went straight to Ctesiphon to find Chosroes, who lived in a tower covered in gold and precious stones. Chosroes had built it so that he could sit inside like a god. On one side he placed a cock cast entirely in gold; on the other he placed the wood of the Cross. He even made water rise into the tower and fall like rain. He sat between the Cross and the golden cock, and the whole world worshipped him as God. (184r–185r)
 
-Heraclius entered the tower and told Chosroes to believe in the God of Heraclius, threatening him with death. Then Heraclius beheaded him. Heraclius had the tower pulled down. Heraclius left Chosroes’s son and a woman there, took the wood of the Cross, and carried it back toward Jerusalem with his army. (185r–185v)
+Heraclius entered the tower and told Chosroes to believe in the God of Heraclius, threatening him with death. Then Heraclius beheaded him. Heraclius had the tower pulled down. He had Chosroes’s son baptized and left him as emperor, took the wood of the Cross, and carried it back toward Jerusalem with his army. (185r–185v)
 
 At the city gate, God’s angel called out to him in the words of the Lord Christ: “I carried the wood of the Cross out of Jerusalem in humility, not in pride, and I sat upon an ass.” Heraclius took off his purple robes and shoes and bowed his head, and carried the wood of the Cross to Jerusalem. Then God’s angel opened the city gate. (185v–186r)
 
