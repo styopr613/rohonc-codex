@@ -948,11 +948,11 @@ The other counts to his birth differ: 5,165 at 027r:4–5 and 5,199 at 223v:8–
 Luke gives a genealogy back to Adam at 3:23–38 but no total of years.
 source: 015v:1–3, 019v:5, 021r:3–5, 027r:4–5, 058r:9–10, 223v:8–10; Douay-Rheims Luke 3:23–38
 
-## anchor: «only one of them was in heaven» (195r)
-at: «but only one of them was in heaven»
+## anchor: who went into heaven (195r)
+at: «and one of them went into heaven»
 
-Three parts of one group at 195r:3 are unread, and «only one of them» is this
-edition's reading of it. At 195r:5 the signs give «thirty day time» and a group
+The word broken across 195r:2–3 joins «go», «prophet», «forefather» and «holy father»,
+and does not name him. At 195r:5 the signs give «thirty day time» and a group
 with two unread parts, read here as thirty years and some days.
 source: 195r:1–6
 
@@ -1108,8 +1108,8 @@ source: 150r:5–8
 ## anchor: faithless (204r)
 at: «give God what you owe God»
 
-At 204r:2–4 Jesus speaks again, of the faithless, the emperor and God. Too many signs
-are unread for Book One to give the saying.
+At 204r:2–4 Jesus speaks again, of the faithless, the emperor and God. How the
+words join is not clear, and Book One leaves the saying out.
 source: 204r:1–5
 
 ## anchor: Paul and baptism (221r)
