@@ -66,8 +66,8 @@ python3 harness/reproduce_tests.py
 The checker verifies the exact source-file hashes, runs every published saved
 result under two Python hash seeds, and requires byte-for-byte agreement with
 the archived output. Tests 3, 12b, 14, and 15 score their committed blind or
-outside-reader replies without contacting a model API. Test 4 is explicitly
-blocked and has no result to reproduce.
+outside-reader replies without contacting a model API. Test 4 is blocked and
+is not replayed: its saved run needs the scan of the codex, which is not an input here.
 
 ## What is in this repository
 

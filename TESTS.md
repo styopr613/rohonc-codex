@@ -239,13 +239,24 @@ rendered neighbours — but they are on the record.
 
 ## Test 4 — the illustrations: blocked
 
-`harness/ktscanmap.py`
+`harness/ktscanmap.py` · `harness/ktscanmap_v2.py` · `work/rohonc/ktscanmap_v2.txt`
 
 The page images are the only evidence that played no part in any reading,
 and the codex draws its scenes. Tying image to folio failed its declared
 bar three ways (43.8% by line counts, correlation +0.20 by word counts):
 line counts barely vary and the scan is 100 ppi. Until the images can be
 mapped another way, the pictures cannot be used.
+
+A second run, with a script written by Aleksandr Kudryavtsev, against the same bar:
+
+    pages within one line, best offset    95.2%   420 of 441   (bar 70%)
+    the next offset                       81.1%
+    lead over the next offset             14.1 points          (bar 15)
+    exact line count                      80.7%   356 of 441
+    pages shuffled, 200 times             52.7% within one line; 23.2 sigma
+
+The first script had set 441 transcribed folios against 448 scanned sides; with
+that put right the lead is still 0.9 of a point short, so the test stays blocked.
 
 ## Test 7 — take K&T's words away
 
@@ -1375,7 +1386,7 @@ fails on Király and Tokai's own words.
     Test 6  | word order, evidence-excluded folios | A+B 11.3 sigma on the declared seed, median 6.6 sigma over twenty seeds, after correcting compact folio references; selection-conditioned | reported, not a verdict
     Test 2  | part of speech from context | the instrument fails on K&T's own words (68.3% against a needed 70%; 4.7 sigma against a needed 5); the readings were never scored | NO VERDICT
     Test 3  | the blindfold, run clean | 4 of 24 strict, 16.7%; the declared band for that result was 15-30%, and its declared consequence, tier C passage readings become tier D, was applied | IN BAND
-    Test 4  | illustrations as an independent check | The scan could not be matched reliably to the transcribed pages, so the illustration check could not run. | BLOCKED
+    Test 4  | illustrations as an independent check | The scan could not be matched reliably to the transcribed pages, so the illustration check could not run. A second run, with Aleksandr Kudryavtsev's script, matches 95.2% of pages within one line and leads the next offset by 14.1 points, against a declared 15. | BLOCKED
     Test 7  | K&T's words removed | reads 11.8% from this project's readings alone, by design: the readings extend the dictionary. Recovery of a hidden K&T word: 10.3 sigma against a declared 5, on a hundred-shuffle control, and 7.3 sigma or more on each of twenty other seeds; the ten-shuffle runs gave 4.4 before the variant fix and 8.4 after, and all three are kept | PASS
     Test 8  | bootstrap from a random 30%, which passage | 12.9 sigma (6.0% absolute) on the declared seed; 7.6 sigma or more on each of twenty other seeds, median 16.9 sigma | PASS
     Test 8  | the same, hidden signs recovered | 10.7 sigma (0.6% absolute) on the declared seed; the same seed gave 2.9, 8.4, 4.2 and 13.9 on lists a few signs different; 5 sigma is reached on 6 of twenty other seeds, median 3.7 sigma; the earlier PASS is withdrawn and stays withdrawn | SEED-DEPENDENT

@@ -1,0 +1,16 @@
+raw images: 227   extracted sides: 450   auto-skipped duplicate single leaves: ['img225_single']
+transcription main-block folios: 441 / 448 physical sides
+manuscript line-count autocorrelation (100% oracle at offset +1): +-1 = 79.8% (351/440, max theoretical +-1 gap = 20.2 pt), exact = 52.0%
+
+Offset sweep (physical 448-slot indexing):
+  offset  +2   +-1:  95.2% (420/441)   exact:  80.7% (356/441)   Pearson r = +0.890
+  offset  +3   +-1:  81.1% (357/440)   exact:  48.0% (211/440)   Pearson r = +0.258
+  offset  +4   +-1:  80.0% (351/439)   exact:  44.2% (194/439)   Pearson r = +0.306
+  offset  +6   +-1:  79.4% (347/437)   exact:  44.2% (193/437)   Pearson r = +0.319
+  offset  +0   +-1:  79.4% (350/441)   exact:  42.4% (187/441)   Pearson r = +0.284
+
+Control 1 (reversed scan): best +-1 = 42.1%, best exact = 14.9%, r = -0.110
+Control 2 (200 random permutations): +-1 mean 52.7% (sd 1.83%, z = +23.2 sigma); exact mean 22.6% (sd 1.63%, z = +35.6 sigma)
+
+Summary: best +-1 = 95.2% at offset +2 (2nd 81.1%, +-1 gap 14.1 pt; exact gap 30.8 pt)
+PRE-DECLARED BAR (>=70% and >=15.0 pt +-1 gap) -> NOT ESTABLISHED (see oracle autocorrelation ceiling above)

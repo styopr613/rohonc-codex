@@ -7,7 +7,8 @@ Run from the repository root:
 Each program is run twice with different Python hash seeds.  Its stdout must
 match the archived run byte for byte.  Exit status 1 is allowed because several
 tests intentionally preserve a declared FAIL or NO VERDICT; crashes are not.
-Test 4 is not included: it is explicitly BLOCKED and has no result or saved run.
+Test 4 is not included: it is BLOCKED, and its saved run (ktscanmap_v2.py,
+work/rohonc/ktscanmap_v2.txt) reads the scan, which is not among the inputs here.
 The outside-reader tests score the committed raw replies without making network
 requests.  Test 3 scores the committed blind reader's filled worksheet; drawing
 a new sample is a new experiment, not a reproduction of the published one.

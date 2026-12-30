@@ -17,7 +17,7 @@ It verifies the exact hashes of the source inputs, runs every published saved
 result twice under different Python hash seeds, and requires byte-for-byte
 agreement with the archived run in `work/rohonc/`. The blind and outside-reader
 tests score their committed replies without making any network request. Test 4
-is explicitly blocked and has no result to reproduce. The three inputs it needs
+is blocked and is not replayed: its saved run needs the scan of the codex. The three inputs it needs
 are not in this repository; [`../DATA_PROVENANCE.md`](../DATA_PROVENANCE.md)
 says where each came from.
 
