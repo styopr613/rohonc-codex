@@ -490,9 +490,16 @@ read: A survives every place the sign stands, B survives most, with the rest
 unclear rather than against. Tiers C and D print as *word\\** — one passage.
 Tier G prints in brackets — a guess, counted as read nowhere.
 
-**=** — this sign belongs to the phrase printed just before it. Király and
+**=** — this sign belongs to the word or phrase printed just before it. Király and
 Tokai read some runs of signs together, as one meaning: *be_healed =* is two
-signs that they read as "be healed".
+signs that they read as "be healed". At the start of a line, it can also be the
+second half of a word the scribe broke across two lines, joined by them or by
+this edition.
+
+The words written in and around the pictures are printed after the lines of
+their folio, first in English and then word for word, with a slash between the
+rows of the writing. They are not part of the main transcription and are left
+out of the counts below.
 
 A hyphen inside a word (*cup-to*) is one sign of the manuscript
 read as the smaller signs it is built from. A piece of such a word can carry

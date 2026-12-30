@@ -519,8 +519,8 @@ at: «who was baptizing on Mount Carmel»
 Matthew 3:13 and Mark 1:9 place the baptism at the Jordan. Carmel is Elijah's
 mountain in 3 Kings 18. The codex puts the baptism on Carmel here and at 189r,
 and has John preach there at 116v; at 195r:5–6 Jesus is again on Carmel. The
-sign beside the mountain is left unread in the gloss at 189r:6 and 195r:5; Király and
-Tokai list both places under *baptize*, and Book One follows them. The Catholic Encyclopedia's
+word beside the mountain at 189r:6 and 195r:5 is a spelling Király and Tokai list
+under *baptize*. The Catholic Encyclopedia's
 article on the Carmelite Order records that some authors made John the
 Baptist the reviver of the Sons of the Prophets, the company of Elijah and
 Elisha.
@@ -959,9 +959,9 @@ source: 015v:1–3, 019v:5, 021r:3–5, 027r:4–5, 058r:9–10, 223v:8–10; Do
 ## anchor: who went into heaven (195r)
 at: «and one of them went into heaven»
 
-The word broken across 195r:2–3 joins «go», «prophet», «forefather» and «holy father»,
-and does not name him. At 195r:5 the signs give «thirty day time» and a group
-with two unread parts, read here as thirty years and some days.
+The word broken across 195r:2–3 joins «go», «prophet», «forefather», «holy father» and
+«holy living», and does not name him. At 195r:5 the signs give «thirty day time»,
+read here as thirty years and some days.
 source: 195r:1–6
 
 ## anchor: the years from David (015r)
@@ -993,8 +993,9 @@ at: «God, have mercy on the Jews, because the Jews do not know what they do.»
 
 These words are written in the picture of the crucifixion on 051r, to the left and right of
 the cross. They are Luke 23:34, where Jesus prays, "Father, forgive them, for they know not
-what they do." Mary standing by the cross is John 19:25. The seven cries are the Seven Last
-Words, the sayings of Jesus on the cross gathered from the four gospels.
+what they do." Mary standing by the cross is John 19:25. The seven cries answer to the Seven Last
+Words, the sayings of Jesus on the cross gathered from the four gospels; the picture does
+not list them.
 source: 051r, printed after 050v; Douay-Rheims Luke 23:34, John 19:25
 
 ## anchor: do not write King of the Jews (050v)

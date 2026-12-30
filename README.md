@@ -40,8 +40,9 @@ nowhere. `[...]` is a word nobody can read.
 
 Of the manuscript's 29,997 words this edition has a reading for 95.5%. Of its
 4,372 lines, 83.2% have every word read; 99.7% are complete once the bracketed
-guesses are counted. The first figure counts a word read from one passage as read. The gap between those two numbers is how much is being
-guessed at, and it is meant to be visible.
+guesses are counted. The gap between those two numbers is how much is being
+guessed at, and it is meant to be visible. The 95.5% leaves out the words read
+from one passage and marked `*`; the two line figures count them as read.
 
 We found one external test to validate the signal. Everything here reads Király and Tokai's
 transcription, so no test of this project's could catch an error in it. An

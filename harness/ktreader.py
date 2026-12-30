@@ -83,8 +83,8 @@ that begins with a hyphen (`-but`) is the second half of one word that the
 transcription splits in two.
 
 The words written in and around the pictures stand after the lines of their
-folio, first in English and then word for word. The counts below are for the
-main text and leave them out.
+folio, first in English and then word for word, with a `/` between the rows
+of the writing. The counts below are for the main text and leave them out.
 
 ## How to read the marks
 
@@ -95,7 +95,7 @@ main text and leave them out.
 | `why?` | the question word: how, why, who and the like |
 | `[word]` | **restored** -- a guess from the folio's source and its neighbours |
 | `[...]` | dark: no reading, and no honest guess |
-| `=` | this sign belongs to the phrase just before it: Király and Tokai read the signs together |
+| `=` | this sign belongs to the word or phrase just before it: Király and Tokai read the signs together, or this edition joins a word the scribe broke across two lines |
 | `word^` | one sense of several in their entry, chosen to fit the passage the folio cites |
 
 The notes give this project's own readings a tier. Tiers A and B print as
@@ -323,7 +323,10 @@ def main(argv):
                     cited.append(bool(fx))
                     if fx:
                         out.append(fx + A.strip(t)[1])
-                        n["read"] += 1
+                        # a word joined across a line end keeps the star its
+                        # whole form carries everywhere else (129v:3, 182r:8),
+                        # and is counted with the starred words (2026-12-30)
+                        n["soft" if fx.endswith("*") else "read"] += 1
                         continue
                     k = T.kind(t, gl, seg, var, prop)
                     w = T.render_token(t, gl, seg, False, var, prop, own=True)
